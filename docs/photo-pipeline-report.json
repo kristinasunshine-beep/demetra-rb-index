@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 936,
+  "requests": 955,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 307,
-      "succeeded": 306,
+      "requests": 311,
+      "succeeded": 310,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,30 +21,30 @@
       }
     },
     "catalogue.vannuccipiante.it": {
-      "requests": 19,
-      "succeeded": 19,
+      "requests": 20,
+      "succeeded": 20,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "www.willaert.be": {
-      "requests": 306,
-      "succeeded": 306,
+      "requests": 310,
+      "succeeded": 310,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
       "requestIntervalSeconds": 1.0
     },
     "webshop.vannuccipiante.it": {
-      "requests": 43,
-      "succeeded": 43,
+      "requests": 34,
+      "succeeded": 34,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 143,
-      "succeeded": 137,
+      "requests": 208,
+      "succeeded": 202,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -64,15 +64,15 @@
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 72,
-      "succeeded": 72,
+      "requests": 44,
+      "succeeded": 44,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "www.lve-baumschule.de": {
-      "requests": 33,
-      "succeeded": 33,
+      "requests": 15,
+      "succeeded": 15,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -80,7 +80,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-11-28T08:16:05Z",
+    "checkedAt": "2026-11-28T17:06:54Z",
     "status": "partial",
     "plants": 1037,
     "plantsInventoried": 1037,
