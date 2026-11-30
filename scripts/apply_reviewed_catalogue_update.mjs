@@ -3,6 +3,7 @@ import path from 'node:path';
 import {createHash,randomUUID} from 'node:crypto';
 import {isDeepStrictEqual as equal} from 'node:util';
 import {fileURLToPath} from 'node:url';
+import {hasReviewedRateEvidence,validateReviewedRsdConversion} from './currency-normalization.mjs';
 
 export const ALLOWED_FILES=['data/kataloske-stavke.json','data/biljke.json','data/rasadnici.json','data/price-sync-status.json','scripts/catalog-scope.json','scripts/price-sources.json'];
 export const sha256=b=>createHash('sha256').update(b).digest('hex');
@@ -26,7 +27,9 @@ function newOffer(o){
  const e=o.sourceEvidence||{},p=o.priceEvidence||{};
  const row=e.row??p.row,located=(Number.isInteger(e.page)&&e.page>0)||(typeof e.sheet==='string'&&e.sheet.trim());
  if(!hex.test(e.sourceSha256||'')||typeof e.sourceFile!=='string'||!e.sourceFile.trim()||!located||!((Number.isInteger(row)&&row>0)||(typeof row==='string'&&row.trim()&&row.length<100)))fail('New offer source row proof');
- if(typeof o.price!=='number'||!Number.isFinite(o.price)||!(o.price>0)||o.currency!=='EUR'||o.sourceCurrency!=='EUR'||o.sourceAmount!==o.price||p.amount!==o.price||p.currency!=='EUR'||(p.sourceSha256||p.sha256)!==e.sourceSha256)fail('New offer requires proven positive EUR unit price');
+ if(typeof o.price!=='number'||!Number.isFinite(o.price)||!(o.price>0)||o.currency!=='EUR'||(p.sourceSha256||p.sha256)!==e.sourceSha256)fail('New offer requires proven positive EUR unit price');
+ if(o.sourceCurrency==='RSD')validateReviewedRsdConversion(o);
+ else if(o.sourceCurrency!=='EUR'||o.sourceAmount!==o.price||p.amount!==o.price||p.currency!=='EUR'||hasReviewedRateEvidence(o))fail('New offer requires proven positive EUR unit price or an explicitly reviewed RSD batch conversion');
  if(typeof o.unit!=='string'||!o.unit.trim()||o.unit.length>30)fail('New offer unit is required');
  if(o.image||o.photo?.image)fail('New photos use the separate photo workflow');
  if(o.dataOrigin!=='rasadnici-ponude-zip')fail('New offer origin');

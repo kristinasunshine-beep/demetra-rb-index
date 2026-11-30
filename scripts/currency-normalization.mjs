@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {isDeepStrictEqual} from 'node:util';
 
 export const NBS_URL='https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/CurrentMiddleRate';
 const finite=v=>typeof v==='number'&&Number.isFinite(v)&&v>0;
@@ -14,6 +15,32 @@ export function validateExchangeRates(rates){
 }
 export async function loadExchangeRates(repo){return validateExchangeRates(JSON.parse(await fs.readFile(path.join(repo,'data/exchange-rates.json'),'utf8')));}
 
+const hex=/^[a-f0-9]{64}$/;
+const realDate=value=>typeof value==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(value)&&Number.isFinite(Date.parse(value))&&new Date(value).toISOString().slice(0,10)===value;
+const timestamp=value=>typeof value==='string'&&/^\d{4}-\d{2}-\d{2}T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d{1,9})?(?:Z|[+-](?:0\d|1[0-4]):[0-5]\d)$/.test(value)&&Number.isFinite(Date.parse(value))&&realDate(value.slice(0,10));
+const exactKeys=(value,fields)=>value&&typeof value==='object'&&!Array.isArray(value)&&Object.keys(value).length===fields.length&&fields.every(key=>Object.hasOwn(value,key));
+export const hasReviewedRateEvidence=offer=>Object.hasOwn(offer.priceConversion||{},'reviewedRate')||Object.hasOwn(offer.priceConversion||{},'ownerAuthorization');
+
+// Reviewed batch conversions carry their own dated evidence. The archived global
+// rate remains authoritative for every legacy conversion without these markers.
+export function validateReviewedRsdConversion(offer){
+  const fail=message=>{throw new Error('Invalid reviewed RSD conversion: '+message+' ('+(offer.id||'unknown')+')');};
+  const proof=offer.priceConversion||{},rates=proof.reviewedRate,owner=proof.ownerAuthorization;
+  if(!exactKeys(rates,['schemaVersion','base','quote','rate','rateDate','source','sourceUrl','listNumber','fetchedAt','sourceResponseSha256'])||rates.schemaVersion!==1||rates.source!=='NBS official middle rate'||!/^\d{1,3}$/.test(rates.listNumber)||Number(rates.listNumber)<1||!timestamp(rates.fetchedAt)||!hex.test(rates.sourceResponseSha256||''))fail('complete dated NBS rate evidence is required');
+  try{validateExchangeRates(rates);}catch{fail('invalid official rate');}
+  let url;try{url=new URL(rates.sourceUrl);}catch{fail('invalid NBS evidence URL');}
+  if(url.protocol!=='https:'||url.hostname!=='webappcenter.nbs.rs'||url.username||url.password||url.port||url.hash||url.pathname!=='/ExchangeRateWebApp/ExchangeRate/IndexPrint'||[...url.searchParams].length!==1||!/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i.test(url.searchParams.get('ExchangeRateListID')||''))fail('a stable official NBS list URL is required');
+  if(!exactKeys(owner,['kind','batchId','sourceSha256','sourceDate','authorizedAt'])||owner.kind!=='batch-rsd-to-eur'||typeof owner.batchId!=='string'||!/^[a-z0-9][a-z0-9._-]{0,99}$/i.test(owner.batchId)||!hex.test(owner.sourceSha256||'')||!realDate(owner.sourceDate)||!timestamp(owner.authorizedAt))fail('explicit owner batch/source authorization is required');
+  const evidence=offer.sourceEvidence||{},priceEvidence=offer.priceEvidence||{};
+  if(!hex.test(evidence.sourceSha256||'')||owner.sourceSha256!==evidence.sourceSha256||(priceEvidence.sourceSha256||priceEvidence.sha256)!==evidence.sourceSha256||offer.sourceDate!==owner.sourceDate)fail('owner authorization and source price must bind to the same document/date');
+  const currencyProof=value=>value&&typeof value==='object'&&!Array.isArray(value)&&value.currency==='RSD'&&value.sourceSha256===evidence.sourceSha256&&typeof value.origin==='string'&&value.origin.trim();
+  if(!currencyProof(offer.sourceCurrencyEvidence)||!currencyProof(priceEvidence.currencyEvidence))fail('original RSD currency evidence is required');
+  if(proof.status!=='converted'||proof.fromCurrency!=='RSD'||proof.toCurrency!=='EUR'||offer.sourceCurrency!=='RSD'||offer.currency!=='EUR'||!finite(offer.sourceAmount)||priceEvidence.amount!==offer.sourceAmount||priceEvidence.currency!=='RSD'||proof.originalAmount!==offer.sourceAmount||proof.rate!==rates.rate||proof.rateDate!==rates.rateDate||proof.sourceUrl!==rates.sourceUrl||!timestamp(proof.calculatedAt))fail('source amounts, currencies and conversion evidence disagree');
+  if(rates.rateDate>owner.sourceDate||rates.fetchedAt.slice(0,10)<rates.rateDate||owner.authorizedAt.slice(0,10)<owner.sourceDate||Date.parse(proof.calculatedAt)<Date.parse(rates.fetchedAt)||Date.parse(proof.calculatedAt)<Date.parse(owner.authorizedAt))fail('rate, source, authorization and calculation dates disagree');
+  if(!finite(offer.price)||offer.price!==toEuros(offer.sourceAmount,rates.rate))fail('EUR unit price does not match the proven original RSD amount');
+  return proof;
+}
+
 export function getSourcePrice(offer){
   const converted=offer.priceConversion?.status==='converted';
   const amount=finite(offer.sourceAmount)?offer.sourceAmount:converted&&finite(offer.priceConversion.originalAmount)?offer.priceConversion.originalAmount:finite(offer.price)?offer.price:null;
@@ -23,6 +50,11 @@ export function getSourcePrice(offer){
 
 // Always convert the original amount. Re-running this function never divides an EUR result again.
 export function normalizeOfferCurrency(offer,rates,options={}){
+  if(hasReviewedRateEvidence(offer)){
+    validateReviewedRsdConversion(offer);
+    if((options.sourceAmount!==undefined&&options.sourceAmount!==offer.sourceAmount)||(options.sourceCurrency!==undefined&&currency(options.sourceCurrency)!=='RSD')||(options.sourceEvidence!==undefined&&!isDeepStrictEqual(options.sourceEvidence,offer.sourceCurrencyEvidence)))throw new Error('Reviewed conversion is immutable; append a new reviewed source offer instead: '+offer.id);
+    return offer;
+  }
   const source=getSourcePrice(offer),amount=options.sourceAmount===undefined?source.amount:options.sourceAmount;
   const code=currency(options.sourceCurrency===undefined?source.currency:options.sourceCurrency);
   if(options.sourceEvidence)offer.sourceCurrencyEvidence=options.sourceEvidence;
@@ -58,6 +90,7 @@ export function normalizeDocument(document,rates,options={}){
 export function checkNormalizedPrices(document,rates){
   validateExchangeRates(rates);let converted=0,priced=0;
   for(const offer of document.offers){
+    if(hasReviewedRateEvidence(offer)){validateReviewedRsdConversion(offer);priced++;converted++;continue;}
     if(offer.price===null)continue;
     if(!finite(offer.price)||offer.currency!=='EUR')throw new Error('Cena nije normalizovana u EUR: '+offer.id);
     priced++;
