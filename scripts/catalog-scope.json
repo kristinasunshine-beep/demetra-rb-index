@@ -20483,6 +20483,19 @@
           "row": "8.1"
         }
       ]
+    },
+    {
+      "id": "plant-phlox-subulata",
+      "latinName": "Phlox subulata",
+      "offerEvidence": [
+        {
+          "id": "occ-6664e2a2bdde061b4c3d",
+          "sourceId": "src-8cea8f473e3fbb",
+          "page": 1,
+          "row": 1,
+          "rawNameSha256": "59c9f5fc8fb1d7959af3a600012352962271938cc3faa60a31b08edb1fd02493"
+        }
+      ]
     }
   ],
   "sources": [
@@ -21079,6 +21092,36 @@
     {
       "id": "src-90741fdec0aa45",
       "sha256": "90741fdec0aa457862fe0452039f5d7f9d8bc3acd4089ef92202fa5c039ce4ab",
+      "kind": "private_offer"
+    },
+    {
+      "id": "src-246da4712ebdc8",
+      "sha256": "246da4712ebdc8fd0982b723710fd37e025bf88b9d3bb9adb47464f0dcb404e6",
+      "kind": "private_offer"
+    },
+    {
+      "id": "src-8cea8f473e3fbb",
+      "sha256": "8cea8f473e3fbbd20c9598fb31d06475df24cd86704834886aca5d6571dc96d8",
+      "kind": "private_offer"
+    },
+    {
+      "id": "src-464a142448ebda",
+      "sha256": "464a142448ebda29d0a9e00ea415e801032c6a22222917b58edbd09f16bb2b67",
+      "kind": "private_offer"
+    },
+    {
+      "id": "src-ffde1609af8e39",
+      "sha256": "ffde1609af8e39e7709ca98c822a796ca0d8ca28cbe2865c43c73d4deddde690",
+      "kind": "private_offer"
+    },
+    {
+      "id": "src-73232374b6516f",
+      "sha256": "73232374b6516f379fc2502eab219490927164676af6d0f35699461815685cd9",
+      "kind": "private_offer"
+    },
+    {
+      "id": "src-a6373a9ee1fac8",
+      "sha256": "a6373a9ee1fac84888cbbc349a153daca29188ea9e956f28f6c907cb1da867c0",
       "kind": "private_offer"
     }
   ],
