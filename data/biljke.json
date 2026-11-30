@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T09:35:01.513Z",
+  "updatedAt": "2026-11-30T09:52:44.219Z",
   "plants": [
     {
       "id": "plant-abies-concolor",
@@ -13989,6 +13989,172 @@
         "image": "assets/biljke/reference-54cf2e3cc11275d47755975d.jpg",
         "sourceUrl": "https://catalogue.vannuccipiante.it/data/species/4015690.json"
       }
+    },
+    {
+      "id": "plant-5e2ee572ad6597",
+      "latinName": "Syringa x chinensis",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [
+        "Syringa chinensis"
+      ],
+      "demo": false
+    },
+    {
+      "id": "plant-da28136d87ff10",
+      "latinName": "Betula nana",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-3e066166cb97f0",
+      "latinName": "Viburnum opulus 'Roseum'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-aaf9af80825df3",
+      "latinName": "Carex grayi",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-7d500eabcb21a8",
+      "latinName": "Lavandula x intermedia",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [
+        "Lavandula intermedia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "plant-5354576e531d7f",
+      "latinName": "Euonymus fortunei 'Radicans'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-a28ca2ad6b39eb",
+      "latinName": "Bergenia cordifolia",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-e5d2d493ef27ad",
+      "latinName": "Echinacea purpurea 'Kim's Knee High'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-eb930baa4a4353",
+      "latinName": "Sanguisorba officinalis 'Red Thunder'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [
+        "Sanguisorbia officinalis 'Red Thunder'"
+      ],
+      "demo": false
+    },
+    {
+      "id": "plant-3862dfc2746781",
+      "latinName": "Molinia arundinacea 'Transparent'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-5bc18d2a2b4d31",
+      "latinName": "Sedum album 'Murale'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-218cf3e2065338",
+      "latinName": "Sedum acre",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-0fd703f342d9b1",
+      "latinName": "Sedum telephium",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-d1184197ad832c",
+      "latinName": "Magnolia liliiflora 'Nigra'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-ff202f4a8d9964",
+      "latinName": "Prunus laurocerasus 'Herbergii'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-e73edec8944659",
+      "latinName": "Prunus laurocerasus 'Genolia'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
     }
   ]
 }
