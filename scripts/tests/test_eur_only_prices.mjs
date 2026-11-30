@@ -78,15 +78,44 @@ test('direct exchange-rate CLI stays disabled and preserves saved rates and cata
   assert.equal(await fs.readFile(path.join(repo, 'data/kataloske-stavke.json'), 'utf8'), catalogText);
 });
 
-test('scheduled price verification has no exchange-rate writer or publication privileges', async () => {
+test('reviewed manifest transport stages data only, without NBS, a second schedule or main publication', async () => {
   const workflow = await fs.readFile(path.join(root, '.github/workflows/update-prices.yml'), 'utf8');
-  assert.match(workflow, /contents:\s*read\b/);
-  assert.doesNotMatch(workflow, /(?:contents|pages|id-token):\s*write\b/);
+  const policy = await fs.readFile(path.join(root, 'docs/OFFICE-UPDATE-POLICY.md'), 'utf8');
+  assert.match(workflow, /^permissions:\s*\{\}/m);
+  assert.match(workflow, /contents:\s*write\b/);
+  assert.doesNotMatch(workflow, /(?:pages|id-token|actions):\s*write\b/);
+  assert.match(workflow, /^\s*branches:\s*\[main\]\s*$/m);
+  assert.match(workflow, /^\s*paths:\s*\[data\/reviewed-update\.json\]\s*$/m);
+  assert.doesNotMatch(workflow, /^\s*(?:schedule|workflow_dispatch|workflow_call|pull_request|pull_request_target):/m);
   assert.doesNotMatch(workflow, /^\s*normalize-currency:/m);
   assert.doesNotMatch(workflow, /\bnode\s+scripts\/update_exchange_rates\.mjs\b/);
-  assert.doesNotMatch(workflow, /\bgit\s+(?:add|commit|push)\b/);
-  assert.match(workflow, /persist-credentials:\s*false\b/);
-  assert.match(workflow, /\bnode\s+scripts\/check-price-sync\.mjs\b/);
+  assert.doesNotMatch(workflow, /(?:deploy-pages|configure-pages|upload-pages-artifact|secrets:\s*inherit|--force|\bgit\s+update-ref)/);
+  assert.match(workflow, /ref:\s*\$\{\{\s*github\.sha\s*\}\}/);
+  for (const guard of [
+    'test "$(git rev-parse HEAD)" = "$TRIGGER_SHA"',
+    'test "$(git rev-list --parents -n 1 HEAD | wc -w)" -eq 2',
+    'test "$(git rev-parse HEAD^)" = "$BASE_SHA"',
+    'test "$(git diff --name-only "$BASE_SHA" HEAD)" = \'data/reviewed-update.json\'',
+    'test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$TRIGGER_SHA"',
+    'test "$(git rev-parse HEAD^)" = "$TRIGGER_SHA"',
+    'test -z "$(git status --porcelain)"',
+    'test -z "$(git ls-remote --heads origin "refs/heads/$BRANCH")"'
+  ]) assert.ok(workflow.includes(guard), 'Missing reviewed-branch guard: ' + guard);
+  assert.ok(workflow.includes('BRANCH="reviewed-data-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"'));
+  assert.ok(workflow.includes('git switch -c "$BRANCH"'));
+  const commands = workflow.split(/\r?\n/).map(line => line.trim());
+  assert.deepEqual(commands.filter(line => /^git\s+push\b/.test(line)), ['git push origin "HEAD:refs/heads/$BRANCH"']);
+  const allowed = ['data/kataloske-stavke.json', 'data/biljke.json', 'data/rasadnici.json',
+    'data/price-sync-status.json', 'scripts/catalog-scope.json', 'scripts/price-sources.json'];
+  const stage = commands.filter(line => /^git\s+add\b/.test(line));
+  assert.equal(stage.length, 1);
+  assert.deepEqual(stage[0].replace(/^git\s+add\s+--\s+/, '').split(/\s+/).sort(), [...allowed].sort());
+  for (const check of ['check-catalog-preservation.mjs', 'check-catalog.mjs', 'currency-normalization.mjs --repo . --check']) {
+    assert.ok(workflow.includes('node scripts/' + check));
+  }
+  assert.ok(workflow.includes('node scripts/apply_reviewed_catalogue_update.mjs --repo . --manifest data/reviewed-update.json --expected-base "$BASE_SHA"'));
+  assert.ok(policy.includes('expected_sha') && policy.includes('force=false'));
+  assert.match(policy, /Povezana GitHub aplikacija[\s\S]*jedina pomera main/);
 });
 
 test('EUR-only refresh holds a changed RSD row while updating another EUR row and accepts a proven EUR transition', async t => {
