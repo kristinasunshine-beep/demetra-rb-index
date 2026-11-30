@@ -14010,7 +14010,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-4eb5ffd8db6fa5496db2266e.jpg",
+        "sourceUrl": "https://www.lorberg.com/en-gb/article/1110/betula-nana"
+      }
     },
     {
       "id": "plant-3e066166cb97f0",
@@ -14020,7 +14024,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-4c88a8968630bb434bb31766.jpg",
+        "sourceUrl": "https://www.lorberg.com/en-gb/article/2579/viburnum-opulus-roseum"
+      }
     },
     {
       "id": "plant-aaf9af80825df3",
@@ -14030,7 +14038,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-8a29574c047e9753d92e3e47.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/carex-grayi/cagrayi/"
+      }
     },
     {
       "id": "plant-7d500eabcb21a8",
@@ -14052,7 +14064,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-d155e251d5632f4bc9de5fce.jpg",
+        "sourceUrl": "https://www.lorberg.com/en-gb/article/956/euonymus-fortunei-radicans"
+      }
     },
     {
       "id": "plant-a28ca2ad6b39eb",
@@ -14062,7 +14078,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-358d2f8b400b57b1acab625e.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/bergenia-cordifolia/becordif/"
+      }
     },
     {
       "id": "plant-e5d2d493ef27ad",
@@ -14084,7 +14104,11 @@
       "searchAliases": [
         "Sanguisorbia officinalis 'Red Thunder'"
       ],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-829a37623771ee9ddf292c2e.jpg",
+        "sourceUrl": "https://www.lorberg.com/en-gb/article/1413/sanguisorba-officinalis-red-thunder"
+      }
     },
     {
       "id": "plant-3862dfc2746781",
@@ -14094,7 +14118,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-5cc3f863638648e822eb19a9.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/molinia-arundinacea-transparent/moatrans/"
+      }
     },
     {
       "id": "plant-5bc18d2a2b4d31",
@@ -14104,7 +14132,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-097fd35bd254cc40106efe4b.jpg",
+        "sourceUrl": "https://www.lorberg.com/en-gb/article/1622/sedum-album-murale"
+      }
     },
     {
       "id": "plant-218cf3e2065338",
@@ -14114,7 +14146,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-f49061995fa58a1c8dd6a216.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/sedum-acre/seacre/"
+      }
     },
     {
       "id": "plant-0fd703f342d9b1",
@@ -14134,7 +14170,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-efb0681a44747690a94aa366.jpg",
+        "sourceUrl": "https://www.lorberg.com/en-gb/article/1191/magnolia-liliiflora-nigra"
+      }
     },
     {
       "id": "plant-ff202f4a8d9964",
@@ -14144,7 +14184,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-30f338cfc4e1c552b0f1733f.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/prunus-laurocerasus-herbergii/prlherbe/"
+      }
     },
     {
       "id": "plant-e73edec8944659",
@@ -14154,7 +14198,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-272e9d24670ed14e1e8f9258.jpg",
+        "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-laurocerasus-genolia/"
+      }
     }
   ]
 }

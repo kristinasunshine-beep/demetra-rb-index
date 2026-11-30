@@ -18833,6 +18833,300 @@
       "sha256": "54cf2e3cc11275d47755975dd1af18273a096bc2784719554f74f14a7a1cecec",
       "checkedAt": "2026-11-27T10:57:20Z",
       "matchLevel": "exact"
+    },
+    "plant-3e066166cb97f0": {
+      "provider": "supplying_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/10025/Viburnum-opulus-Roseum-1200x630-proportionalbiggest.webp",
+      "sourceUrl": "https://www.lorberg.com/en-gb/article/2579/viburnum-opulus-roseum",
+      "matchedName": "Viburnum opulus 'Roseum'",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Viburnum opulus 'Roseum'"
+      },
+      "imageHosts": [
+        "www.lorberg.com"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "viburnum opulus roseum",
+      "latinName": "Viburnum opulus 'Roseum'",
+      "image": "assets/biljke/reference-4c88a8968630bb434bb31766.jpg",
+      "sha256": "4c88a8968630bb434bb3176659d4e25031d5d989e3847a59311cb4a601c93710",
+      "checkedAt": "2026-11-30T10:22:23Z",
+      "matchLevel": "exact"
+    },
+    "plant-da28136d87ff10": {
+      "provider": "supplying_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/14118/BetnanXXX_P_Betula_nana_Zwergbirke_Lorberg-r1-1200x630-proportionalbiggest.webp",
+      "sourceUrl": "https://www.lorberg.com/en-gb/article/1110/betula-nana",
+      "matchedName": "Betula nana",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Betula nana"
+      },
+      "imageHosts": [
+        "www.lorberg.com"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "betula nana",
+      "latinName": "Betula nana",
+      "image": "assets/biljke/reference-4eb5ffd8db6fa5496db2266e.jpg",
+      "sha256": "4eb5ffd8db6fa5496db2266e1fb5f3ed3b3c79a808d653d065bc07ed70f65f6f",
+      "checkedAt": "2026-11-30T10:22:23Z",
+      "matchLevel": "exact"
+    },
+    "plant-aaf9af80825df3": {
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Carex grayi",
+      "sourceUrl": "https://www.willaert.be/nl/plant/carex-grayi/cagrayi/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CAGRAYI_369_16082024115636.jpg",
+      "resolver": "willaert_catalog_card",
+      "identityEvidence": {
+        "kind": "exact_named_catalog_card",
+        "name": "Carex grayi",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Carex+grayi",
+        "detailUrl": "https://www.willaert.be/nl/plant/carex-grayi/cagrayi/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CAGRAYI_369_16082024115636.jpg",
+        "canonicalName": "Carex grayi"
+      },
+      "canonicalName": "Carex grayi",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "carex grayi",
+      "latinName": "Carex grayi",
+      "image": "assets/biljke/reference-8a29574c047e9753d92e3e47.jpg",
+      "sha256": "8a29574c047e9753d92e3e477b8062fa2090b83ddb00232d6c60dff6d86c7978",
+      "checkedAt": "2026-11-30T10:22:29Z",
+      "matchLevel": "exact"
+    },
+    "plant-3862dfc2746781": {
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Molinia arundinacea 'Transparent'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/molinia-arundinacea-transparent/moatrans/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/MOLINIA_ARUNDINACEA_'TRANSPARENT'.jpg",
+      "resolver": "willaert_catalog_card",
+      "identityEvidence": {
+        "kind": "exact_named_catalog_card",
+        "name": "Molinia arundinacea 'Transparent'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Molinia+arundinacea+%27Transparent%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/molinia-arundinacea-transparent/moatrans/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/MOLINIA_ARUNDINACEA_'TRANSPARENT'.jpg",
+        "canonicalName": "Molinia arundinacea 'Transparent'"
+      },
+      "canonicalName": "Molinia arundinacea 'Transparent'",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "molinia arundinacea transparent",
+      "latinName": "Molinia arundinacea 'Transparent'",
+      "image": "assets/biljke/reference-5cc3f863638648e822eb19a9.jpg",
+      "sha256": "5cc3f863638648e822eb19a91d31f3e0bb935e4794e3ed0fd559c34bd42721ce",
+      "checkedAt": "2026-11-30T10:22:38Z",
+      "matchLevel": "exact"
+    },
+    "plant-eb930baa4a4353": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/7156/Sanguisorba-officinalis-1200x630-proportionalbiggest.webp",
+      "sourceUrl": "https://www.lorberg.com/en-gb/article/1413/sanguisorba-officinalis-red-thunder",
+      "matchedName": "Sanguisorba officinalis 'Red Thunder'",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Sanguisorba officinalis 'Red Thunder'"
+      },
+      "imageHosts": [
+        "www.lorberg.com"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "sanguisorba officinalis red thunder",
+      "latinName": "Sanguisorba officinalis 'Red Thunder'",
+      "image": "assets/biljke/reference-829a37623771ee9ddf292c2e.jpg",
+      "sha256": "829a37623771ee9ddf292c2e8c455146f8088ed22b06126ffbeff250097c9d46",
+      "checkedAt": "2026-11-30T10:22:38Z",
+      "matchLevel": "exact"
+    },
+    "plant-d1184197ad832c": {
+      "provider": "supplying_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/6607/Magnolia-liliiflora-Nigra-1200x630-proportionalbiggest.webp",
+      "sourceUrl": "https://www.lorberg.com/en-gb/article/1191/magnolia-liliiflora-nigra",
+      "matchedName": "Magnolia liliiflora 'Nigra'",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Magnolia liliiflora 'Nigra'"
+      },
+      "imageHosts": [
+        "www.lorberg.com"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "magnolia liliiflora nigra",
+      "latinName": "Magnolia liliiflora 'Nigra'",
+      "image": "assets/biljke/reference-efb0681a44747690a94aa366.jpg",
+      "sha256": "efb0681a44747690a94aa3661fc3bdfe3e0e5080f7a05cc3293beb07a64a8c2e",
+      "checkedAt": "2026-11-30T10:22:40Z",
+      "matchLevel": "exact"
+    },
+    "plant-5bc18d2a2b4d31": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/7612/Sedum-album-Murale-1200x630-proportionalbiggest.webp",
+      "sourceUrl": "https://www.lorberg.com/en-gb/article/1622/sedum-album-murale",
+      "matchedName": "Sedum album 'Murale'",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Sedum album 'Murale'"
+      },
+      "imageHosts": [
+        "www.lorberg.com"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "sedum album murale",
+      "latinName": "Sedum album 'Murale'",
+      "image": "assets/biljke/reference-097fd35bd254cc40106efe4b.jpg",
+      "sha256": "097fd35bd254cc40106efe4b748a294331dadf395505b070c519be7a31aa0258",
+      "checkedAt": "2026-11-30T10:22:43Z",
+      "matchLevel": "exact"
+    },
+    "plant-218cf3e2065338": {
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Sedum acre",
+      "sourceUrl": "https://www.willaert.be/nl/plant/sedum-acre/seacre/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/SEACRE_369_2811201910830.jpg",
+      "resolver": "willaert_catalog_card",
+      "identityEvidence": {
+        "kind": "exact_named_catalog_card",
+        "name": "Sedum acre",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Sedum+acre",
+        "detailUrl": "https://www.willaert.be/nl/plant/sedum-acre/seacre/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/SEACRE_369_2811201910830.jpg",
+        "canonicalName": "Sedum acre"
+      },
+      "canonicalName": "Sedum acre",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "sedum acre",
+      "latinName": "Sedum acre",
+      "image": "assets/biljke/reference-f49061995fa58a1c8dd6a216.jpg",
+      "sha256": "f49061995fa58a1c8dd6a216ca3bc0a51dde7a727daf9e4606ac26eb72fff046",
+      "checkedAt": "2026-11-30T10:22:43Z",
+      "matchLevel": "exact"
+    },
+    "plant-5354576e531d7f": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/5891/Euonymus-japonicus-Microphyllus-1200x630-proportionalbiggest.webp",
+      "sourceUrl": "https://www.lorberg.com/en-gb/article/956/euonymus-fortunei-radicans",
+      "matchedName": "Euonymus fortunei 'Radicans'",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Euonymus fortunei 'Radicans'"
+      },
+      "imageHosts": [
+        "www.lorberg.com"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "euonymus fortunei radicans",
+      "latinName": "Euonymus fortunei 'Radicans'",
+      "image": "assets/biljke/reference-d155e251d5632f4bc9de5fce.jpg",
+      "sha256": "d155e251d5632f4bc9de5fcec85f87838c952147da6f76da81cbeb6502519acb",
+      "checkedAt": "2026-11-30T10:22:43Z",
+      "matchLevel": "exact"
+    },
+    "plant-a28ca2ad6b39eb": {
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Bergenia cordifolia",
+      "sourceUrl": "https://www.willaert.be/nl/plant/bergenia-cordifolia/becordif/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/BECORDIF_369_13122022105024.jpg",
+      "resolver": "willaert_catalog_card",
+      "identityEvidence": {
+        "kind": "exact_named_catalog_card",
+        "name": "Bergenia cordifolia",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Bergenia+cordifolia",
+        "detailUrl": "https://www.willaert.be/nl/plant/bergenia-cordifolia/becordif/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/BECORDIF_369_13122022105024.jpg",
+        "canonicalName": "Bergenia cordifolia"
+      },
+      "canonicalName": "Bergenia cordifolia",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "bergenia cordifolia",
+      "latinName": "Bergenia cordifolia",
+      "image": "assets/biljke/reference-358d2f8b400b57b1acab625e.jpg",
+      "sha256": "358d2f8b400b57b1acab625e9b78f720d732b1426bd530843f134ac56ddd1cbe",
+      "checkedAt": "2026-11-30T10:22:45Z",
+      "matchLevel": "exact"
+    },
+    "plant-e73edec8944659": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "innocenti-mangoni",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642671176-scaled.jpg",
+      "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-laurocerasus-genolia/",
+      "matchedName": "Prunus laurocerasus 'Genolia'",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Prunus laurocerasus 'Genolia'"
+      },
+      "imageHosts": [
+        "innocentiemangonipiante.it"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus laurocerasus genolia",
+      "latinName": "Prunus laurocerasus 'Genolia'",
+      "image": "assets/biljke/reference-272e9d24670ed14e1e8f9258.jpg",
+      "sha256": "272e9d24670ed14e1e8f9258f69e8eb01cc9f16eb55aa29782efcd1e6f317aa0",
+      "checkedAt": "2026-11-30T10:22:50Z",
+      "matchLevel": "exact"
+    },
+    "plant-ff202f4a8d9964": {
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Prunus laurocerasus 'Herbergii'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/prunus-laurocerasus-herbergii/prlherbe/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PRLHERBE_369_2811201910253.jpg",
+      "resolver": "willaert_catalog_card",
+      "identityEvidence": {
+        "kind": "exact_named_catalog_card",
+        "name": "Prunus laurocerasus 'Herbergii'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Prunus++laurocerasus+%27Herbergii%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/prunus-laurocerasus-herbergii/prlherbe/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PRLHERBE_369_2811201910253.jpg",
+        "canonicalName": "Prunus laurocerasus 'Herbergii'"
+      },
+      "canonicalName": "Prunus laurocerasus 'Herbergii'",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus laurocerasus herbergii",
+      "latinName": "Prunus laurocerasus 'Herbergii'",
+      "image": "assets/biljke/reference-30f338cfc4e1c552b0f1733f.jpg",
+      "sha256": "30f338cfc4e1c552b0f1733ff562e32b827e42c90c3acd4207f84b8573552f07",
+      "checkedAt": "2026-11-30T10:23:07Z",
+      "matchLevel": "exact"
     }
   },
   "retiredReferences": {
