@@ -1267,7 +1267,7 @@ body.control-room #plant-dialog-content:not(:has(.offer-picker-option:hover)) .o
     <script src="./assets/brza-preporuka.js?v=distinct-offers-r11-20261125"></script>
     <script type="module">
 // BEGIN CATALOG CORE
-const {validateImport,searchPlants,normalize,isStemHeightLabel,hasMeasurementValue}=(()=>{
+const {validateImport,searchPlants,normalize,isStemHeightLabel,hasMeasurementValue,evidencedOfferDate}=(()=>{
 const MAX_TEXT=4000;
 const MAX_IMAGE_CHARS=4*1024*1024;
 const MAX_TOTAL_IMAGE_CHARS=40*1024*1024;
@@ -1631,7 +1631,7 @@ function validateImport(obj) {
 }
 
 
-return {validateImport,searchPlants,normalize,isStemHeightLabel,hasMeasurementValue};
+return {validateImport,searchPlants,normalize,isStemHeightLabel,hasMeasurementValue,evidencedOfferDate};
 })();
 // END CATALOG CORE
 
