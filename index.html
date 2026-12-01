@@ -925,7 +925,7 @@ body.control-room .offer-picker-measure small{display:inline;color:#555;font:650
 body.control-room .offer-picker-measure strong{color:#171717;font:750 13px/1.3 var(--sans);font-variant-numeric:tabular-nums;white-space:normal;overflow-wrap:break-word;word-break:normal}
 body.control-room .offer-picker-fallback{color:#555}
 body.control-room .offer-picker-date{grid-area:date;justify-self:center;text-align:center;color:#555;font:550 11px/1.35 var(--mono);white-space:nowrap;margin:0}
-body.control-room .offer-picker-date--unknown{white-space:normal}
+body.control-room .offer-picker-date--unknown{white-space:normal;max-width:100%;overflow-wrap:anywhere}
 body.control-room .offer-picker-price{grid-area:price;justify-self:end;text-align:right;color:#111;font:800 18px/1.15 var(--sans);font-variant-numeric:tabular-nums;white-space:nowrap}
 body.control-room .offer-picker-quote-add{grid-area:quote;justify-self:stretch;width:auto;min-height:36px;padding:7px 10px;border:1px solid #234d36;background:#234d36;color:white;font:750 11px/1.25 var(--sans);white-space:nowrap;box-shadow:none}
 body.control-room .offer-picker-quote-add:hover:not(:disabled),body.control-room .offer-picker-quote-add:focus-visible:not(:disabled){background:#173a29;border-color:#173a29;color:white}
@@ -1086,7 +1086,7 @@ body.control-room .offer-picker-measure small{display:block;margin:0;padding:0;f
 body.control-room .offer-picker-measure .offer-cell-value{display:block;margin:0;padding:0;font:400 var(--index-detail-size)/var(--index-key-line) var(--sans);color:#161A19;overflow-wrap:break-word;word-break:normal;align-self:start}
 body.control-room .offer-picker-measure strong.offer-cell-value{font:var(--index-emphasis-weight) var(--index-key-size)/var(--index-key-line) var(--sans);letter-spacing:0}
 body.control-room .offer-picker-ledger-meta{grid-area:meta;display:flex;align-items:center;justify-content:flex-end;gap:24px;min-width:0;margin-top:7px;padding-top:6px;border-top:1px solid #dedede}
-body.control-room .offer-picker-date{margin-right:auto;white-space:nowrap;font:500 13px/1.25 var(--sans);color:#555}
+body.control-room .offer-picker-date{margin-right:auto;white-space:normal;font:500 13px/1.25 var(--sans);color:#555;min-width:0}
 body.control-room .offer-picker-price{margin:0 0 0 auto;font:var(--index-emphasis-weight) 20px/var(--index-key-line) var(--sans);letter-spacing:0;white-space:nowrap}
 body.control-room .offer-picker-quote-add{flex:0 0 auto;font:650 13px/1.25 var(--sans);min-width:0;width:auto;min-height:32px;padding:6px 15px;border-radius:10px;background:#234d36;border-color:#234d36;color:#fff}
 body.control-room .offer-picker-quote-add.is-added,body.control-room .offer-picker-quote-add:disabled{background:#e9eee8;border-color:#c6d3c5;color:#234d36}
@@ -1450,6 +1450,17 @@ function validateReferencePhoto(value, label, latinName, synonyms) {
   };
 }
 
+// Use only a date explicitly recorded in source-date evidence for this very document.
+function evidencedOfferDate(item) {
+  if (item.sourceDate) return item.sourceDate;
+  const hash=item.sourceEvidence?.sourceSha256 || item.priceEvidence?.sourceSha256 || '';
+  if (!/^[a-f0-9]{64}$/i.test(hash)) return '';
+  const candidates=[item.sourceEvidence?.sourceDateEvidence,item.priceEvidence?.sourceDateEvidence]
+    .filter(e=>e&&e.sourceSha256===hash&&typeof e.origin==='string'&&e.origin.trim())
+    .map(e=>String(e.date||'').trim()).filter(Boolean);
+  if (!candidates.length||new Set(candidates).size!==1) return '';
+  try {return dateValue(candidates[0],'Potvrđeni datum izvora');} catch {return '';}
+}
 function validateOffer(item, index, plantIds, nurseryIds) {
   if (!isObject(item)) throw new Error(`Ponuda ${index}: očekivan je objekat.`);
   const label = `Ponuda ${index}`;
@@ -1507,7 +1518,7 @@ function validateOffer(item, index, plantIds, nurseryIds) {
     unit: textValue(item.unit, `${label}, jedinica`, { max: 30, fallback: 'kom' }),
     availability: textValue(item.availability, `${label}, dostupnost`, { max: 150, fallback: 'U katalogu — proveriti' }),
     source: textValue(item.source, `${label}, izvor`, { max: 2000 }),
-    sourceDate: dateValue(item.sourceDate, `${label}, datum izvora`),
+    sourceDate: dateValue(evidencedOfferDate(item), `${label}, datum izvora`),
     sourceUrl: safeURL(item.sourceUrl, `${label}, link izvora`),
     sourcePeriod: textValue(item.sourcePeriod, `${label}, period izvora`, { max: 60 }),
     checkedAt: dateValue(item.checkedAt, `${label}, datum provere`),
@@ -1741,6 +1752,27 @@ function formattedDate(value) {
   return Number.isNaN(date.getTime()) ? String(value) : date.toLocaleDateString('sr-Latn-RS');
 }
 
+function offerDateInfo(offer) {
+  if (offer.sourceDate) return {kind:'day',value:offer.sourceDate,label:formattedDate(offer.sourceDate)};
+  const period=String(offer.sourcePeriod||'').trim();
+  const month=/^((?:19|20)\d{2})-(0[1-9]|1[0-2])$/.exec(period);
+  const months=['januar','februar','mart','april','maj','jun','jul','avgust','septembar','oktobar','novembar','decembar'];
+  if(month) return {kind:'month',value:period,label:months[Number(month[2])-1]+' '+month[1]+'.'};
+  if (/^(?:19|20)\d{2}$/.test(period)) return {kind:'year',value:period,label:period+'.'};
+  // Preserve a stated season/range; never turn it into a fabricated day or month.
+  if (/\b(?:19|20)\d{2}\b/.test(period)&&!/(?:nepoznat|nije naveden|unknown|not stated|unconfirmed|nepotvrđen)/i.test(period))
+    return {kind:'period',value:period,label:period};
+  return {kind:'unknown',value:'',label:'Datum ponude nije potvrđen'};
+}
+function offerDateMarkup(offer) {
+  const info=offerDateInfo(offer);
+  if(info.kind==='day'||info.kind==='month'||info.kind==='year')
+    return '<time class="offer-picker-date" datetime="'+escapeHTML(info.value)+'">'+escapeHTML(info.label)+'</time>';
+  if(info.kind==='period')return '<span class="offer-picker-date">'+escapeHTML(info.label)+'</span>';
+  const checked=offer.priceRefresh?.checkedAt||offer.checkedAt||'';
+  return '<span class="offer-picker-date offer-picker-date--unknown">'+escapeHTML(info.label)+
+    (checked?' · Provera: '+escapeHTML(formattedDate(checked)):'')+'</span>';
+}
 function catalogEuroPrice(offer) {
   if (typeof offer.price !== 'number' || !Number.isFinite(offer.price) || offer.price < 0 || offer.currency !== 'EUR' || offer.currencyStatus === 'unresolved' || offer.priceConversion?.status === 'unresolved') return null;
   const source = offer.sourceCurrency || '', conversion = offer.priceConversion;
@@ -2071,7 +2103,7 @@ function offerChoiceLabel(offer) {
     if (fallback) parts.push(fallback.label==='Način isporuke'?fallback.value:fallback.label+' '+fallback.value);
   }
   parts.push(formattedPrice(offer));
-  if (offer.sourceDate) parts.push(new Date(offer.sourceDate+'T00:00:00').toLocaleDateString('sr-Latn-RS'));
+  const dateInfo=offerDateInfo(offer); if(dateInfo.kind!=='unknown') parts.push(dateInfo.label);
   return parts.join(' · ');
 }
 
@@ -2089,7 +2121,7 @@ function uniqueDisplayVariants(variants) {
   for (const offer of variants) {
     const key=displayOfferKey(offer), previous=byKey.get(key);
     if (!previous) {byKey.set(key,offer);continue;}
-    const date=offer.sourceDate || '', oldDate=previous.sourceDate || '';
+    const date=offer.sourceDate || (/^\d{4}(?:-\d{2})?$/.test(offer.sourcePeriod||'')?offer.sourcePeriod:''), oldDate=previous.sourceDate || (/^\d{4}(?:-\d{2})?$/.test(previous.sourcePeriod||'')?previous.sourcePeriod:'');
     if(date>oldDate || (date===oldDate && !!offer.sourceUrl && !previous.sourceUrl))
       byKey.set(key,offer);
   }
@@ -2170,8 +2202,7 @@ function offerPickerMarkup(nursery,variants,offerPhotos=new Map()){
           '</button>'+
           (offerPhotos.has(offer.id)?'<details class="offer-picker-photo"><summary>Fotografija iz ponude</summary>'+imageMarkup(offerPhotos.get(offer.id),nursery.name)+'</details>':'')+
           '<div class="offer-picker-ledger-meta">'+
-            (offer.sourceDate?
-              '<time class="offer-picker-date" datetime="'+escapeHTML(offer.sourceDate)+'">'+escapeHTML(formattedDate(offer.sourceDate))+'</time>':'')+
+            offerDateMarkup(offer)+
             (catalogEuroPrice(offer)!==null?'<span class="offer-picker-price-group">'+'<strong class="offer-picker-price">'+escapeHTML(formattedPrice(offer))+'</strong></span>':'')+
             '<button type="button" class="offer-picker-quote-add" data-action="add-to-quote"'+
               ' data-offer-id="'+escapeHTML(offer.id)+'" aria-label="Dodaj varijantu u Moju ponudu">'+

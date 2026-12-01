@@ -43,6 +43,30 @@ export async function verifyPanels(root) {
   const active = data.offers.filter(offer => !hiddenStatuses.has(offer.recordStatus));
   const hidden = data.offers.filter(offer => hiddenStatuses.has(offer.recordStatus));
   const seen = new Set();
+  // Verify the real renderer for all precision levels and prevent check dates masquerading as source dates.
+  const dateCases=[
+    [{sourceDate:'2026-08-19',sourcePeriod:'2026-08'},'day','2026-08-19'],
+    [{sourceDate:'',sourcePeriod:'2026-08'},'month','avgust 2026.'],
+    [{sourcePeriod:'2025'},'year','2025.'],
+    [{sourcePeriod:'2025/2026'},'period','2025/2026'],
+    [{checkedAt:'2026-11-30'},'unknown','Datum ponude nije potvrđen']
+  ];
+  for(const [input,kind,expected] of dateCases){
+    context.dateFixture=JSON.stringify(input);
+    const info=JSON.parse(run('JSON.stringify(offerDateInfo(JSON.parse(dateFixture)))'));
+    assert.equal(info.kind,kind);
+    assert.equal(kind==='day'?info.value:info.label,expected);
+    const markup=run('offerDateMarkup(JSON.parse(dateFixture))');
+    assert(markup.includes('offer-picker-date'));
+    if(kind==='unknown')assert(markup.includes('Provera:')&&!markup.includes('<time'));
+  }
+  const hash='a'.repeat(64);
+  context.dateFixture=JSON.stringify({sourceEvidence:{sourceSha256:hash,sourceDateEvidence:{sourceSha256:hash,origin:'explicit document header',date:'2026-08-19'}}});
+  assert.equal(run('evidencedOfferDate(JSON.parse(dateFixture))'),'2026-08-19');
+  context.dateFixture=JSON.stringify({sourceEvidence:{sourceSha256:hash,sourceDateEvidence:{sourceSha256:'b'.repeat(64),origin:'explicit document header',date:'2026-08-19'}}});
+  assert.equal(run('evidencedOfferDate(JSON.parse(dateFixture))'),'');
+  const dateCounts={day:0,month:0,year:0,period:0,unknown:0,recoveredExact:0};
+  const unknownSources=new Map();
   const esc = value => String(value).replace(/[&<>"']/g, char => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   }[char]));
@@ -369,7 +393,28 @@ export async function verifyPanels(root) {
       assert(footer,label+'datum izvora mora ostati vidljiv.');
       assert.equal(footer[1],esc(offer.sourceDate));
       assert.equal(footer[2],esc(new Date(offer.sourceDate).toLocaleDateString('sr-Latn-RS')));
-    }else assert.equal(footer,null,label+'ne sme se prikazati izmišljeni datum.');
+    }else{
+      context.dateFixture=JSON.stringify(offer);
+      const info=JSON.parse(run('JSON.stringify(offerDateInfo(JSON.parse(dateFixture)))'));
+      if(info.kind==='month'||info.kind==='year'){
+        assert(footer,label+'poznati period mora biti vidljiv.');
+        assert.equal(footer[1],esc(info.value));
+        assert.equal(footer[2],esc(info.label));
+      }else{
+        assert.equal(footer,null,label+'ne sme se prikazati izmišljeni datum.');
+        assert(markup.includes(esc(info.label)),label+'period ili status datuma mora biti vidljiv.');
+      }
+    }
+    if(!hiddenStatuses.has(offer.recordStatus)){
+      context.dateFixture=JSON.stringify(offer);
+      const info=JSON.parse(run('JSON.stringify(offerDateInfo(JSON.parse(dateFixture)))'));
+      dateCounts[info.kind]++;
+      if(info.kind==='day'&&!original.sourceDate)dateCounts.recoveredExact++;
+      if(info.kind==='unknown'){
+        const source=original.sourceEvidence?.sourceFile||original.sourceFile||original.source||'(bez identifikovanog priloga)';
+        unknownSources.set(source,(unknownSources.get(source)||0)+1);
+      }
+    }
     const noteRegression=noteRegressions.get(offer.id);
     if(noteRegression) {
       context.offerId=offer.id;
@@ -445,6 +490,7 @@ export async function verifyPanels(root) {
   const originalNotes = data.offers.map(({ id, dataAccuracyNote, measurementNote }) => ({ id, dataAccuracyNote, measurementNote }));
   const notesAfterRendering = JSON.parse(run('JSON.stringify(state.catalog.offers.map(({ id, dataAccuracyNote, measurementNote }) => ({ id, dataAccuracyNote, measurementNote })))'));
   assert.deepEqual(notesAfterRendering, originalNotes, 'Prikaz ne sme menjati izvorne napomene u podacima.');
+  console.log('DATE_AUDIT '+JSON.stringify({activeRecords:active.length,...dateCounts,unknownSourceCount:unknownSources.size,largestUnknownSources:[...unknownSources].sort((a,b)=>b[1]-a[1]).slice(0,25)}));
   return { plants: data.plants.length, records: data.offers.length, activePanels: active.length,
     hiddenPanelsChecked: hidden.length, knownParameters, sourceSpecificationsPreservedInData,
     transplantValuesInMainPanel, additionalParametersInMainPanel, genericDimensionDuplicatesRemoved,
