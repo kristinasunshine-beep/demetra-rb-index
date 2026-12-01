@@ -993,3 +993,41 @@ body.control-room .offer-picker-menu-hint{flex-wrap:wrap}
   body.control-room .offer-picker-side{flex-basis:72px}
   body.control-room .offer-picker-price{font-size:13px}
 }
+
+/* Readability pass: search workspace and shared navigation only.
+   Retain the display headline, palette, grid and responsive outline. */
+body.control-room .brand-wordmark{font-size:16px}
+body.control-room .brand-wordmark small{font-size:10px;letter-spacing:.2px}
+body.control-room .rail-caption,body.control-room .rail-explain span,body.control-room .rail-bottom{font-size:11px}
+body.control-room .header-actions :is(a,button){font-size:14px!important}
+body.control-room .header-actions :is(a,button)>.nav-num{font-size:11px}
+body.control-room .header-actions #my-quote-count{font-size:13px}
+body.control-room .rail-explain{font-size:14px;line-height:1.55}
+body.control-room .index-eyebrow{font-size:12px}
+body.control-room .control-principle strong{font-size:12px;letter-spacing:.4px}
+body.control-room .control-principle p{font-size:16px;line-height:1.65}
+body.control-room[data-view="search"] .search-brow .search-field-caption{font-size:13px}
+body.control-room[data-view="search"] .search-brow>span:last-child{font-size:12px}
+body.control-room[data-view="search"] #plant-search{font-size:clamp(26px,3.15vw,46px)}
+body.control-room[data-view="search"] #search-help{font-size:12px}
+body.control-room[data-view="search"] .keyboard-tip{font-size:12px}
+body.control-room[data-view="search"] .keyboard-tip kbd{font-size:12px}
+body.control-room[data-view="search"] .search-popup .suggestion-name{font-size:19px}
+body.control-room[data-view="search"] .search-popup .suggestion-common{font-size:13px}
+body.control-room[data-view="search"] .search-popup .suggestion-meta{font-size:12px}
+body.control-room[data-view="search"] .suggestions-label{font-size:12px}
+body.control-room .control-home-footer{font-size:11px}
+@media(max-width:760px){
+ body.control-room .header-actions :is(a,button){font-size:12px!important}
+ body.control-room .header-actions #my-quote-count{font-size:12px}
+ body.control-room .header-actions :is(a,button)>.nav-num{font-size:10px}
+ body.control-room .control-principle p{font-size:15px}
+ body.control-room .control-principle strong{font-size:11px}
+ body.control-room[data-view="search"] #plant-search{font-size:clamp(17px,4.4vw,25px)}
+ body.control-room[data-view="search"] .search-brow .search-field-caption{font-size:12px}
+ body.control-room[data-view="search"] #search-help,body.control-room[data-view="search"] .keyboard-tip{font-size:11px}
+}
+@media(max-width:420px){
+ body.control-room .brand-wordmark{font-size:15px}
+ body.control-room .header-actions :is(a,button){font-size:11px!important}
+}
