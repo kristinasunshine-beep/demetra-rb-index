@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1023,
+  "requests": 1068,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 315,
-      "succeeded": 314,
+      "requests": 329,
+      "succeeded": 328,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -20,52 +20,45 @@
         "httpStatus": 404
       }
     },
-    "catalogue.vannuccipiante.it": {
-      "requests": 20,
-      "succeeded": 20,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
     "www.willaert.be": {
-      "requests": 314,
-      "succeeded": 314,
+      "requests": 332,
+      "succeeded": 332,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
       "requestIntervalSeconds": 1.0
     },
-    "webshop.vannuccipiante.it": {
-      "requests": 43,
-      "succeeded": 43,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "www.lorberg.com": {
-      "requests": 95,
-      "succeeded": 95,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "www.lve-baumschule.de": {
-      "requests": 18,
-      "succeeded": 18,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "innocentiemangonipiante.it": {
-      "requests": 203,
-      "succeeded": 197,
+    "catalogue.vannuccipiante.it": {
+      "requests": 23,
+      "succeeded": 23,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "www.vdberk.com": {
-      "requests": 2,
-      "succeeded": 2,
+      "requests": 6,
+      "succeeded": 6,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
+    },
+    "webshop.vannuccipiante.it": {
+      "requests": 40,
+      "succeeded": 40,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
+    },
+    "innocentiemangonipiante.it": {
+      "requests": 185,
+      "succeeded": 179,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
+    },
+    "www.lorberg.com": {
+      "requests": 106,
+      "succeeded": 106,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -78,8 +71,15 @@
       "stopped": false
     },
     "biojela.rs": {
-      "requests": 2,
-      "succeeded": 2,
+      "requests": 6,
+      "succeeded": 6,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
+    },
+    "www.lve-baumschule.de": {
+      "requests": 30,
+      "succeeded": 30,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -87,11 +87,11 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-02T22:01:21Z",
+    "checkedAt": "2026-12-03T14:12:38Z",
     "status": "partial",
-    "plants": 1054,
-    "plantsInventoried": 1054,
-    "plantsWithPhoto": 749,
+    "plants": 1069,
+    "plantsInventoried": 1069,
+    "plantsWithPhoto": 757,
     "plantsWithoutPhoto": [
       {
         "plantId": "plant-9030e7f16d3409",
@@ -1312,13 +1312,41 @@
       {
         "plantId": "plant-phlox-subulata",
         "latinName": "Phlox subulata"
+      },
+      {
+        "plantId": "plant-reviewed-b4fd5b0f568b6d710d59",
+        "latinName": "Ilex × aquipernyi 'Dragon Lady'"
+      },
+      {
+        "plantId": "plant-reviewed-9479de5d30876bc34726",
+        "latinName": "Ilex × meserveae 'Blue Maid'"
+      },
+      {
+        "plantId": "plant-reviewed-3681ccb75b851bb59d8f",
+        "latinName": "Ilex × meserveae 'Blue Prince'"
+      },
+      {
+        "plantId": "plant-reviewed-68be21f8985cffd7c52d",
+        "latinName": "Ligustrum lucidum 'Green Screen'"
+      },
+      {
+        "plantId": "plant-reviewed-99d530942b8f27976d8c",
+        "latinName": "Prunus laurocerasus 'Bonaparte'"
+      },
+      {
+        "plantId": "plant-reviewed-e72aa7978a2e170a1f6e",
+        "latinName": "Cupressocyparis leylandii 'Tweeduizendéén'"
+      },
+      {
+        "plantId": "plant-reviewed-9ae8c499f41db06d4e46",
+        "latinName": "Picea pungens 'Super Blue'"
       }
     ],
-    "coveragePercent": 71.06,
-    "activeOffers": 5796,
-    "remainingOffers": 609
+    "coveragePercent": 70.81,
+    "activeOffers": 5852,
+    "remainingOffers": 624
   },
   "nonPhotoDataUnchanged": true,
-  "newlyVerified": 0,
+  "newlyVerified": 8,
   "refreshCandidates": 0
 }

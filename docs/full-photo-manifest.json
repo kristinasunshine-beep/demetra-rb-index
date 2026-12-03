@@ -19127,6 +19127,225 @@
       "sha256": "30f338cfc4e1c552b0f1733ff562e32b827e42c90c3acd4207f84b8573552f07",
       "checkedAt": "2026-11-30T10:23:07Z",
       "matchLevel": "exact"
+    },
+    "plant-reviewed-1672f1e3e10e103be790": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "van-den-berk",
+      "imageUrl": "https://www.vdberk.com/media/COKCHINE/Cornus%20kousa%20chinensis%20H175-200%20LAAB%2001-2.jpg",
+      "sourceUrl": "https://www.vdberk.com/trees/cornus-kousa-var-chinensis/",
+      "matchedName": "Cornus kousa var. chinensis",
+      "identityEvidence": {
+        "method": "product_og_image",
+        "canonicalName": "Cornus kousa var. chinensis"
+      },
+      "imageHosts": [
+        "www.vdberk.com"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "cornus kousa var chinensis",
+      "latinName": "Cornus kousa var. chinensis",
+      "image": "assets/biljke/reference-061b26c8478a0aa69c2e6722.jpg",
+      "sha256": "061b26c8478a0aa69c2e672297314100a0f36834a4be979b4ccd4353be525ae2",
+      "checkedAt": "2026-12-03T14:05:56Z",
+      "matchLevel": "exact"
+    },
+    "plant-reviewed-69ec11682ed4ae1f00b1": {
+      "nurseryId": "vannucci-piante",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Ilex × meserveae 'Heckenstar'",
+      "sourceUrl": "https://catalogue.vannuccipiante.it/data/species/4008910.json",
+      "imageUrl": "https://catalogue.vannuccipiante.it/images/ilex%20meserveae%20heckenstar%20-2_AVX2312618.jpg",
+      "resolver": "vannucci_public_catalogue",
+      "identityEvidence": {
+        "kind": "exact_public_catalogue_record",
+        "name": "Ilex x meserveae ‘Heckenstar’®",
+        "catalogueId": 4008910,
+        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
+        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4008910.json",
+        "imageUrl": "https://catalogue.vannuccipiante.it/images/ilex%20meserveae%20heckenstar%20-2_AVX2312618.jpg",
+        "canonicalName": "Ilex × meserveae 'Heckenstar'"
+      },
+      "canonicalName": "Ilex × meserveae 'Heckenstar'",
+      "imageHosts": [
+        "catalogue.vannuccipiante.it",
+        "webshop.vannuccipiante.it",
+        "www.vannuccipiante.it"
+      ],
+      "imagePathPrefixes": {
+        "catalogue.vannuccipiante.it": [
+          "/images/"
+        ]
+      },
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "ilex x meserveae heckenstar",
+      "latinName": "Ilex × meserveae 'Heckenstar'",
+      "image": "assets/biljke/reference-b9276e6ebc73d3b14d833dd1.jpg",
+      "sha256": "b9276e6ebc73d3b14d833dd1322ac984bdf57e6268a0a3d52a768b95f08dfb93",
+      "checkedAt": "2026-12-03T14:05:57Z",
+      "matchLevel": "exact"
+    },
+    "plant-reviewed-b473747541566d914968": {
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Prunus laurocerasus 'Elly'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/prunus-laurocerasus-elly/prlelly/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PRLELLY_369_2911201917150.jpg",
+      "resolver": "willaert_catalog_card",
+      "identityEvidence": {
+        "kind": "exact_named_catalog_card",
+        "name": "Prunus laurocerasus 'Elly'®",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Prunus+laurocerasus+%27Elly%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/prunus-laurocerasus-elly/prlelly/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PRLELLY_369_2911201917150.jpg",
+        "canonicalName": "Prunus laurocerasus 'Elly'"
+      },
+      "canonicalName": "Prunus laurocerasus 'Elly'",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus laurocerasus elly",
+      "latinName": "Prunus laurocerasus 'Elly'",
+      "image": "assets/biljke/reference-545dd5c27b8b28b06ee442a7.jpg",
+      "sha256": "545dd5c27b8b28b06ee442a7d49e6640c9d2e965c47240645c4df5f460415505",
+      "checkedAt": "2026-12-03T14:06:00Z",
+      "matchLevel": "exact"
+    },
+    "plant-reviewed-5c8d77de33f77d807b59": {
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Juniperus scopulorum 'Blue Arrow'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/juniperus-scopulorum-blue-arrow/jusbarro/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/JUSBARRO_369_30122014144348.jpg",
+      "resolver": "willaert_catalog_card",
+      "identityEvidence": {
+        "kind": "exact_named_catalog_card",
+        "name": "Juniperus scopulorum 'Blue Arrow'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Juniperus+scopulorum+%27Blue+Arrow%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/juniperus-scopulorum-blue-arrow/jusbarro/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/JUSBARRO_369_30122014144348.jpg",
+        "canonicalName": "Juniperus scopulorum 'Blue Arrow'"
+      },
+      "canonicalName": "Juniperus scopulorum 'Blue Arrow'",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "juniperus scopulorum blue arrow",
+      "latinName": "Juniperus scopulorum 'Blue Arrow'",
+      "image": "assets/biljke/reference-317a03ba474f6979f539be5b.jpg",
+      "sha256": "317a03ba474f6979f539be5bbdd9bbefcf995ccdabbeec94d5cbe65a752529fc",
+      "checkedAt": "2026-12-03T14:06:03Z",
+      "matchLevel": "exact"
+    },
+    "plant-reviewed-513c1befd766b947805b": {
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Thuja plicata 'Excelsa'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/thuja-plicata-excelsa/thpexcel/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/THPEXCEL_369_3012201418938.JPG",
+      "resolver": "willaert_catalog_card",
+      "identityEvidence": {
+        "kind": "exact_named_catalog_card",
+        "name": "Thuja plicata 'Excelsa'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Thuja+plicata+%27Excelsa%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/thuja-plicata-excelsa/thpexcel/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/THPEXCEL_369_3012201418938.JPG",
+        "canonicalName": "Thuja plicata 'Excelsa'"
+      },
+      "canonicalName": "Thuja plicata 'Excelsa'",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "thuja plicata excelsa",
+      "latinName": "Thuja plicata 'Excelsa'",
+      "image": "assets/biljke/reference-2be23d47f91e3968714f9d41.jpg",
+      "sha256": "2be23d47f91e3968714f9d4122929030fab1105fb3e7829c9182cf48575abd95",
+      "checkedAt": "2026-12-03T14:06:06Z",
+      "matchLevel": "exact"
+    },
+    "plant-reviewed-49f3a2bc0b6e5f39d21b": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "van-den-berk",
+      "imageUrl": "https://www.vdberk.com/media/413300/pinus-nigra-subsp-laricio.jpg",
+      "sourceUrl": "https://www.vdberk.com/trees/pinus-nigra-subsp-laricio/",
+      "matchedName": "Pinus nigra subsp. laricio",
+      "identityEvidence": {
+        "method": "product_og_image",
+        "canonicalName": "Pinus nigra subsp. laricio"
+      },
+      "imageHosts": [
+        "www.vdberk.com"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "pinus nigra subsp laricio",
+      "latinName": "Pinus nigra subsp. laricio",
+      "image": "assets/biljke/reference-3ef6da1a017bb4f30a2e8140.jpg",
+      "sha256": "3ef6da1a017bb4f30a2e81408f4e27d71f8a0b08a45058318259e4f37f234874",
+      "checkedAt": "2026-12-03T14:06:06Z",
+      "matchLevel": "exact"
+    },
+    "plant-reviewed-8cfb99c33eb91565eb43": {
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Tsuga canadensis",
+      "sourceUrl": "https://www.willaert.be/nl/plant/tsuga-canadensis/tscanade/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/TSCANADE_369_3012201418138.JPG",
+      "resolver": "willaert_catalog_card",
+      "identityEvidence": {
+        "kind": "exact_named_catalog_card",
+        "name": "Tsuga canadensis",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Tsuga+canadensis",
+        "detailUrl": "https://www.willaert.be/nl/plant/tsuga-canadensis/tscanade/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/TSCANADE_369_3012201418138.JPG",
+        "canonicalName": "Tsuga canadensis"
+      },
+      "canonicalName": "Tsuga canadensis",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "tsuga canadensis",
+      "latinName": "Tsuga canadensis",
+      "image": "assets/biljke/reference-8596609a83c7f2360204810e.jpg",
+      "sha256": "8596609a83c7f2360204810e738b41a04acebf29594ebca6cbbdd7697b770a5d",
+      "checkedAt": "2026-12-03T14:06:08Z",
+      "matchLevel": "exact"
+    },
+    "plant-reviewed-b837ed094b8a8f7880b2": {
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Cedrus libani",
+      "sourceUrl": "https://www.willaert.be/nl/plant/cedrus-libani/celibani/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CELIBANI_369_21112018165253.jpg",
+      "resolver": "willaert_catalog_card",
+      "identityEvidence": {
+        "kind": "exact_named_catalog_card",
+        "name": "Cedrus libani",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Cedrus+libani",
+        "detailUrl": "https://www.willaert.be/nl/plant/cedrus-libani/celibani/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CELIBANI_369_21112018165253.jpg",
+        "canonicalName": "Cedrus libani"
+      },
+      "canonicalName": "Cedrus libani",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "cedrus libani",
+      "latinName": "Cedrus libani",
+      "image": "assets/biljke/reference-482f3ca0dcd98f797339ae08.jpg",
+      "sha256": "482f3ca0dcd98f797339ae08e0df27e74697875310e1fe0ba65ca058a903355e",
+      "checkedAt": "2026-12-03T14:06:14Z",
+      "matchLevel": "exact"
     }
   },
   "retiredReferences": {

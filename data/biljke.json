@@ -14224,7 +14224,11 @@
       "searchAliases": [
         "Cornus kousa chinensis"
       ],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-061b26c8478a0aa69c2e6722.jpg",
+        "sourceUrl": "https://www.vdberk.com/trees/cornus-kousa-var-chinensis/"
+      }
     },
     {
       "id": "plant-reviewed-b4fd5b0f568b6d710d59",
@@ -14272,7 +14276,11 @@
       "searchAliases": [
         "Ilex meserveae Heckenstar"
       ],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-b9276e6ebc73d3b14d833dd1.jpg",
+        "sourceUrl": "https://catalogue.vannuccipiante.it/data/species/4008910.json"
+      }
     },
     {
       "id": "plant-reviewed-68be21f8985cffd7c52d",
@@ -14308,7 +14316,11 @@
       "searchAliases": [
         "Prunus laurocerasus Elly"
       ],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-545dd5c27b8b28b06ee442a7.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/prunus-laurocerasus-elly/prlelly/"
+      }
     },
     {
       "id": "plant-reviewed-b837ed094b8a8f7880b2",
@@ -14318,7 +14330,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-482f3ca0dcd98f797339ae08.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/cedrus-libani/celibani/"
+      }
     },
     {
       "id": "plant-reviewed-e72aa7978a2e170a1f6e",
@@ -14342,7 +14358,11 @@
       "searchAliases": [
         "Juniperus scopulorum Blue Arrow"
       ],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-317a03ba474f6979f539be5b.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/juniperus-scopulorum-blue-arrow/jusbarro/"
+      }
     },
     {
       "id": "plant-reviewed-9ae8c499f41db06d4e46",
@@ -14366,7 +14386,11 @@
       "searchAliases": [
         "Pinus nigra laricio"
       ],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-3ef6da1a017bb4f30a2e8140.jpg",
+        "sourceUrl": "https://www.vdberk.com/trees/pinus-nigra-subsp-laricio/"
+      }
     },
     {
       "id": "plant-reviewed-513c1befd766b947805b",
@@ -14378,7 +14402,11 @@
       "searchAliases": [
         "Thuja plicata Excelsa"
       ],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-2be23d47f91e3968714f9d41.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/thuja-plicata-excelsa/thpexcel/"
+      }
     },
     {
       "id": "plant-reviewed-8cfb99c33eb91565eb43",
@@ -14388,7 +14416,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-8596609a83c7f2360204810e.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/tsuga-canadensis/tscanade/"
+      }
     }
   ]
 }

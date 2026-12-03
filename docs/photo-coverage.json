@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-02T22:01:21Z",
+  "checkedAt": "2026-12-03T14:12:38Z",
   "status": "partial",
-  "plants": 1054,
-  "plantsInventoried": 1054,
-  "plantsWithPhoto": 749,
+  "plants": 1069,
+  "plantsInventoried": 1069,
+  "plantsWithPhoto": 757,
   "plantsWithoutPhoto": [
     {
       "plantId": "plant-9030e7f16d3409",
@@ -1225,9 +1225,37 @@
     {
       "plantId": "plant-phlox-subulata",
       "latinName": "Phlox subulata"
+    },
+    {
+      "plantId": "plant-reviewed-b4fd5b0f568b6d710d59",
+      "latinName": "Ilex × aquipernyi 'Dragon Lady'"
+    },
+    {
+      "plantId": "plant-reviewed-9479de5d30876bc34726",
+      "latinName": "Ilex × meserveae 'Blue Maid'"
+    },
+    {
+      "plantId": "plant-reviewed-3681ccb75b851bb59d8f",
+      "latinName": "Ilex × meserveae 'Blue Prince'"
+    },
+    {
+      "plantId": "plant-reviewed-68be21f8985cffd7c52d",
+      "latinName": "Ligustrum lucidum 'Green Screen'"
+    },
+    {
+      "plantId": "plant-reviewed-99d530942b8f27976d8c",
+      "latinName": "Prunus laurocerasus 'Bonaparte'"
+    },
+    {
+      "plantId": "plant-reviewed-e72aa7978a2e170a1f6e",
+      "latinName": "Cupressocyparis leylandii 'Tweeduizendéén'"
+    },
+    {
+      "plantId": "plant-reviewed-9ae8c499f41db06d4e46",
+      "latinName": "Picea pungens 'Super Blue'"
     }
   ],
-  "coveragePercent": 71.06,
-  "activeOffers": 5796,
-  "remainingOffers": 609
+  "coveragePercent": 70.81,
+  "activeOffers": 5852,
+  "remainingOffers": 624
 }
