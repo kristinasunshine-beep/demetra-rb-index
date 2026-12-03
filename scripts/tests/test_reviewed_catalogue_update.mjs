@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs/promises';import os from 'node:os';import path from 'node:path';
-import {applyReviewedUpdate,sha256} from '../apply_reviewed_catalogue_update.mjs';
+import {applyReviewedUpdate,prepareReviewedUpdate,sha256,gitBlobSha} from '../apply_reviewed_catalogue_update.mjs';
 const B='a'.repeat(40),C='data/kataloske-stavke.json',P='data/biljke.json',N='data/rasadnici.json',S='scripts/catalog-scope.json',R='scripts/price-sources.json',T='data/price-sync-status.json';
 const encode=x=>Buffer.from(JSON.stringify(x)+'\n');
 async function fixture(t,count=1){const repo=await fs.mkdtemp(path.join(os.tmpdir(),'demetra-reviewed-'));t.after(()=>fs.rm(repo,{recursive:true,force:true}));const data={
@@ -32,3 +32,57 @@ for(const distinctCell of [false,true])test('same source row cannot reappear und
 test('changed price under new ID still cannot reuse unchanged source hash/row',async t=>{const f=await fixture(t),old=f.data[C].offers[0];Object.assign(old,{sourceAmount:10,sourceCurrency:'EUR',unit:'kom',dataOrigin:'rasadnici-ponude-zip',sourceEvidence:{sourceFile:'old.pdf',sourceSha256:'1'.repeat(64),page:1,row:1},priceEvidence:{sourceSha256:'1'.repeat(64),amount:10,currency:'EUR'}});await fs.writeFile(path.join(f.repo,C),encode(f.data[C]));const fresh=structuredClone(old);fresh.id='record-new';fresh.price=11;fresh.sourceAmount=11;fresh.priceEvidence.amount=11;const next=structuredClone(f.data[C]);next.offers.push(fresh);const m=manifest(f.data,[[C,[{op:'add',path:['offers','-'],value:fresh}],next]]);await assert.rejects(run(f,m));await unchanged(f);});
 test('new price requires an explicit unit',async t=>{const f=await fixture(t),m=addition(f.data);delete m.files.find(x=>x.path===C).operations[0].value.unit;await assert.rejects(run(f,m));await unchanged(f);});
 for(const field of ['verificationScope','catalogReviewComplete','archiveAllDocumentsRead','lastFullArchiveReview'])test('incremental check cannot invent full archive completion '+field,async t=>{const f=await fixture(t),fresh={...f.data[T],verificationScope:'new-or-changed-materials'};fresh[field]=field==='verificationScope'?'full-archive':field==='lastFullArchiveReview'?{checkedAt:'2026-11-30'}:true;const m=manifest(f.data,[[T,[{op:'replace',path:[],value:fresh}],fresh]]);await assert.rejects(run(f,m));await unchanged(f);});
+
+function cloudManifest(data,legacy=addition(data)){
+ const reviewed=new Set();
+ for(const f of legacy.files)if(f.path===C)for(const op of f.operations){if(op.op==='add'&&op.path[0]==='offers')reviewed.add(op.value.id);if(op.offerId)reviewed.add(op.offerId);}
+ return{schemaVersion:2,baseCommit:B,mode:'apply',reviewedOfferIds:[...reviewed],files:legacy.files.map(f=>({path:f.path,beforeBlobSha:gitBlobSha(encode(data[f.path])),format:f.format,operations:structuredClone(f.operations)}))};
+}
+test('schema2 derives complete hashes on runner from small reviewed operations',async t=>{
+ const f=await fixture(t),m=cloudManifest(f.data),prepared=await prepareReviewedUpdate({repo:f.repo,manifest:m,expectedBase:B});
+ assert.equal(prepared.mode,'apply');assert.equal(prepared.integrity.length,6);assert.equal(prepared.summary.newOffers,1);assert.equal(prepared.summary.newPlants,1);assert.equal(prepared.summary.newNurseries,1);assert.equal(prepared.summary.existingObjectsPreserved,true);
+ for(const c of prepared.changes){const report=prepared.integrity.find(r=>r.path===c.path);assert.equal(report.beforeSha256,sha256(c.before));assert.equal(report.afterSha256,sha256(c.bytes));assert.equal(report.beforeBlobSha,gitBlobSha(c.before));assert.equal(report.afterBlobSha,gitBlobSha(c.bytes));}
+ await run(f,m);assert.deepEqual(JSON.parse(await fs.readFile(path.join(f.repo,C))).offers[0],f.data[C].offers[0]);
+});
+test('schema2 verify-only changes no business bytes or timestamps',async t=>{
+ const f=await fixture(t),m={schemaVersion:2,baseCommit:B,mode:'verify-only',reviewedOfferIds:[],files:[]},prepared=await prepareReviewedUpdate({repo:f.repo,manifest:m,expectedBase:B});
+ assert.deepEqual(prepared.changes,[]);assert.equal(prepared.mode,'verify-only');assert.equal(prepared.summary.newOffers,0);assert(prepared.integrity.every(r=>!r.changed&&r.beforeSha256===r.afterSha256&&r.beforeBlobSha===r.afterBlobSha));assert.deepEqual(await run(f,m),[]);await unchanged(f);
+});
+for(const damage of ['wrong-base','wrong-blob','upper-blob','missing-blob','caller-after-hash','caller-before-hash','unknown-field','unknown-file','traversal','duplicate-file','wrong-mode','no-mode','empty-apply','wrong-reviewed','missing-reviewed','extra-reviewed'])test('schema2 reject '+damage+' before writes',async t=>{
+ const f=await fixture(t),m=cloudManifest(f.data);
+ if(damage==='wrong-base')m.baseCommit='b'.repeat(40);
+ if(damage==='wrong-blob')m.files[0].beforeBlobSha='0'.repeat(40);
+ if(damage==='upper-blob')m.files[0].beforeBlobSha=m.files[0].beforeBlobSha.toUpperCase();
+ if(damage==='missing-blob')delete m.files[0].beforeBlobSha;
+ if(damage==='caller-after-hash')m.files[0].afterSha256='1'.repeat(64);
+ if(damage==='caller-before-hash')m.files[0].beforeSha256='1'.repeat(64);
+ if(damage==='unknown-field')m.script='execute';
+ if(damage==='unknown-file')m.files[0].path='index.html';
+ if(damage==='traversal')m.files[0].path='data/../index.html';
+ if(damage==='duplicate-file')m.files.push(m.files[0]);
+ if(damage==='wrong-mode')m.mode='auto';
+ if(damage==='no-mode')delete m.mode;
+ if(damage==='empty-apply')m.files=[];
+ if(damage==='wrong-reviewed')m.reviewedOfferIds=['record-0'];
+ if(damage==='missing-reviewed')m.reviewedOfferIds=[];
+ if(damage==='extra-reviewed')m.reviewedOfferIds.push('record-0');
+ await assert.rejects(run(f,m));await unchanged(f);
+});
+for(const damage of ['files','reviewed'])test('verify-only cannot conceal '+damage+' updates',async t=>{const f=await fixture(t),m=cloudManifest(f.data);m.mode='verify-only';if(damage==='files')m.reviewedOfferIds=[];else m.files=[];await assert.rejects(run(f,m));await unchanged(f);});
+for(const field of ['price','sourceAmount','sourceCurrency','priceConversion','currencyEvidence','sourceCurrencyEvidence','priceEvidence','plantId','nurseryId','image','height','potSize'])test('schema2 rejects existing object edit '+field,async t=>{
+ const f=await fixture(t),m=cloudManifest(f.data),file=m.files.find(x=>x.path===C);file.operations.push({op:'replace',path:['offers',0,field],offerId:'record-0',value:field==='price'?11:'changed'});m.reviewedOfferIds.push('record-0');await assert.rejects(run(f,m));await unchanged(f);
+});
+test('schema2 exact reviewed existing display repair preserves every other field',async t=>{const f=await fixture(t),m=cloudManifest(f.data,display(f.data)),p=await prepareReviewedUpdate({repo:f.repo,manifest:m,expectedBase:B});assert.equal(p.summary.repairedOffers,1);await run(f,m);const after=JSON.parse(await fs.readFile(path.join(f.repo,C))).offers[0];assert.deepEqual({...after,additionalParameters:[]},f.data[C].offers[0]);});
+test('schema2 catches concurrent content change even under same claimed base',async t=>{const f=await fixture(t),m=cloudManifest(f.data),updated=structuredClone(f.data[C]);updated.offers[0].price=15;const bytes=encode(updated);await fs.writeFile(path.join(f.repo,C),bytes);await assert.rejects(run(f,m),/before blob/);assert.deepEqual(await fs.readFile(path.join(f.repo,C)),bytes);});
+for(const value of ['Y:\\Private\\offers.pdf','\\\\NAS\\Private\\offers.pdf','file:///private/offer.pdf','/home/owner/offers.pdf','javascript:alert(1)','data:text/html,private'])test('schema2 rejects private path or executable URI '+value,async t=>{const f=await fixture(t),m=cloudManifest(f.data);m.files.find(x=>x.path===C).operations[0].value.sourceEvidence.sourceFile=value;await assert.rejects(run(f,m));await unchanged(f);});
+for(const field of ['latinName','name'])test('schema2 rejects new ID for same normalized '+field,async t=>{const f=await fixture(t),m=cloudManifest(f.data),file=m.files.find(x=>x.path===(field==='latinName'?P:N));file.operations[0].value[field]=field==='latinName'?'  aCeR   griseum ':'  nursery   A  ';await assert.rejects(run(f,m),/Duplicate normalized/);await unchanged(f);});
+test('schema2 keeps rollback atomic across multiple generated file hashes',async t=>{const f=await fixture(t),m=cloudManifest(f.data);await assert.rejects(run(f,m,{beforeRename:i=>{if(i===1)throw Error('injected failure');}}));await unchanged(f);});
+test('schema2 unchanged source row cannot acquire a second identity or price',async t=>{const f=await fixture(t),old=f.data[C].offers[0];Object.assign(old,{sourceAmount:10,sourceCurrency:'EUR',unit:'kom',dataOrigin:'rasadnici-ponude-zip',sourceEvidence:{sourceFile:'old.pdf',sourceSha256:'1'.repeat(64),page:1,row:1},priceEvidence:{sourceSha256:'1'.repeat(64),amount:10,currency:'EUR'}});await fs.writeFile(path.join(f.repo,C),encode(f.data[C]));const next=structuredClone(f.data[C]),fresh={...structuredClone(old),id:'record-second',price:11,sourceAmount:11,priceEvidence:{...old.priceEvidence,amount:11}};next.offers.push(fresh);const m=cloudManifest(f.data,manifest(f.data,[[C,[{op:'add',path:['offers','-'],value:fresh}],next]]));await assert.rejects(run(f,m),/Duplicate original source/);await unchanged(f);});
+test('schema2 handles a catalogue larger than connector payload without including it in manifest',async t=>{const f=await fixture(t,24000),m=cloudManifest(f.data);assert((await fs.stat(path.join(f.repo,C))).size>4*1024*1024);assert(Buffer.byteLength(JSON.stringify(m))<8192);const p=await prepareReviewedUpdate({repo:f.repo,manifest:m,expectedBase:B});assert.equal(p.summary.offersBefore,24000);assert.equal(p.summary.offersAfter,24001);assert.equal(p.integrity.find(r=>r.path===C).afterSha256,sha256(p.changes.find(r=>r.path===C).bytes));await unchanged(f);});
+test('Git blob helper hashes UTF8 byte count and Git object header',()=>{assert.equal(gitBlobSha(Buffer.from('test content\n')),'d670460b4b4aece5915caf5c68d12f560a9fe3e4');assert.notEqual(gitBlobSha('Žića'),sha256('Žića'));});
+for(const status of ['needs_review','superseded',' NEEDS_REVIEW ','demo'])test('schema2 cannot add unconfirmed/hidden new offer '+status,async t=>{const f=await fixture(t),m=cloudManifest(f.data),o=m.files.find(x=>x.path===C).operations[0].value;if(status==='demo')o.demo=true;else o.recordStatus=status;await assert.rejects(run(f,m),/confirmed and visible/);await unchanged(f);});
+for(const filename of ['subfolder/offer.pdf','subfolder\\offer.pdf','C:offer.pdf','..','.'])test('schema2 source document name must be basename '+filename,async t=>{const f=await fixture(t),m=cloudManifest(f.data);m.files.find(x=>x.path===C).operations[0].value.sourceEvidence.sourceFile=filename;await assert.rejects(run(f,m),/basename|Private path/);await unchanged(f);});
+for(const key of ['password','access_token','api-key','privateKey','authorization','cookie','credentials','secret','token'])test('schema2 rejects explicit credential key '+key,async t=>{const f=await fixture(t),m=cloudManifest(f.data);m.files.find(x=>x.path===C).operations[0].value.sourceEvidence[key]='private';await assert.rejects(run(f,m),/Credential key/);await unchanged(f);});
+for(const value of ['ghp_'+'A'.repeat(36),'github_pat_'+'A'.repeat(40),'sk-proj-'+'A'.repeat(40),'AKIA'+'A'.repeat(16),'-----BEGIN PRIVATE KEY-----','Bearer '+'A'.repeat(24),'https://user:password@example.test/offer','https://example.test/offer?access_token=private'])test('schema2 rejects recognizable credential material '+value.slice(0,18),async t=>{const f=await fixture(t),m=cloudManifest(f.data);m.files.find(x=>x.path===C).operations[0].value.notes=value;await assert.rejects(run(f,m),/Credential material/);await unchanged(f);});
+test('schema2 ownerAuthorization source hash/date is not mistaken for a credential',async t=>{const f=await fixture(t),m=cloudManifest(f.data);m.files.find(x=>x.path===C).operations[0].value.sourceEvidence.ownerAuthorization={kind:'source-date',sourceSha256:'1'.repeat(64),sourceDate:'2026-11-30'};await prepareReviewedUpdate({repo:f.repo,manifest:m,expectedBase:B});await unchanged(f);});
+

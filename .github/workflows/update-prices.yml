@@ -37,21 +37,28 @@ jobs:
           test "$(git diff --name-only "$BASE_SHA" HEAD)" = 'data/reviewed-update.json'
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$TRIGGER_SHA"
           node --test scripts/tests/test_reviewed_catalogue_update.mjs
+          node --test scripts/tests/test_reviewed_update_receipt.mjs scripts/tests/test_verify_reviewed_publication.mjs
           node scripts/apply_reviewed_catalogue_update.mjs --repo . --manifest data/reviewed-update.json --expected-base "$BASE_SHA"
           node scripts/check-catalog-preservation.mjs
           node scripts/check-catalog.mjs
           node scripts/currency-normalization.mjs --repo . --check
+          node --test scripts/tests/test_eur_only_prices.mjs scripts/tests/test_currency_normalization.mjs
+          node scripts/tests/test_offer_discoverability.mjs
+          node scripts/tests/test_photo_reference_render.mjs
+          node --test scripts/tests/test_my_quote.mjs scripts/tests/test_quick_recommendation.mjs
       - name: Sačuvaj provereni rezultat samo na izdvojenoj grani
         shell: bash
         run: |
           set -euo pipefail
           BRANCH="reviewed-data-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           git add -- data/kataloske-stavke.json data/biljke.json data/rasadnici.json data/price-sync-status.json scripts/catalog-scope.json scripts/price-sources.json
-          if git diff --cached --quiet; then echo 'Nema promenjenih pregledanih podataka.'; exit 1; fi
+          if git diff --cached --quiet; then
+            node --input-type=module -e 'import fs from "node:fs"; const m=JSON.parse(fs.readFileSync("data/reviewed-update.json")); if(m.schemaVersion!==2 || m.mode!=="verify-only" || m.files.length || m.reviewedOfferIds.length) process.exit(1);'
+          fi
           git config user.name 'Demetra reviewed catalogue'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git switch -c "$BRANCH"
-          git commit -m 'data: pripremi pregledanu dopunu kataloga'
+          git commit --allow-empty -m 'data: pripremi pregledanu dopunu kataloga'
           test "$(git rev-parse HEAD^)" = "$TRIGGER_SHA"
           while IFS= read -r file; do
             case "$file" in
@@ -59,7 +66,13 @@ jobs:
               *) echo 'Nedozvoljena promena'; exit 1 ;;
             esac
           done < <(git diff --name-only "$TRIGGER_SHA" HEAD)
+          node scripts/reviewed_update_receipt.mjs --repo . --base "$BASE_SHA" --trigger "$TRIGGER_SHA" --candidate "$(git rev-parse HEAD)" --manifest data/reviewed-update.json --out "$RUNNER_TEMP/reviewed-receipt.json"
           test -z "$(git status --porcelain)"
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$TRIGGER_SHA"
           test -z "$(git ls-remote --heads origin "refs/heads/$BRANCH")"
           git push origin "HEAD:refs/heads/$BRANCH"
+          echo "Candidate branch: $BRANCH"
+          printf 'DEMETRA_REVIEWED_RECEIPT '
+          cat "$RUNNER_TEMP/reviewed-receipt.json"
+          echo
+
