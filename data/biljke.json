@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T13:58:47.359Z",
+  "updatedAt": "2026-12-03T14:00:00Z",
   "plants": [
     {
       "id": "plant-abies-concolor",
@@ -14421,6 +14421,110 @@
         "image": "assets/biljke/reference-8596609a83c7f2360204810e.jpg",
         "sourceUrl": "https://www.willaert.be/nl/plant/tsuga-canadensis/tscanade/"
       }
+    },
+    {
+      "id": "plant-reviewed-60245d17b2fe44d2d399",
+      "latinName": "Pinus bungeana",
+      "commonName": "",
+      "category": "Četinari",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-reviewed-c0713296d94da75d0891",
+      "latinName": "Acer pseudoplatanus 'Leopoldii'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-reviewed-3f836d8314db4a6078f3",
+      "latinName": "Acer platanoides 'Columnare'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-reviewed-1c1c76799cc64e09b840",
+      "latinName": "Quercus imbricaria",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-reviewed-b7c89ff9d50c14d104cc",
+      "latinName": "Magnolia × loebneri 'Merrill'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [
+        "Magnolia loebneri 'Merrill'"
+      ],
+      "demo": false
+    },
+    {
+      "id": "plant-reviewed-59c6c6451cfd03e8a686",
+      "latinName": "Cornus 'Eddie's White Wonder'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-reviewed-9ac47efefc0814bc97d6",
+      "latinName": "Acer buergerianum",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-reviewed-4727638d8326b98bb2a0",
+      "latinName": "Gleditsia triacanthos 'Elegantissima'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-reviewed-3c09ab2932a2f67c6b42",
+      "latinName": "Euonymus japonicus 'Bravo'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
+    },
+    {
+      "id": "plant-reviewed-9dd8cd10b92187263e8e",
+      "latinName": "Prunus laurocerasus 'Otto Luyken'",
+      "commonName": "",
+      "category": "Biljka",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [
+        "Prunus lauroc.'Otto Luyken'"
+      ],
+      "demo": false
     }
   ]
 }

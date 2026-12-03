@@ -20761,6 +20761,150 @@
           "rawNameSha256": "8cfb99c33eb91565eb433ac86734b19816799c52d69824082b538d2d1a4a954d"
         }
       ]
+    },
+    {
+      "id": "plant-reviewed-60245d17b2fe44d2d399",
+      "latinName": "Pinus bungeana",
+      "offerEvidence": [
+        {
+          "id": "occ-c95aac63c266-4",
+          "sourceId": "src-c95aac63c266c2",
+          "page": 2,
+          "row": "4",
+          "rawNameSha256": "60245d17b2fe44d2d3996f1345877d2d1b0c7e6f477f8b58dd8d0d3fa6d6c1bf"
+        }
+      ]
+    },
+    {
+      "id": "plant-reviewed-c0713296d94da75d0891",
+      "latinName": "Acer pseudoplatanus 'Leopoldii'",
+      "offerEvidence": [
+        {
+          "id": "occ-c95aac63c266-14.1",
+          "sourceId": "src-c95aac63c266c2",
+          "page": 3,
+          "row": "14.1",
+          "rawNameSha256": "c0713296d94da75d0891215cb118959626cb8ddc273848867f382c1ae920b3b7"
+        }
+      ]
+    },
+    {
+      "id": "plant-reviewed-3f836d8314db4a6078f3",
+      "latinName": "Acer platanoides 'Columnare'",
+      "offerEvidence": [
+        {
+          "id": "occ-c95aac63c266-20",
+          "sourceId": "src-c95aac63c266c2",
+          "page": 3,
+          "row": "20",
+          "rawNameSha256": "3f836d8314db4a6078f3925a61bbbf9bbba26cea128e55b060cb0d41594669fb"
+        }
+      ]
+    },
+    {
+      "id": "plant-reviewed-1c1c76799cc64e09b840",
+      "latinName": "Quercus imbricaria",
+      "offerEvidence": [
+        {
+          "id": "occ-c95aac63c266-37",
+          "sourceId": "src-c95aac63c266c2",
+          "page": 5,
+          "row": "37",
+          "rawNameSha256": "1c1c76799cc64e09b840df0194d5d100be5220683f2d60c404ad65df8dcc3b6b"
+        },
+        {
+          "id": "occ-c95aac63c266-38",
+          "sourceId": "src-c95aac63c266c2",
+          "page": 5,
+          "row": "38",
+          "rawNameSha256": "1c1c76799cc64e09b840df0194d5d100be5220683f2d60c404ad65df8dcc3b6b"
+        }
+      ]
+    },
+    {
+      "id": "plant-reviewed-b7c89ff9d50c14d104cc",
+      "latinName": "Magnolia × loebneri 'Merrill'",
+      "offerEvidence": [
+        {
+          "id": "occ-c95aac63c266-41",
+          "sourceId": "src-c95aac63c266c2",
+          "page": 5,
+          "row": "41",
+          "rawNameSha256": "b7c89ff9d50c14d104ccc0f96b5a0116e4b159daff9a7934f5f63abbdcedf98a"
+        }
+      ]
+    },
+    {
+      "id": "plant-reviewed-59c6c6451cfd03e8a686",
+      "latinName": "Cornus 'Eddie's White Wonder'",
+      "offerEvidence": [
+        {
+          "id": "occ-c95aac63c266-46",
+          "sourceId": "src-c95aac63c266c2",
+          "page": 5,
+          "row": "46",
+          "rawNameSha256": "59c6c6451cfd03e8a686904111b5a74a4269fa156f5c11428120d7d16f97dab9"
+        }
+      ]
+    },
+    {
+      "id": "plant-reviewed-9ac47efefc0814bc97d6",
+      "latinName": "Acer buergerianum",
+      "offerEvidence": [
+        {
+          "id": "occ-c95aac63c266-51",
+          "sourceId": "src-c95aac63c266c2",
+          "page": 6,
+          "row": "51",
+          "rawNameSha256": "9ac47efefc0814bc97d65f6ab209bdcddfeb51307cd1bc14c3c1c7e1794bae1e"
+        }
+      ]
+    },
+    {
+      "id": "plant-reviewed-4727638d8326b98bb2a0",
+      "latinName": "Gleditsia triacanthos 'Elegantissima'",
+      "offerEvidence": [
+        {
+          "id": "occ-c95aac63c266-58",
+          "sourceId": "src-c95aac63c266c2",
+          "page": 6,
+          "row": "58",
+          "rawNameSha256": "4727638d8326b98bb2a011361a00046c421d03026777f3c1a01df9a4cdbcfbc4"
+        },
+        {
+          "id": "occ-c95aac63c266-59",
+          "sourceId": "src-c95aac63c266c2",
+          "page": 6,
+          "row": "59",
+          "rawNameSha256": "4727638d8326b98bb2a011361a00046c421d03026777f3c1a01df9a4cdbcfbc4"
+        }
+      ]
+    },
+    {
+      "id": "plant-reviewed-3c09ab2932a2f67c6b42",
+      "latinName": "Euonymus japonicus 'Bravo'",
+      "offerEvidence": [
+        {
+          "id": "occ-c95aac63c266-66",
+          "sourceId": "src-c95aac63c266c2",
+          "page": 7,
+          "row": "66",
+          "rawNameSha256": "3c09ab2932a2f67c6b429ff4a725ba42ec0e23a7823ef34b314254c8201c08f2"
+        }
+      ]
+    },
+    {
+      "id": "plant-reviewed-9dd8cd10b92187263e8e",
+      "latinName": "Prunus laurocerasus 'Otto Luyken'",
+      "offerEvidence": [
+        {
+          "id": "occ-c95aac63c266-68",
+          "sourceId": "src-c95aac63c266c2",
+          "page": 7,
+          "row": "68",
+          "rawNameSha256": "9dd8cd10b92187263e8ea8aee0dc05a55c11241ff624eea2d930b6f690da9328"
+        }
+      ]
     }
   ],
   "sources": [
@@ -21402,6 +21546,16 @@
     {
       "id": "src-d7b4e38e5263ee",
       "sha256": "d7b4e38e5263eec1dcc598d011bbe9bfa16b578f607bb0aaffdac8fb9afa790e",
+      "kind": "private_offer"
+    },
+    {
+      "id": "src-c95aac63c266c2",
+      "sha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d",
+      "kind": "private_offer"
+    },
+    {
+      "id": "src-93d0ec20d47b48",
+      "sha256": "93d0ec20d47b489ba8900b8c8ba2a281dbffaa558f7e35110431f3ac53898b6e",
       "kind": "private_offer"
     }
   ],
