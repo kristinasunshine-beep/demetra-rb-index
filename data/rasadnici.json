@@ -318,6 +318,16 @@
         "officialCountryEvidenceUrl": "https://planthealthportal.defra.gov.uk/assets/uploads/Copy-of-List-of-IT-place-of-production-free-from-Xf3.pdf",
         "verificationNote": "Parent root verified Sartori company identity, Italian production listing and Lurago d'Erba; no country inferred solely from directory name."
       }
+    },
+    {
+      "id": "tricolor-plant",
+      "name": "Tricolor Plant",
+      "country": "Holandija",
+      "website": "https://www.tricolorplant.nl/",
+      "contact": "",
+      "demo": false,
+      "verificationStatus": "verified",
+      "catalogueAccess": "private_stocklist"
     }
   ]
 }

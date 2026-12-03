@@ -1056,7 +1056,22 @@
       "plant-d1184197ad832c",
       "plant-ff202f4a8d9964",
       "plant-e73edec8944659",
-      "plant-phlox-subulata"
+      "plant-phlox-subulata",
+      "plant-reviewed-1672f1e3e10e103be790",
+      "plant-reviewed-b4fd5b0f568b6d710d59",
+      "plant-reviewed-9479de5d30876bc34726",
+      "plant-reviewed-3681ccb75b851bb59d8f",
+      "plant-reviewed-69ec11682ed4ae1f00b1",
+      "plant-reviewed-68be21f8985cffd7c52d",
+      "plant-reviewed-99d530942b8f27976d8c",
+      "plant-reviewed-b473747541566d914968",
+      "plant-reviewed-b837ed094b8a8f7880b2",
+      "plant-reviewed-e72aa7978a2e170a1f6e",
+      "plant-reviewed-5c8d77de33f77d807b59",
+      "plant-reviewed-9ae8c499f41db06d4e46",
+      "plant-reviewed-49f3a2bc0b6e5f39d21b",
+      "plant-reviewed-513c1befd766b947805b",
+      "plant-reviewed-8cfb99c33eb91565eb43"
     ],
     "allowedNurseryIds": [
       "arbor",
@@ -1085,7 +1100,8 @@
       "zelena-plocica",
       "van-den-berk",
       "viveros-las-cunas",
-      "vivai-nord"
+      "vivai-nord",
+      "tricolor-plant"
     ]
   },
   "sources": [
