@@ -70,6 +70,8 @@ Dozvoljen je `replace` korenskog `updatedAt`. Zamena celog statusa mora zadržat
 
 ## Završni upis bez zastarevanja
 
+Povezana GitHub aplikacija, posle provere uspešnog run-a i kandidata, jedina pomera main fast-forward sa `expected_sha` i `force=false`. Pripremni workflow nikada sam ne pomera main.
+
 Pre promocije povezana aplikacija mora proveriti da je pripremni run za M **success**, da je kandidatska grana za taj run zaista D, da `git/commits/D` ima tačno jednog roditelja M, da stablo odgovara rezultatu, a `compare_commits(M,D)` sadrži **tačno** prijavljene dozvoljene podatkovne promene. Proveri blob SHA svakog promenjenog fajla u Git stablu D prema receipt-u, ne preuzimajući celu bazu. Proveri nepromenjen Git blob manifesta, pregledane ID-jeve i razumne brojeve/dopune prema pregledanom dokumentu. Ne veruj rezultatu iz drugog run-a ili neuspelog pokušaja.
 
 Ponovo pročitaj main: mora biti **M**. Tada `update_ref(branch_name="main", sha=D, expected_sha=M, force=false)`. Nikada force, zastarela cela baza ili automatsko spajanje konkurentnih privatnih/poslovnih paketa. Ako se main pomerio (uključujući fotografsku automatizaciju), D se ne promoviše; ponovi usklađivanje i pripremu na novoj osnovi. Normalni fast-forward uslov na GitHub-u dodatno odbija divergentni upis.
