@@ -26,5 +26,7 @@ jobs:
         with:
           node-version: '24'
           package-manager-cache: false
+      - name: Proveri protokol i odbijanje nedozvoljenih dopuna
+        run: node --test scripts/tests/test_reviewed_catalogue_update.mjs scripts/tests/test_reviewed_update_receipt.mjs scripts/tests/test_verify_reviewed_publication.mjs
       - name: Proveri stvarne javne bajtove i kartice
         run: node scripts/verify_reviewed_publication.mjs --repo . --candidate "$PUBLISHED_SHA"

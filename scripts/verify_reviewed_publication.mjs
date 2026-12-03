@@ -50,6 +50,9 @@ export function verifyPublicCards(html,plants,nurseries,offers,requestedIds=[]){
 
 export function detectReviewedCandidate(repo,candidate){
  assert.match(candidate,/^[a-f0-9]{40}$/);
+ // A normal repair commit may immediately follow a manifest-only trigger.
+ // The subject classifies candidates; it never replaces the checks below.
+ if(text(repo,'show','-s','--format=%s',candidate)!=='data: pripremi pregledanu dopunu kataloga')return null;
  const parents=text(repo,'rev-list','--parents','-n','1',candidate).split(' ');
  if(parents.length!==2)return null;
  const trigger=parents[1],triggerParents=text(repo,'rev-list','--parents','-n','1',trigger).split(' ');
