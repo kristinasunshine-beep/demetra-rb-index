@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1010,
+  "requests": 984,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 322,
-      "succeeded": 321,
+      "requests": 321,
+      "succeeded": 320,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,45 +21,45 @@
       }
     },
     "www.willaert.be": {
-      "requests": 321,
-      "succeeded": 321,
+      "requests": 320,
+      "succeeded": 320,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
       "requestIntervalSeconds": 1.0
     },
     "catalogue.vannuccipiante.it": {
-      "requests": 21,
-      "succeeded": 21,
+      "requests": 20,
+      "succeeded": 20,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 1,
-      "succeeded": 0,
+      "requests": 9,
+      "succeeded": 8,
       "retries": 0,
       "httpErrors": {
         "503": 1
       },
       "stopped": true,
       "lastFailure": {
-        "source": "https://webshop.vannuccipiante.it/product/prunus-laurocerasus-bonaparte-p-laurocerasus-flippi01-bonaparte/",
+        "source": "https://webshop.vannuccipiante.it/product/citrus-limon-meyeri/",
         "reason": "http_error",
         "detail": "Source returned HTTP 503.",
         "httpStatus": 503
       }
     },
     "innocentiemangonipiante.it": {
-      "requests": 207,
-      "succeeded": 201,
+      "requests": 174,
+      "succeeded": 168,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 104,
-      "succeeded": 104,
+      "requests": 88,
+      "succeeded": 88,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -67,13 +67,6 @@
     "www.vdberk.com": {
       "requests": 2,
       "succeeded": 2,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "www.lve-baumschule.de": {
-      "requests": 19,
-      "succeeded": 19,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -86,8 +79,15 @@
       "stopped": false
     },
     "biojela.rs": {
-      "requests": 2,
-      "succeeded": 2,
+      "requests": 6,
+      "succeeded": 6,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
+    },
+    "www.lve-baumschule.de": {
+      "requests": 33,
+      "succeeded": 33,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -95,7 +95,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-04T14:10:21Z",
+    "checkedAt": "2026-12-04T23:31:04Z",
     "status": "partial",
     "plants": 1079,
     "plantsInventoried": 1079,
