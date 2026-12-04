@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1063,
+  "requests": 1010,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 327,
-      "succeeded": 326,
+      "requests": 322,
+      "succeeded": 321,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -20,52 +20,46 @@
         "httpStatus": 404
       }
     },
-    "www.lorberg.com": {
-      "requests": 103,
-      "succeeded": 103,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
     "www.willaert.be": {
-      "requests": 328,
-      "succeeded": 328,
+      "requests": 321,
+      "succeeded": 321,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
       "requestIntervalSeconds": 1.0
     },
-    "cdn.volentis.com": {
-      "requests": 1,
-      "succeeded": 1,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
     "catalogue.vannuccipiante.it": {
-      "requests": 20,
-      "succeeded": 20,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "smitsbv.nl": {
-      "requests": 13,
-      "succeeded": 13,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "innocentiemangonipiante.it": {
-      "requests": 189,
-      "succeeded": 183,
+      "requests": 21,
+      "succeeded": 21,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 45,
-      "succeeded": 45,
+      "requests": 1,
+      "succeeded": 0,
+      "retries": 0,
+      "httpErrors": {
+        "503": 1
+      },
+      "stopped": true,
+      "lastFailure": {
+        "source": "https://webshop.vannuccipiante.it/product/prunus-laurocerasus-bonaparte-p-laurocerasus-flippi01-bonaparte/",
+        "reason": "http_error",
+        "detail": "Source returned HTTP 503.",
+        "httpStatus": 503
+      }
+    },
+    "innocentiemangonipiante.it": {
+      "requests": 207,
+      "succeeded": 201,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
+    },
+    "www.lorberg.com": {
+      "requests": 104,
+      "succeeded": 104,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -77,16 +71,23 @@
       "httpErrors": {},
       "stopped": false
     },
-    "biojela.rs": {
-      "requests": 6,
-      "succeeded": 6,
+    "www.lve-baumschule.de": {
+      "requests": 19,
+      "succeeded": 19,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
-    "www.lve-baumschule.de": {
-      "requests": 29,
-      "succeeded": 29,
+    "smitsbv.nl": {
+      "requests": 11,
+      "succeeded": 11,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
+    },
+    "biojela.rs": {
+      "requests": 2,
+      "succeeded": 2,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -94,7 +95,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-04T13:57:04Z",
+    "checkedAt": "2026-12-04T14:10:21Z",
     "status": "partial",
     "plants": 1079,
     "plantsInventoried": 1079,
@@ -1358,6 +1359,6 @@
     "remainingOffers": 626
   },
   "nonPhotoDataUnchanged": true,
-  "newlyVerified": 8,
+  "newlyVerified": 0,
   "refreshCandidates": 0
 }
