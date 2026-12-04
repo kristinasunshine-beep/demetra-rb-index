@@ -19346,6 +19346,233 @@
       "sha256": "482f3ca0dcd98f797339ae08e0df27e74697875310e1fe0ba65ca058a903355e",
       "checkedAt": "2026-12-03T14:06:14Z",
       "matchLevel": "exact"
+    },
+    "plant-reviewed-1c1c76799cc64e09b840": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "willaert",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/QUIMBRIC_369_05072023101637.jpg",
+      "sourceUrl": "https://www.willaert.be/nl/plant/quercus-imbricaria/QUIMBRIC/",
+      "matchedName": "Quercus imbricaria",
+      "identityEvidence": {
+        "method": "product_heading_and_bounded_gallery",
+        "canonicalName": "Quercus lmbricaria",
+        "aliasEvidenceUrls": [
+          "https://www.willaert.be/nl/plant/quercus-imbricaria/QUIMBRIC/"
+        ],
+        "review": "Scoped typo correction: lowercase l in lmbricaria is corrected to botanical imbricaria, without changing genus or any cultivar. Live official Willaert plant page h1 Quercus imbricaria and bounded gallery img alt prove exact source. Viewed real green leaf closeup."
+      },
+      "taxonKey": "quercus imbricaria",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "latinName": "Quercus imbricaria",
+      "image": "assets/biljke/reference-1d04ecc56c15bdb7a49d9421.jpg",
+      "sha256": "1d04ecc56c15bdb7a49d94210986fb5de254ef06c4d205e22d0943cfe6770b6a",
+      "checkedAt": "2026-11-17T13:14:23Z",
+      "matchLevel": "exact",
+      "sharedFromPlantId": "plant-c8e469c1c612b4",
+      "synonymEvidence": []
+    },
+    "plant-reviewed-3f836d8314db4a6078f3": {
+      "provider": "supplying_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/14017/Acer-platanoides-Columnare-2-r1-1200x630-proportionalbiggest.webp",
+      "sourceUrl": "https://www.lorberg.com/en-gb/article/555/acer-platanoides-columnare",
+      "matchedName": "Acer platanoides 'Columnare'",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Acer platanoides 'Columnare'"
+      },
+      "imageHosts": [
+        "www.lorberg.com"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer platanoides columnare",
+      "latinName": "Acer platanoides 'Columnare'",
+      "image": "assets/biljke/reference-f9845ec9cc0cce7d1805412f.jpg",
+      "sha256": "f9845ec9cc0cce7d1805412fd790c5ba786fb5dd754417108cee22b6da14f695",
+      "checkedAt": "2026-12-04T13:49:24Z",
+      "matchLevel": "exact"
+    },
+    "plant-reviewed-b7c89ff9d50c14d104cc": {
+      "provider": "supplying_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/6709/Magnolia-x-loebneri-Merrill-1200x630-proportionalbiggest.webp",
+      "sourceUrl": "https://www.lorberg.com/en-gb/article/1215/magnolia-x-loebneri-merrill",
+      "matchedName": "Magnolia × loebneri 'Merrill'",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Magnolia × loebneri 'Merrill'"
+      },
+      "imageHosts": [
+        "www.lorberg.com"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "magnolia x loebneri merrill",
+      "latinName": "Magnolia × loebneri 'Merrill'",
+      "image": "assets/biljke/reference-ca30f82794c1cfc0fb3ce803.jpg",
+      "sha256": "ca30f82794c1cfc0fb3ce80344b2897eedfcc93b5a87383130bfafdd8e7b2f90",
+      "checkedAt": "2026-12-04T13:49:24Z",
+      "matchLevel": "exact"
+    },
+    "plant-reviewed-9ac47efefc0814bc97d6": {
+      "provider": "supplying_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/14980/Acer-buergerianum-150-200-x-300-350-3-r1-1200x630-auto.webp",
+      "sourceUrl": "https://www.lorberg.com/en-gb/article/2978/acer-buergerianum",
+      "matchedName": "Acer buergerianum",
+      "identityEvidence": {
+        "method": "product_og_image",
+        "canonicalName": "Acer buergerianum"
+      },
+      "imageHosts": [
+        "www.lorberg.com"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer buergerianum",
+      "latinName": "Acer buergerianum",
+      "image": "assets/biljke/reference-704814db5c806a21e5d416fc.jpg",
+      "sha256": "704814db5c806a21e5d416fc2c413dc3647c775eed858bd024937297d908701a",
+      "checkedAt": "2026-12-04T13:49:25Z",
+      "matchLevel": "exact"
+    },
+    "plant-reviewed-c0713296d94da75d0891": {
+      "nurseryId": "volentis",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Acer pseudoplatanus 'Leopoldii'",
+      "sourceUrl": "https://portal.volentis.com/en/offers/details/acer-pseudoplatanus-leopoldii-fullground-feathered",
+      "imageUrl": "https://cdn.volentis.com/d/12j34oQQehTuPG2V4UgV9QDOmA6cDFrrI/acer-pseudoplatanus-leopoldii-16-25-gev.jpg?width=600&height=350&mode=max&anchor=top",
+      "identityEvidence": {
+        "kind": "exact_named_offer_card",
+        "name": "Acer pseudoplatanus 'Leopoldii'",
+        "pageUrl": "https://portal.volentis.com/en/offers/1?SearchText=Acer+pseudoplatanus+%27Leopoldii%27",
+        "detailUrl": "https://portal.volentis.com/en/offers/details/acer-pseudoplatanus-leopoldii-fullground-feathered",
+        "imageUrl": "https://cdn.volentis.com/d/12j34oQQehTuPG2V4UgV9QDOmA6cDFrrI/acer-pseudoplatanus-leopoldii-16-25-gev.jpg?width=600&height=350&mode=max&anchor=top",
+        "canonicalName": "Acer pseudoplatanus 'Leopoldii'"
+      },
+      "resolver": "volentis_offer_card",
+      "canonicalName": "Acer pseudoplatanus 'Leopoldii'",
+      "imageHosts": [
+        "cdn.volentis.com",
+        "www.volentis.com"
+      ],
+      "imagePathPrefixes": {
+        "cdn.volentis.com": [
+          "/d/"
+        ]
+      },
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer pseudoplatanus leopoldii",
+      "latinName": "Acer pseudoplatanus 'Leopoldii'",
+      "image": "assets/biljke/reference-743234efdfac2c75d47d614b.jpg",
+      "sha256": "743234efdfac2c75d47d614b93f8c048039965ed65ec287a566b183735e4804f",
+      "checkedAt": "2026-12-04T13:49:29Z",
+      "matchLevel": "exact"
+    },
+    "plant-reviewed-3c09ab2932a2f67c6b42": {
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Euonymus japonicus 'Bravo'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/euonymus-japonicus-bravo/eujbravo/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/EUJBRAVO_369_21062023151018.JPG",
+      "resolver": "willaert_catalog_card",
+      "identityEvidence": {
+        "kind": "exact_named_catalog_card",
+        "name": "Euonymus japonicus 'Bravo'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Euonymus+japonicus+%27Bravo%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/euonymus-japonicus-bravo/eujbravo/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/EUJBRAVO_369_21062023151018.JPG",
+        "canonicalName": "Euonymus japonicus 'Bravo'"
+      },
+      "canonicalName": "Euonymus japonicus 'Bravo'",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "euonymus japonicus bravo",
+      "latinName": "Euonymus japonicus 'Bravo'",
+      "image": "assets/biljke/reference-77ba326c4f87c1c2b88603e1.jpg",
+      "sha256": "77ba326c4f87c1c2b88603e1a223fa08841e507b8b4922759d854a63a86b1d35",
+      "checkedAt": "2026-12-04T13:49:30Z",
+      "matchLevel": "exact"
+    },
+    "plant-reviewed-60245d17b2fe44d2d399": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "smits-boomkwekerij",
+      "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/48602.jpg",
+      "sourceUrl": "https://smitsbv.nl/en/products/pinus-bungeana/",
+      "matchedName": "Pinus bungeana",
+      "identityEvidence": {
+        "method": "page_primary_image",
+        "canonicalName": "Pinus bungeana"
+      },
+      "imageHosts": [
+        "smitsbv.nl"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "pinus bungeana",
+      "latinName": "Pinus bungeana",
+      "image": "assets/biljke/reference-f83eb0a6590a534456fb6cfc.jpg",
+      "sha256": "f83eb0a6590a534456fb6cfcb968d64823bf509c6b6cac4192c8efe0348a50b6",
+      "checkedAt": "2026-12-04T13:49:30Z",
+      "matchLevel": "exact"
+    },
+    "plant-reviewed-4727638d8326b98bb2a0": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "innocenti-mangoni",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1642495851-scaled.jpg",
+      "sourceUrl": "https://innocentiemangonipiante.it/en/gleditsia-triacanthos-elegantissima/",
+      "matchedName": "Gleditsia triacanthos 'Elegantissima'",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Gleditsia triacanthos 'Elegantissima'"
+      },
+      "imageHosts": [
+        "innocentiemangonipiante.it"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "gleditsia triacanthos elegantissima",
+      "latinName": "Gleditsia triacanthos 'Elegantissima'",
+      "image": "assets/biljke/reference-3f9be9b649c7260769b56d43.jpg",
+      "sha256": "3f9be9b649c7260769b56d43c496411d414336d57d46f34a90975959785155ea",
+      "checkedAt": "2026-12-04T13:49:30Z",
+      "matchLevel": "exact"
+    },
+    "plant-reviewed-9dd8cd10b92187263e8e": {
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Prunus laurocerasus 'Otto Luyken'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/prunus-laurocerasus-otto-luyken/prloluyk/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PRLOLUYK_369_14062023164712.JPG",
+      "resolver": "willaert_catalog_card",
+      "identityEvidence": {
+        "kind": "exact_named_catalog_card",
+        "name": "Prunus laurocerasus 'Otto Luyken'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Prunus++laurocerasus+%27Otto+Luyken%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/prunus-laurocerasus-otto-luyken/prloluyk/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PRLOLUYK_369_14062023164712.JPG",
+        "canonicalName": "Prunus laurocerasus 'Otto Luyken'"
+      },
+      "canonicalName": "Prunus laurocerasus 'Otto Luyken'",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus laurocerasus otto luyken",
+      "latinName": "Prunus laurocerasus 'Otto Luyken'",
+      "image": "assets/biljke/reference-d604d3b74c40e6c0db8fc84c.jpg",
+      "sha256": "d604d3b74c40e6c0db8fc84c170d08743514fe46d7eb8e3183755d6f9ec3f793",
+      "checkedAt": "2026-12-04T13:49:44Z",
+      "matchLevel": "exact"
     }
   },
   "retiredReferences": {

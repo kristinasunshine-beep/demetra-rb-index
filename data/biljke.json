@@ -14430,7 +14430,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-f83eb0a6590a534456fb6cfc.jpg",
+        "sourceUrl": "https://smitsbv.nl/en/products/pinus-bungeana/"
+      }
     },
     {
       "id": "plant-reviewed-c0713296d94da75d0891",
@@ -14440,7 +14444,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-743234efdfac2c75d47d614b.jpg",
+        "sourceUrl": "https://portal.volentis.com/en/offers/details/acer-pseudoplatanus-leopoldii-fullground-feathered"
+      }
     },
     {
       "id": "plant-reviewed-3f836d8314db4a6078f3",
@@ -14450,7 +14458,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-f9845ec9cc0cce7d1805412f.jpg",
+        "sourceUrl": "https://www.lorberg.com/en-gb/article/555/acer-platanoides-columnare"
+      }
     },
     {
       "id": "plant-reviewed-1c1c76799cc64e09b840",
@@ -14460,7 +14472,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-1d04ecc56c15bdb7a49d9421.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/quercus-imbricaria/QUIMBRIC/"
+      }
     },
     {
       "id": "plant-reviewed-b7c89ff9d50c14d104cc",
@@ -14472,7 +14488,11 @@
       "searchAliases": [
         "Magnolia loebneri 'Merrill'"
       ],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-ca30f82794c1cfc0fb3ce803.jpg",
+        "sourceUrl": "https://www.lorberg.com/en-gb/article/1215/magnolia-x-loebneri-merrill"
+      }
     },
     {
       "id": "plant-reviewed-59c6c6451cfd03e8a686",
@@ -14492,7 +14512,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-704814db5c806a21e5d416fc.jpg",
+        "sourceUrl": "https://www.lorberg.com/en-gb/article/2978/acer-buergerianum"
+      }
     },
     {
       "id": "plant-reviewed-4727638d8326b98bb2a0",
@@ -14502,7 +14526,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-3f9be9b649c7260769b56d43.jpg",
+        "sourceUrl": "https://innocentiemangonipiante.it/en/gleditsia-triacanthos-elegantissima/"
+      }
     },
     {
       "id": "plant-reviewed-3c09ab2932a2f67c6b42",
@@ -14512,7 +14540,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-77ba326c4f87c1c2b88603e1.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/euonymus-japonicus-bravo/eujbravo/"
+      }
     },
     {
       "id": "plant-reviewed-9dd8cd10b92187263e8e",
@@ -14524,7 +14556,11 @@
       "searchAliases": [
         "Prunus lauroc.'Otto Luyken'"
       ],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-d604d3b74c40e6c0db8fc84c.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/prunus-laurocerasus-otto-luyken/prloluyk/"
+      }
     }
   ]
 }
