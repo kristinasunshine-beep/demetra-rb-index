@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "mode": "apply",
-  "baseCommit": "914b22ef6b87b9d1e465a9b5b24e15ee5d853295",
+  "baseCommit": "db53096c9a962cdf798774fa85537f6daf01cc4e",
   "reviewedOfferIds": [
     "offer-reviewed-c95aac63c266c2-1",
     "offer-reviewed-c95aac63c266c2-2",
@@ -355,7 +355,7 @@
             "source": "Lorberg · ponuda 332807 · str. 2 · poz. 1",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 3 kom; aktuelni lager nije proveren.",
             "specification": "H 5xv mDb 40-45",
             "image": "",
@@ -414,7 +414,12 @@
             "transplantCodes": [
               "5xv"
             ],
-            "transplantNote": "5xv – broj presađivanja"
+            "transplantNote": "5xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -448,7 +453,7 @@
             "source": "Lorberg · ponuda 332807 · str. 2 · poz. 2",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 4 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb Krbr. 200-300 50-60",
             "image": "",
@@ -507,7 +512,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -541,7 +551,7 @@
             "source": "Lorberg · ponuda 332807 · str. 2 · poz. 2.1",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 4 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb Krbr. 200-300 60-70",
             "image": "",
@@ -600,7 +610,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -634,7 +649,7 @@
             "source": "Lorberg · ponuda 332807 · str. 2 · poz. 3",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 2 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb Krbr. 200-300 50-60",
             "image": "",
@@ -693,7 +708,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -727,7 +747,7 @@
             "source": "Lorberg · ponuda 332807 · str. 2 · poz. 3.1",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 2 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb Krbr. 200-300 60-70",
             "image": "",
@@ -786,7 +806,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -820,7 +845,7 @@
             "source": "Lorberg · ponuda 332807 · str. 2 · poz. 4",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 4 kom; aktuelni lager nije proveren.",
             "specification": "Sol 6xv mDb mehrst. 300-350",
             "image": "",
@@ -883,7 +908,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -917,7 +947,7 @@
             "source": "Lorberg · ponuda 332807 · str. 2 · poz. 5",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 1 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb 400-600 x 700-900 90-100",
             "image": "",
@@ -980,7 +1010,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -1014,7 +1049,7 @@
             "source": "Lorberg · ponuda 332807 · str. 2 · poz. 6.1",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 1 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb 400-600 x 900-1200 100-120",
             "image": "",
@@ -1077,7 +1112,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -1111,7 +1151,7 @@
             "source": "Lorberg · ponuda 332807 · str. 3 · poz. 6.2",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 1 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb 400-600 x 900-1200 120-140",
             "image": "",
@@ -1174,7 +1214,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -1208,7 +1253,7 @@
             "source": "Lorberg · ponuda 332807 · str. 3 · poz. 7",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 2 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 6xv mDb 400-600 x 900-1200 60-80",
             "image": "",
@@ -1271,7 +1316,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -1305,7 +1355,7 @@
             "source": "Lorberg · ponuda 332807 · str. 3 · poz. 8",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 1 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb 600-800 x 1200-1400 90-110",
             "image": "",
@@ -1368,7 +1418,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -1402,7 +1457,7 @@
             "source": "Lorberg · ponuda 332807 · str. 3 · poz. 9",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 1 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb 400-600 x 900-1200 90-100",
             "image": "",
@@ -1465,7 +1520,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -1499,7 +1559,7 @@
             "source": "Lorberg · ponuda 332807 · str. 3 · poz. 10",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 2 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb 400-600 x 700-900 70-80",
             "image": "",
@@ -1562,7 +1622,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -1596,7 +1661,7 @@
             "source": "Lorberg · ponuda 332807 · str. 3 · poz. 11",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 1 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb 300-400 x 700-900 70-80",
             "image": "",
@@ -1659,7 +1724,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -1693,7 +1763,7 @@
             "source": "Lorberg · ponuda 332807 · str. 3 · poz. 12",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 1 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb 400-600 x 700-900 70-80",
             "image": "",
@@ -1756,7 +1826,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -1790,7 +1865,7 @@
             "source": "Lorberg · ponuda 332807 · str. 3 · poz. 13",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 1 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb 400-600 x 700-900 70-80",
             "image": "",
@@ -1853,7 +1928,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -1887,7 +1967,7 @@
             "source": "Lorberg · ponuda 332807 · str. 3 · poz. 14.1",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 2 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 5xv mDb 300-400 x 700-900 60-70",
             "image": "",
@@ -1950,7 +2030,12 @@
             "transplantCodes": [
               "5xv"
             ],
-            "transplantNote": "5xv – broj presađivanja"
+            "transplantNote": "5xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -1984,7 +2069,7 @@
             "source": "Lorberg · ponuda 332807 · str. 3 · poz. 15",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 2 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 6xv mDb 400-600 x 700-900 50-60",
             "image": "",
@@ -2047,7 +2132,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -2081,7 +2171,7 @@
             "source": "Lorberg · ponuda 332807 · str. 3 · poz. 17",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 2 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 5xv mDb 300-400 x 500-700 50-60",
             "image": "",
@@ -2144,7 +2234,12 @@
             "transplantCodes": [
               "5xv"
             ],
-            "transplantNote": "5xv – broj presađivanja"
+            "transplantNote": "5xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -2178,7 +2273,7 @@
             "source": "Lorberg · ponuda 332807 · str. 3 · poz. 18",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 3 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 6xv mDb 400-600 x 700-900 60-70",
             "image": "",
@@ -2241,7 +2336,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -2275,7 +2375,7 @@
             "source": "Lorberg · ponuda 332807 · str. 3 · poz. 19",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 3 kom; aktuelni lager nije proveren.",
             "specification": "SolBaum 7xv mDb 400-600x700-900 60-70",
             "image": "",
@@ -2338,7 +2438,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -2372,7 +2477,7 @@
             "source": "Lorberg · ponuda 332807 · str. 3 · poz. 20",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 4 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 6xv mDb 200-300 x 700-900 50-60",
             "image": "",
@@ -2435,7 +2540,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -2469,7 +2579,7 @@
             "source": "Lorberg · ponuda 332807 · str. 4 · poz. 21",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 5 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 6xv mDb 300-400 x 700-900 50-60",
             "image": "",
@@ -2532,7 +2642,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -2566,7 +2681,7 @@
             "source": "Lorberg · ponuda 332807 · str. 4 · poz. 22",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 3 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 6xv mDb 300-400 x 700-900 50-60",
             "image": "",
@@ -2630,7 +2745,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -2664,7 +2784,7 @@
             "source": "Lorberg · ponuda 332807 · str. 4 · poz. 23",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 3 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 6xv mDb 300-400 x 500-700 49-60",
             "image": "",
@@ -2727,7 +2847,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -2761,7 +2886,7 @@
             "source": "Lorberg · ponuda 332807 · str. 4 · poz. 24",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 2 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 6xv mDb 300-400 x 500-700 50-60",
             "image": "",
@@ -2824,7 +2949,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -2858,7 +2988,7 @@
             "source": "Lorberg · ponuda 332807 · str. 4 · poz. 25.1",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 2 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 6xv mDb 300-400 x 700-900 70-90",
             "image": "",
@@ -2921,7 +3051,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -2955,7 +3090,7 @@
             "source": "Lorberg · ponuda 332807 · str. 4 · poz. 26",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 2 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 5xv mDb 300-400 x 500-700 40-45",
             "image": "",
@@ -3018,7 +3153,12 @@
             "transplantCodes": [
               "5xv"
             ],
-            "transplantNote": "5xv – broj presađivanja"
+            "transplantNote": "5xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -3052,7 +3192,7 @@
             "source": "Lorberg · ponuda 332807 · str. 4 · poz. 28",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 7 kom; aktuelni lager nije proveren.",
             "specification": "H Co 20-25",
             "image": "",
@@ -3106,7 +3246,12 @@
               }
             ],
             "measurementNote": "Izvorna specifikacija sačuvana. Standardna klasa obima iz završne oznake; jedinica nije eksplicitna. Neoznačene ose nisu dodeljene.",
-            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. "
+            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. ",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -3140,7 +3285,7 @@
             "source": "Lorberg · ponuda 332807 · str. 4 · poz. 29",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 4 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 5xv mDb 300-400 x 500-700 40-45",
             "image": "",
@@ -3203,7 +3348,12 @@
             "transplantCodes": [
               "5xv"
             ],
-            "transplantNote": "5xv – broj presađivanja"
+            "transplantNote": "5xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -3237,7 +3387,7 @@
             "source": "Lorberg · ponuda 332807 · str. 4 · poz. 30",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 10 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 5xv mDb 200-300 x 700-900 40-45",
             "image": "",
@@ -3300,7 +3450,12 @@
             "transplantCodes": [
               "5xv"
             ],
-            "transplantNote": "5xv – broj presađivanja"
+            "transplantNote": "5xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -3334,7 +3489,7 @@
             "source": "Lorberg · ponuda 332807 · str. 4 · poz. 31",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 7 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb 300-400 x 700-900 40-45",
             "image": "",
@@ -3397,7 +3552,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -3431,7 +3591,7 @@
             "source": "Lorberg · ponuda 332807 · str. 4 · poz. 32",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 7 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 6xv mDb 300-400 x 700-900 40-45",
             "image": "",
@@ -3494,7 +3654,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -3528,7 +3693,7 @@
             "source": "Lorberg · ponuda 332807 · str. 4 · poz. 34",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 5 kom; aktuelni lager nije proveren.",
             "specification": "SolBaum SR 150-200 x 400-500 30-35",
             "image": "",
@@ -3586,7 +3751,12 @@
               }
             ],
             "measurementNote": "Izvorna specifikacija sačuvana. Standardna klasa obima iz završne oznake; jedinica nije eksplicitna. Neoznačene ose nisu dodeljene.",
-            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. "
+            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. ",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -3620,7 +3790,7 @@
             "source": "Lorberg · ponuda 332807 · str. 5 · poz. 36",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 8 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 5xv mDb 200-300 x 500-700 30-35",
             "image": "",
@@ -3683,7 +3853,12 @@
             "transplantCodes": [
               "5xv"
             ],
-            "transplantNote": "5xv – broj presađivanja"
+            "transplantNote": "5xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -3717,7 +3892,7 @@
             "source": "Lorberg · ponuda 332807 · str. 5 · poz. 37",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 7 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 5xv mDb 300-400 x 500-700 35-45",
             "image": "",
@@ -3780,7 +3955,12 @@
             "transplantCodes": [
               "5xv"
             ],
-            "transplantNote": "5xv – broj presađivanja"
+            "transplantNote": "5xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -3814,7 +3994,7 @@
             "source": "Lorberg · ponuda 332807 · str. 5 · poz. 38",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 7 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 6xv mDb 300-400 x 700-900 50-60",
             "image": "",
@@ -3877,7 +4057,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -3911,7 +4096,7 @@
             "source": "Lorberg · ponuda 332807 · str. 5 · poz. 40",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 11 kom; aktuelni lager nije proveren.",
             "specification": "Sol SR 300-400 x 300-400",
             "image": "",
@@ -3969,7 +4154,12 @@
               }
             ],
             "measurementNote": "Izvorna specifikacija sačuvana. Neoznačene ose nisu dodeljene.",
-            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. "
+            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. ",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -4003,7 +4193,7 @@
             "source": "Lorberg · ponuda 332807 · str. 5 · poz. 41",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 11 kom; aktuelni lager nije proveren.",
             "specification": "Sol 5xv mDb 300-400 x 400-600",
             "image": "",
@@ -4066,7 +4256,12 @@
             "transplantCodes": [
               "5xv"
             ],
-            "transplantNote": "5xv – broj presađivanja"
+            "transplantNote": "5xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -4100,7 +4295,7 @@
             "source": "Lorberg · ponuda 332807 · str. 5 · poz. 42",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 6 kom; aktuelni lager nije proveren.",
             "specification": "Sol 6xv mDb 300-400 x 500-600",
             "image": "",
@@ -4163,7 +4358,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -4197,7 +4397,7 @@
             "source": "Lorberg · ponuda 332807 · str. 5 · poz. 44",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 1 kom; aktuelni lager nije proveren.",
             "specification": "Sol 7xv mDb 200-300 x 500-600",
             "image": "",
@@ -4260,7 +4460,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -4294,7 +4499,7 @@
             "source": "Lorberg · ponuda 332807 · str. 5 · poz. 45",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 3 kom; aktuelni lager nije proveren.",
             "specification": "Sol 6xv mDb 200-300 x 400-450",
             "image": "",
@@ -4357,7 +4562,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -4391,7 +4601,7 @@
             "source": "Lorberg · ponuda 332807 · str. 5 · poz. 46",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 7 kom; aktuelni lager nije proveren.",
             "specification": "Sol SR 300-400 x 400-600",
             "image": "",
@@ -4449,7 +4659,12 @@
               }
             ],
             "measurementNote": "Izvorna specifikacija sačuvana. Neoznačene ose nisu dodeljene.",
-            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. "
+            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. ",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -4483,7 +4698,7 @@
             "source": "Lorberg · ponuda 332807 · str. 5 · poz. 47",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 5 kom; aktuelni lager nije proveren.",
             "specification": "Sol 4xv mDb mehrst. 300-400 x 500-600",
             "image": "",
@@ -4546,7 +4761,12 @@
             "transplantCodes": [
               "4xv"
             ],
-            "transplantNote": "4xv – broj presađivanja"
+            "transplantNote": "4xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -4580,7 +4800,7 @@
             "source": "Lorberg · ponuda 332807 · str. 5 · poz. 48",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 8 kom; aktuelni lager nije proveren.",
             "specification": "Sol 6xv mDb 300-400 x 500-600",
             "image": "",
@@ -4643,7 +4863,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -4677,7 +4902,7 @@
             "source": "Lorberg · ponuda 332807 · str. 5 · poz. 49",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 9 kom; aktuelni lager nije proveren.",
             "specification": "Sol 6xv mDb 300-400 x 500-600",
             "image": "",
@@ -4740,7 +4965,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -4774,7 +5004,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 50",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 7 kom; aktuelni lager nije proveren.",
             "specification": "Sol 5xv mDb 300-400 x 500-600",
             "image": "",
@@ -4837,7 +5067,12 @@
             "transplantCodes": [
               "5xv"
             ],
-            "transplantNote": "5xv – broj presađivanja"
+            "transplantNote": "5xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -4871,7 +5106,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 51",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 8 kom; aktuelni lager nije proveren.",
             "specification": "Sol 3xv mDb mehrst. 300-350",
             "image": "",
@@ -4934,7 +5169,12 @@
             "transplantCodes": [
               "3xv"
             ],
-            "transplantNote": "3xv – broj presađivanja"
+            "transplantNote": "3xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -4968,7 +5208,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 52",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 4 kom; aktuelni lager nije proveren.",
             "specification": "Sol 6xv mDb 200-300 x 300-350",
             "image": "",
@@ -5031,7 +5271,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -5065,7 +5310,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 53",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 6 kom; aktuelni lager nije proveren.",
             "specification": "Sol 4xv mDb 200-300 x 300-350",
             "image": "",
@@ -5128,7 +5373,12 @@
             "transplantCodes": [
               "4xv"
             ],
-            "transplantNote": "4xv – broj presađivanja"
+            "transplantNote": "4xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -5162,7 +5412,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 54",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 6 kom; aktuelni lager nije proveren.",
             "specification": "Sol 3xv mDb 300-350",
             "image": "",
@@ -5225,7 +5475,12 @@
             "transplantCodes": [
               "3xv"
             ],
-            "transplantNote": "3xv – broj presađivanja"
+            "transplantNote": "3xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -5259,7 +5514,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 55",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 6 kom; aktuelni lager nije proveren.",
             "specification": "Sol 4xv mDb mehrst. 350-400",
             "image": "",
@@ -5322,7 +5577,12 @@
             "transplantCodes": [
               "4xv"
             ],
-            "transplantNote": "4xv – broj presađivanja"
+            "transplantNote": "4xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -5356,7 +5616,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 56",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 5 kom; aktuelni lager nije proveren.",
             "specification": "Sol 3xv mDb mehrst. 300-350",
             "image": "",
@@ -5419,7 +5679,12 @@
             "transplantCodes": [
               "3xv"
             ],
-            "transplantNote": "3xv – broj presađivanja"
+            "transplantNote": "3xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -5453,7 +5718,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 57",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 5 kom; aktuelni lager nije proveren.",
             "specification": "Sol 4xv mDb 200-250",
             "image": "",
@@ -5516,7 +5781,12 @@
             "transplantCodes": [
               "4xv"
             ],
-            "transplantNote": "4xv – broj presađivanja"
+            "transplantNote": "4xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -5550,7 +5820,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 58",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 4 kom; aktuelni lager nije proveren.",
             "specification": "Sol 3xv mDb mehrst. 200-250",
             "image": "",
@@ -5613,7 +5883,12 @@
             "transplantCodes": [
               "3xv"
             ],
-            "transplantNote": "3xv – broj presađivanja"
+            "transplantNote": "3xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -5647,7 +5922,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 59",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 3 kom; aktuelni lager nije proveren.",
             "specification": "Sol 3xv mDb mehrst. 200-250",
             "image": "",
@@ -5710,7 +5985,12 @@
             "transplantCodes": [
               "3xv"
             ],
-            "transplantNote": "3xv – broj presađivanja"
+            "transplantNote": "3xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -5744,7 +6024,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 60",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 4 kom; aktuelni lager nije proveren.",
             "specification": "Sol 3xv mDb 200-250",
             "image": "",
@@ -5807,7 +6087,12 @@
             "transplantCodes": [
               "3xv"
             ],
-            "transplantNote": "3xv – broj presađivanja"
+            "transplantNote": "3xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -5841,7 +6126,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 61",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 6 kom; aktuelni lager nije proveren.",
             "specification": "Sol 3xv mDb 200-250",
             "image": "",
@@ -5904,7 +6189,12 @@
             "transplantCodes": [
               "3xv"
             ],
-            "transplantNote": "3xv – broj presađivanja"
+            "transplantNote": "3xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -5938,7 +6228,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 63",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 5 kom; aktuelni lager nije proveren.",
             "specification": "Sol 3xv mDb mehrst. 200-250",
             "image": "",
@@ -6001,7 +6291,12 @@
             "transplantCodes": [
               "3xv"
             ],
-            "transplantNote": "3xv – broj presađivanja"
+            "transplantNote": "3xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -6035,7 +6330,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 64",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 1241 kom; aktuelni lager nije proveren.",
             "specification": "Co 60-80",
             "image": "",
@@ -6093,7 +6388,12 @@
               }
             ],
             "measurementNote": "Izvorna specifikacija sačuvana. Neoznačene ose nisu dodeljene.",
-            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. "
+            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. ",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -6127,7 +6427,7 @@
             "source": "Lorberg · ponuda 332807 · str. 6 · poz. 65",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 808 kom; aktuelni lager nije proveren.",
             "specification": "Co 60-80",
             "image": "",
@@ -6185,7 +6485,12 @@
               }
             ],
             "measurementNote": "Izvorna specifikacija sačuvana. Neoznačene ose nisu dodeljene.",
-            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. "
+            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. ",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -6219,7 +6524,7 @@
             "source": "Lorberg · ponuda 332807 · str. 7 · poz. 66",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 808 kom; aktuelni lager nije proveren.",
             "specification": "C 2 20-30",
             "image": "",
@@ -6277,7 +6582,12 @@
               }
             ],
             "measurementNote": "Izvorna specifikacija sačuvana. Neoznačene ose nisu dodeljene.",
-            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. "
+            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. ",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -6311,7 +6621,7 @@
             "source": "Lorberg · ponuda 332807 · str. 7 · poz. 67",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 1057 kom; aktuelni lager nije proveren.",
             "specification": "Co 60-80",
             "image": "",
@@ -6369,7 +6679,12 @@
               }
             ],
             "measurementNote": "Izvorna specifikacija sačuvana. Neoznačene ose nisu dodeljene.",
-            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. "
+            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. ",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -6403,7 +6718,7 @@
             "source": "Lorberg · ponuda 332807 · str. 7 · poz. 68",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 714 kom; aktuelni lager nije proveren.",
             "specification": "Co / mB 60-80",
             "image": "",
@@ -6461,7 +6776,12 @@
               }
             ],
             "measurementNote": "Izvorna specifikacija sačuvana. Neoznačene ose nisu dodeljene.",
-            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. "
+            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. ",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -6495,7 +6815,7 @@
             "source": "Lorberg · ponuda 332807 · str. 7 · poz. 69",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 1416 kom; aktuelni lager nije proveren.",
             "specification": "Co 50-60",
             "image": "",
@@ -6553,7 +6873,12 @@
               }
             ],
             "measurementNote": "Izvorna specifikacija sačuvana. Neoznačene ose nisu dodeljene.",
-            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. "
+            "dataAccuracyNote": "Cena i specifikacija iz iste pozicije dokumenta; izvorni naziv sačuvan. ",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "c95aac63c266c28a926cb85f697b9ddaa078cc47ddb19a824c0e488393727e0d"
+            }
           }
         },
         {
@@ -6587,7 +6912,7 @@
             "source": "Lorberg · ponuda 332901 · str. 2 · poz. 2",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 2 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 5xv mDb Krbr. 100-150 30-35; KA 180-200",
             "image": "",
@@ -6650,7 +6975,12 @@
             "transplantCodes": [
               "5xv"
             ],
-            "transplantNote": "5xv – broj presađivanja"
+            "transplantNote": "5xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "93d0ec20d47b489ba8900b8c8ba2a281dbffaa558f7e35110431f3ac53898b6e"
+            }
           }
         },
         {
@@ -6684,7 +7014,7 @@
             "source": "Lorberg · ponuda 332901 · str. 2 · poz. 3",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 2 kom; aktuelni lager nije proveren.",
             "specification": "Sol Baum 7xv mDb 200-300 x 500-600 50-60; KA 180",
             "image": "",
@@ -6751,7 +7081,12 @@
             "transplantCodes": [
               "7xv"
             ],
-            "transplantNote": "7xv – broj presađivanja"
+            "transplantNote": "7xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "93d0ec20d47b489ba8900b8c8ba2a281dbffaa558f7e35110431f3ac53898b6e"
+            }
           }
         },
         {
@@ -6785,7 +7120,7 @@
             "source": "Lorberg · ponuda 332901 · str. 2 · poz. 4",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 2 kom; aktuelni lager nije proveren.",
             "specification": "Pinienform 6xv mDb 300-400 x 350-400 50-60; KA 200",
             "image": "",
@@ -6852,7 +7187,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "93d0ec20d47b489ba8900b8c8ba2a281dbffaa558f7e35110431f3ac53898b6e"
+            }
           }
         },
         {
@@ -6886,7 +7226,7 @@
             "source": "Lorberg · ponuda 332901 · str. 2 · poz. 5",
             "sourceDate": "2026-12-03",
             "sourcePeriod": "",
-            "checkedAt": "",
+            "checkedAt": "2026-12-04",
             "availability": "Ponuđeno 2 kom; aktuelni lager nije proveren.",
             "specification": "Pinienform 6xv mDb 200-300x400-500 30-35",
             "image": "",
@@ -6949,7 +7289,12 @@
             "transplantCodes": [
               "6xv"
             ],
-            "transplantNote": "6xv – broj presađivanja"
+            "transplantNote": "6xv – broj presađivanja",
+            "priceRefresh": {
+              "status": "verified",
+              "checkedAt": "2026-12-04T12:37:00Z",
+              "sourceSha256": "93d0ec20d47b489ba8900b8c8ba2a281dbffaa558f7e35110431f3ac53898b6e"
+            }
           }
         },
         {
@@ -6957,7 +7302,7 @@
           "path": [
             "updatedAt"
           ],
-          "value": "2026-12-03T14:00:00Z"
+          "value": "2026-12-04T12:37:00Z"
         }
       ]
     },
@@ -7145,7 +7490,7 @@
           "path": [
             "updatedAt"
           ],
-          "value": "2026-12-03T14:00:00Z"
+          "value": "2026-12-04T12:37:00Z"
         }
       ]
     },
@@ -7255,14 +7600,14 @@
           "op": "replace",
           "path": [],
           "value": {
-            "checkedAt": "2026-12-03T14:00:00Z",
+            "checkedAt": "2026-12-04T12:37:00Z",
             "sourceReadable": true,
             "verifiedPrices": 69,
             "updatedPrices": 0,
             "pendingPrices": 0,
             "newSourceFiles": 2,
             "changedSourceFiles": 0,
-            "source": "Dve dostavljene Lorberg ponude 332807 i 332901",
+            "source": "Lorberg 332807 i 332901; uporedna tabela Bristol Park pregledana 04.12.2026.",
             "catalogReviewComplete": false,
             "unreviewedSourceFiles": 36,
             "addedPlants": 10,
@@ -7276,7 +7621,7 @@
             "pendingNewCatalogRows": 1,
             "newCatalogDocumentsReviewed": 2,
             "scopeReviewRequired": false,
-            "lastCatalogAdditionAt": "2026-12-03T14:00:00Z",
+            "lastCatalogAdditionAt": "2026-12-04T12:37:00Z",
             "archiveReviewPerformed": false,
             "archiveAllDocumentsRead": false,
             "documentsWithUnresolvedRows": 36,
@@ -7312,7 +7657,7 @@
             },
             "schemaVersion": 1,
             "verificationScope": "new-or-changed-materials",
-            "batchId": "lorberg-20261203-332807-332901",
+            "batchId": "lorberg-20261204-reconciled",
             "batchSourceFilesReviewed": 2,
             "batchOffersByNursery": {
               "lorberg": 69
