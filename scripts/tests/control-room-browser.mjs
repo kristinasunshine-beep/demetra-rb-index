@@ -57,7 +57,7 @@ try {
   const suggestionName=page.locator('#search-popup .suggestion-name').first();
   assert.match(await suggestionName.innerText(),/Acer/i,'suggested plant has a visible Latin name');
   const suggestionColor=await suggestionName.evaluate(el=>getComputedStyle(el).color);
-  assert.equal(suggestionColor,'rgb(22, 26, 25)','suggestion text contrast on white');
+  assert.equal(suggestionColor,'rgb(10, 47, 30)','suggestion text contrast on white');
 
   assert.equal((await page.locator('#search-popup .suggestion-common').first().innerText()).trim(),'Japanski javor');
   await page.locator('#search-popup .suggestion').first().click();

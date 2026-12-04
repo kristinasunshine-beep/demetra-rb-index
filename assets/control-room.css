@@ -2,13 +2,13 @@
    Design-only overrides. Existing catalog/quote/recommendation JS and all source records are unchanged.
    Sizing rules preserve label readability and narrow-screen interaction.
 */
-:root{--paper:#F3F3EE;--surface:#fff;--ink:#161A19;--muted:#68736B;--green:#161A19;--green-deep:#161A19;--soft:#EDF0E9;--softest:#F3F4F0;--line:#D8DDD4;--accent:#FA593B;--signal:#FA593B;--sans:Arial,Helvetica,sans-serif;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+:root{--paper:#F3F3EE;--surface:#fff;--ink:#0A2F1E;--muted:#68736B;--green:#0A2F1E;--green-deep:#0A2F1E;--soft:#EDF0E9;--softest:#F3F4F0;--line:#D8DDD4;--accent:#FA593B;--signal:#FA593B;--sans:Arial,Helvetica,sans-serif;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
 body.control-room{background:var(--paper);color:var(--ink);font-family:var(--sans);min-width:320px}
 body.control-room :where(button,input,select,textarea){border-radius:0}
 body.control-room :where(.quote-item,.quote-letterhead,.quote-empty,.offer-card,.recommend-panel,.recommend-upload,.recommend-sheet,.recommend-table-wrap,.recommend-mapping,.dialog,.plant-picture,.plant-card,.search-popup,.search-field,.search-go,.my-quote-nav,.quick-nav,.quote-download,.quote-add,.recommend-action,.quote-number input,.quote-field input,.quote-field textarea,.quote-undo,.quote-remove,.icon-button,.filter-chip,.nursery-card){border-radius:0!important}
 body.control-room :where(button,a,input,select,textarea):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 body.control-room .skip-link{border-radius:0;z-index:200}
-body.control-room .app-header{position:fixed;inset:0 auto 0 0;height:100dvh;width:232px;z-index:25;background:#161A19;color:#EDEFE9;border:0;overflow:auto;scrollbar-width:thin}
+body.control-room .app-header{position:fixed;inset:0 auto 0 0;height:100dvh;width:232px;z-index:25;background:#0A2F1E;color:#EDEFE9;border:0;overflow:auto;scrollbar-width:thin}
 body.control-room .header-inner{display:flex;flex-direction:column;align-items:stretch;max-width:none;min-height:100%;padding:25px 22px 21px;gap:0;margin:0;flex-wrap:nowrap}
 body.control-room .brand{display:flex;align-items:center;gap:12px;min-height:40px;margin:0;padding:0;color:#F8F9F6;text-decoration:none}
 body.control-room .brand-mark-control{width:39px;height:39px;display:grid;place-items:center;border:1px solid #616864;flex-shrink:0}
@@ -22,9 +22,9 @@ body.control-room .header-actions{display:flex;flex-direction:column;gap:3px;wid
 body.control-room .header-actions :is(a,button){display:flex;gap:13px;align-items:center;justify-content:flex-start;text-align:left;width:100%!important;height:auto!important;min-height:48px!important;padding:14px 12px!important;margin:0!important;background:transparent!important;color:#B7C1B8!important;border:0!important;font:500 12px/1.45 var(--sans)!important;text-decoration:none;white-space:normal!important;cursor:pointer}
 body.control-room .header-actions :is(a,button):hover{background:#29322D!important;color:#FFF!important}
 body.control-room .header-actions :is(a,button).is-current,
-body.control-room body[data-view="search"] .control-nav-search{background:var(--accent)!important;color:#161A19!important}
-body.control-room .header-actions :is(a,button)[aria-expanded="true"]{background:var(--accent)!important;color:#161A19!important}
-body.control-room .control-nav-search.is-current{background:var(--accent)!important;color:#161A19!important}
+body.control-room body[data-view="search"] .control-nav-search{background:var(--accent)!important;color:#0A2F1E!important}
+body.control-room .header-actions :is(a,button)[aria-expanded="true"]{background:var(--accent)!important;color:#0A2F1E!important}
+body.control-room .control-nav-search.is-current{background:var(--accent)!important;color:#0A2F1E!important}
 body.control-room .nav-num{font:10px var(--mono);flex:0 0 20px}
 body.control-room .nav-corner{font:12px var(--mono);margin-left:auto}
 body.control-room .header-actions #my-quote-count{display:inline-grid;place-items:center;min-width:22px;height:22px;margin-left:auto;border:1px solid currentColor;border-radius:0;background:transparent;color:inherit;font:10px var(--mono);padding:0 3px}
@@ -34,7 +34,7 @@ body.control-room .rail-explain strong{color:#F7F9F6;font-weight:600}
 body.control-room .rail-bottom{margin-top:auto;border-top:1px solid #3C4440;padding-top:20px;display:flex;justify-content:space-between;align-items:end;gap:5px;font:10px var(--mono);color:#8D9A90}
 body.control-room .rail-bottom .online{display:flex;align-items:center;gap:7px}
 body.control-room .rail-bottom .online:before{content:"";width:6px;height:6px;flex:0 0 6px;background:var(--accent);border-radius:50%}
-body.control-room .workspace,body.control-room .recommend-view,body.control-room .my-quote-view{max-width:none;margin:0 0 0 232px!important;padding:46px 48px 38px!important;min-height:100dvh;background:linear-gradient(90deg,rgba(22,26,25,.016) 1px,transparent 1px),var(--paper);background-size:calc(100% / 12) 100%}
+body.control-room .workspace,body.control-room .recommend-view,body.control-room .my-quote-view{max-width:none;margin:0 0 0 232px!important;padding:46px 48px 38px!important;min-height:100dvh;background:linear-gradient(90deg,rgba(10,47,30,.016) 1px,transparent 1px),var(--paper);background-size:calc(100% / 12) 100%}
 body.control-room[data-view="search"] .workspace{display:flex;flex-direction:column;padding-top:48px!important}
 body.control-room[data-view="search"] .search-intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(240px,.75fr);gap:30px;align-items:end;margin:0 0 35px!important;min-height:260px;position:relative;overflow:hidden;padding:6px 0 0}
 body.control-room .search-intro-copy{position:relative;z-index:2;min-width:0}
@@ -303,12 +303,12 @@ body.control-room .recommend-titlebar h1,body.control-room .quote-titlebar h1{ov
 /* QA 2026-11-16: the dark search surface inherits white text, but its
    autocomplete results are on white; explicitly restore dark, readable text. */
 body.control-room[data-view="search"] .search-popup{
-  color:#161A19;
+  color:#0A2F1E;
   background:#FFFFFF;
 }
 body.control-room[data-view="search"] .search-popup .suggestion,
 body.control-room[data-view="search"] .search-popup .suggestion-name{
-  color:#161A19;
+  color:#0A2F1E;
   opacity:1;
   visibility:visible;
 }
@@ -318,7 +318,7 @@ body.control-room[data-view="search"] .search-popup .suggestion-meta{
 body.control-room[data-view="search"] .search-popup .suggestion:hover,
 body.control-room[data-view="search"] .search-popup .suggestion.selected{
   background:#F9E6E0;
-  color:#161A19;
+  color:#0A2F1E;
 }
 body.control-room[data-view="search"] .search-popup .suggestions-empty{color:#44564A}
 body.control-room .detail-topline .dialog-topline-label{
@@ -414,7 +414,7 @@ body.control-room .header-actions :is(a,button):not(.is-current):not([aria-expan
 }
 body.control-room .header-actions :is(a,button).is-current > .nav-num,
 body.control-room .header-actions :is(a,button)[aria-expanded="true"] > .nav-num {
-  color: #161A19;
+  color: #0A2F1E;
 }
 @media (max-width: 760px) {
   body.control-room .header-actions :is(a,button) > .nav-num {
