@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1047,
+  "requests": 1041,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 323,
-      "succeeded": 322,
+      "requests": 321,
+      "succeeded": 320,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,30 +21,30 @@
       }
     },
     "www.willaert.be": {
-      "requests": 322,
-      "succeeded": 322,
+      "requests": 320,
+      "succeeded": 320,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
       "requestIntervalSeconds": 1.0
     },
     "catalogue.vannuccipiante.it": {
-      "requests": 21,
-      "succeeded": 21,
+      "requests": 20,
+      "succeeded": 20,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 44,
-      "succeeded": 44,
+      "requests": 40,
+      "succeeded": 40,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 209,
-      "succeeded": 203,
+      "requests": 185,
+      "succeeded": 179,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -57,15 +57,8 @@
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 95,
-      "succeeded": 95,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "www.lve-baumschule.de": {
-      "requests": 18,
-      "succeeded": 18,
+      "requests": 106,
+      "succeeded": 106,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -78,8 +71,15 @@
       "stopped": false
     },
     "biojela.rs": {
-      "requests": 2,
-      "succeeded": 2,
+      "requests": 6,
+      "succeeded": 6,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
+    },
+    "www.lve-baumschule.de": {
+      "requests": 30,
+      "succeeded": 30,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -87,7 +87,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-05T08:15:11Z",
+    "checkedAt": "2026-12-05T17:29:33Z",
     "status": "partial",
     "plants": 1079,
     "plantsInventoried": 1079,
