@@ -640,6 +640,14 @@
           "https://www.gbif.org/species/8197537"
         ],
         "review": "Taxon-name correction confirmed; cultivar tail retained verbatim"
+      },
+      {
+        "name": "Sagina subulata var. glabrata 'Aurea'",
+        "evidenceUrls": [
+          "https://www.rhs.org.uk/plants/70509/sagina-subulata-var-glabrata-aurea/details",
+          "https://plants.ces.ncsu.edu/plants/sagina-subulata-aurea/"
+        ],
+        "reason": "Reviewed exact cultivar spelling or documented trade-name/synonym; original catalogue name retained. Source URL is identity evidence, not permission to reuse images."
       }
     ],
     "plant-f7f490785ef2e3": [
@@ -678,6 +686,13 @@
           "https://www.gbif.org/species/2684855"
         ],
         "review": "Taxon-name correction confirmed; cultivar tail retained verbatim"
+      },
+      {
+        "name": "Biota orientalis 'Aurea'",
+        "evidenceUrls": [
+          "https://www.rhs.org.uk/plants/287150/platycladus-orientalis-aurea/details"
+        ],
+        "reason": "Reviewed exact cultivar spelling or documented trade-name/synonym; original catalogue name retained. Source URL is identity evidence, not permission to reuse images."
       }
     ],
     "plant-f909981347d7d7": [
@@ -1332,6 +1347,77 @@
           "https://www.willaert.be/nl/plant/hedera-helix-goldchild/hehgoldc/"
         ],
         "reason": "Primary Schneider catalogue printed p16 lists Goldchild in heading and Gold Child for same Hedera helix product87801. Scoped spacing equivalent only; Willaert photo not borrowed from another ivy cultivar."
+      }
+    ],
+    "plant-eac4a83d81ce66": [
+      {
+        "name": "Acer palmatum 'Dissectum'",
+        "evidenceUrls": [
+          "https://www.rhs.org.uk/plants/293699/acer-palmatum-dissectum-d/details"
+        ],
+        "reason": "Reviewed exact cultivar spelling or documented trade-name/synonym; original catalogue name retained. Source URL is identity evidence, not permission to reuse images."
+      }
+    ],
+    "plant-3c4890e5846424": [
+      {
+        "name": "Acer rubrum 'Frank Jr'",
+        "evidenceUrls": [
+          "https://jfschmidt.com/all-trees/introductions/redpointe-maple/",
+          "https://www.rhs.org.uk/plants/256067/acer-rubrum-redpointe-frank-jr/details"
+        ],
+        "reason": "Reviewed exact cultivar spelling or documented trade-name/synonym; original catalogue name retained. Source URL is identity evidence, not permission to reuse images."
+      },
+      {
+        "name": "Acer rubrum 'Redpointe'",
+        "evidenceUrls": [
+          "https://strassenbaumliste.galk.de/detail.php?id=189",
+          "https://landscapeplants.oregonstate.edu/plants/acer-rubrum-redpointe"
+        ],
+        "reason": "Reviewed exact cultivar spelling or documented trade-name/synonym; original catalogue name retained. Source URL is identity evidence, not permission to reuse images."
+      }
+    ],
+    "plant-3db829a86790fb": [
+      {
+        "name": "Carex comans 'Amazon Mist'",
+        "evidenceUrls": [
+          "https://www.rhs.org.uk/plants/237440/carex-amazon-mist/details"
+        ],
+        "reason": "Reviewed exact cultivar spelling or documented trade-name/synonym; original catalogue name retained. Source URL is identity evidence, not permission to reuse images."
+      },
+      {
+        "name": "Carex albula 'Amazon Mist'",
+        "evidenceUrls": [
+          "https://www.rhs.org.uk/plants/237440/carex-amazon-mist/details"
+        ],
+        "reason": "Reviewed exact cultivar spelling or documented trade-name/synonym; original catalogue name retained. Source URL is identity evidence, not permission to reuse images."
+      }
+    ],
+    "plant-10efcc7fa1d8de": [
+      {
+        "name": "Callistemon citrinus 'Splendens'",
+        "evidenceUrls": [
+          "https://www.rhs.org.uk/plants/99397/callistemon-citrinus-splendens/details"
+        ],
+        "reason": "Reviewed exact cultivar spelling or documented trade-name/synonym; original catalogue name retained. Source URL is identity evidence, not permission to reuse images."
+      }
+    ],
+    "plant-f632072ce5c08f": [
+      {
+        "name": "Olea europaea 'Arbequina'",
+        "evidenceUrls": [
+          "https://www.rhs.org.uk/plants/137909/olea-europaea-arbequina-f/details",
+          "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=2153022"
+        ],
+        "reason": "Reviewed exact cultivar spelling or documented trade-name/synonym; original catalogue name retained. Source URL is identity evidence, not permission to reuse images."
+      }
+    ],
+    "plant-1b5175e2a2f097": [
+      {
+        "name": "Vinca minor 'Ralph Shugert'",
+        "evidenceUrls": [
+          "https://www.rhs.org.uk/plants/208929/vinca-minor-ralph-shugert-v/details"
+        ],
+        "reason": "Reviewed exact cultivar spelling or documented trade-name/synonym; original catalogue name retained. Source URL is identity evidence, not permission to reuse images."
       }
     ]
   },
