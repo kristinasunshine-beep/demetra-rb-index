@@ -165,13 +165,6 @@ jobs:
         run: |
           set -euo pipefail
 
-          # Promena main zahteva novi prolaz nad novim katalogom.
-          git fetch --no-tags origin main
-          if [[ "$(git rev-parse FETCH_HEAD)" != "$PHOTO_BASE_SHA" ]]; then
-            echo "::error::Main je izmenjen tokom obrade. Nista nije pushovano. Ponovite Run workflow nad novim katalogom."
-            exit 1
-          fi
-
           # Validate against the immutable checkout, not a later working copy.
           # Prices, names, parameters, ordering and every non-photo field stay exact.
           python - <<'PY'
@@ -217,12 +210,46 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "data: dopuni fotografije svih biljaka i sacuvaj red"
-          # Obican push odbija i promenu koja se desi posle provere iznad.
-          if ! git push origin HEAD:main; then
-            echo "::error::Foto dopuna nije sacuvana. Proverite dozvolu za upis ili ponovite obradu ako je main u medjuvremenu izmenjen."
-            exit 1
-          fi
-          echo "changed=true" >> "$GITHUB_OUTPUT"
+          photo_commit="$(git rev-parse HEAD)"
+          # The photo commit contains only validated photo fields and assets.
+          # Transplant it onto a newer main only when all non-UI inputs are identical.
+          # Never merge concurrent catalog changes or force-push.
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin main
+            latest="$(git rev-parse FETCH_HEAD)"
+            if [[ "$latest" != "$PHOTO_BASE_SHA" ]]; then
+              if ! git diff --quiet "$PHOTO_BASE_SHA" "$latest" -- . \
+                  ':(exclude)index.html' \
+                  ':(exclude)service-worker.js' \
+                  ':(exclude)manifest.webmanifest' \
+                  ':(exclude)assets/*.css' \
+                  ':(exclude)assets/moja-ponuda.js'; then
+                echo "::error::Main sadrzi promene izvan dozvoljenih UI fajlova; foto dopuna nije upisana. Potreban je novi prolaz nad aktuelnim katalogom."
+                exit 1
+              fi
+              git checkout --detach "$latest"
+              git cherry-pick "$photo_commit"
+              node scripts/check-catalog.mjs
+              python scripts/photo_source_policy.py
+              python scripts/full_photo_coverage.py --validate-only
+              node scripts/tests/test_photo_reference_render.mjs
+              echo "::notice::Foto dopuna je preneta na noviji main bez prepisivanja vizuelnih izmena."
+            else
+              git checkout --detach "$photo_commit"
+            fi
+            # Ordinary fast-forward push also protects against a race after fetch.
+            if git push origin HEAD:main; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git fetch --no-tags origin main
+            if [[ "$(git rev-parse FETCH_HEAD)" == "$latest" ]]; then
+              echo "::error::Foto dopuna nije sacuvana; main nije pomeren, proverite gresku upisa."
+              exit 1
+            fi
+          done
+          echo "::error::Main se vise puta promenio; foto dopuna nije upisana bezbednosnom odlukom."
+          exit 1
 
   publish:
     needs: update
