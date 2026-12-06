@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1310,
+  "requests": 1086,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 327,
-      "succeeded": 326,
+      "requests": 294,
+      "succeeded": 293,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,51 +21,44 @@
       }
     },
     "www.willaert.be": {
-      "requests": 326,
-      "succeeded": 326,
+      "requests": 293,
+      "succeeded": 293,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
       "requestIntervalSeconds": 1.0
     },
     "catalogue.vannuccipiante.it": {
-      "requests": 22,
-      "succeeded": 22,
+      "requests": 19,
+      "succeeded": 19,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "commons.wikimedia.org": {
-      "requests": 326,
-      "succeeded": 326,
+      "requests": 292,
+      "succeeded": 292,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "api.inaturalist.org": {
-      "requests": 112,
-      "succeeded": 112,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "inaturalist-open-data.s3.amazonaws.com": {
-      "requests": 34,
-      "succeeded": 34,
+      "requests": 44,
+      "succeeded": 44,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 33,
-      "succeeded": 33,
+      "requests": 27,
+      "succeeded": 27,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 83,
-      "succeeded": 77,
+      "requests": 72,
+      "succeeded": 66,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -78,15 +71,15 @@
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 34,
-      "succeeded": 34,
+      "requests": 33,
+      "succeeded": 33,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "smitsbv.nl": {
-      "requests": 7,
-      "succeeded": 7,
+      "requests": 6,
+      "succeeded": 6,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -108,7 +101,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-06T18:04:26Z",
+    "checkedAt": "2026-12-06T23:00:00Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
@@ -1224,6 +1217,6 @@
     "remainingOffers": 578
   },
   "nonPhotoDataUnchanged": true,
-  "newlyVerified": 34,
+  "newlyVerified": 0,
   "refreshCandidates": 0
 }
