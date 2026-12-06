@@ -5,7 +5,9 @@
   "sourceOrder": [
     "supplied_offer",
     "supplying_nursery",
-    "catalogue_of_offer_nursery"
+    "catalogue_of_offer_nursery",
+    "open_commons",
+    "open_inaturalist"
   ],
   "allowSpeciesFallback": false,
   "publicPhotoFields": [
@@ -1421,7 +1423,8 @@
       }
     ]
   },
-  "sourceRestriction": "offer_nurseries_only",
+  "sourceRestriction": "offer_nurseries_plus_verified_open_references",
   "refreshDays": 30,
-  "refreshPerRun": 20
+  "refreshPerRun": 20,
+  "enableOpenReferences": true
 }

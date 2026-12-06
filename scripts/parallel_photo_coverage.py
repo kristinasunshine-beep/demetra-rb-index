@@ -27,6 +27,7 @@ import full_photo_coverage as core
 import volentis_photo_catalog
 import willaert_photo_catalog
 import vannucci_photo_catalog
+import open_reference_photos
 from update_photos import PhotoError, DEFAULT_LIMITS, check_url, fetch_resource, to_jpeg, commit_files, identity_matches
 
 DYNAMIC_PROVIDERS = {'volentis': volentis_photo_catalog, 'willaert': willaert_photo_catalog,
@@ -331,6 +332,12 @@ def run(root,*,workers=8,request_budget=2500,max_seconds=1200,cache_dir=None,fet
             return candidate,body,errors
         entry=state['plants'][plant['id']]
         candidates=lookup_plan(plant,offers,core.candidates_for(plant,offers,refs,policies,index,names),policies,names)
+        if not plant.get('photo'):
+            external = [{'kind': 'external', 'nurseryId': nid, 'name': name,
+                         'pageUrl': 'https://' + ('commons.wikimedia.org' if nid == 'open-commons' else 'api.inaturalist.org') + '/',
+                         'tier': 2} for name in names for nid in ('open-commons', 'open-inaturalist')
+                        if policies.get(nid, {}).get('external')]
+            candidates = candidates[:4] + external + candidates[4:]
         if plant.get('photo'):
             record=manifest['plants'][plant['id']]
             candidates=[{'nurseryId':record['nurseryId'],'pageUrl':record['sourceUrl'],'tier':0}]+[c for c in candidates if c['pageUrl']!=record['sourceUrl']]
@@ -344,6 +351,15 @@ def run(root,*,workers=8,request_budget=2500,max_seconds=1200,cache_dir=None,fet
             # Preserve this item if the shared request/time budget ends midway.
             entry['nextCandidate']=pos
             try:
+                if item.get('kind')=='external':
+                    for candidate in open_reference_photos.candidates(item['nurseryId'], item['name'], plant['latinName'], session):
+                        try:
+                            return download(candidate)
+                        except PhotoError as exc:
+                            if isinstance(exc,core.Exhausted):raise
+                            errors.append(error_record(candidate.get('sourceUrl', item['pageUrl']),exc))
+                    entry['nextCandidate']=pos+1
+                    continue
                 if item.get('kind')=='dynamic':
                     for candidate in dynamic.find(plant,item)[:6]:
                         try:
@@ -381,8 +397,8 @@ def run(root,*,workers=8,request_budget=2500,max_seconds=1200,cache_dir=None,fet
     from datetime import timedelta
     cutoff=(datetime.now(timezone.utc)-timedelta(days=config.get('refreshDays',30))).isoformat().replace('+00:00','Z')
     missing=sorted([p for p in plants if not p.get('photo') and (plant_ids is None or p['id'] in plant_ids)],key=lambda p:state['plants'][p['id']].get('checkedAt',''))
-    refresh=sorted([p for p in plants if p.get('photo') and (plant_ids is None or p['id'] in plant_ids) and max(manifest['plants'][p['id']].get('checkedAt',''),state['plants'][p['id']].get('lastRefreshAttemptAt',''))<cutoff],key=lambda p:manifest['plants'][p['id']].get('checkedAt',''))[:config.get('refreshPerRun',20)]
-    queue=refresh+missing
+    refresh=sorted([p for p in plants if p.get('photo') and (plant_ids is None or p['id'] in plant_ids) and not policies.get(manifest['plants'][p['id']].get('nurseryId'),{}).get('external') and max(manifest['plants'][p['id']].get('checkedAt',''),state['plants'][p['id']].get('lastRefreshAttemptAt',''))<cutoff],key=lambda p:manifest['plants'][p['id']].get('checkedAt',''))[:config.get('refreshPerRun',20)]
+    queue=missing+refresh
     print('Parallel photo search: '+str(len(missing))+' plants, '+str(workers)+' workers',flush=True)
     with ThreadPoolExecutor(max_workers=workers) as pool:
         futures={pool.submit(lookup,p):p for p in queue}

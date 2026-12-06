@@ -1,4 +1,4 @@
-"""Photo sources are limited to the nurseries represented in supplied offers.
+"""Supplier photos retain strict offer provenance; independent reference photos may use verified open sources.
 
 This module intentionally uses only the standard library, including in Pages
 validation. Source evidence stays in the audit files, outside public cards.
@@ -36,6 +36,9 @@ def allowed_policies(root):
             'imageHosts': sorted({parsed.hostname} | set(old.get('imageHosts', [])) | set(extra.get('imageHosts', []))),
             'pagePathPattern': r'/.*', 'seedSitemaps': extra.get('sitemaps', []),
             'imagePathPrefixes': {**old.get('imagePathPrefixes', {}), **extra.get('imagePathPrefixes', {})}}
+    if read(root, 'scripts/full-photo-policy.json', {}).get('enableOpenReferences') is True:
+        from open_reference_photos import policies as open_policies
+        result.update(open_policies())
     return result
 
 
@@ -52,6 +55,14 @@ def allowed_url(url, hosts, prefixes=None):
 
 def candidate_allowed(record, policies):
     policy = policies.get(record.get('nurseryId'))
+    if policy and policy.get('external'):
+        evidence = record.get('identityEvidence') or {}
+        from open_reference_photos import CC0, identity_matches
+        if not (record.get('provider') == policy['provider'] and record.get('license') == 'CC0-1.0'
+                and record.get('licenseUrl') == CC0 and record.get('attributionRequired') is False
+                and evidence.get('method') in ('commons_exact_file_metadata', 'inaturalist_research_exact_species')
+                and identity_matches(evidence.get('name'), record.get('matchedName'))):
+            return False
     return bool(policy and record.get('provider') not in ('commons', 'gbif') and
                 allowed_url(record.get('sourceUrl'), policy['pageHosts']) and
                 allowed_url(record.get('imageUrl'), policy['imageHosts'], policy.get('imagePathPrefixes')))
@@ -87,7 +98,7 @@ def validate_sources(root):
     for offer in offers:
         if not offer_allowed(offer, policies, nursery_ids):
             raise ValueError('Unverified offer photograph source: ' + offer['id'])
-    return {'sourcePolicy': 'offer_nurseries_only', 'nurseriesInOffers': len(nursery_ids),
+    return {'sourcePolicy': 'offer_nurseries_plus_open_references' if any(p.get('external') for p in policies.values()) else 'offer_nurseries_only', 'nurseriesInOffers': len(nursery_ids),
             'verifiedWebSources': len(policies), 'plantPhotos': references, 'offerPhotos': len(offers)}
 
 
