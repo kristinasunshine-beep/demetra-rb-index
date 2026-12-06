@@ -1,0 +1,2572 @@
+{
+  "schemaVersion": 1,
+  "coverageSnapshot": "2026-12-06T14:41:59Z",
+  "scope": "Missing plant photographs: exact species/cultivar only",
+  "publicationPolicy": "Research only. Do not display or download into public cards until image identity, visual quality, rights, attribution where required, and source validation are supported. No species substitution for cultivars.",
+  "total": 313,
+  "externalCandidates": 6,
+  "plants": [
+    {
+      "plantId": "plant-9030e7f16d3409",
+      "latinName": "Acer japonicum 'Green cascade'",
+      "searchNames": [
+        "Acer japonicum 'Green cascade'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-eac4a83d81ce66",
+      "latinName": "Acer palmatum 'Disectum'",
+      "searchNames": [
+        "Acer palmatum 'Disectum'",
+        "Acer palmatum 'Dissectum'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-3c4890e5846424",
+      "latinName": "Acer rubrum 'Red Point'",
+      "searchNames": [
+        "Acer rubrum 'Red Point'",
+        "Acer rubrum 'Frank Jr'",
+        "Acer rubrum 'Redpointe'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-7678bcfc643713",
+      "latinName": "Aster dumosus 'Marjorie'",
+      "searchNames": [
+        "Aster dumosus 'Marjorie'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-6350515e113bdc",
+      "latinName": "Aster novi belgii 'Marie ballard'",
+      "searchNames": [
+        "Aster novi belgii 'Marie ballard'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-d747314d816d97",
+      "latinName": "Berberis candidula 'Jytte'",
+      "searchNames": [
+        "Berberis candidula 'Jytte'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-94a1fb03291b87",
+      "latinName": "Berberis thunbergi 'Golden Carpet'",
+      "searchNames": [
+        "Berberis thunbergi 'Golden Carpet'",
+        "Berberis thunbergii 'Golden Carpet'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-43738cf1c33f97",
+      "latinName": "Berberis thunbergii 'Golden Carpet'",
+      "searchNames": [
+        "Berberis thunbergii 'Golden Carpet'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-66421d9cad0a90",
+      "latinName": "Berberis thunbergii 'Orange Ice'",
+      "searchNames": [
+        "Berberis thunbergii 'Orange Ice'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-0b18f2a1d0fb14",
+      "latinName": "Berberis thunbergii 'Rosy Rocket'",
+      "searchNames": [
+        "Berberis thunbergii 'Rosy Rocket'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-44fb474b474700",
+      "latinName": "Betula alba",
+      "searchNames": [
+        "Betula alba"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-a61d5a8e74adf3",
+      "latinName": "Betula pendula 'Golden Cloud'",
+      "searchNames": [
+        "Betula pendula 'Golden Cloud'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-fc589f296b8c7a",
+      "latinName": "Buddleja davidii 'Flower Power'",
+      "searchNames": [
+        "Buddleja davidii 'Flower Power'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-df19cd984a361e",
+      "latinName": "Buddleja davidii 'White Ball'",
+      "searchNames": [
+        "Buddleja davidii 'White Ball'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-d06bcf40111fbd",
+      "latinName": "Callicarpa japonica 'Kwangtungensis'",
+      "searchNames": [
+        "Callicarpa japonica 'Kwangtungensis'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-af044c2feaa8a5",
+      "latinName": "Carex buchananii 'Firefox'",
+      "searchNames": [
+        "Carex buchananii 'Firefox'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-3db829a86790fb",
+      "latinName": "Carex comas 'Amazon Mist'",
+      "searchNames": [
+        "Carex comas 'Amazon Mist'",
+        "Carex comans 'Amazon Mist'",
+        "Carex albula 'Amazon Mist'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-ab0b485c7a1b12",
+      "latinName": "Carex divulsa",
+      "searchNames": [
+        "Carex divulsa"
+      ],
+      "status": "external_candidate",
+      "candidate": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carex_divulsa_kz01.jpg",
+        "license": "CC-BY-SA-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewNote": "Krzysztof Ziarnek, Kenraiz; botanical garden; attribution and share-alike must be supported.",
+        "status": "source_and_license_identified_not_approved_for_publication"
+      }
+    },
+    {
+      "plantId": "plant-68087a490ecfa8",
+      "latinName": "Carex flagellifera 'Kiwi'",
+      "searchNames": [
+        "Carex flagellifera 'Kiwi'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c98ddc8d98e336",
+      "latinName": "Caryopteris incana 'Jason'",
+      "searchNames": [
+        "Caryopteris incana 'Jason'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c70c1d1764e1a1",
+      "latinName": "Caryopteris incana 'Pavilon Pink'",
+      "searchNames": [
+        "Caryopteris incana 'Pavilon Pink'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-f3c06d6a9c2baf",
+      "latinName": "Chamaecyparis lawsoniana 'Globosa'",
+      "searchNames": [
+        "Chamaecyparis lawsoniana 'Globosa'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-52b0a6f600a24b",
+      "latinName": "Chamaecyparis lawsoniana 'Silver Globus'",
+      "searchNames": [
+        "Chamaecyparis lawsoniana 'Silver Globus'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-f0c20ea1f3f84f",
+      "latinName": "Chimonanthus virginicus",
+      "searchNames": [
+        "Chimonanthus virginicus"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-11c4c988d03b76",
+      "latinName": "Coreopsis verticillata 'Ladybird'",
+      "searchNames": [
+        "Coreopsis verticillata 'Ladybird'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-fe7be764a6a9c6",
+      "latinName": "Cornus kousa 'Summer Fun'",
+      "searchNames": [
+        "Cornus kousa 'Summer Fun'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-49e4ccbed46794",
+      "latinName": "Cornus sericea 'Kelsey's Gold'",
+      "searchNames": [
+        "Cornus sericea 'Kelsey's Gold'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-bad7dfe20ce53c",
+      "latinName": "Cotinus coggygria 'Atropurpurea'",
+      "searchNames": [
+        "Cotinus coggygria 'Atropurpurea'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-1e15dc4052e9b6",
+      "latinName": "Crataegus monogyna Rosea",
+      "searchNames": [
+        "Crataegus monogyna Rosea"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-f25ea2bbece475",
+      "latinName": "Cupressus arizonica",
+      "searchNames": [
+        "Cupressus arizonica"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-b3ec587a9a14bd",
+      "latinName": "Dipteronia sinensis",
+      "searchNames": [
+        "Dipteronia sinensis"
+      ],
+      "status": "external_candidate",
+      "candidate": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dipteronia_sinensis_kz01.jpg",
+        "license": "CC-BY-SA-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "reviewNote": "Krzysztof Ziarnek, Kenraiz; Berlin-Dahlem botanical garden; attribution and share-alike must be supported.",
+        "status": "source_and_license_identified_not_approved_for_publication"
+      }
+    },
+    {
+      "plantId": "plant-49d6a0ee201d9f",
+      "latinName": "Echinacea hybrida 'Yellow Pearl'",
+      "searchNames": [
+        "Echinacea hybrida 'Yellow Pearl'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-e78be8a2c52e93",
+      "latinName": "Echinacea purpurea 'Cheyenne Spirit'",
+      "searchNames": [
+        "Echinacea purpurea 'Cheyenne Spirit'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-f20d785dd5a422",
+      "latinName": "Elaeagnus ebbingei 'Compactum'",
+      "searchNames": [
+        "Elaeagnus ebbingei 'Compactum'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-296a689d0f129a",
+      "latinName": "Erica carnea 'Pink Spangles'",
+      "searchNames": [
+        "Erica carnea 'Pink Spangles'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-218e3c9f664b5b",
+      "latinName": "Euonymus alatus 'Blade Runner'",
+      "searchNames": [
+        "Euonymus alatus 'Blade Runner'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-50a126fb5a0667",
+      "latinName": "Euonymus alatus Little Moses 'Odom'",
+      "searchNames": [
+        "Euonymus alatus Little Moses 'Odom'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-8f552578420d7e",
+      "latinName": "Euonymus fortunei",
+      "searchNames": [
+        "Euonymus fortunei"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-f9553bb4e36e5b",
+      "latinName": "Fagus sylvatica 'Atropurpurea Fastigiata'",
+      "searchNames": [
+        "Fagus sylvatica 'Atropurpurea Fastigiata'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-7ddbfac0f54d7b",
+      "latinName": "Fraxinus americana 'Raywood'",
+      "searchNames": [
+        "Fraxinus americana 'Raywood'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-d1062b9945f832",
+      "latinName": "Hedera helix 'Erecta'",
+      "searchNames": [
+        "Hedera helix 'Erecta'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-af27098d701cd9",
+      "latinName": "Heuchera 'Huckleberry'",
+      "searchNames": [
+        "Heuchera 'Huckleberry'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-56d5318cbd4af5",
+      "latinName": "Heuchera hybrida 'Elektra'",
+      "searchNames": [
+        "Heuchera hybrida 'Elektra'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-fdb9be6869fab8",
+      "latinName": "Heuchera hybrida 'Fire Alarm'",
+      "searchNames": [
+        "Heuchera hybrida 'Fire Alarm'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-062df85801a479",
+      "latinName": "Heuchera hybrida 'Timeless Night'",
+      "searchNames": [
+        "Heuchera hybrida 'Timeless Night'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-5d6b0d0a028bca",
+      "latinName": "Hibiscus Carousel Ghost",
+      "searchNames": [
+        "Hibiscus Carousel Ghost"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-3da457b71894cb",
+      "latinName": "Hibiscus moscheutos",
+      "searchNames": [
+        "Hibiscus moscheutos"
+      ],
+      "status": "external_candidate",
+      "candidate": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pink_Hibiscus_moscheutos_flower_in_the_Jardin_botanique_Roger-Van_den_Hende.jpg",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewNote": "Wilfredor; flower detail; visual review outstanding.",
+        "status": "source_and_license_identified_not_approved_for_publication"
+      }
+    },
+    {
+      "plantId": "plant-9579a4e5d17e48",
+      "latinName": "Hosta plantaginea",
+      "searchNames": [
+        "Hosta plantaginea"
+      ],
+      "status": "external_candidate",
+      "candidate": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hosta_plantaginea_flower_(28305823554).jpg",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewNote": "Flower detail; visual review for catalogue usefulness outstanding.",
+        "status": "source_and_license_identified_not_approved_for_publication"
+      }
+    },
+    {
+      "plantId": "plant-2b953880fcfed5",
+      "latinName": "Hydrangea arborescens 'Sweet Annabelle'",
+      "searchNames": [
+        "Hydrangea arborescens 'Sweet Annabelle'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-5893766152d9ef",
+      "latinName": "Juniperus horizontalis",
+      "searchNames": [
+        "Juniperus horizontalis"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-49fd6fc0ccc301",
+      "latinName": "Juniperus sabina",
+      "searchNames": [
+        "Juniperus sabina"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-300c9363fc8e14",
+      "latinName": "Lavandula stoechas",
+      "searchNames": [
+        "Lavandula stoechas"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-250d3cfa5a6d06",
+      "latinName": "Liquidambar styraciflua 'Gum",
+      "searchNames": [
+        "Liquidambar styraciflua 'Gum"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c929416d95e605",
+      "latinName": "Liriope spicata",
+      "searchNames": [
+        "Liriope spicata"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-f642f493566928",
+      "latinName": "Lonicera 'Freedom'",
+      "searchNames": [
+        "Lonicera 'Freedom'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-5bb248f623e584",
+      "latinName": "Lonicera nitida trimmed to cloud shape",
+      "searchNames": [
+        "Lonicera nitida trimmed to cloud shape"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-1aef7306d1e449",
+      "latinName": "Magnolia 'Albatross'",
+      "searchNames": [
+        "Magnolia 'Albatross'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-46ea4c0a14ebcf",
+      "latinName": "Miscanthus sinensis 'Cute One'",
+      "searchNames": [
+        "Miscanthus sinensis 'Cute One'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-2b21d71aaecf0a",
+      "latinName": "Miscanthus sinensis 'Rotfeder'",
+      "searchNames": [
+        "Miscanthus sinensis 'Rotfeder'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-4a5b4fedac6f33",
+      "latinName": "Nepeta fastigiata",
+      "searchNames": [
+        "Nepeta fastigiata"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-52f7978caf4634",
+      "latinName": "Panicum virgatum",
+      "searchNames": [
+        "Panicum virgatum"
+      ],
+      "status": "external_candidate",
+      "candidate": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panicum_virgatum_JdP.jpg",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewNote": "No attribution condition; visual review outstanding.",
+        "status": "source_and_license_identified_not_approved_for_publication"
+      }
+    },
+    {
+      "plantId": "plant-af43a57be76efb",
+      "latinName": "Pennisetum orientale 'Tall Tails'",
+      "searchNames": [
+        "Pennisetum orientale 'Tall Tails'",
+        "Cenchrus orientalis 'Tall Tails'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-84e72281feaa72",
+      "latinName": "Persicaria amplexicaulis 'Dark Red'",
+      "searchNames": [
+        "Persicaria amplexicaulis 'Dark Red'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-7b646392cc2b04",
+      "latinName": "Persicaria amplexicaulis 'Summer Dance'",
+      "searchNames": [
+        "Persicaria amplexicaulis 'Summer Dance'",
+        "Bistorta amplexicaulis 'Summer Dance'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-d5b3484c0630a1",
+      "latinName": "Phlox douglasii 'Lilac cloud'",
+      "searchNames": [
+        "Phlox douglasii 'Lilac cloud'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-1e09c82f7b33b3",
+      "latinName": "Picea pungens 'Glauca Pendula'",
+      "searchNames": [
+        "Picea pungens 'Glauca Pendula'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-28b3c6503e5071",
+      "latinName": "Pinus nigra 'Austriana'",
+      "searchNames": [
+        "Pinus nigra 'Austriana'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-2863008fe662ad",
+      "latinName": "Prunus avium 'Karina'",
+      "searchNames": [
+        "Prunus avium 'Karina'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-985f42bc5995d5",
+      "latinName": "Prunus serrula 'Globosa'",
+      "searchNames": [
+        "Prunus serrula 'Globosa'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-612231899c309b",
+      "latinName": "Prunus shirotaea",
+      "searchNames": [
+        "Prunus shirotaea"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-82388a3f4a1284",
+      "latinName": "Prunus subhirtella 'Pink Perfection'",
+      "searchNames": [
+        "Prunus subhirtella 'Pink Perfection'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-e0076da0f09d2f",
+      "latinName": "Ribes rubrum 'Zitavia'",
+      "searchNames": [
+        "Ribes rubrum 'Zitavia'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-3fd5ef6f08fccc",
+      "latinName": "Robinia pseudoacacia 'Globosa'",
+      "searchNames": [
+        "Robinia pseudoacacia 'Globosa'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c01671d345f47b",
+      "latinName": "Sagina subullata 'Aurea'",
+      "searchNames": [
+        "Sagina subullata 'Aurea'",
+        "Sagina subulata 'Aurea'",
+        "Sagina subulata var. glabrata 'Aurea'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-d1d9b7c1e6bd48",
+      "latinName": "Salvia nemorioa 'Berggarten'",
+      "searchNames": [
+        "Salvia nemorioa 'Berggarten'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-3915d73e34b3bc",
+      "latinName": "Sedum 'Autumn Fire'",
+      "searchNames": [
+        "Sedum 'Autumn Fire'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-9c6500500727f1",
+      "latinName": "Sedum makinoi",
+      "searchNames": [
+        "Sedum makinoi"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-50f7629c021cd0",
+      "latinName": "Spiraea japonica",
+      "searchNames": [
+        "Spiraea japonica"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-f90625c780d65d",
+      "latinName": "Thuja Berckmani",
+      "searchNames": [
+        "Thuja Berckmani"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-188273295c67a4",
+      "latinName": "Thuja occidentalis 'Globosa'",
+      "searchNames": [
+        "Thuja occidentalis 'Globosa'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-15bedd2521f54a",
+      "latinName": "Thuja orientalis 'Aurea'",
+      "searchNames": [
+        "Thuja orientalis 'Aurea'",
+        "Platycladus orientalis 'Aurea'",
+        "Biota orientalis 'Aurea'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-746c5b38bacd6f",
+      "latinName": "Thymus citriodorus 'Archers Gold'",
+      "searchNames": [
+        "Thymus citriodorus 'Archers Gold'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-f7f4e4fe59b035",
+      "latinName": "Ulmus montana 'Pyramidalis'",
+      "searchNames": [
+        "Ulmus montana 'Pyramidalis'",
+        "Ulmus glabra 'Pyramidalis'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-8b35bc8a4e1800",
+      "latinName": "Ulmus sibirica",
+      "searchNames": [
+        "Ulmus sibirica"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-80abfef02e7f27",
+      "latinName": "Veronica hybrida 'Blue Indigo'",
+      "searchNames": [
+        "Veronica hybrida 'Blue Indigo'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-1b5175e2a2f097",
+      "latinName": "Vinca minor ralph shugert",
+      "searchNames": [
+        "Vinca minor ralph shugert",
+        "Vinca minor 'Ralph Shugert'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-73e1d2d5aad5df",
+      "latinName": "Viola tricolor",
+      "searchNames": [
+        "Viola tricolor"
+      ],
+      "status": "external_candidate",
+      "candidate": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:20180612Viola_tricolor1.jpg",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "reviewNote": "Wild Viola tricolor, AnRo0002; visual review outstanding.",
+        "status": "source_and_license_identified_not_approved_for_publication"
+      }
+    },
+    {
+      "plantId": "plant-c8c2d1601295b9",
+      "latinName": "Albizia julibrissin var. rosea",
+      "searchNames": [
+        "Albizia julibrissin var. rosea"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c3d0945c6c6a06",
+      "latinName": "Lonicera japonica",
+      "searchNames": [
+        "Lonicera japonica"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-8b48be0e5170c6",
+      "latinName": "Rudbeckia fulgida",
+      "searchNames": [
+        "Rudbeckia fulgida"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c8b7d1f6b63cc6",
+      "latinName": "Salvia nemorosa 'Negrito'",
+      "searchNames": [
+        "Salvia nemorosa 'Negrito'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-14707bd7a6bdd8",
+      "latinName": "Thymus citriodorus 'Doone Walley'",
+      "searchNames": [
+        "Thymus citriodorus 'Doone Walley'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-7a5838bb21ff92",
+      "latinName": "Cortaderia selloana 'White'",
+      "searchNames": [
+        "Cortaderia selloana 'White'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-b96e0f3337ea29",
+      "latinName": "Aloysia citrodora",
+      "searchNames": [
+        "Aloysia citrodora"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-90dac460401839",
+      "latinName": "Alyogyne 'Delightfully'",
+      "searchNames": [
+        "Alyogyne 'Delightfully'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-b49138d93f425c",
+      "latinName": "Asparagus densiflorus 'Myersii'",
+      "searchNames": [
+        "Asparagus densiflorus 'Myersii'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-8356554b515d2b",
+      "latinName": "Beaucarnea recurvata",
+      "searchNames": [
+        "Beaucarnea recurvata"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c5107928639a5c",
+      "latinName": "Tecoma capensis",
+      "searchNames": [
+        "Tecoma capensis"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-82c11957b39a6f",
+      "latinName": "Podranea ricasoliana 'Contesa Sara'",
+      "searchNames": [
+        "Podranea ricasoliana 'Contesa Sara'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c707829395c420",
+      "latinName": "Podranea ricasoliana",
+      "searchNames": [
+        "Podranea ricasoliana"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-79d11c75b3ccab",
+      "latinName": "Boronia crenulata",
+      "searchNames": [
+        "Boronia crenulata"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-6bd23e6e3311d1",
+      "latinName": "Bougainvillea 'Alexandra'",
+      "searchNames": [
+        "Bougainvillea 'Alexandra'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-6aa01ce30c06bc",
+      "latinName": "Bougainvillea 'Mini Thai'",
+      "searchNames": [
+        "Bougainvillea 'Mini Thai'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-1e544a8ce102df",
+      "latinName": "Brachychiton acerifolius",
+      "searchNames": [
+        "Brachychiton acerifolius"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-257034127dbc20",
+      "latinName": "Callistemon 'Captain Cook'",
+      "searchNames": [
+        "Callistemon 'Captain Cook'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-10efcc7fa1d8de",
+      "latinName": "Callistemon citrinus 'Esplendens'",
+      "searchNames": [
+        "Callistemon citrinus 'Esplendens'",
+        "Callistemon citrinus 'Splendens'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-eea1c9decc6ca2",
+      "latinName": "Carissa macrocarpa",
+      "searchNames": [
+        "Carissa macrocarpa"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-1b444c25dd4978",
+      "latinName": "Cestrum nocturnum",
+      "searchNames": [
+        "Cestrum nocturnum"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-dbb43157dae713",
+      "latinName": "Coleonema pulchrum",
+      "searchNames": [
+        "Coleonema pulchrum"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-fa942b9aca0b1d",
+      "latinName": "Coprosma 'Pacific Sunrise'",
+      "searchNames": [
+        "Coprosma 'Pacific Sunrise'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-4ea068be135a01",
+      "latinName": "Coprosma 'Pink Splendor'",
+      "searchNames": [
+        "Coprosma 'Pink Splendor'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-dfeb11dd544052",
+      "latinName": "Coprosma repens 'Marble Queen'",
+      "searchNames": [
+        "Coprosma repens 'Marble Queen'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-beb6cb6fc7cb36",
+      "latinName": "Cordyline australis 'Dazzler'",
+      "searchNames": [
+        "Cordyline australis 'Dazzler'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-97c95a31543e4e",
+      "latinName": "Cordyline australis 'Mint Chocolate'",
+      "searchNames": [
+        "Cordyline australis 'Mint Chocolate'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-65558e0eeb3584",
+      "latinName": "Cordyline australis 'Pink Passion'",
+      "searchNames": [
+        "Cordyline australis 'Pink Passion'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-df4c6470a12bc9",
+      "latinName": "Cordyline 'Black Night'",
+      "searchNames": [
+        "Cordyline 'Black Night'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-5e45072e113ca9",
+      "latinName": "Cordyline 'Burgundy'",
+      "searchNames": [
+        "Cordyline 'Burgundy'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-5ec1363a7d3a75",
+      "latinName": "Dasylirion longissimum",
+      "searchNames": [
+        "Dasylirion longissimum"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-4ae977dd53b507",
+      "latinName": "Dodonaea viscosa 'Purpurea'",
+      "searchNames": [
+        "Dodonaea viscosa 'Purpurea'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-936cf2a80ca867",
+      "latinName": "Duranta repens",
+      "searchNames": [
+        "Duranta repens"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-27de87533546cc",
+      "latinName": "Eremophila maculata",
+      "searchNames": [
+        "Eremophila maculata"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-504f70487bb40f",
+      "latinName": "Escallonia 'Pink Elle'",
+      "searchNames": [
+        "Escallonia 'Pink Elle'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-e4ef6888136198",
+      "latinName": "Eugenia myrtifolia 'Teenie Genie'",
+      "searchNames": [
+        "Eugenia myrtifolia 'Teenie Genie'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c56e38947fb928",
+      "latinName": "Eugenia 'Newport'",
+      "searchNames": [
+        "Eugenia 'Newport'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-d2809165915017",
+      "latinName": "Euryops pectinatus",
+      "searchNames": [
+        "Euryops pectinatus"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-0b4ef630b5e368",
+      "latinName": "Ficus benghalensis",
+      "searchNames": [
+        "Ficus benghalensis"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-0b46674680ddfe",
+      "latinName": "Ficus benjamina 'Danielle'",
+      "searchNames": [
+        "Ficus benjamina 'Danielle'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-1778eef26fe018",
+      "latinName": "Ficus benjamina",
+      "searchNames": [
+        "Ficus benjamina"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-8eb33e0f2a9cd3",
+      "latinName": "Ficus retusa",
+      "searchNames": [
+        "Ficus retusa"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-50d0844947d3df",
+      "latinName": "Jasminum multipartitum",
+      "searchNames": [
+        "Jasminum multipartitum"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-9d6a157d0ce4c5",
+      "latinName": "Lavandula pinnata",
+      "searchNames": [
+        "Lavandula pinnata"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-5dbb5f335230c8",
+      "latinName": "Metrosideros excelsa",
+      "searchNames": [
+        "Metrosideros excelsa"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-a29288f9798ef2",
+      "latinName": "Metrosideros 'Thomasii'",
+      "searchNames": [
+        "Metrosideros 'Thomasii'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-f632072ce5c08f",
+      "latinName": "Olea europaea 'Arbequino'",
+      "searchNames": [
+        "Olea europaea 'Arbequino'",
+        "Olea europaea 'Arbequina'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-530a3acca33ea7",
+      "latinName": "Olea europaea 'Lechín'",
+      "searchNames": [
+        "Olea europaea 'Lechín'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-7bc25fa3e9be8a",
+      "latinName": "Philodendron xanadu",
+      "searchNames": [
+        "Philodendron xanadu"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-cd6a1900e36428",
+      "latinName": "Phormium 'Special Red'",
+      "searchNames": [
+        "Phormium 'Special Red'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-92631072292c87",
+      "latinName": "Pittosporum tobira 'Nana'",
+      "searchNames": [
+        "Pittosporum tobira 'Nana'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-3cdff5192ba29f",
+      "latinName": "Plumbago capensis",
+      "searchNames": [
+        "Plumbago capensis"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-9147c259611f60",
+      "latinName": "Schefflera actinophylla",
+      "searchNames": [
+        "Schefflera actinophylla"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-742b5abf4033bd",
+      "latinName": "Schinus terebinthifolius",
+      "searchNames": [
+        "Schinus terebinthifolius"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-3bcc172358ec9e",
+      "latinName": "Thuja occidentalis 'Nana'",
+      "searchNames": [
+        "Thuja occidentalis 'Nana'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-b14dc9f2c919eb",
+      "latinName": "Westringia longifolia",
+      "searchNames": [
+        "Westringia longifolia"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-b7023ff82e7af4",
+      "latinName": "Yucca elephantipes 'Jewel'",
+      "searchNames": [
+        "Yucca elephantipes 'Jewel'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-319e61bdd1f704",
+      "latinName": "Yucca 'Puck'",
+      "searchNames": [
+        "Yucca 'Puck'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-276aa0e8be2aa9",
+      "latinName": "Acer palmatum 'Silhouette'",
+      "searchNames": [
+        "Acer palmatum 'Silhouette'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-997cd749518e77",
+      "latinName": "Buddleja 'Rocketstar Indigo'",
+      "searchNames": [
+        "Buddleja 'Rocketstar Indigo'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-34c87d52de8de3",
+      "latinName": "Carpinus betulus 'Bonanomi'",
+      "searchNames": [
+        "Carpinus betulus 'Bonanomi'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-f0990aa4c4bef2",
+      "latinName": "Citrus limon",
+      "searchNames": [
+        "Citrus limon"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-f2336cac804b2f",
+      "latinName": "Cornus capitata",
+      "searchNames": [
+        "Cornus capitata"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-2ff5026a03ea98",
+      "latinName": "Cornus kousa 'Re Tivano'",
+      "searchNames": [
+        "Cornus kousa 'Re Tivano'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-74c79fa81263fa",
+      "latinName": "Cornus mas 'Flava'",
+      "searchNames": [
+        "Cornus mas 'Flava'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-fb8e961d5505d4",
+      "latinName": "Cornus mas 'Golden Glory'",
+      "searchNames": [
+        "Cornus mas 'Golden Glory'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-06eda7966a8997",
+      "latinName": "Cornus mas 'Pioneer'",
+      "searchNames": [
+        "Cornus mas 'Pioneer'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-e8b9d815a28d4c",
+      "latinName": "Cornus mas 'Swietlana'",
+      "searchNames": [
+        "Cornus mas 'Swietlana'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-22667cd195a9c1",
+      "latinName": "Cornus mas 'Yantarny'",
+      "searchNames": [
+        "Cornus mas 'Yantarny'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-7179ab1634a275",
+      "latinName": "Crataegus macracantha 'Scimitar'",
+      "searchNames": [
+        "Crataegus macracantha 'Scimitar'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-9211b6cc95e127",
+      "latinName": "Crataegus × media 'Punicea'",
+      "searchNames": [
+        "Crataegus × media 'Punicea'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-cd5c67d484cddc",
+      "latinName": "Crataegus punctata 'Aurea'",
+      "searchNames": [
+        "Crataegus punctata 'Aurea'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-02c0099941fee4",
+      "latinName": "Crataegus succulenta 'Gregory Canyon'",
+      "searchNames": [
+        "Crataegus succulenta 'Gregory Canyon'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c3d29aac89baf7",
+      "latinName": "Cryptomeria japonica 'Pipo'",
+      "searchNames": [
+        "Cryptomeria japonica 'Pipo'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-dc045c4498d8fb",
+      "latinName": "Cupressus sempervirens 'Gracilis'",
+      "searchNames": [
+        "Cupressus sempervirens 'Gracilis'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-98cea8a124a374",
+      "latinName": "Distylium racemosum",
+      "searchNames": [
+        "Distylium racemosum"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-60425de1ab8bdf",
+      "latinName": "Elaeagnus commutata 'Aurea'",
+      "searchNames": [
+        "Elaeagnus commutata 'Aurea'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-11c282845979df",
+      "latinName": "Euonymus americanus 'Evergreen'",
+      "searchNames": [
+        "Euonymus americanus 'Evergreen'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-fdefb6b05a0a63",
+      "latinName": "Fagus sylvatica 'Sandrode'",
+      "searchNames": [
+        "Fagus sylvatica 'Sandrode'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-b7d7f967c5af0d",
+      "latinName": "Ginkgo biloba 'Menhir'",
+      "searchNames": [
+        "Ginkgo biloba 'Menhir'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c366d96244df9d",
+      "latinName": "Hamamelis × intermedia 'Ruby Glow'",
+      "searchNames": [
+        "Hamamelis × intermedia 'Ruby Glow'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-047658d0d1d3cb",
+      "latinName": "Hibiscus syriacus 'Oiseau Blue'",
+      "searchNames": [
+        "Hibiscus syriacus 'Oiseau Blue'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-20418e90c7a0db",
+      "latinName": "Hydrangea macrophylla 'Générale Vicomtesse de Vibraye'",
+      "searchNames": [
+        "Hydrangea macrophylla 'Générale Vicomtesse de Vibraye'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-fda8a8d8c66cad",
+      "latinName": "Hydrangea paniculata 'Quick Fire Fab'",
+      "searchNames": [
+        "Hydrangea paniculata 'Quick Fire Fab'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-bae09446edd57b",
+      "latinName": "Ilex × koehneana 'Castaneifolia'",
+      "searchNames": [
+        "Ilex × koehneana 'Castaneifolia'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-a9344153d25ce2",
+      "latinName": "Ilex 'Lydia Morris'",
+      "searchNames": [
+        "Ilex 'Lydia Morris'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-619264eeb072db",
+      "latinName": "Illicium floridanum 'Woodland Ruby'",
+      "searchNames": [
+        "Illicium floridanum 'Woodland Ruby'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-d4bcb45f35348c",
+      "latinName": "Lagerstroemia 'Apalachee'",
+      "searchNames": [
+        "Lagerstroemia 'Apalachee'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-948411575a86d6",
+      "latinName": "Lagerstroemia 'Bianco Grassi'",
+      "searchNames": [
+        "Lagerstroemia 'Bianco Grassi'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-2ef5da27832d19",
+      "latinName": "Lagerstroemia 'Biloxi'",
+      "searchNames": [
+        "Lagerstroemia 'Biloxi'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c339b996c103dd",
+      "latinName": "Lagerstroemia 'Carolina Beauty'",
+      "searchNames": [
+        "Lagerstroemia 'Carolina Beauty'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-fd7c3afa0e413f",
+      "latinName": "Lagerstroemia 'Dynamite'",
+      "searchNames": [
+        "Lagerstroemia 'Dynamite'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-a2c6b2e808d68a",
+      "latinName": "Lagerstroemia 'Gaby Rose'",
+      "searchNames": [
+        "Lagerstroemia 'Gaby Rose'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-dca1b4a8d3a922",
+      "latinName": "Lagerstroemia 'Lie De Vin'",
+      "searchNames": [
+        "Lagerstroemia 'Lie De Vin'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-8c60edf3bc141b",
+      "latinName": "Lagerstroemia 'Miami'",
+      "searchNames": [
+        "Lagerstroemia 'Miami'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-8d95149300b3cd",
+      "latinName": "Lagerstroemia 'Osage'",
+      "searchNames": [
+        "Lagerstroemia 'Osage'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-2ba93979aab48e",
+      "latinName": "Lagerstroemia 'Petit Snow'",
+      "searchNames": [
+        "Lagerstroemia 'Petit Snow'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-62e83abbea87b4",
+      "latinName": "Lagerstroemia 'Petite Orchid'",
+      "searchNames": [
+        "Lagerstroemia 'Petite Orchid'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-df23254391bd44",
+      "latinName": "Lagerstroemia 'Pink Velour'",
+      "searchNames": [
+        "Lagerstroemia 'Pink Velour'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-5df49668eb1f83",
+      "latinName": "Lagerstroemia 'Powhatan'",
+      "searchNames": [
+        "Lagerstroemia 'Powhatan'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-8a397a957a9e54",
+      "latinName": "Lagerstroemia 'Prerose'",
+      "searchNames": [
+        "Lagerstroemia 'Prerose'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-6b051f9ae019b0",
+      "latinName": "Lagerstroemia 'Rhapsody In Pink'",
+      "searchNames": [
+        "Lagerstroemia 'Rhapsody In Pink'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-86074658bfe252",
+      "latinName": "Lagerstroemia 'Rosea Nova'",
+      "searchNames": [
+        "Lagerstroemia 'Rosea Nova'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-5b167bc0f37eef",
+      "latinName": "Lagerstroemia 'Rosso Grassi'",
+      "searchNames": [
+        "Lagerstroemia 'Rosso Grassi'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-0b42335cc03d9f",
+      "latinName": "Lagerstroemia 'Rubra Magnifica'",
+      "searchNames": [
+        "Lagerstroemia 'Rubra Magnifica'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-4a476734a9a928",
+      "latinName": "Lagerstroemia 'Seaburn'",
+      "searchNames": [
+        "Lagerstroemia 'Seaburn'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-3d70b71a30aadd",
+      "latinName": "Lagerstroemia 'Sioux'",
+      "searchNames": [
+        "Lagerstroemia 'Sioux'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-fecac41f03fd55",
+      "latinName": "Lagerstroemia 'Superviolacea'",
+      "searchNames": [
+        "Lagerstroemia 'Superviolacea'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-11132616088409",
+      "latinName": "Lagerstroemia 'Tonto'",
+      "searchNames": [
+        "Lagerstroemia 'Tonto'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-d0615c07d18e2b",
+      "latinName": "Lagerstroemia 'Turenne'",
+      "searchNames": [
+        "Lagerstroemia 'Turenne'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-eb2ff7ffd7dfcb",
+      "latinName": "Lagerstroemia 'Viola Grassi'",
+      "searchNames": [
+        "Lagerstroemia 'Viola Grassi'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-4e5a0427ff652f",
+      "latinName": "Lagerstroemia 'Watermelon'",
+      "searchNames": [
+        "Lagerstroemia 'Watermelon'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-052ee08519459b",
+      "latinName": "Lagerstroemia 'Yuma'",
+      "searchNames": [
+        "Lagerstroemia 'Yuma'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-bb4c0a2dc18760",
+      "latinName": "Leitneria floridana",
+      "searchNames": [
+        "Leitneria floridana"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-fc792eca58cbd1",
+      "latinName": "Magnolia 'Aurora'",
+      "searchNames": [
+        "Magnolia 'Aurora'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-35be792d33f2fe",
+      "latinName": "Magnolia grandiflora 'Gallisoniensis'",
+      "searchNames": [
+        "Magnolia grandiflora 'Gallisoniensis'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-44c0ce05bcad25",
+      "latinName": "Magnolia 'Lois'",
+      "searchNames": [
+        "Magnolia 'Lois'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-f2da324506890e",
+      "latinName": "Malus arnoldiana",
+      "searchNames": [
+        "Malus arnoldiana"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-45ad18cd15d497",
+      "latinName": "Malus 'New York'",
+      "searchNames": [
+        "Malus 'New York'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-7070c06a7e26da",
+      "latinName": "Metasequoia glyptostroboides 'Chubby'",
+      "searchNames": [
+        "Metasequoia glyptostroboides 'Chubby'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-f76de8852cbbf6",
+      "latinName": "Osmanthus heterophyllus 'Aquifolius'",
+      "searchNames": [
+        "Osmanthus heterophyllus 'Aquifolius'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-893e0aa82ab589",
+      "latinName": "Osmanthus heterophyllus 'Ilicifolius'",
+      "searchNames": [
+        "Osmanthus heterophyllus 'Ilicifolius'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-8c69cc0c737175",
+      "latinName": "Parrotia persica 'Burgundy'",
+      "searchNames": [
+        "Parrotia persica 'Burgundy'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c3cae196d94032",
+      "latinName": "Parrotia persica 'Het Plantsoen'",
+      "searchNames": [
+        "Parrotia persica 'Het Plantsoen'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-e285ad8516b172",
+      "latinName": "Photinia × fraseri 'Carre' Rouge'",
+      "searchNames": [
+        "Photinia × fraseri 'Carre' Rouge'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-1720667d233a3a",
+      "latinName": "Photinia × fraseri 'Tuscany'",
+      "searchNames": [
+        "Photinia × fraseri 'Tuscany'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-7f888ce9316212",
+      "latinName": "Prunus incisa 'Marie Mallet'",
+      "searchNames": [
+        "Prunus incisa 'Marie Mallet'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-71bf34aee1d86b",
+      "latinName": "Prunus serrulata 'Kiku-Shidare'",
+      "searchNames": [
+        "Prunus serrulata 'Kiku-Shidare'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-37c08c7690771f",
+      "latinName": "Quercus schochiana",
+      "searchNames": [
+        "Quercus schochiana"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-e83e46b616a5ed",
+      "latinName": "Rhamnus frangula 'Fine Line'",
+      "searchNames": [
+        "Rhamnus frangula 'Fine Line'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-1d8323864f6065",
+      "latinName": "Salix babylonica 'Pendula'",
+      "searchNames": [
+        "Salix babylonica 'Pendula'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-7b739d2db15bfb",
+      "latinName": "Salix exigua",
+      "searchNames": [
+        "Salix exigua"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-255676ab60f944",
+      "latinName": "Trachelospermum asiaticum 'Nagaba'",
+      "searchNames": [
+        "Trachelospermum asiaticum 'Nagaba'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-5cd875c54f08cf",
+      "latinName": "Trachelospermum asiaticum 'Summer Sunset'",
+      "searchNames": [
+        "Trachelospermum asiaticum 'Summer Sunset'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-5d509b242b91c1",
+      "latinName": "Viburnum burejaeticum",
+      "searchNames": [
+        "Viburnum burejaeticum"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-dbb66e5bd98ec5",
+      "latinName": "Viburnum cassinoides 'Little Ditty'",
+      "searchNames": [
+        "Viburnum cassinoides 'Little Ditty'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c9177dea20e0d5",
+      "latinName": "Viburnum dilatatum 'Cardinal Candy'",
+      "searchNames": [
+        "Viburnum dilatatum 'Cardinal Candy'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-dd7afff0c5e183",
+      "latinName": "Viburnum dilatatum 'Michael Dodge'",
+      "searchNames": [
+        "Viburnum dilatatum 'Michael Dodge'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-ace6a7576942fa",
+      "latinName": "Viburnum dilatatum 'Tandoori Orange'",
+      "searchNames": [
+        "Viburnum dilatatum 'Tandoori Orange'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-bd4e0348b62320",
+      "latinName": "Viburnum 'Emerald Triumph'",
+      "searchNames": [
+        "Viburnum 'Emerald Triumph'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-1ea5cb35561459",
+      "latinName": "Viburnum parvifolium",
+      "searchNames": [
+        "Viburnum parvifolium"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-9bd3c567193cc1",
+      "latinName": "Viburnum 'Sweet Talker'",
+      "searchNames": [
+        "Viburnum 'Sweet Talker'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-46d815baf08d3c",
+      "latinName": "Weigela florida 'Lime Monster'",
+      "searchNames": [
+        "Weigela florida 'Lime Monster'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-a2b0e8535b7d6f",
+      "latinName": "Wisteria brachybotrys 'Schowa Beni'",
+      "searchNames": [
+        "Wisteria brachybotrys 'Schowa Beni'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-3978b2e2bbbc48",
+      "latinName": "Wisteria brachybotrys 'Shiro Kapitan'",
+      "searchNames": [
+        "Wisteria brachybotrys 'Shiro Kapitan'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-7b9a7d7fb1957f",
+      "latinName": "Zelkova serrata 'Sartori'",
+      "searchNames": [
+        "Zelkova serrata 'Sartori'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-0cd57788eda47f",
+      "latinName": "Acer cissifolium 'Samarand'",
+      "searchNames": [
+        "Acer cissifolium 'Samarand'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c4778a7cd9b02d",
+      "latinName": "Acer palmatum 'Arakawa'",
+      "searchNames": [
+        "Acer palmatum 'Arakawa'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-1af257cb48db28",
+      "latinName": "Acer palmatum 'Asahi-Zuru'",
+      "searchNames": [
+        "Acer palmatum 'Asahi-Zuru'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-b3172c80c46eeb",
+      "latinName": "Acer palmatum 'Brown Sugar'",
+      "searchNames": [
+        "Acer palmatum 'Brown Sugar'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-677e1f1bfbb6f0",
+      "latinName": "Acer palmatum 'Enkan'",
+      "searchNames": [
+        "Acer palmatum 'Enkan'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-b4c0e43caa5f85",
+      "latinName": "Acer palmatum 'Fior D'arancio'",
+      "searchNames": [
+        "Acer palmatum 'Fior D'arancio'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-2d198c92dd537f",
+      "latinName": "Acer palmatum 'Hoshi-Kuzu'",
+      "searchNames": [
+        "Acer palmatum 'Hoshi-Kuzu'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-a6b9b83b507c1a",
+      "latinName": "Acer palmatum 'Japanese Sunrise'",
+      "searchNames": [
+        "Acer palmatum 'Japanese Sunrise'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-ac5a6899412368",
+      "latinName": "Acer palmatum 'Kagiri-Nishiki'",
+      "searchNames": [
+        "Acer palmatum 'Kagiri-Nishiki'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-20d9ce9d1da829",
+      "latinName": "Acer palmatum 'Ki-Hachijo'",
+      "searchNames": [
+        "Acer palmatum 'Ki-Hachijo'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-2242f017407aea",
+      "latinName": "Acer palmatum 'Okushimo'",
+      "searchNames": [
+        "Acer palmatum 'Okushimo'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-92b392527d0c4a",
+      "latinName": "Acer palmatum 'Pixie'",
+      "searchNames": [
+        "Acer palmatum 'Pixie'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-bdd3f2e4be9ef2",
+      "latinName": "Acer palmatum 'Red Pygmy'",
+      "searchNames": [
+        "Acer palmatum 'Red Pygmy'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-a5102b5e9c375b",
+      "latinName": "Acer palmatum 'Seigen'",
+      "searchNames": [
+        "Acer palmatum 'Seigen'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-b8211edb971beb",
+      "latinName": "Acer palmatum 'Sherwood Flame'",
+      "searchNames": [
+        "Acer palmatum 'Sherwood Flame'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-f5d2fb5e489272",
+      "latinName": "Acer palmatum 'Shin-Nyo'",
+      "searchNames": [
+        "Acer palmatum 'Shin-Nyo'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-cd5b65aa3b9b83",
+      "latinName": "Acer palmatum 'Waka-Momiji'",
+      "searchNames": [
+        "Acer palmatum 'Waka-Momiji'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-b6adf419bce196",
+      "latinName": "Acer rubrum 'Red King'",
+      "searchNames": [
+        "Acer rubrum 'Red King'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-8464d6f81475fd",
+      "latinName": "Berberis thunbergii 'Bonanza Gold'",
+      "searchNames": [
+        "Berberis thunbergii 'Bonanza Gold'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-480ec18760946c",
+      "latinName": "Berberis thunbergii 'Fireball'",
+      "searchNames": [
+        "Berberis thunbergii 'Fireball'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-add84336ab6372",
+      "latinName": "Berberis thunbergii 'Inspiration'",
+      "searchNames": [
+        "Berberis thunbergii 'Inspiration'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c47c62de861965",
+      "latinName": "Berberis thunbergii 'Sartori'",
+      "searchNames": [
+        "Berberis thunbergii 'Sartori'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-cb4529cc68404d",
+      "latinName": "Callicarpa 'Pearl Glam'",
+      "searchNames": [
+        "Callicarpa 'Pearl Glam'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-d2337877319149",
+      "latinName": "Carpinus betulus 'Albert Beekman'",
+      "searchNames": [
+        "Carpinus betulus 'Albert Beekman'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-4d9d6c697d3698",
+      "latinName": "Ceanothus × delileanus 'Gloire De Versailles'",
+      "searchNames": [
+        "Ceanothus × delileanus 'Gloire De Versailles'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-dd89ed1945597a",
+      "latinName": "Chaenomeles cathayensis",
+      "searchNames": [
+        "Chaenomeles cathayensis"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-5114ce73b7e1ee",
+      "latinName": "Chamaecyparis pisifera 'Filifera Nana Aurea'",
+      "searchNames": [
+        "Chamaecyparis pisifera 'Filifera Nana Aurea'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-774969ce90f222",
+      "latinName": "Cornus kousa 'Copacabana'",
+      "searchNames": [
+        "Cornus kousa 'Copacabana'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-28f3b32fccf44b",
+      "latinName": "Cryptomeria japonica 'Little Diamond'",
+      "searchNames": [
+        "Cryptomeria japonica 'Little Diamond'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-6b5af8c8bfec67",
+      "latinName": "Cupressocyparis leylandii 'Haggerston Grey'",
+      "searchNames": [
+        "Cupressocyparis leylandii 'Haggerston Grey'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-1e8d343d72ad6b",
+      "latinName": "Deutzia 'Yuki Cherry Blossom'",
+      "searchNames": [
+        "Deutzia 'Yuki Cherry Blossom'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-4aff7f90c32a7d",
+      "latinName": "Elaeagnus 'Quicksilver'",
+      "searchNames": [
+        "Elaeagnus 'Quicksilver'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-99cf20b8627c62",
+      "latinName": "Elsholtzia stauntonii 'Alba'",
+      "searchNames": [
+        "Elsholtzia stauntonii 'Alba'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-5b03abbad28ece",
+      "latinName": "Enkianthus campanulatus 'Prettycoat'",
+      "searchNames": [
+        "Enkianthus campanulatus 'Prettycoat'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-d514045142ef0f",
+      "latinName": "Euonymus japonicus 'Gold Rocket'",
+      "searchNames": [
+        "Euonymus japonicus 'Gold Rocket'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-27456e98d51d51",
+      "latinName": "Ficus pumila 'Minima'",
+      "searchNames": [
+        "Ficus pumila 'Minima'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-8347ae7298d934",
+      "latinName": "Gardenia jasminoides 'Radicans'",
+      "searchNames": [
+        "Gardenia jasminoides 'Radicans'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-ab04bf7511f164",
+      "latinName": "Hamamelis × intermedia 'Pallida'",
+      "searchNames": [
+        "Hamamelis × intermedia 'Pallida'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-68aef8a8ff08a4",
+      "latinName": "Hamamelis × intermedia 'Westerstede'",
+      "searchNames": [
+        "Hamamelis × intermedia 'Westerstede'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-d3c3152986d7fb",
+      "latinName": "Hamamelis × intermedia 'Yamina'",
+      "searchNames": [
+        "Hamamelis × intermedia 'Yamina'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-1c42a2399e657e",
+      "latinName": "Hesperaloe parviflora",
+      "searchNames": [
+        "Hesperaloe parviflora"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-bc123aa5050de6",
+      "latinName": "Holboellia latifolia",
+      "searchNames": [
+        "Holboellia latifolia"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-acee5dff31485d",
+      "latinName": "Hydrangea macrophylla 'Snowball'",
+      "searchNames": [
+        "Hydrangea macrophylla 'Snowball'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-62734b4d0b4bc9",
+      "latinName": "Hydrangea paniculata 'Early Harry'",
+      "searchNames": [
+        "Hydrangea paniculata 'Early Harry'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c75d9f7341ca22",
+      "latinName": "Ilex × attenuata 'Sunny Foster'",
+      "searchNames": [
+        "Ilex × attenuata 'Sunny Foster'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-a8e80b62d0eb88",
+      "latinName": "Itea virginica 'Scentlove'",
+      "searchNames": [
+        "Itea virginica 'Scentlove'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-d527beeed034e8",
+      "latinName": "Juniperus × pfitzeriana 'Hill's Blue'",
+      "searchNames": [
+        "Juniperus × pfitzeriana 'Hill's Blue'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-2c94b16a619f68",
+      "latinName": "Juniperus virginiana 'Hetz'",
+      "searchNames": [
+        "Juniperus virginiana 'Hetz'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-b4f0c3de55eb91",
+      "latinName": "Ligustrum japonicum 'Silver Star'",
+      "searchNames": [
+        "Ligustrum japonicum 'Silver Star'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-0a244f78ba98e6",
+      "latinName": "Lindera reflexa",
+      "searchNames": [
+        "Lindera reflexa"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-ca7e2b4d75f045",
+      "latinName": "Lonicera japonica 'Mint Crisp'",
+      "searchNames": [
+        "Lonicera japonica 'Mint Crisp'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-55e16427f3dacf",
+      "latinName": "Malus 'Comtesse De Paris'",
+      "searchNames": [
+        "Malus 'Comtesse De Paris'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-8cdb21092c1eb3",
+      "latinName": "Osmanthus heterophyllus 'Gulftide'",
+      "searchNames": [
+        "Osmanthus heterophyllus 'Gulftide'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-37669818292e5a",
+      "latinName": "Pinus armandii",
+      "searchNames": [
+        "Pinus armandii"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-3e166163dcca8c",
+      "latinName": "Pinus cembra 'Sartori'",
+      "searchNames": [
+        "Pinus cembra 'Sartori'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-841550f38eba9b",
+      "latinName": "Pittosporum heterophyllum 'Albovariegatum'",
+      "searchNames": [
+        "Pittosporum heterophyllum 'Albovariegatum'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-eb804d2055bedc",
+      "latinName": "Potentilla fruticosa 'Pink Queen'",
+      "searchNames": [
+        "Potentilla fruticosa 'Pink Queen'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-337b7d2eb40c08",
+      "latinName": "Prunus laurocerasus 'Magnoliifolia'",
+      "searchNames": [
+        "Prunus laurocerasus 'Magnoliifolia'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-6e03abac97b120",
+      "latinName": "Quercus dalechampii",
+      "searchNames": [
+        "Quercus dalechampii"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-e9782ae8b96437",
+      "latinName": "Rosa 'Climbing Iceberg'",
+      "searchNames": [
+        "Rosa 'Climbing Iceberg'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-0f5301240fb95a",
+      "latinName": "Sequoia sempervirens 'Adpressa'",
+      "searchNames": [
+        "Sequoia sempervirens 'Adpressa'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-5801fdabffb6fb",
+      "latinName": "Thuja occidentalis 'Flevoland'",
+      "searchNames": [
+        "Thuja occidentalis 'Flevoland'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-bc8d932a1f1f34",
+      "latinName": "Thuja occidentalis 'Golden Brabant'",
+      "searchNames": [
+        "Thuja occidentalis 'Golden Brabant'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-23d902a619e368",
+      "latinName": "Lavandula latifolia",
+      "searchNames": [
+        "Lavandula latifolia"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-4208857008120a",
+      "latinName": "Euphorbia dendroides",
+      "searchNames": [
+        "Euphorbia dendroides"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-c0a54c8c0c7723",
+      "latinName": "Carex flacca 'Blue Zinger'",
+      "searchNames": [
+        "Carex flacca 'Blue Zinger'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-51427f06a13555",
+      "latinName": "Verbena hastata",
+      "searchNames": [
+        "Verbena hastata"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-5e2ee572ad6597",
+      "latinName": "Syringa x chinensis",
+      "searchNames": [
+        "Syringa x chinensis"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-7d500eabcb21a8",
+      "latinName": "Lavandula x intermedia",
+      "searchNames": [
+        "Lavandula x intermedia"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-e5d2d493ef27ad",
+      "latinName": "Echinacea purpurea 'Kim's Knee High'",
+      "searchNames": [
+        "Echinacea purpurea 'Kim's Knee High'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-0fd703f342d9b1",
+      "latinName": "Sedum telephium",
+      "searchNames": [
+        "Sedum telephium"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-phlox-subulata",
+      "latinName": "Phlox subulata",
+      "searchNames": [
+        "Phlox subulata"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-reviewed-b4fd5b0f568b6d710d59",
+      "latinName": "Ilex × aquipernyi 'Dragon Lady'",
+      "searchNames": [
+        "Ilex × aquipernyi 'Dragon Lady'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-reviewed-9479de5d30876bc34726",
+      "latinName": "Ilex × meserveae 'Blue Maid'",
+      "searchNames": [
+        "Ilex × meserveae 'Blue Maid'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-reviewed-3681ccb75b851bb59d8f",
+      "latinName": "Ilex × meserveae 'Blue Prince'",
+      "searchNames": [
+        "Ilex × meserveae 'Blue Prince'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-reviewed-68be21f8985cffd7c52d",
+      "latinName": "Ligustrum lucidum 'Green Screen'",
+      "searchNames": [
+        "Ligustrum lucidum 'Green Screen'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-reviewed-99d530942b8f27976d8c",
+      "latinName": "Prunus laurocerasus 'Bonaparte'",
+      "searchNames": [
+        "Prunus laurocerasus 'Bonaparte'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-reviewed-e72aa7978a2e170a1f6e",
+      "latinName": "Cupressocyparis leylandii 'Tweeduizendéén'",
+      "searchNames": [
+        "Cupressocyparis leylandii 'Tweeduizendéén'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-reviewed-9ae8c499f41db06d4e46",
+      "latinName": "Picea pungens 'Super Blue'",
+      "searchNames": [
+        "Picea pungens 'Super Blue'"
+      ],
+      "status": "pending_individual_search"
+    },
+    {
+      "plantId": "plant-reviewed-59c6c6451cfd03e8a686",
+      "latinName": "Cornus 'Eddie's White Wonder'",
+      "searchNames": [
+        "Cornus 'Eddie's White Wonder'"
+      ],
+      "status": "pending_individual_search"
+    }
+  ]
+}
