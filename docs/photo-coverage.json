@@ -1,22 +1,14 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-06T14:41:59Z",
+  "checkedAt": "2026-12-06T15:03:06Z",
   "status": "partial",
   "plants": 1080,
   "plantsInventoried": 1080,
-  "plantsWithPhoto": 767,
+  "plantsWithPhoto": 770,
   "plantsWithoutPhoto": [
     {
       "plantId": "plant-9030e7f16d3409",
       "latinName": "Acer japonicum 'Green cascade'"
-    },
-    {
-      "plantId": "plant-eac4a83d81ce66",
-      "latinName": "Acer palmatum 'Disectum'"
-    },
-    {
-      "plantId": "plant-3c4890e5846424",
-      "latinName": "Acer rubrum 'Red Point'"
     },
     {
       "plantId": "plant-7678bcfc643713",
@@ -425,10 +417,6 @@
     {
       "plantId": "plant-257034127dbc20",
       "latinName": "Callistemon 'Captain Cook'"
-    },
-    {
-      "plantId": "plant-10efcc7fa1d8de",
-      "latinName": "Callistemon citrinus 'Esplendens'"
     },
     {
       "plantId": "plant-eea1c9decc6ca2",
@@ -1259,7 +1247,7 @@
       "latinName": "Cornus 'Eddie's White Wonder'"
     }
   ],
-  "coveragePercent": 71.02,
+  "coveragePercent": 71.3,
   "activeOffers": 5971,
-  "remainingOffers": 627
+  "remainingOffers": 624
 }

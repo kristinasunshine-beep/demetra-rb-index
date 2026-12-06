@@ -2676,7 +2676,7 @@
       "sha256": "6c6790d44ed1c340d30120ed8cc7fed1586a7ad0be9b6fc8c9b941b3cd5170e5",
       "checkedAt": "2026-11-10T10:08:17Z",
       "matchLevel": "exact",
-      "taxonKey": "acer rubrum redpointe"
+      "taxonKey": "acer rubrum frank jr"
     },
     "plant-57c8f17c2654e0": {
       "provider": "other_catalogue_nursery",
@@ -19594,6 +19594,97 @@
       "image": "assets/biljke/reference-aa3b97a52592e79005cea048.jpg",
       "sha256": "aa3b97a52592e79005cea048599bfc95a9b282b8b21d0a37b98e473e3c7ff27e",
       "checkedAt": "2026-12-06T14:35:42Z",
+      "matchLevel": "exact"
+    },
+    "plant-3c4890e5846424": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "innocenti-mangoni",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1697018324-scaled.jpg",
+      "sourceUrl": "https://innocentiemangonipiante.it/en/acer-rubrum-redpointe/",
+      "matchedName": "Acer rubrum 'Redpointe'",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Acer rubrum 'Redpointe'"
+      },
+      "imageHosts": [
+        "innocentiemangonipiante.it"
+      ],
+      "imagePathPrefixes": null,
+      "license": "existing_catalogue_source_policy",
+      "latinName": "Acer rubrum 'Red Point'",
+      "image": "assets/biljke/reference-6c6790d44ed1c340d30120ed.jpg",
+      "sha256": "6c6790d44ed1c340d30120ed8cc7fed1586a7ad0be9b6fc8c9b941b3cd5170e5",
+      "checkedAt": "2026-11-10T10:08:17Z",
+      "matchLevel": "exact",
+      "taxonKey": "acer rubrum frank jr",
+      "sharedFromPlantId": "plant-5735647f622ef4",
+      "synonymEvidence": [
+        {
+          "name": "Acer rubrum 'Frank Jr'",
+          "evidenceUrls": [
+            "https://jfschmidt.com/all-trees/introductions/redpointe-maple/",
+            "https://www.rhs.org.uk/plants/256067/acer-rubrum-redpointe-frank-jr/details"
+          ],
+          "reason": "Reviewed exact cultivar spelling or documented trade-name/synonym; original catalogue name retained. Source URL is identity evidence, not permission to reuse images."
+        },
+        {
+          "name": "Acer rubrum 'Redpointe'",
+          "evidenceUrls": [
+            "https://strassenbaumliste.galk.de/detail.php?id=189",
+            "https://landscapeplants.oregonstate.edu/plants/acer-rubrum-redpointe"
+          ],
+          "reason": "Reviewed exact cultivar spelling or documented trade-name/synonym; original catalogue name retained. Source URL is identity evidence, not permission to reuse images."
+        }
+      ]
+    },
+    "plant-10efcc7fa1d8de": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "innocenti-mangoni",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1645106980.jpeg",
+      "sourceUrl": "https://innocentiemangonipiante.it/en/callistemon-citrinus-splendens/",
+      "matchedName": "Callistemon citrinus 'Splendens'",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Callistemon citrinus 'Esplendens'"
+      },
+      "imageHosts": [
+        "innocentiemangonipiante.it"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "callistemon citrinus esplendens",
+      "latinName": "Callistemon citrinus 'Esplendens'",
+      "image": "assets/biljke/reference-d4a81c6635e8ebdd49186b0f.jpg",
+      "sha256": "d4a81c6635e8ebdd49186b0f10326c4f62fc5a72d9e3de5f065c56202a8cedfd",
+      "checkedAt": "2026-12-06T14:57:14Z",
+      "matchLevel": "exact"
+    },
+    "plant-eac4a83d81ce66": {
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Acer palmatum 'Dissectum'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/acer-palmatum-dissectum/acpdisse/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/ACPDISSE_369_28062018104631.jpg",
+      "resolver": "willaert_catalog_card",
+      "identityEvidence": {
+        "kind": "exact_named_catalog_card",
+        "name": "Acer palmatum 'Dissectum'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Acer+palmatum+%27Dissectum%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/acer-palmatum-dissectum/acpdisse/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/ACPDISSE_369_28062018104631.jpg",
+        "canonicalName": "Acer palmatum 'Disectum'"
+      },
+      "canonicalName": "Acer palmatum 'Disectum'",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer palmatum disectum",
+      "latinName": "Acer palmatum 'Disectum'",
+      "image": "assets/biljke/reference-6f680039806aac56515f0544.jpg",
+      "sha256": "6f680039806aac56515f0544e4c2316aee02f57acce39636194e3038988f5c65",
+      "checkedAt": "2026-12-06T15:00:24Z",
       "matchLevel": "exact"
     }
   },

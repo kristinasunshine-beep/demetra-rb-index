@@ -322,7 +322,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-6f680039806aac56515f0544.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/acer-palmatum-dissectum/acpdisse/"
+      }
     },
     {
       "id": "plant-80f1da5d27c0c6",
@@ -552,7 +556,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-6c6790d44ed1c340d30120ed.jpg",
+        "sourceUrl": "https://innocentiemangonipiante.it/en/acer-rubrum-redpointe/"
+      }
     },
     {
       "id": "plant-c442e96076f1f5",
@@ -9521,7 +9529,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-d4a81c6635e8ebdd49186b0f.jpg",
+        "sourceUrl": "https://innocentiemangonipiante.it/en/callistemon-citrinus-splendens/"
+      }
     },
     {
       "id": "plant-5b78e1d2761542",
