@@ -20905,6 +20905,19 @@
           "rawNameSha256": "9dd8cd10b92187263e8ea8aee0dc05a55c11241ff624eea2d930b6f690da9328"
         }
       ]
+    },
+    {
+      "id": "plant-reviewed-4a16c12fb1e69f2b62a8",
+      "latinName": "Quercus alba",
+      "offerEvidence": [
+        {
+          "id": "occ-975be838966c-D23",
+          "sourceId": "src-975be838966ca8",
+          "row": 23,
+          "sheet": "Sve kategorije",
+          "rawNameSha256": "4a16c12fb1e69f2b62a87b4ad95d8d7151bf084a53149253b8c9752b8e62aff2"
+        }
+      ]
     }
   ],
   "sources": [
@@ -21556,6 +21569,11 @@
     {
       "id": "src-93d0ec20d47b48",
       "sha256": "93d0ec20d47b489ba8900b8c8ba2a281dbffaa558f7e35110431f3ac53898b6e",
+      "kind": "private_offer"
+    },
+    {
+      "id": "src-975be838966ca8",
+      "sha256": "975be838966ca832fa4358c2f642bb9d4bb0053286b0c5d40d2d69278363746a",
       "kind": "private_offer"
     }
   ],

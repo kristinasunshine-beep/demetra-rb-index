@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T12:37:00Z",
+  "updatedAt": "2026-12-06T14:00:00Z",
   "plants": [
     {
       "id": "plant-abies-concolor",
@@ -14561,6 +14561,16 @@
         "image": "assets/biljke/reference-d604d3b74c40e6c0db8fc84c.jpg",
         "sourceUrl": "https://www.willaert.be/nl/plant/prunus-laurocerasus-otto-luyken/prloluyk/"
       }
+    },
+    {
+      "id": "plant-reviewed-4a16c12fb1e69f2b62a8",
+      "latinName": "Quercus alba",
+      "commonName": "",
+      "category": "Drveće",
+      "description": "",
+      "synonyms": [],
+      "searchAliases": [],
+      "demo": false
     }
   ]
 }
