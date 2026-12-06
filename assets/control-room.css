@@ -1035,9 +1035,21 @@ body.control-room .control-home-footer{font-size:11px}
 /* Homepage palette — deep forest green and pure white. Other views retain their palette. */
 body.control-room[data-view="search"]{background:#FFFFFF}
 body.control-room[data-view="search"] .workspace{background-color:#FFFFFF}
-body.control-room[data-view="search"] .app-header{background:#062415;color:#FFFFFF}
+body.control-room[data-view="search"] .app-header{background:#041D10;color:#FFFFFF}
 body.control-room[data-view="search"] .brand,
 body.control-room[data-view="search"] .rail-explain strong{color:#FFFFFF}
-body.control-room[data-view="search"] .search-intro{--ink:#062415}
+body.control-room[data-view="search"] .search-intro{--ink:#041D10}
 body.control-room[data-view="search"] .control-search-shell,
-body.control-room[data-view="search"] .search-field{background:#062415}
+body.control-room[data-view="search"] .search-field{background:#041D10}
+
+/* Equal outside edges for the mobile navigation and search panels. */
+@media(max-width:1100px){
+ body.control-room[data-view="search"]{--home-gutter:27px}
+ body.control-room[data-view="search"] .workspace{padding-inline:var(--home-gutter)!important}
+ body.control-room[data-view="search"] .app-header{width:auto;margin:var(--home-gutter) var(--home-gutter) 0;border-radius:0}
+ body.control-room[data-view="search"] .control-search-shell{width:100%;min-width:0;border-radius:0}
+}
+@media(max-width:760px){
+ body.control-room[data-view="search"]{--home-gutter:16px}
+ body.control-room[data-view="search"] .header-inner{padding-inline:14px}
+}
