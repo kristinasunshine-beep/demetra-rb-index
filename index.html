@@ -1262,7 +1262,7 @@ body.control-room #plant-dialog-content:not(:has(.offer-picker-option:hover)) .o
     <noscript><p class="noscript-notice">Za korišćenje kataloga potrebno je uključiti JavaScript u pregledaču.</p></noscript>
     <script src="./assets/narodni-nazivi.js?v=20261116"></script>
     <script src="./assets/moja-ponuda-core.js?v=xlsx-structure-r9-20261125"></script>
-    <script src="./assets/moja-ponuda.js?v=compact-picker-r15-20261124"></script>
+    <script src="./assets/moja-ponuda.js?v=hide-unknown-names-20261206"></script>
     <script src="./assets/brza-preporuka-core.js?v=distinct-offers-r11-20261125"></script>
     <script src="./assets/brza-preporuka.js?v=distinct-offers-r11-20261125"></script>
     <script type="module">
@@ -1641,10 +1641,17 @@ const escapeHTML = (value) => String(value ?? '').replace(/[&<>"']/g, (character
 }[character]));
 const domesticLabel = plant => (typeof window !== 'undefined' ? window.DemetraVernacular?.resolve(plant) : null) ||
   (plant.commonName ? {name:plant.commonName,level:'existing',note:'Domaći naziv'} :
-    {name:'Naziv nije potvrđen',level:'unknown',note:'Domaći naziv nije potvrđen'});
+    {name:'',level:'unknown',note:'Domaći naziv nije potvrđen'});
+const visibleDomesticName = plant => {
+  const label = domesticLabel(plant);
+  const name = String(label.name || '').trim();
+  return label.level === 'unknown' || /^(?:Domaći |Srpski )?naziv nije potvrđen$/i.test(name) ? '' : name;
+};
 const domesticMarkup = (plant, cssClass) => {
   const label = domesticLabel(plant);
-  const text = label.level === 'genus' ? 'Rod: ' + label.name : (label.name || 'Domaći naziv nije potvrđen');
+  const name = visibleDomesticName(plant);
+  if (!name) return '';
+  const text = label.level === 'genus' ? 'Rod: ' + name : name;
   return '<span class="' + cssClass + '" title="' + escapeHTML(label.note) + '">' + escapeHTML(text) + '</span>';
 };
 
@@ -2016,7 +2023,7 @@ function renderEmptyRecord(plant) {
       (offer.sourceFile ? '<br>Prilog: ' + escapeHTML(offer.sourceFile) : '') + '</p>').join('') +
     (replacementPlants.size ? '<p>Ovaj naziv je povezan sa ispravljenim zapisom biljke: ' +
       [...replacementPlants.values()].map((item) => '<a href="#plant=' + encodeURIComponent(item.id) + '">' +
-        escapeHTML(item.latinName) + ' — ' + escapeHTML(domesticLabel(item).name) + '</a>').join(' · ') + '.</p>' : '') + '</div>';
+        escapeHTML(item.latinName) + (visibleDomesticName(item) ? ' — ' + escapeHTML(visibleDomesticName(item)) : '') + '</a>').join(' · ') + '.</p>' : '') + '</div>';
 }
 
 // Sort variants by the largest confirmed dimensions, not price or source date.
@@ -2241,8 +2248,8 @@ function renderRecord(plant) {
     (plant.synonyms?.length ? '<p class="detail-synonyms">Drugi nazivi: ' + escapeHTML(plant.synonyms.join(' · ')) + '</p>' : '') +
     '<div class="detail-meta"><span>' + escapeHTML(nurseryCountLabel(nurseryIds.length) + ' · ' + offerCountLabel(distinctOfferCount)) +
     '</span></div></div>' + plantPhoto + '</div><div class="detail-body">' +
-    '<details class="record-extra-info"><summary>Dodatni podaci o biljci</summary>' +
-    '<p><strong>Srpski naziv:</strong> ' + escapeHTML(domesticLabel(plant).name || 'Nije potvrđen') + '</p></details>' +
+    (visibleDomesticName(plant) ? '<details class="record-extra-info"><summary>Dodatni podaci o biljci</summary>' +
+    '<p><strong>Srpski naziv:</strong> ' + escapeHTML(visibleDomesticName(plant)) + '</p></details>' : '') +
     // Variant pickers immediately follow “Dodatni podaci o biljci”.
     // Keep each supplier's name attached to its own selector.
     (offers.length ? '<div class="record-offer-pickers">' + nurseryIds.map((nurseryId, groupIndex) => {
