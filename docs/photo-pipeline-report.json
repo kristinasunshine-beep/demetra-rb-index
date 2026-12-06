@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1022,
+  "requests": 1040,
   "workers": 8,
   "events": [],
   "sourceHealth": {
@@ -29,22 +29,22 @@
       "requestIntervalSeconds": 1.0
     },
     "catalogue.vannuccipiante.it": {
-      "requests": 21,
-      "succeeded": 21,
+      "requests": 20,
+      "succeeded": 20,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 39,
-      "succeeded": 39,
+      "requests": 45,
+      "succeeded": 45,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 196,
-      "succeeded": 190,
+      "requests": 187,
+      "succeeded": 181,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -57,8 +57,8 @@
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 86,
-      "succeeded": 86,
+      "requests": 97,
+      "succeeded": 97,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -70,16 +70,16 @@
       "httpErrors": {},
       "stopped": false
     },
-    "www.lve-baumschule.de": {
-      "requests": 22,
-      "succeeded": 22,
+    "biojela.rs": {
+      "requests": 6,
+      "succeeded": 6,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
-    "biojela.rs": {
-      "requests": 2,
-      "succeeded": 2,
+    "www.lve-baumschule.de": {
+      "requests": 29,
+      "succeeded": 29,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -87,7 +87,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-06T01:57:10Z",
+    "checkedAt": "2026-12-06T13:53:19Z",
     "status": "partial",
     "plants": 1079,
     "plantsInventoried": 1079,
