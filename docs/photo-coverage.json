@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-06T15:03:06Z",
+  "checkedAt": "2026-12-06T18:04:26Z",
   "status": "partial",
   "plants": 1080,
   "plantsInventoried": 1080,
-  "plantsWithPhoto": 770,
+  "plantsWithPhoto": 804,
   "plantsWithoutPhoto": [
     {
       "plantId": "plant-9030e7f16d3409",
@@ -65,10 +65,6 @@
     {
       "plantId": "plant-3db829a86790fb",
       "latinName": "Carex comas 'Amazon Mist'"
-    },
-    {
-      "plantId": "plant-ab0b485c7a1b12",
-      "latinName": "Carex divulsa"
     },
     {
       "plantId": "plant-68087a490ecfa8",
@@ -147,10 +143,6 @@
       "latinName": "Euonymus alatus Little Moses 'Odom'"
     },
     {
-      "plantId": "plant-8f552578420d7e",
-      "latinName": "Euonymus fortunei"
-    },
-    {
       "plantId": "plant-f9553bb4e36e5b",
       "latinName": "Fagus sylvatica 'Atropurpurea Fastigiata'"
     },
@@ -183,36 +175,12 @@
       "latinName": "Hibiscus Carousel Ghost"
     },
     {
-      "plantId": "plant-3da457b71894cb",
-      "latinName": "Hibiscus moscheutos"
-    },
-    {
-      "plantId": "plant-9579a4e5d17e48",
-      "latinName": "Hosta plantaginea"
-    },
-    {
       "plantId": "plant-2b953880fcfed5",
       "latinName": "Hydrangea arborescens 'Sweet Annabelle'"
     },
     {
-      "plantId": "plant-5893766152d9ef",
-      "latinName": "Juniperus horizontalis"
-    },
-    {
-      "plantId": "plant-49fd6fc0ccc301",
-      "latinName": "Juniperus sabina"
-    },
-    {
-      "plantId": "plant-300c9363fc8e14",
-      "latinName": "Lavandula stoechas"
-    },
-    {
       "plantId": "plant-250d3cfa5a6d06",
       "latinName": "Liquidambar styraciflua 'Gum"
-    },
-    {
-      "plantId": "plant-c929416d95e605",
-      "latinName": "Liriope spicata"
     },
     {
       "plantId": "plant-f642f493566928",
@@ -237,10 +205,6 @@
     {
       "plantId": "plant-4a5b4fedac6f33",
       "latinName": "Nepeta fastigiata"
-    },
-    {
-      "plantId": "plant-52f7978caf4634",
-      "latinName": "Panicum virgatum"
     },
     {
       "plantId": "plant-af43a57be76efb",
@@ -307,10 +271,6 @@
       "latinName": "Sedum makinoi"
     },
     {
-      "plantId": "plant-50f7629c021cd0",
-      "latinName": "Spiraea japonica"
-    },
-    {
       "plantId": "plant-f90625c780d65d",
       "latinName": "Thuja Berckmani"
     },
@@ -343,20 +303,8 @@
       "latinName": "Vinca minor ralph shugert"
     },
     {
-      "plantId": "plant-73e1d2d5aad5df",
-      "latinName": "Viola tricolor"
-    },
-    {
       "plantId": "plant-c8c2d1601295b9",
       "latinName": "Albizia julibrissin var. rosea"
-    },
-    {
-      "plantId": "plant-c3d0945c6c6a06",
-      "latinName": "Lonicera japonica"
-    },
-    {
-      "plantId": "plant-8b48be0e5170c6",
-      "latinName": "Rudbeckia fulgida"
     },
     {
       "plantId": "plant-c8b7d1f6b63cc6",
@@ -369,10 +317,6 @@
     {
       "plantId": "plant-7a5838bb21ff92",
       "latinName": "Cortaderia selloana 'White'"
-    },
-    {
-      "plantId": "plant-b96e0f3337ea29",
-      "latinName": "Aloysia citrodora"
     },
     {
       "plantId": "plant-90dac460401839",
@@ -395,14 +339,6 @@
       "latinName": "Podranea ricasoliana 'Contesa Sara'"
     },
     {
-      "plantId": "plant-c707829395c420",
-      "latinName": "Podranea ricasoliana"
-    },
-    {
-      "plantId": "plant-79d11c75b3ccab",
-      "latinName": "Boronia crenulata"
-    },
-    {
       "plantId": "plant-6bd23e6e3311d1",
       "latinName": "Bougainvillea 'Alexandra'"
     },
@@ -411,20 +347,8 @@
       "latinName": "Bougainvillea 'Mini Thai'"
     },
     {
-      "plantId": "plant-1e544a8ce102df",
-      "latinName": "Brachychiton acerifolius"
-    },
-    {
       "plantId": "plant-257034127dbc20",
       "latinName": "Callistemon 'Captain Cook'"
-    },
-    {
-      "plantId": "plant-eea1c9decc6ca2",
-      "latinName": "Carissa macrocarpa"
-    },
-    {
-      "plantId": "plant-1b444c25dd4978",
-      "latinName": "Cestrum nocturnum"
     },
     {
       "plantId": "plant-dbb43157dae713",
@@ -475,10 +399,6 @@
       "latinName": "Duranta repens"
     },
     {
-      "plantId": "plant-27de87533546cc",
-      "latinName": "Eremophila maculata"
-    },
-    {
       "plantId": "plant-504f70487bb40f",
       "latinName": "Escallonia 'Pink Elle'"
     },
@@ -491,36 +411,12 @@
       "latinName": "Eugenia 'Newport'"
     },
     {
-      "plantId": "plant-d2809165915017",
-      "latinName": "Euryops pectinatus"
-    },
-    {
-      "plantId": "plant-0b4ef630b5e368",
-      "latinName": "Ficus benghalensis"
-    },
-    {
       "plantId": "plant-0b46674680ddfe",
       "latinName": "Ficus benjamina 'Danielle'"
     },
     {
-      "plantId": "plant-1778eef26fe018",
-      "latinName": "Ficus benjamina"
-    },
-    {
       "plantId": "plant-8eb33e0f2a9cd3",
       "latinName": "Ficus retusa"
-    },
-    {
-      "plantId": "plant-50d0844947d3df",
-      "latinName": "Jasminum multipartitum"
-    },
-    {
-      "plantId": "plant-9d6a157d0ce4c5",
-      "latinName": "Lavandula pinnata"
-    },
-    {
-      "plantId": "plant-5dbb5f335230c8",
-      "latinName": "Metrosideros excelsa"
     },
     {
       "plantId": "plant-a29288f9798ef2",
@@ -591,10 +487,6 @@
       "latinName": "Citrus limon"
     },
     {
-      "plantId": "plant-f2336cac804b2f",
-      "latinName": "Cornus capitata"
-    },
-    {
       "plantId": "plant-2ff5026a03ea98",
       "latinName": "Cornus kousa 'Re Tivano'"
     },
@@ -641,10 +533,6 @@
     {
       "plantId": "plant-dc045c4498d8fb",
       "latinName": "Cupressus sempervirens 'Gracilis'"
-    },
-    {
-      "plantId": "plant-98cea8a124a374",
-      "latinName": "Distylium racemosum"
     },
     {
       "plantId": "plant-60425de1ab8bdf",
@@ -867,10 +755,6 @@
       "latinName": "Salix babylonica 'Pendula'"
     },
     {
-      "plantId": "plant-7b739d2db15bfb",
-      "latinName": "Salix exigua"
-    },
-    {
       "plantId": "plant-255676ab60f944",
       "latinName": "Trachelospermum asiaticum 'Nagaba'"
     },
@@ -1087,10 +971,6 @@
       "latinName": "Hamamelis × intermedia 'Yamina'"
     },
     {
-      "plantId": "plant-1c42a2399e657e",
-      "latinName": "Hesperaloe parviflora"
-    },
-    {
       "plantId": "plant-bc123aa5050de6",
       "latinName": "Holboellia latifolia"
     },
@@ -1179,20 +1059,8 @@
       "latinName": "Thuja occidentalis 'Golden Brabant'"
     },
     {
-      "plantId": "plant-23d902a619e368",
-      "latinName": "Lavandula latifolia"
-    },
-    {
-      "plantId": "plant-4208857008120a",
-      "latinName": "Euphorbia dendroides"
-    },
-    {
       "plantId": "plant-c0a54c8c0c7723",
       "latinName": "Carex flacca 'Blue Zinger'"
-    },
-    {
-      "plantId": "plant-51427f06a13555",
-      "latinName": "Verbena hastata"
     },
     {
       "plantId": "plant-5e2ee572ad6597",
@@ -1209,10 +1077,6 @@
     {
       "plantId": "plant-0fd703f342d9b1",
       "latinName": "Sedum telephium"
-    },
-    {
-      "plantId": "plant-phlox-subulata",
-      "latinName": "Phlox subulata"
     },
     {
       "plantId": "plant-reviewed-b4fd5b0f568b6d710d59",
@@ -1247,7 +1111,7 @@
       "latinName": "Cornus 'Eddie's White Wonder'"
     }
   ],
-  "coveragePercent": 71.3,
+  "coveragePercent": 74.44,
   "activeOffers": 5971,
-  "remainingOffers": 624
+  "remainingOffers": 578
 }

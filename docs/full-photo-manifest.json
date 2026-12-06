@@ -19686,6 +19686,1196 @@
       "sha256": "6f680039806aac56515f0544e4c2316aee02f57acce39636194e3038988f5c65",
       "checkedAt": "2026-12-06T15:00:24Z",
       "matchLevel": "exact"
+    },
+    "plant-c707829395c420": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102128728",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/170662084/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Podranea ricasoliana",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Podranea ricasoliana",
+        "taxonId": 167116,
+        "canonicalName": "Podranea ricasoliana"
+      },
+      "taxonKey": "podranea ricasoliana",
+      "latinName": "Podranea ricasoliana",
+      "image": "assets/biljke/reference-5536997c2621ace4fbd463ab.jpg",
+      "sha256": "5536997c2621ace4fbd463ab6fb9cdfe58cdae1816982ac27af70559064453bc",
+      "checkedAt": "2026-12-06T17:58:45Z",
+      "matchLevel": "exact"
+    },
+    "plant-51427f06a13555": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/237630848",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/422940431/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Verbena hastata",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Verbena hastata",
+        "taxonId": 60251,
+        "canonicalName": "Verbena hastata"
+      },
+      "taxonKey": "verbena hastata",
+      "latinName": "Verbena hastata",
+      "image": "assets/biljke/reference-490c7c6b81143dd52642fe10.jpg",
+      "sha256": "490c7c6b81143dd52642fe1000c006531779c6fb2285bdf480cb64bd7f85d80a",
+      "checkedAt": "2026-12-06T17:58:46Z",
+      "matchLevel": "exact"
+    },
+    "plant-79d11c75b3ccab": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/137106329",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/234101008/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Boronia crenulata",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Boronia crenulata",
+        "taxonId": 552339,
+        "canonicalName": "Boronia crenulata"
+      },
+      "taxonKey": "boronia crenulata",
+      "latinName": "Boronia crenulata",
+      "image": "assets/biljke/reference-0b26f3c1471ead7ac51e4703.jpg",
+      "sha256": "0b26f3c1471ead7ac51e47034d6159f7a955a9935531805f20a71fcb234e0933",
+      "checkedAt": "2026-12-06T17:58:49Z",
+      "matchLevel": "exact"
+    },
+    "plant-23d902a619e368": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/131425330",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/223657740/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Lavandula latifolia",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Lavandula latifolia",
+        "taxonId": 371559,
+        "canonicalName": "Lavandula latifolia"
+      },
+      "taxonKey": "lavandula latifolia",
+      "latinName": "Lavandula latifolia",
+      "image": "assets/biljke/reference-ba7983e62c8145af33af310f.jpg",
+      "sha256": "ba7983e62c8145af33af310fbadf7ff91b5c45144aa43314668cdba3734c1e16",
+      "checkedAt": "2026-12-06T17:58:50Z",
+      "matchLevel": "exact"
+    },
+    "plant-b96e0f3337ea29": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104672668",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/175441151/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Aloysia citrodora",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Aloysia citrodora",
+        "taxonId": 332455,
+        "canonicalName": "Aloysia citrodora"
+      },
+      "taxonKey": "aloysia citrodora",
+      "latinName": "Aloysia citrodora",
+      "image": "assets/biljke/reference-6b1456f7ea0512c91f3d2e39.jpg",
+      "sha256": "6b1456f7ea0512c91f3d2e39ca6c42394c877654ea3e06bfb403a51dc44b7d6e",
+      "checkedAt": "2026-12-06T17:58:52Z",
+      "matchLevel": "exact"
+    },
+    "plant-1e544a8ce102df": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/99028559",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/165000666/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Brachychiton acerifolius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Brachychiton acerifolius",
+        "taxonId": 122300,
+        "canonicalName": "Brachychiton acerifolius"
+      },
+      "taxonKey": "brachychiton acerifolius",
+      "latinName": "Brachychiton acerifolius",
+      "image": "assets/biljke/reference-b636d7710cd0b8341f7c3bac.jpg",
+      "sha256": "b636d7710cd0b8341f7c3bac1e519eb21c8be31c1696833d7cf7d8d6e848b1f3",
+      "checkedAt": "2026-12-06T17:58:55Z",
+      "matchLevel": "exact"
+    },
+    "plant-27de87533546cc": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/132807741",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/226119913/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Eremophila maculata",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Eremophila maculata",
+        "taxonId": 135356,
+        "canonicalName": "Eremophila maculata"
+      },
+      "taxonKey": "eremophila maculata",
+      "latinName": "Eremophila maculata",
+      "image": "assets/biljke/reference-5aac931fb966a7718b6defb9.jpg",
+      "sha256": "5aac931fb966a7718b6defb957227bb6a314bd04e2ae857f89c097e77260d5ad",
+      "checkedAt": "2026-12-06T17:59:08Z",
+      "matchLevel": "exact"
+    },
+    "plant-d2809165915017": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/406777707",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/747414758/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Euryops pectinatus",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Euryops pectinatus",
+        "taxonId": 347968,
+        "canonicalName": "Euryops pectinatus"
+      },
+      "taxonKey": "euryops pectinatus",
+      "latinName": "Euryops pectinatus",
+      "image": "assets/biljke/reference-3febdfb23a99e2b4a1035176.jpg",
+      "sha256": "3febdfb23a99e2b4a1035176bd31e73713c6e7d9127bf174c29de01eedf07c8a",
+      "checkedAt": "2026-12-06T17:59:12Z",
+      "matchLevel": "exact"
+    },
+    "plant-0b4ef630b5e368": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/244937518",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/436995277/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Ficus benghalensis",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Ficus benghalensis",
+        "taxonId": 54880,
+        "canonicalName": "Ficus benghalensis"
+      },
+      "taxonKey": "ficus benghalensis",
+      "latinName": "Ficus benghalensis",
+      "image": "assets/biljke/reference-e9067884a07eeb08e8fef78a.jpg",
+      "sha256": "e9067884a07eeb08e8fef78a6e32c74171b8f25620d939fd8dc615cfda4325ed",
+      "checkedAt": "2026-12-06T17:59:13Z",
+      "matchLevel": "exact"
+    },
+    "plant-1778eef26fe018": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/84150082",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/138278346/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Ficus benjamina",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Ficus benjamina",
+        "taxonId": 50996,
+        "canonicalName": "Ficus benjamina"
+      },
+      "taxonKey": "ficus benjamina",
+      "latinName": "Ficus benjamina",
+      "image": "assets/biljke/reference-62861b8d24767538fa4417a9.jpg",
+      "sha256": "62861b8d24767538fa4417a9f147223bd86249ffb368116356458f16816803b6",
+      "checkedAt": "2026-12-06T17:59:16Z",
+      "matchLevel": "exact"
+    },
+    "plant-50d0844947d3df": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/334296573",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/607049890/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Jasminum multipartitum",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Jasminum multipartitum",
+        "taxonId": 588155,
+        "canonicalName": "Jasminum multipartitum"
+      },
+      "taxonKey": "jasminum multipartitum",
+      "latinName": "Jasminum multipartitum",
+      "image": "assets/biljke/reference-373354ec3f2a2b634d6dbd81.jpg",
+      "sha256": "373354ec3f2a2b634d6dbd817ab65a84e04291dd96a96fe6aa37fbb83e6ac508",
+      "checkedAt": "2026-12-06T17:59:16Z",
+      "matchLevel": "exact"
+    },
+    "plant-9d6a157d0ce4c5": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/129990203",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/220993052/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Lavandula pinnata",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Lavandula pinnata",
+        "taxonId": 508893,
+        "canonicalName": "Lavandula pinnata"
+      },
+      "taxonKey": "lavandula pinnata",
+      "latinName": "Lavandula pinnata",
+      "image": "assets/biljke/reference-7d163379cbdbc04054063d9f.jpg",
+      "sha256": "7d163379cbdbc04054063d9f8f5dd9749e1472c72d1dcad1ee754019d7d7be20",
+      "checkedAt": "2026-12-06T17:59:17Z",
+      "matchLevel": "exact"
+    },
+    "plant-5dbb5f335230c8": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4755073",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5784620/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Metrosideros excelsa",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Metrosideros excelsa",
+        "taxonId": 122905,
+        "canonicalName": "Metrosideros excelsa"
+      },
+      "taxonKey": "metrosideros excelsa",
+      "latinName": "Metrosideros excelsa",
+      "image": "assets/biljke/reference-a4d2c4f54c94199b24a4cac6.jpg",
+      "sha256": "a4d2c4f54c94199b24a4cac6b0af51f7ef7c55d892d27558cf3955aceb424358",
+      "checkedAt": "2026-12-06T17:59:19Z",
+      "matchLevel": "exact"
+    },
+    "plant-98cea8a124a374": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/282522711",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/507589324/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Distylium racemosum",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Distylium racemosum",
+        "taxonId": 427548,
+        "canonicalName": "Distylium racemosum"
+      },
+      "taxonKey": "distylium racemosum",
+      "latinName": "Distylium racemosum",
+      "image": "assets/biljke/reference-1a72919d223d1825061d56a9.jpg",
+      "sha256": "1a72919d223d1825061d56a9d7239bad7b2b2d803ed1e341b442c07760fc87ab",
+      "checkedAt": "2026-12-06T17:59:49Z",
+      "matchLevel": "exact"
+    },
+    "plant-7b739d2db15bfb": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/188636157",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/330215248/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Salix exigua",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Salix exigua",
+        "taxonId": 59008,
+        "canonicalName": "Salix exigua"
+      },
+      "taxonKey": "salix exigua",
+      "latinName": "Salix exigua",
+      "image": "assets/biljke/reference-2b73b67fddc0d83938cdca69.jpg",
+      "sha256": "2b73b67fddc0d83938cdca69b45d33b6560c8c9aba7da1473d03ac24eea0ec46",
+      "checkedAt": "2026-12-06T18:00:45Z",
+      "matchLevel": "exact"
+    },
+    "plant-eea1c9decc6ca2": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/219531851",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/388585346/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Carissa macrocarpa",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Carissa macrocarpa",
+        "taxonId": 130215,
+        "canonicalName": "Carissa macrocarpa"
+      },
+      "taxonKey": "carissa macrocarpa",
+      "latinName": "Carissa macrocarpa",
+      "image": "assets/biljke/reference-8c142be2f4235ba91b29becb.jpg",
+      "sha256": "8c142be2f4235ba91b29becbb3a86dd6ea7c09690bae1081b4da30f098c8bd54",
+      "checkedAt": "2026-12-06T18:01:13Z",
+      "matchLevel": "exact"
+    },
+    "plant-4208857008120a": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/94549092",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/156856306/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Euphorbia dendroides",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Euphorbia dendroides",
+        "taxonId": 77111,
+        "canonicalName": "Euphorbia dendroides"
+      },
+      "taxonKey": "euphorbia dendroides",
+      "latinName": "Euphorbia dendroides",
+      "image": "assets/biljke/reference-546ff5732156b33da8100fef.jpg",
+      "sha256": "546ff5732156b33da8100fef5e1c3a6476f05d13a903b84ded27a89b598b0c8d",
+      "checkedAt": "2026-12-06T18:01:44Z",
+      "matchLevel": "exact"
+    },
+    "plant-ab0b485c7a1b12": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/214227349",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/378636296/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Carex divulsa",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Carex divulsa",
+        "taxonId": 76033,
+        "canonicalName": "Carex divulsa"
+      },
+      "taxonKey": "carex divulsa",
+      "latinName": "Carex divulsa",
+      "image": "assets/biljke/reference-57572ac9c241697dd105c8f4.jpg",
+      "sha256": "57572ac9c241697dd105c8f4fde97990f976548ec8c72f73fff5e70ff78abab2",
+      "checkedAt": "2026-12-06T18:02:20Z",
+      "matchLevel": "exact"
+    },
+    "plant-1b444c25dd4978": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194746979",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/342408297/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Cestrum nocturnum",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Cestrum nocturnum",
+        "taxonId": 76225,
+        "canonicalName": "Cestrum nocturnum"
+      },
+      "taxonKey": "cestrum nocturnum",
+      "latinName": "Cestrum nocturnum",
+      "image": "assets/biljke/reference-abf0a5256af2a6d77ebcd585.jpg",
+      "sha256": "abf0a5256af2a6d77ebcd585795242dc3f0b01b42c2dd9bebdd37a16392fb120",
+      "checkedAt": "2026-12-06T18:02:29Z",
+      "matchLevel": "exact"
+    },
+    "plant-1c42a2399e657e": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/40331740",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64057778/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Hesperaloe parviflora",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Hesperaloe parviflora",
+        "taxonId": 130739,
+        "canonicalName": "Hesperaloe parviflora"
+      },
+      "taxonKey": "hesperaloe parviflora",
+      "latinName": "Hesperaloe parviflora",
+      "image": "assets/biljke/reference-64dac1f9598e45c828df0dce.jpg",
+      "sha256": "64dac1f9598e45c828df0dcef42de727464167446ef0de2f0504586eccdbb691",
+      "checkedAt": "2026-12-06T18:02:45Z",
+      "matchLevel": "exact"
+    },
+    "plant-c929416d95e605": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/59953110",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/95833399/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Liriope spicata",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Liriope spicata",
+        "taxonId": 319891,
+        "canonicalName": "Liriope spicata"
+      },
+      "taxonKey": "liriope spicata",
+      "latinName": "Liriope spicata",
+      "image": "assets/biljke/reference-8cf8968aa3a54c8efe53628b.jpg",
+      "sha256": "8cf8968aa3a54c8efe53628b6141ab0a9a3d911eaa954db42a6542c41a5123b0",
+      "checkedAt": "2026-12-06T18:02:58Z",
+      "matchLevel": "exact"
+    },
+    "plant-73e1d2d5aad5df": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/115081412",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194266069/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Viola tricolor",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Viola tricolor",
+        "taxonId": 55739,
+        "canonicalName": "Viola tricolor"
+      },
+      "taxonKey": "viola tricolor",
+      "latinName": "Viola tricolor",
+      "image": "assets/biljke/reference-0aa3b0e0a26c0da2503ae45c.jpg",
+      "sha256": "0aa3b0e0a26c0da2503ae45c9bb32437f416db78d2943f93b82e7239cfca5805",
+      "checkedAt": "2026-12-06T18:03:28Z",
+      "matchLevel": "exact"
+    },
+    "plant-f2336cac804b2f": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/330084555",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/598475738/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Cornus capitata",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Cornus capitata",
+        "taxonId": 337814,
+        "canonicalName": "Cornus capitata"
+      },
+      "taxonKey": "cornus capitata",
+      "latinName": "Cornus capitata",
+      "image": "assets/biljke/reference-43d72c8d21ee891d07807dc3.jpg",
+      "sha256": "43d72c8d21ee891d07807dc3752b6e97aeb6f35670fa3d43914a851509ef8786",
+      "checkedAt": "2026-12-06T18:03:47Z",
+      "matchLevel": "exact"
+    },
+    "plant-9579a4e5d17e48": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/383001207",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/700949742/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Hosta plantaginea",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Hosta plantaginea",
+        "taxonId": 145718,
+        "canonicalName": "Hosta plantaginea"
+      },
+      "taxonKey": "hosta plantaginea",
+      "latinName": "Hosta plantaginea",
+      "image": "assets/biljke/reference-47c9a8ca19d24bda41ecfb93.jpg",
+      "sha256": "47c9a8ca19d24bda41ecfb93631929f5a0939d961281b827a21219ed452e5f07",
+      "checkedAt": "2026-12-06T18:03:49Z",
+      "matchLevel": "exact"
+    },
+    "plant-300c9363fc8e14": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/3022131",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3478059/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Lavandula stoechas",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Lavandula stoechas",
+        "taxonId": 61904,
+        "canonicalName": "Lavandula stoechas"
+      },
+      "taxonKey": "lavandula stoechas",
+      "latinName": "Lavandula stoechas",
+      "image": "assets/biljke/reference-9d85f3237510c9e6dce823cd.jpg",
+      "sha256": "9d85f3237510c9e6dce823cd3357badebc0bb557fa6e148cb0a74f686b569d3c",
+      "checkedAt": "2026-12-06T18:03:51Z",
+      "matchLevel": "exact"
+    },
+    "plant-3da457b71894cb": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/128591856",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/218440193/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Hibiscus moscheutos",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Hibiscus moscheutos",
+        "taxonId": 82317,
+        "canonicalName": "Hibiscus moscheutos"
+      },
+      "taxonKey": "hibiscus moscheutos",
+      "latinName": "Hibiscus moscheutos",
+      "image": "assets/biljke/reference-a4acb99626c190a1393e2ebd.jpg",
+      "sha256": "a4acb99626c190a1393e2ebdfbcb5ebbcbc54822cc8f0971a4d59f87bb21d129",
+      "checkedAt": "2026-12-06T18:04:01Z",
+      "matchLevel": "exact"
+    },
+    "plant-8b48be0e5170c6": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259482015",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/465795473/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Rudbeckia fulgida",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Rudbeckia fulgida",
+        "taxonId": 142654,
+        "canonicalName": "Rudbeckia fulgida"
+      },
+      "taxonKey": "rudbeckia fulgida",
+      "latinName": "Rudbeckia fulgida",
+      "image": "assets/biljke/reference-fb6c63209f2d2b59da90df22.jpg",
+      "sha256": "fb6c63209f2d2b59da90df2200a36d49b0ca4d40715391e1e264613dcead5449",
+      "checkedAt": "2026-12-06T18:04:07Z",
+      "matchLevel": "exact"
+    },
+    "plant-52f7978caf4634": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9291281",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12595462/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Panicum virgatum",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Panicum virgatum",
+        "taxonId": 125727,
+        "canonicalName": "Panicum virgatum"
+      },
+      "taxonKey": "panicum virgatum",
+      "latinName": "Panicum virgatum",
+      "image": "assets/biljke/reference-d7348d19d8aec6fa8c59b226.jpg",
+      "sha256": "d7348d19d8aec6fa8c59b2267af721dfb5dd9c0988d420d8e6d7faf8f6bef3bc",
+      "checkedAt": "2026-12-06T18:04:11Z",
+      "matchLevel": "exact"
+    },
+    "plant-phlox-subulata": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/156491307",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/270605701/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Phlox subulata",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Phlox subulata",
+        "taxonId": 68884,
+        "canonicalName": "Phlox subulata"
+      },
+      "taxonKey": "phlox subulata",
+      "latinName": "Phlox subulata",
+      "image": "assets/biljke/reference-d021cd1d9cec8194e37a54a3.jpg",
+      "sha256": "d021cd1d9cec8194e37a54a3099bada87d3560dc62cea7ff38593615adf2caf5",
+      "checkedAt": "2026-12-06T18:04:12Z",
+      "matchLevel": "exact"
+    },
+    "plant-49fd6fc0ccc301": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/403951187",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/741751107/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Juniperus sabina",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Juniperus sabina",
+        "taxonId": 47572,
+        "canonicalName": "Juniperus sabina"
+      },
+      "taxonKey": "juniperus sabina",
+      "latinName": "Juniperus sabina",
+      "image": "assets/biljke/reference-823f29db1bc9b43fb3898b3a.jpg",
+      "sha256": "823f29db1bc9b43fb3898b3ae4606a7bcdc521b01f3cc4e5a1c0cb84bff5f7a9",
+      "checkedAt": "2026-12-06T18:04:13Z",
+      "matchLevel": "exact"
+    },
+    "plant-50f7629c021cd0": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/291288114",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/524079302/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Spiraea japonica",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Spiraea japonica",
+        "taxonId": 125790,
+        "canonicalName": "Spiraea japonica"
+      },
+      "taxonKey": "spiraea japonica",
+      "latinName": "Spiraea japonica",
+      "image": "assets/biljke/reference-51ef689659220b0c56377752.jpg",
+      "sha256": "51ef689659220b0c563777528c7f1c2541c4059f597fec461a7c8238378b7ce0",
+      "checkedAt": "2026-12-06T18:04:14Z",
+      "matchLevel": "exact"
+    },
+    "plant-c3d0945c6c6a06": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/192305830",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/337560385/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Lonicera japonica",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Lonicera japonica",
+        "taxonId": 77835,
+        "canonicalName": "Lonicera japonica"
+      },
+      "taxonKey": "lonicera japonica",
+      "latinName": "Lonicera japonica",
+      "image": "assets/biljke/reference-9ff7431856e8ce0571c71176.jpg",
+      "sha256": "9ff7431856e8ce0571c71176ea7b49fb5714a7bf005a5e7b629d5f5068f69cef",
+      "checkedAt": "2026-12-06T18:04:16Z",
+      "matchLevel": "exact"
+    },
+    "plant-5893766152d9ef": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/291364339",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/524223881/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Juniperus horizontalis",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Juniperus horizontalis",
+        "taxonId": 47573,
+        "canonicalName": "Juniperus horizontalis"
+      },
+      "taxonKey": "juniperus horizontalis",
+      "latinName": "Juniperus horizontalis",
+      "image": "assets/biljke/reference-2d82dcad6da72ed2b11141d6.jpg",
+      "sha256": "2d82dcad6da72ed2b11141d6331d0cb38247b275825829ef467567c44cc4930b",
+      "checkedAt": "2026-12-06T18:04:17Z",
+      "matchLevel": "exact"
+    },
+    "plant-8f552578420d7e": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/198755454",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/350376586/large.jpg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Euonymus fortunei",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Euonymus fortunei",
+        "taxonId": 130893,
+        "canonicalName": "Euonymus fortunei"
+      },
+      "taxonKey": "euonymus fortunei",
+      "latinName": "Euonymus fortunei",
+      "image": "assets/biljke/reference-ab515bfff4f69ab79de0af59.jpg",
+      "sha256": "ab515bfff4f69ab79de0af59e7f4a4df62f6448d15276e98b9b7e339edc75d01",
+      "checkedAt": "2026-12-06T18:04:19Z",
+      "matchLevel": "exact"
     }
   },
   "retiredReferences": {
@@ -19744,6 +20934,7 @@
     "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1642755966-scaled.jpg",
     "https://innocentiemangonipiante.it/wp-content/uploads/2023/11/1697015648.jpg",
     "https://smitsbv.nl/wp-content/uploads/2026/01/1200x630px-sociaal-delen-website.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/3/3e/EB1911_-_Branchlet_of_Larch_%28Larix_europaea%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "https://www.lorberg.com/content/files/12313/Liriope-muscari-Royal-Purple-1200x630-proportionalbiggest.webp",
     "https://www.lorberg.com/content/files/3236/Cotoneaster-dammeri-Coral-Beauty-1200x630-proportionalbiggest.webp",
     "https://www.lorberg.com/content/files/4560/Acer-platanoides-1200x630-proportionalbiggest.webp",

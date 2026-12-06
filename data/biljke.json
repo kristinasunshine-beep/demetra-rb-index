@@ -1636,7 +1636,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-57572ac9c241697dd105c8f4.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/214227349"
+      }
     },
     {
       "id": "plant-68087a490ecfa8",
@@ -3071,7 +3075,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-ab515bfff4f69ab79de0af59.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/198755454"
+      }
     },
     {
       "id": "plant-6e6c028f6b641b",
@@ -4102,7 +4110,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-a4acb99626c190a1393e2ebd.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/128591856"
+      }
     },
     {
       "id": "plant-eb65fbb228d141",
@@ -4156,7 +4168,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-47c9a8ca19d24bda41ecfb93.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/383001207"
+      }
     },
     {
       "id": "plant-a3569ab7034ab7",
@@ -4493,7 +4509,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-2d82dcad6da72ed2b11141d6.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/291364339"
+      }
     },
     {
       "id": "plant-da699c8718bcb2",
@@ -4517,7 +4537,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-823f29db1bc9b43fb3898b3a.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/403951187"
+      }
     },
     {
       "id": "plant-71a1aa38376c8f",
@@ -4759,7 +4783,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-9d85f3237510c9e6dce823cd.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/3022131"
+      }
     },
     {
       "id": "plant-2c7f9070c4620c",
@@ -4966,7 +4994,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-8cf8968aa3a54c8efe53628b.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/59953110"
+      }
     },
     {
       "id": "plant-f642f493566928",
@@ -5631,7 +5663,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-d7348d19d8aec6fa8c59b226.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/9291281"
+      }
     },
     {
       "id": "plant-37d70ea5aaf3d4",
@@ -7929,7 +7965,11 @@
       "searchAliases": [
         "Spirea japonica"
       ],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-51ef689659220b0c56377752.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/291288114"
+      }
     },
     {
       "id": "plant-c18a6ed6995adb",
@@ -8911,7 +8951,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-0aa3b0e0a26c0da2503ae45c.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/115081412"
+      }
     },
     {
       "id": "plant-eb1645a2cef42c",
@@ -9107,7 +9151,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-9ff7431856e8ce0571c71176.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/192305830"
+      }
     },
     {
       "id": "plant-97c7c377d17d54",
@@ -9229,7 +9277,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-fb6c63209f2d2b59da90df22.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/259482015"
+      }
     },
     {
       "id": "plant-c8b7d1f6b63cc6",
@@ -9353,7 +9405,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-6b1456f7ea0512c91f3d2e39.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/104672668"
+      }
     },
     {
       "id": "plant-90dac460401839",
@@ -9469,7 +9525,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-5536997c2621ace4fbd463ab.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/102128728"
+      }
     },
     {
       "id": "plant-79d11c75b3ccab",
@@ -9479,7 +9539,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-0b26f3c1471ead7ac51e4703.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/137106329"
+      }
     },
     {
       "id": "plant-6bd23e6e3311d1",
@@ -9509,7 +9573,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-b636d7710cd0b8341f7c3bac.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/99028559"
+      }
     },
     {
       "id": "plant-257034127dbc20",
@@ -9557,7 +9625,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-8c142be2f4235ba91b29becb.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/219531851"
+      }
     },
     {
       "id": "plant-1b444c25dd4978",
@@ -9567,7 +9639,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-abf0a5256af2a6d77ebcd585.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/194746979"
+      }
     },
     {
       "id": "plant-2dbc168175e3df",
@@ -9809,7 +9885,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-5aac931fb966a7718b6defb9.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/132807741"
+      }
     },
     {
       "id": "plant-504f70487bb40f",
@@ -9863,7 +9943,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-3febdfb23a99e2b4a1035176.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/406777707"
+      }
     },
     {
       "id": "plant-0b4ef630b5e368",
@@ -9873,7 +9957,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-e9067884a07eeb08e8fef78a.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/244937518"
+      }
     },
     {
       "id": "plant-0b46674680ddfe",
@@ -9893,7 +9981,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-62861b8d24767538fa4417a9.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/84150082"
+      }
     },
     {
       "id": "plant-8eb33e0f2a9cd3",
@@ -9913,7 +10005,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-373354ec3f2a2b634d6dbd81.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/334296573"
+      }
     },
     {
       "id": "plant-9d6a157d0ce4c5",
@@ -9923,7 +10019,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-7d163379cbdbc04054063d9f.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/129990203"
+      }
     },
     {
       "id": "plant-85416cc49339d6",
@@ -9961,7 +10061,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-a4d2c4f54c94199b24a4cac6.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/4755073"
+      }
     },
     {
       "id": "plant-a29288f9798ef2",
@@ -10631,7 +10735,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-43d72c8d21ee891d07807dc3.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/330084555"
+      }
     },
     {
       "id": "plant-2c043edd5a8467",
@@ -10932,7 +11040,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-1a72919d223d1825061d56a9.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/282522711"
+      }
     },
     {
       "id": "plant-be83d7b48870ac",
@@ -12024,7 +12136,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-2b73b67fddc0d83938cdca69.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/188636157"
+      }
     },
     {
       "id": "plant-cbaca82187bc10",
@@ -13092,7 +13208,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-64dac1f9598e45c828df0dce.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/40331740"
+      }
     },
     {
       "id": "plant-bc123aa5050de6",
@@ -13896,7 +14016,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-ba7983e62c8145af33af310f.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/131425330"
+      }
     },
     {
       "id": "plant-03a4ef0da10727",
@@ -13948,7 +14072,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-546ff5732156b33da8100fef.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/94549092"
+      }
     },
     {
       "id": "plant-c0a54c8c0c7723",
@@ -13968,7 +14096,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-490c7c6b81143dd52642fe10.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/237630848"
+      }
     },
     {
       "id": "plant-6f0bd84635a447",
@@ -14224,7 +14356,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-d021cd1d9cec8194e37a54a3.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/156491307"
+      }
     },
     {
       "id": "plant-reviewed-1672f1e3e10e103be790",
