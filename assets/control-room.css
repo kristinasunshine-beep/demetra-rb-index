@@ -1031,3 +1031,13 @@ body.control-room .control-home-footer{font-size:11px}
  body.control-room .brand-wordmark{font-size:15px}
  body.control-room .header-actions :is(a,button){font-size:11px!important}
 }
+
+/* Homepage palette — deep forest green and pure white. Other views retain their palette. */
+body.control-room[data-view="search"]{background:#FFFFFF}
+body.control-room[data-view="search"] .workspace{background-color:#FFFFFF}
+body.control-room[data-view="search"] .app-header{background:#062415;color:#FFFFFF}
+body.control-room[data-view="search"] .brand,
+body.control-room[data-view="search"] .rail-explain strong{color:#FFFFFF}
+body.control-room[data-view="search"] .search-intro{--ink:#062415}
+body.control-room[data-view="search"] .control-search-shell,
+body.control-room[data-view="search"] .search-field{background:#062415}
