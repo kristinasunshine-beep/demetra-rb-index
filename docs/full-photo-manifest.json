@@ -19573,6 +19573,28 @@
       "sha256": "d604d3b74c40e6c0db8fc84c170d08743514fe46d7eb8e3183755d6f9ec3f793",
       "checkedAt": "2026-12-04T13:49:44Z",
       "matchLevel": "exact"
+    },
+    "plant-reviewed-4a16c12fb1e69f2b62a8": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "innocenti-mangoni",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1642676467.jpg",
+      "sourceUrl": "https://innocentiemangonipiante.it/en/quercus-alba/",
+      "matchedName": "Quercus alba",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Quercus alba"
+      },
+      "imageHosts": [
+        "innocentiemangonipiante.it"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "quercus alba",
+      "latinName": "Quercus alba",
+      "image": "assets/biljke/reference-aa3b97a52592e79005cea048.jpg",
+      "sha256": "aa3b97a52592e79005cea048599bfc95a9b282b8b21d0a37b98e473e3c7ff27e",
+      "checkedAt": "2026-12-06T14:35:42Z",
+      "matchLevel": "exact"
     }
   },
   "retiredReferences": {

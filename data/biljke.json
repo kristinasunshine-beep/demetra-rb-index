@@ -14570,7 +14570,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-aa3b97a52592e79005cea048.jpg",
+        "sourceUrl": "https://innocentiemangonipiante.it/en/quercus-alba/"
+      }
     }
   ]
 }

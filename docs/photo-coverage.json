@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-06T13:53:19Z",
+  "checkedAt": "2026-12-06T14:41:59Z",
   "status": "partial",
-  "plants": 1079,
-  "plantsInventoried": 1079,
-  "plantsWithPhoto": 766,
+  "plants": 1080,
+  "plantsInventoried": 1080,
+  "plantsWithPhoto": 767,
   "plantsWithoutPhoto": [
     {
       "plantId": "plant-9030e7f16d3409",
@@ -1259,7 +1259,7 @@
       "latinName": "Cornus 'Eddie's White Wonder'"
     }
   ],
-  "coveragePercent": 70.99,
-  "activeOffers": 5921,
-  "remainingOffers": 626
+  "coveragePercent": 71.02,
+  "activeOffers": 5971,
+  "remainingOffers": 627
 }

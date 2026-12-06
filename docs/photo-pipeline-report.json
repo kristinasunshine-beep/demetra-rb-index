@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1040,
+  "requests": 1052,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 322,
-      "succeeded": 321,
+      "requests": 323,
+      "succeeded": 322,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,30 +21,30 @@
       }
     },
     "www.willaert.be": {
-      "requests": 321,
-      "succeeded": 321,
+      "requests": 322,
+      "succeeded": 322,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
       "requestIntervalSeconds": 1.0
     },
     "catalogue.vannuccipiante.it": {
-      "requests": 20,
-      "succeeded": 20,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "webshop.vannuccipiante.it": {
-      "requests": 45,
-      "succeeded": 45,
+      "requests": 21,
+      "succeeded": 21,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 187,
-      "succeeded": 181,
+      "requests": 209,
+      "succeeded": 203,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
+    },
+    "webshop.vannuccipiante.it": {
+      "requests": 39,
+      "succeeded": 39,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -57,8 +57,8 @@
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 97,
-      "succeeded": 97,
+      "requests": 104,
+      "succeeded": 104,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -71,15 +71,15 @@
       "stopped": false
     },
     "biojela.rs": {
-      "requests": 6,
-      "succeeded": 6,
+      "requests": 2,
+      "succeeded": 2,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "www.lve-baumschule.de": {
-      "requests": 29,
-      "succeeded": 29,
+      "requests": 19,
+      "succeeded": 19,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -87,11 +87,11 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-06T13:53:19Z",
+    "checkedAt": "2026-12-06T14:41:59Z",
     "status": "partial",
-    "plants": 1079,
-    "plantsInventoried": 1079,
-    "plantsWithPhoto": 766,
+    "plants": 1080,
+    "plantsInventoried": 1080,
+    "plantsWithPhoto": 767,
     "plantsWithoutPhoto": [
       {
         "plantId": "plant-9030e7f16d3409",
@@ -1346,11 +1346,11 @@
         "latinName": "Cornus 'Eddie's White Wonder'"
       }
     ],
-    "coveragePercent": 70.99,
-    "activeOffers": 5921,
-    "remainingOffers": 626
+    "coveragePercent": 71.02,
+    "activeOffers": 5971,
+    "remainingOffers": 627
   },
   "nonPhotoDataUnchanged": true,
-  "newlyVerified": 0,
+  "newlyVerified": 1,
   "refreshCandidates": 0
 }
