@@ -569,3 +569,17 @@ body.control-room .record-footer-mark .control-hero-mark{
     box-shadow:0 1px 0 var(--grid-rule);
   }
 }
+
+/* 06 — Bold search frame, mobile only. */
+@media screen and (max-width:760px){
+  body.control-room[data-view="search"] #main .control-search-shell{box-sizing:border-box;border:6px solid #041D10;}
+}
+
+/* 07 — Quote action colours: existing coral and sage identity tokens. */
+@media screen and (max-width:760px){
+  body.control-room #my-quote-view #quote-download{background:var(--accent);border:1px solid var(--accent);color:var(--forest);}
+  body.control-room #my-quote-view #quote-download:hover:not(:disabled){background:var(--apricot-hover);border-color:var(--apricot-hover);color:var(--forest);}
+  body.control-room #my-quote-view #quote-download:disabled{opacity:.55;cursor:default;}
+  body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]{background:var(--sage);border:1px solid var(--sage);color:var(--forest);}
+  body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]:hover{background:#B9C6B5;border-color:#B9C6B5;color:var(--forest);}
+}
