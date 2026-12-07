@@ -221,17 +221,19 @@ body.control-room .home-mobile-menu-toggle{display:none}
   body.control-room[data-view="search"] .home-mobile-menu-toggle svg{width:23px;height:23px}
   body.control-room.has-home-menu[data-view="search"] .header-actions{display:none}
   body.control-room.has-home-menu[data-view="search"] .app-header.home-mobile-menu-open .header-actions{
-    display:grid;grid-template-columns:1fr;position:absolute;top:calc(100% + 10px);
-    left:var(--home-cover-gutter);right:var(--home-cover-gutter);width:auto;
-    margin:0;padding:7px;gap:4px;background:#102D20;border:1px solid #52695A;
-    box-shadow:0 12px 30px #0005;z-index:30;
+    display:grid;grid-column:1/-1;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr) minmax(0,1.05fr);
+    position:static;inset:auto;width:100%;min-width:0;
+    margin:12px 0 0;padding:0;gap:4px;background:transparent;border:0;
+    box-shadow:none;z-index:auto;
   }
   body.control-room[data-view="search"] .app-header.home-mobile-menu-open .header-actions :is(a,button){
-    flex-direction:row;align-items:center;justify-content:flex-start;
-    gap:12px;padding:12px!important;min-height:48px!important;font-size:14px!important;
+    flex-direction:column;align-items:flex-start;justify-content:center;
+    gap:5px;padding:9px 5px!important;min-height:52px!important;
+    font:600 clamp(10px,2.8vw,13px)/1.2 var(--sans)!important;white-space:nowrap!important;
+    text-align:left;min-width:0;
   }
   body.control-room[data-view="search"] .app-header.home-mobile-menu-open .header-actions #my-quote-count{
-    position:static;max-width:none;margin-left:auto;font-size:12px;
+    position:absolute;top:8px;right:5px;max-width:65%;margin:0;font-size:10px;
   }
   body.control-room[data-view="search"] .workspace{
     min-height:calc(100dvh - 66px);padding:clamp(60px,10.5vh,102px) var(--home-cover-gutter) max(40px,env(safe-area-inset-bottom))!important;
@@ -311,4 +313,61 @@ body.control-room .home-mobile-menu-toggle{display:none}
   body.control-room[data-view="search"] .workspace{padding-top:40px!important}
   body.control-room[data-view="search"] .search-intro{margin-bottom:34px!important;gap:19px}
   body.control-room[data-view="search"] .index-eyebrow{margin-bottom:20px}
+}
+
+
+/* 03.2 — In-flow navigation and five botanical suggestions.
+   No overlay: both expanded sections reserve their own natural layout space. */
+body.control-room[data-view="search"] #search-popup{
+  position:relative;inset:auto;width:100%;min-width:0;
+  margin:0;padding:0;max-height:none;overflow:visible;
+  background:var(--forest);color:var(--ivory);
+  border:0;box-shadow:none;outline:0;
+}
+body.control-room[data-view="search"] #search-popup .suggestions-list{
+  margin:0;padding:0;background:transparent;color:inherit;
+}
+body.control-room[data-view="search"] #search-popup .suggestions-label,
+body.control-room[data-view="search"] #search-popup .suggestions-more{
+  background:transparent;color:#C5D1C1;border-color:#344C3E;
+}
+body.control-room[data-view="search"] #search-popup .suggestion{
+  min-width:0;min-height:60px;gap:12px;
+  padding:13px 12px;background:transparent;color:var(--ivory);
+  border:0;border-bottom:1px solid #344C3E;border-radius:0;
+}
+body.control-room[data-view="search"] #search-popup .suggestion-names{min-width:0}
+body.control-room[data-view="search"] #search-popup .suggestion-name{
+  color:var(--ivory);font:650 18px/1.35 var(--sans);letter-spacing:-.2px;
+  white-space:normal;overflow-wrap:anywhere;
+}
+body.control-room[data-view="search"] #search-popup .suggestion-common{
+  color:#C5D1C1;font:400 12px/1.4 var(--sans);white-space:normal;
+}
+body.control-room[data-view="search"] #search-popup .suggestion-meta{
+  color:#C5D1C1;font:500 11px/1.4 var(--mono);flex:0 0 auto;
+}
+body.control-room[data-view="search"] #search-popup .suggestion:hover,
+body.control-room[data-view="search"] #search-popup .suggestion.selected,
+body.control-room[data-view="search"] #search-popup .suggestion[aria-selected="true"]{
+  background:#173B2A;color:var(--ivory);box-shadow:inset 3px 0 var(--apricot);
+}
+body.control-room[data-view="search"] #search-popup .suggestion.selected .suggestion-meta,
+body.control-room[data-view="search"] #search-popup .suggestion[aria-selected="true"] .suggestion-meta{color:var(--apricot)}
+body.control-room[data-view="search"] #search-popup .suggestions-empty{
+  background:transparent;color:#C5D1C1;margin:0;padding:16px 10px;
+}
+@media screen and (max-width:760px){
+  body.control-room[data-view="search"] #search-popup{background:#0B291B}
+  body.control-room[data-view="search"] #search-popup .suggestion{
+    padding:12px 5px;min-height:58px;gap:9px;
+  }
+  body.control-room[data-view="search"] #search-popup .suggestion-name{font-size:clamp(14px,4.2vw,18px)}
+  body.control-room[data-view="search"] #search-popup .suggestion-common{font-size:11px}
+  body.control-room[data-view="search"] #search-popup .suggestion-meta{font-size:10px}
+}
+@media screen and (max-width:359px){
+  body.control-room[data-view="search"] .app-header.home-mobile-menu-open .header-actions :is(a,button){
+    font-size:10px!important;padding-inline:4px!important;
+  }
 }
