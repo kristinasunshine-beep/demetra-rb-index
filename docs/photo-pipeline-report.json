@@ -84,14 +84,14 @@
       "httpErrors": {},
       "stopped": false
     },
-    "biojela.rs": {
+    "www.lve-baumschule.de": {
       "requests": 2,
       "succeeded": 2,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
-    "www.lve-baumschule.de": {
+    "biojela.rs": {
       "requests": 2,
       "succeeded": 2,
       "retries": 0,
@@ -101,7 +101,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-06T23:00:00Z",
+    "checkedAt": "2026-12-07T08:46:09Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
