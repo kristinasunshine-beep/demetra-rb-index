@@ -531,9 +531,11 @@ body.control-room .record-footer-mark .control-hero-mark{
 @media screen and (max-width:760px){
   body.control-room{
     --grid-inset:12px;
+    --grid-weight:5px;
+    --grid-cross-size:21px;
     --grid-rule:rgba(250,89,59,.075);
     --grid-axis:rgba(250,89,59,.12);
-    --grid-cross:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'%3E%3Cpath d='M.5 4.5h8M4.5 .5v8' fill='none' stroke='%23FA593B' stroke-opacity='.55' stroke-width='1'/%3E%3C/svg%3E");
+    --grid-cross:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21'%3E%3Cpath d='M2 10.5h17M10.5 2v17' fill='none' stroke='%23FA593B' stroke-opacity='.55' stroke-width='4'/%3E%3C/svg%3E");
   }
   body.control-room[data-view="search"] #main.workspace,
   body.control-room[data-view="recommendation"] #quick-recommendation-view,
@@ -543,16 +545,17 @@ body.control-room .record-footer-mark .control-hero-mark{
       var(--grid-cross),var(--grid-cross),var(--grid-cross),var(--grid-cross),
       linear-gradient(var(--grid-axis),var(--grid-axis)),
       linear-gradient(var(--grid-axis),var(--grid-axis)),
-      repeating-linear-gradient(90deg,var(--grid-rule) 0 3px,transparent 3px 6px),
-      repeating-linear-gradient(90deg,var(--grid-rule) 0 3px,transparent 3px 6px);
+      repeating-linear-gradient(90deg,var(--grid-rule) 0 9px,transparent 9px 15px),
+      repeating-linear-gradient(90deg,var(--grid-rule) 0 9px,transparent 9px 15px);
     background-position:
-      left 8px top 8px,right 8px top 8px,left 8px bottom 8px,right 8px bottom 8px,
-      left var(--grid-inset) center,right var(--grid-inset) center,
-      center top var(--grid-inset),center bottom var(--grid-inset);
+      left 2px top 2px,right 2px top 2px,left 2px bottom 2px,right 2px bottom 2px,
+      left 10px center,right 10px center,
+      center top 10px,center bottom 10px;
     background-size:
-      9px 9px,9px 9px,9px 9px,9px 9px,
-      1px calc(100% - 24px),1px calc(100% - 24px),
-      calc(100% - 24px) 1px,calc(100% - 24px) 1px;
+      var(--grid-cross-size) var(--grid-cross-size),var(--grid-cross-size) var(--grid-cross-size),
+      var(--grid-cross-size) var(--grid-cross-size),var(--grid-cross-size) var(--grid-cross-size),
+      var(--grid-weight) calc(100% - 24px),var(--grid-weight) calc(100% - 24px),
+      calc(100% - 24px) var(--grid-weight),calc(100% - 24px) var(--grid-weight);
     background-repeat:no-repeat;
     background-attachment:scroll;
     background-origin:padding-box;
