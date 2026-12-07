@@ -583,3 +583,53 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]{background:var(--sage);border:1px solid var(--sage);color:var(--forest);}
   body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]:hover{background:#B9C6B5;border-color:#B9C6B5;color:var(--forest);}
 }
+
+/* 08 — Mobile control header / clearly marked navigation zone. */
+@media screen and (max-width:760px){
+  body.control-room .app-header,body.control-room[data-view="search"] .app-header{
+    width:100%;margin:0;background:#041D10;color:#fff;border:0;border-bottom:3px solid #FA593B;
+  }
+  body.control-room .header-inner,body.control-room[data-view="search"] .header-inner{
+    padding:max(14px,env(safe-area-inset-top)) var(--index-gutter) 14px;column-gap:8px;
+  }
+  body.control-room .brand,body.control-room[data-view="search"] .brand{color:#fff}
+  body.control-room .brand-wordmark small,body.control-room[data-view="search"] .brand-wordmark small{color:#A8B7A3}
+  body.control-room .brand-mark-control,body.control-room[data-view="search"] .brand-mark-control{border-color:#52695A}
+  body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"]) .home-mobile-menu-toggle{
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    width:auto;min-width:76px;height:44px;padding:0 9px;margin:0;
+    background:#FA593B;color:#041D10;border:0;border-radius:0;
+  }
+  body.control-room .home-mobile-menu-toggle::after{content:"MENI";font:750 10px/1 var(--mono);letter-spacing:.3px}
+  body.control-room .home-mobile-menu-toggle svg,body.control-room[data-view="search"] .home-mobile-menu-toggle svg{width:19px;height:19px;flex:none}
+  body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"]) .home-mobile-menu-toggle[aria-expanded="true"]{background:#A8B7A3}
+  body.control-room.has-home-menu .app-header.home-mobile-menu-open #index-primary-nav{background:transparent;gap:5px;margin-top:12px}
+  body.control-room .app-header #index-primary-nav :is(a,button),
+  body.control-room:is([data-view="recommendation"],[data-view="quote"]) .app-header #index-primary-nav .control-nav-search{
+    background:#0B291B!important;color:#fff!important;border:1px solid #52695A!important;
+  }
+  body.control-room .app-header #index-primary-nav :is(a,button):hover{background:#294437!important;color:#fff!important}
+  body.control-room .app-header #index-primary-nav :is(a,button)>.nav-num{color:#FA593B}
+  body.control-room[data-view="search"] .app-header #index-primary-nav .control-nav-search,
+  body.control-room[data-view="recommendation"] .app-header #index-primary-nav #open-quick-recommendation,
+  body.control-room[data-view="quote"] .app-header #index-primary-nav #open-my-quote{
+    background:#FA593B!important;color:#041D10!important;border-color:#FA593B!important;
+  }
+  body.control-room[data-view="search"] .app-header #index-primary-nav .control-nav-search>.nav-num,
+  body.control-room[data-view="recommendation"] .app-header #index-primary-nav #open-quick-recommendation>.nav-num,
+  body.control-room[data-view="quote"] .app-header #index-primary-nav #open-my-quote>.nav-num{color:#041D10}
+  body.control-room .app-header :where(button,a):focus-visible{outline:2px solid #A8B7A3;outline-offset:3px}
+}
+@media screen and (max-width:359px){
+  body.control-room .header-inner,body.control-room[data-view="search"] .header-inner{padding-inline:16px;column-gap:5px}
+  body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"]) .home-mobile-menu-toggle{min-width:65px;padding-inline:6px;gap:4px}
+  body.control-room .app-header.home-mobile-menu-open #index-primary-nav :is(a,button){font-size:10px!important;padding-inline:4px!important}
+}
+
+/* 09 — Desktop coral / stronger accent from the original Index identity. */
+@media screen and (min-width:761px){
+  :root{
+    --accent:#FA593B;--signal:#FA593B;
+    --apricot:#FA593B;--apricot-hover:#FF795D;--accent-text:#A83724;
+  }
+}
