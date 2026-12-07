@@ -187,7 +187,7 @@ body.control-room .app-header :where(button,a):focus-visible{outline-color:var(-
   body.control-room .quote-undo{background:var(--ivory);color:var(--forest);padding:12px;flex-wrap:wrap}
   /* Detail dialogs stay light, with the existing measurement and offer ledgers. */
   body.control-room .detail-dialog{background:var(--ivory);color:var(--forest)}
-  body.control-room .detail-topline{background:#E3EAE0}
+  body.control-room .detail-topline{background:#FFFFFF;border:0;box-shadow:none}
   body.control-room .detail-hero{background:var(--forest)}
 }
 @media(max-width:359px){
