@@ -344,3 +344,10 @@ body.control-room[data-view="search"] #search-popup .suggestions-list{
     font-size:10px!important;padding-inline:4px!important;
   }
 }
+
+/* Original botanical record watermark: retain its pre-redesign coral colour.
+   The home hero mark and the editorial palette are intentionally unaffected. */
+body.control-room .record-footer-mark .control-hero-mark{
+  color:#FA593B;
+  opacity:.075;
+}
