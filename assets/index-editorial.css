@@ -316,55 +316,28 @@ body.control-room .home-mobile-menu-toggle{display:none}
 }
 
 
-/* 03.2 — In-flow navigation and five botanical suggestions.
-   No overlay: both expanded sections reserve their own natural layout space. */
+/* 03.3 — Restore original white suggestion ledger; keep it in document flow.
+   The mobile ROOT canvas, not the result list, must remain forest green,
+   including while the virtual keyboard changes the visual viewport. */
 body.control-room[data-view="search"] #search-popup{
   position:relative;inset:auto;width:100%;min-width:0;
-  margin:0;padding:0;max-height:none;overflow:visible;
-  background:var(--forest);color:var(--ivory);
-  border:0;box-shadow:none;outline:0;
+  margin:6px 0 0;max-height:none;overflow:visible;
+  background:#FFFFFF;box-shadow:none;outline:0;
 }
 body.control-room[data-view="search"] #search-popup .suggestions-list{
-  margin:0;padding:0;background:transparent;color:inherit;
-}
-body.control-room[data-view="search"] #search-popup .suggestions-label,
-body.control-room[data-view="search"] #search-popup .suggestions-more{
-  background:transparent;color:#C5D1C1;border-color:#344C3E;
-}
-body.control-room[data-view="search"] #search-popup .suggestion{
-  min-width:0;min-height:60px;gap:12px;
-  padding:13px 12px;background:transparent;color:var(--ivory);
-  border:0;border-bottom:1px solid #344C3E;border-radius:0;
-}
-body.control-room[data-view="search"] #search-popup .suggestion-names{min-width:0}
-body.control-room[data-view="search"] #search-popup .suggestion-name{
-  color:var(--ivory);font:650 18px/1.35 var(--sans);letter-spacing:-.2px;
-  white-space:normal;overflow-wrap:anywhere;
-}
-body.control-room[data-view="search"] #search-popup .suggestion-common{
-  color:#C5D1C1;font:400 12px/1.4 var(--sans);white-space:normal;
-}
-body.control-room[data-view="search"] #search-popup .suggestion-meta{
-  color:#C5D1C1;font:500 11px/1.4 var(--mono);flex:0 0 auto;
-}
-body.control-room[data-view="search"] #search-popup .suggestion:hover,
-body.control-room[data-view="search"] #search-popup .suggestion.selected,
-body.control-room[data-view="search"] #search-popup .suggestion[aria-selected="true"]{
-  background:#173B2A;color:var(--ivory);box-shadow:inset 3px 0 var(--apricot);
-}
-body.control-room[data-view="search"] #search-popup .suggestion.selected .suggestion-meta,
-body.control-room[data-view="search"] #search-popup .suggestion[aria-selected="true"] .suggestion-meta{color:var(--apricot)}
-body.control-room[data-view="search"] #search-popup .suggestions-empty{
-  background:transparent;color:#C5D1C1;margin:0;padding:16px 10px;
+  background:#FFFFFF;
 }
 @media screen and (max-width:760px){
-  body.control-room[data-view="search"] #search-popup{background:#0B291B}
-  body.control-room[data-view="search"] #search-popup .suggestion{
-    padding:12px 5px;min-height:58px;gap:9px;
+  html{min-height:100%;background:#041D10;overscroll-behavior-y:none}
+  body.control-room[data-view="search"]{
+    min-height:100vh;min-height:100dvh;background:#041D10;
   }
-  body.control-room[data-view="search"] #search-popup .suggestion-name{font-size:clamp(14px,4.2vw,18px)}
-  body.control-room[data-view="search"] #search-popup .suggestion-common{font-size:11px}
-  body.control-room[data-view="search"] #search-popup .suggestion-meta{font-size:10px}
+  body.control-room[data-view="search"] .workspace{
+    background:#041D10;
+  }
+  body.control-room[data-view="search"] .control-search-shell{
+    background:#0B291B;
+  }
 }
 @media screen and (max-width:359px){
   body.control-room[data-view="search"] .app-header.home-mobile-menu-open .header-actions :is(a,button){
