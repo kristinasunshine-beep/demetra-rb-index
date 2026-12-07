@@ -523,3 +523,46 @@ body.control-room .record-footer-mark .control-hero-mark{
 @media screen and (max-width:359px){
   body.control-room,body.control-room[data-view="search"]{--index-gutter:20px;--mobile-title-size:clamp(27px,9.3vw,34px)}
 }
+
+
+/* 05 — Architectural Grid / approved mobile-only registration system.
+   Background decoration follows the full natural height of each visible view.
+   No overlays, extra DOM, fixed positioning, or changes to content dimensions. */
+@media screen and (max-width:760px){
+  body.control-room{
+    --grid-inset:12px;
+    --grid-rule:rgba(250,89,59,.075);
+    --grid-axis:rgba(250,89,59,.12);
+    --grid-cross:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'%3E%3Cpath d='M.5 4.5h8M4.5 .5v8' fill='none' stroke='%23FA593B' stroke-opacity='.55' stroke-width='1'/%3E%3C/svg%3E");
+  }
+  body.control-room[data-view="search"] #main.workspace,
+  body.control-room[data-view="recommendation"] #quick-recommendation-view,
+  body.control-room[data-view="quote"] #my-quote-view{
+    background-color:#fff;
+    background-image:
+      var(--grid-cross),var(--grid-cross),var(--grid-cross),var(--grid-cross),
+      linear-gradient(var(--grid-axis),var(--grid-axis)),
+      linear-gradient(var(--grid-axis),var(--grid-axis)),
+      repeating-linear-gradient(90deg,var(--grid-rule) 0 3px,transparent 3px 6px),
+      repeating-linear-gradient(90deg,var(--grid-rule) 0 3px,transparent 3px 6px);
+    background-position:
+      left 8px top 8px,right 8px top 8px,left 8px bottom 8px,right 8px bottom 8px,
+      left var(--grid-inset) center,right var(--grid-inset) center,
+      center top var(--grid-inset),center bottom var(--grid-inset);
+    background-size:
+      9px 9px,9px 9px,9px 9px,9px 9px,
+      1px calc(100% - 24px),1px calc(100% - 24px),
+      calc(100% - 24px) 1px,calc(100% - 24px) 1px;
+    background-repeat:no-repeat;
+    background-attachment:scroll;
+    background-origin:padding-box;
+    background-clip:padding-box;
+  }
+  /* A restrained registration rule below the editorial title blocks,
+     using existing whitespace; no effect on the search list or form controls. */
+  body.control-room[data-view="search"] #search-intro,
+  body.control-room[data-view="recommendation"] .recommend-titlebar,
+  body.control-room[data-view="quote"] .quote-titlebar{
+    box-shadow:0 1px 0 var(--grid-rule);
+  }
+}
