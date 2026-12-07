@@ -584,13 +584,13 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]:hover{background:#B9C6B5;border-color:#B9C6B5;color:var(--forest);}
 }
 
-/* 08 — Mobile control header / clearly marked navigation zone. */
+/* 08 — Floating Control / inset mobile navigation zone aligned to architectural grid. */
 @media screen and (max-width:760px){
   body.control-room .app-header,body.control-room[data-view="search"] .app-header{
-    width:100%;margin:0;background:#041D10;color:#fff;border:0;border-bottom:3px solid #FA593B;
+    box-sizing:border-box;width:auto;margin:max(12px,env(safe-area-inset-top)) 12px 0;background:#041D10;color:#fff;border:0;border-radius:0;box-shadow:none;
   }
   body.control-room .header-inner,body.control-room[data-view="search"] .header-inner{
-    padding:max(14px,env(safe-area-inset-top)) var(--index-gutter) 14px;column-gap:8px;
+    padding:14px max(10px,calc(var(--index-gutter) - 12px));column-gap:8px;
   }
   body.control-room .brand,body.control-room[data-view="search"] .brand{color:#fff}
   body.control-room .brand-wordmark small,body.control-room[data-view="search"] .brand-wordmark small{color:#A8B7A3}
@@ -598,11 +598,11 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"]) .home-mobile-menu-toggle{
     display:flex;align-items:center;justify-content:center;gap:6px;
     width:auto;min-width:76px;height:44px;padding:0 9px;margin:0;
-    background:#FA593B;color:#041D10;border:0;border-radius:0;
+    background:#A8B7A3;color:#041D10;border:0;border-radius:0;
   }
   body.control-room .home-mobile-menu-toggle::after{content:"MENI";font:750 10px/1 var(--mono);letter-spacing:.3px}
   body.control-room .home-mobile-menu-toggle svg,body.control-room[data-view="search"] .home-mobile-menu-toggle svg{width:19px;height:19px;flex:none}
-  body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"]) .home-mobile-menu-toggle[aria-expanded="true"]{background:#A8B7A3}
+  body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"]) .home-mobile-menu-toggle[aria-expanded="true"]{background:#D8DDD4}
   body.control-room.has-home-menu .app-header.home-mobile-menu-open #index-primary-nav{background:transparent;gap:5px;margin-top:12px}
   body.control-room .app-header #index-primary-nav :is(a,button),
   body.control-room:is([data-view="recommendation"],[data-view="quote"]) .app-header #index-primary-nav .control-nav-search{
@@ -621,7 +621,7 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room .app-header :where(button,a):focus-visible{outline:2px solid #A8B7A3;outline-offset:3px}
 }
 @media screen and (max-width:359px){
-  body.control-room .header-inner,body.control-room[data-view="search"] .header-inner{padding-inline:16px;column-gap:5px}
+  body.control-room .header-inner,body.control-room[data-view="search"] .header-inner{padding-inline:8px;column-gap:5px}
   body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"]) .home-mobile-menu-toggle{min-width:65px;padding-inline:6px;gap:4px}
   body.control-room .app-header.home-mobile-menu-open #index-primary-nav :is(a,button){font-size:10px!important;padding-inline:4px!important}
 }
