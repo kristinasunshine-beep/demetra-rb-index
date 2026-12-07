@@ -1152,7 +1152,7 @@ body.control-room .offer-picker-option .offer-picker-select.is-selected{backgrou
 body.control-room .offer-picker-option .offer-picker-select:focus-visible{outline:none}
 body.control-room #plant-dialog-content:not(:has(.offer-picker-option:hover)) .offer-picker-option .offer-picker-select:focus-visible{outline:2px solid #FA593B;outline-offset:-2px}
 </style>
-    <link rel="stylesheet" href="./assets/index-editorial.css?v=forest-apricot-20261207">
+    <link rel="stylesheet" href="./assets/index-editorial.css?v=forest-apricot-home-20261207">
   </head>
   <body class="control-room" data-view="search">
     <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none">
@@ -1174,7 +1174,10 @@ body.control-room #plant-dialog-content:not(:has(.offer-picker-option:hover)) .o
         </a>
         <div class="rail-divider"></div>
         <div class="rail-caption">RADNI PROSTOR / NAVIGACIJA</div>
-        <nav class="header-actions" aria-label="Alati kataloga">
+        <button class="home-mobile-menu-toggle" id="home-mobile-menu-toggle" type="button" aria-label="Otvori meni" aria-expanded="false" aria-controls="index-primary-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+        <nav class="header-actions" id="index-primary-nav" aria-label="Alati kataloga">
           <a href="#search" class="control-nav-search is-current" data-action="navigate" data-view="search" aria-current="page"><span class="nav-num">01</span> Pretraga</a>
           <button id="open-quick-recommendation" type="button" class="quick-nav" aria-controls="quick-recommendation-view" aria-expanded="false"><span class="nav-num">02</span> Brza preporuka</button>
           <button id="open-my-quote" type="button" class="my-quote-nav" data-action="open-my-quote" aria-controls="my-quote-view" aria-expanded="false"><span class="nav-num">03</span> Moja ponuda <span id="my-quote-count" aria-hidden="true">(0)</span></button>
@@ -2577,5 +2580,48 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
   });
 }
 </script>
-</body>
+<script>
+    (() => {
+      const body = document.body;
+      const toggle = document.getElementById('home-mobile-menu-toggle');
+      const nav = document.getElementById('index-primary-nav');
+      const header = toggle?.closest('.app-header');
+      const field = document.getElementById('plant-search');
+      if (!toggle || !nav || !header) return;
+      const mobile = window.matchMedia('(max-width: 760px)');
+      const originalPlaceholder = field?.getAttribute('placeholder');
+      const isHomeMobile = () => mobile.matches && body.dataset.view === 'search';
+      function setOpen(open, restoreFocus = false) {
+        open = !!open && isHomeMobile();
+        header.classList.toggle('home-mobile-menu-open', open);
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Zatvori meni' : 'Otvori meni');
+        if (restoreFocus && isHomeMobile()) toggle.focus();
+      }
+      function sync() {
+        setOpen(false);
+        if (field && originalPlaceholder) field.placeholder = isHomeMobile() ? 'Pretraga biljke…' : originalPlaceholder;
+      }
+      toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+      nav.addEventListener('click', event => {
+        if (event.target.closest('a,button')) setOpen(false);
+      });
+      header.querySelector('.brand')?.addEventListener('click', () => setOpen(false));
+      document.addEventListener('click', event => {
+        if (!header.contains(event.target)) setOpen(false);
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+          event.preventDefault();
+          setOpen(false, true);
+        }
+      });
+      if (mobile.addEventListener) mobile.addEventListener('change', sync);
+      else mobile.addListener(sync);
+      new MutationObserver(sync).observe(body, {attributes:true, attributeFilter:['data-view']});
+      body.classList.add('has-home-menu');
+      sync();
+    })();
+    </script>
+  </body>
 </html>
