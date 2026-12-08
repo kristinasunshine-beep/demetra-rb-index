@@ -1153,7 +1153,7 @@ body.control-room .offer-picker-option .offer-picker-select.is-selected{backgrou
 body.control-room .offer-picker-option .offer-picker-select:focus-visible{outline:none}
 body.control-room #plant-dialog-content:not(:has(.offer-picker-option:hover)) .offer-picker-option .offer-picker-select:focus-visible{outline:2px solid #FA593B;outline-offset:-2px}
 </style>
-    <link rel="stylesheet" href="./assets/index-editorial.css?v=control-dock-sage-20261208">
+    <link rel="stylesheet" href="./assets/index-editorial.css?v=fluid-mobile-dock-20261208">
   </head>
   <body class="control-room" data-view="search">
     <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none">
@@ -2624,5 +2624,64 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
       sync();
     })();
     </script>
+  <script>
+(() => {
+  const body = document.body;
+  const nav = document.getElementById('index-primary-nav');
+  const popup = document.getElementById('search-popup');
+  const field = document.getElementById('plant-search');
+  if (!nav || !popup || !field) return;
+  const mobile = matchMedia('(max-width:760px)');
+  const viewport = window.visualViewport;
+  let frame = 0;
+  function syncDock() {
+    frame = 0;
+    const style = body.style;
+    if (!mobile.matches) {
+      ['--dock-adaptive-top','--dock-adaptive-bottom','--dock-suggestions-max'].forEach(p => style.removeProperty(p));
+      return;
+    }
+    const top = viewport ? viewport.offsetTop : 0;
+    const bottom = top + (viewport ? viewport.height : window.innerHeight);
+    const height = nav.getBoundingClientRect().height || 52;
+    const gap = 8;
+    const dockBottom = bottom - height - 12;
+    const open = body.dataset.view === 'search' && !popup.hidden;
+    let target = dockBottom;
+    if (open) {
+      const fieldBottom = field.getBoundingClientRect().bottom;
+      let rect = popup.getBoundingClientRect();
+      if (document.activeElement === field && fieldBottom > dockBottom - 66) {
+        window.scrollBy(0, fieldBottom - (dockBottom - 90));
+        rect = popup.getBoundingClientRect();
+      }
+      const available = Math.max(44, dockBottom - rect.top - gap);
+      style.setProperty('--dock-suggestions-max', available + 'px');
+      rect = popup.getBoundingClientRect();
+      target = Math.min(dockBottom, Math.max(top + gap, rect.bottom + gap));
+    } else {
+      style.removeProperty('--dock-suggestions-max');
+    }
+    style.setProperty('--dock-adaptive-top', Math.max(top + gap, target) + 'px');
+    style.setProperty('--dock-adaptive-bottom', 'auto');
+  }
+  function schedule() { if (!frame) frame = requestAnimationFrame(syncDock); }
+  new MutationObserver(schedule).observe(popup, {attributes:true,attributeFilter:['hidden'],childList:true,subtree:true});
+  new MutationObserver(schedule).observe(body,{attributes:true,attributeFilter:['data-view']});
+  if (window.ResizeObserver) {
+    const observer = new ResizeObserver(schedule);
+    observer.observe(popup);
+    observer.observe(field);
+  }
+  window.addEventListener('resize',schedule,{passive:true});
+  window.addEventListener('scroll',schedule,{passive:true});
+  viewport?.addEventListener('resize',schedule,{passive:true});
+  viewport?.addEventListener('scroll',schedule,{passive:true});
+  field.addEventListener('focus',schedule);
+  field.addEventListener('blur',schedule);
+  mobile.addEventListener?.('change',schedule);
+  schedule();
+})();
+</script>
   </body>
 </html>
