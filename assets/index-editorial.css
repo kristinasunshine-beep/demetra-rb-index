@@ -633,3 +633,40 @@ body.control-room .record-footer-mark .control-hero-mark{
     --apricot:#FA593B;--apricot-hover:#FF795D;--accent-text:#A83724;
   }
 }
+
+/* 10 — Vertical mobile navigation and fully visible search watermark.
+   Keep the approved floating header, existing menu actions and normal document flow. */
+@media screen and (max-width:760px){
+  body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"]) .home-mobile-menu-toggle{
+    min-width:104px;padding-inline:14px;gap:9px;
+  }
+  body.control-room.has-home-menu .app-header.home-mobile-menu-open #index-primary-nav{
+    display:grid;grid-template-columns:minmax(0,1fr);grid-auto-flow:row;
+    grid-column:1/-1;width:100%;min-width:0;position:static;inset:auto;
+    margin:12px 0 0;padding:0;gap:5px;
+  }
+  body.control-room .app-header.home-mobile-menu-open #index-primary-nav :is(a,button){
+    display:flex;flex-direction:row;align-items:center;justify-content:flex-start;
+    gap:12px;min-height:48px!important;padding:12px 14px!important;
+    font:600 13px/1.25 var(--sans)!important;white-space:normal!important;
+  }
+  body.control-room .app-header.home-mobile-menu-open #index-primary-nav :is(a,button)>.nav-num{
+    flex:0 0 24px;width:24px;min-width:24px;font:600 11px/1 var(--mono);
+  }
+  body.control-room .app-header.home-mobile-menu-open #index-primary-nav #my-quote-count{
+    position:static;inset:auto;max-width:none;margin:0 0 0 auto;flex:0 0 auto;font:600 11px/1.3 var(--mono);
+  }
+  body.control-room[data-view="search"] #search-intro .control-hero-mark{
+    left:0;right:auto;top:0;bottom:0;
+    width:min(100%,340px);height:100%;max-width:100%;aspect-ratio:auto;
+    color:#FA593B;opacity:.075;
+  }
+  body.control-room[data-view="search"] #search-intro .control-hero-mark svg{
+    display:block;width:100%;height:100%;
+  }
+}
+@media screen and (max-width:359px){
+  body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"]) .home-mobile-menu-toggle{
+    min-width:88px;padding-inline:9px;gap:6px;
+  }
+}
