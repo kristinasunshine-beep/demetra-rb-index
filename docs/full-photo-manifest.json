@@ -20876,6 +20876,72 @@
       "sha256": "ab515bfff4f69ab79de0af59e7f4a4df62f6448d15276e98b9b7e339edc75d01",
       "checkedAt": "2026-12-06T18:04:19Z",
       "matchLevel": "exact"
+    },
+    "plant-reviewed-9ae8c499f41db06d4e46": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "innocenti-mangoni",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1635502393-scaled.jpg",
+      "sourceUrl": "https://innocentiemangonipiante.it/en/picea-pungens-super-blue/",
+      "matchedName": "Picea pungens 'Super Blue'",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Picea pungens 'Super Blue'"
+      },
+      "imageHosts": [
+        "innocentiemangonipiante.it"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "picea pungens super blue",
+      "latinName": "Picea pungens 'Super Blue'",
+      "image": "assets/biljke/reference-7ecb9b0d1558a02daa829ef0.jpg",
+      "sha256": "7ecb9b0d1558a02daa829ef080a84ee9f9f24542232e88899ffe881880165ea6",
+      "checkedAt": "2026-12-08T02:26:13Z",
+      "matchLevel": "exact"
+    },
+    "plant-cd6a1900e36428": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "innocenti-mangoni",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-admin/admin-ajax.php?action=kernel&p=image&src=%7B%22file%22%3A%22wp-content%2Fuploads%2F2026%2F12%2Fphormium-special-red.webp%22%2C%22thumbnail%22%3A%22%2C%2C%22%7D&hash=e140d05c",
+      "sourceUrl": "https://innocentiemangonipiante.it/en/phormium-special-red/",
+      "matchedName": "Phormium 'Special Red'",
+      "identityEvidence": {
+        "method": "exact_product_image_alt",
+        "canonicalName": "Phormium 'Special Red'"
+      },
+      "imageHosts": [
+        "innocentiemangonipiante.it"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "phormium special red",
+      "latinName": "Phormium 'Special Red'",
+      "image": "assets/biljke/reference-8a787f69ec154a6ce85e7fa2.jpg",
+      "sha256": "8a787f69ec154a6ce85e7fa2d67e997831f076ccb8d9695d999bdc9cc14867c8",
+      "checkedAt": "2026-12-08T02:28:26Z",
+      "matchLevel": "exact"
+    },
+    "plant-68aef8a8ff08a4": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "innocenti-mangoni",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-admin/admin-ajax.php?action=kernel&p=image&src=%7B%22file%22%3A%22wp-content%2Fuploads%2F2026%2F12%2Fhamamelis-x-intermedia-westerstede.webp%22%2C%22thumbnail%22%3A%22%2C%2C%22%7D&hash=0c4852a3",
+      "sourceUrl": "https://innocentiemangonipiante.it/hamamelis-x-intermedia-westerstede/",
+      "matchedName": "Hamamelis × intermedia 'Westerstede'",
+      "identityEvidence": {
+        "method": "exact_product_image_alt",
+        "canonicalName": "Hamamelis × intermedia 'Westerstede'"
+      },
+      "imageHosts": [
+        "innocentiemangonipiante.it"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "hamamelis x intermedia westerstede",
+      "latinName": "Hamamelis × intermedia 'Westerstede'",
+      "image": "assets/biljke/reference-206dec4033756ee255ab4492.jpg",
+      "sha256": "206dec4033756ee255ab4492b3f7c90d714db3c707a9754bff4142824020970c",
+      "checkedAt": "2026-12-08T02:30:24Z",
+      "matchLevel": "exact"
     }
   },
   "retiredReferences": {

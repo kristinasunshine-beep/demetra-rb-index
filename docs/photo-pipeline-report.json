@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1086,
+  "requests": 1081,
   "workers": 8,
   "events": [],
   "sourceHealth": {
@@ -36,8 +36,8 @@
       "stopped": false
     },
     "commons.wikimedia.org": {
-      "requests": 292,
-      "succeeded": 292,
+      "requests": 290,
+      "succeeded": 290,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -50,15 +50,15 @@
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 27,
-      "succeeded": 27,
+      "requests": 26,
+      "succeeded": 26,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 72,
-      "succeeded": 66,
+      "requests": 70,
+      "succeeded": 64,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -84,14 +84,14 @@
       "httpErrors": {},
       "stopped": false
     },
-    "www.lve-baumschule.de": {
+    "biojela.rs": {
       "requests": 2,
       "succeeded": 2,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
-    "biojela.rs": {
+    "www.lve-baumschule.de": {
       "requests": 2,
       "succeeded": 2,
       "retries": 0,
@@ -101,11 +101,11 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-07T08:46:09Z",
+    "checkedAt": "2026-12-08T02:30:33Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
-    "plantsWithPhoto": 804,
+    "plantsWithPhoto": 807,
     "plantsWithoutPhoto": [
       {
         "plantId": "plant-9030e7f16d3409",
@@ -534,10 +534,6 @@
       {
         "plantId": "plant-7bc25fa3e9be8a",
         "latinName": "Philodendron xanadu"
-      },
-      {
-        "plantId": "plant-cd6a1900e36428",
-        "latinName": "Phormium 'Special Red'"
       },
       {
         "plantId": "plant-92631072292c87",
@@ -1064,10 +1060,6 @@
         "latinName": "Hamamelis × intermedia 'Pallida'"
       },
       {
-        "plantId": "plant-68aef8a8ff08a4",
-        "latinName": "Hamamelis × intermedia 'Westerstede'"
-      },
-      {
         "plantId": "plant-d3c3152986d7fb",
         "latinName": "Hamamelis × intermedia 'Yamina'"
       },
@@ -1204,19 +1196,15 @@
         "latinName": "Cupressocyparis leylandii 'Tweeduizendéén'"
       },
       {
-        "plantId": "plant-reviewed-9ae8c499f41db06d4e46",
-        "latinName": "Picea pungens 'Super Blue'"
-      },
-      {
         "plantId": "plant-reviewed-59c6c6451cfd03e8a686",
         "latinName": "Cornus 'Eddie's White Wonder'"
       }
     ],
-    "coveragePercent": 74.44,
+    "coveragePercent": 74.72,
     "activeOffers": 5971,
-    "remainingOffers": 578
+    "remainingOffers": 574
   },
   "nonPhotoDataUnchanged": true,
-  "newlyVerified": 0,
+  "newlyVerified": 3,
   "refreshCandidates": 0
 }

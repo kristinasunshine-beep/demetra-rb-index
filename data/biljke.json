@@ -10227,7 +10227,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-8a787f69ec154a6ce85e7fa2.jpg",
+        "sourceUrl": "https://innocentiemangonipiante.it/en/phormium-special-red/"
+      }
     },
     {
       "id": "plant-26ecdce6d09310",
@@ -13188,7 +13192,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-206dec4033756ee255ab4492.jpg",
+        "sourceUrl": "https://innocentiemangonipiante.it/hamamelis-x-intermedia-westerstede/"
+      }
     },
     {
       "id": "plant-d3c3152986d7fb",
@@ -14522,7 +14530,11 @@
       "searchAliases": [
         "Picea pungens Super Blue"
       ],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-7ecb9b0d1558a02daa829ef0.jpg",
+        "sourceUrl": "https://innocentiemangonipiante.it/en/picea-pungens-super-blue/"
+      }
     },
     {
       "id": "plant-reviewed-49f3a2bc0b6e5f39d21b",

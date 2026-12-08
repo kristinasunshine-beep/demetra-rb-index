@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-07T08:46:09Z",
+  "checkedAt": "2026-12-08T02:30:33Z",
   "status": "partial",
   "plants": 1080,
   "plantsInventoried": 1080,
-  "plantsWithPhoto": 804,
+  "plantsWithPhoto": 807,
   "plantsWithoutPhoto": [
     {
       "plantId": "plant-9030e7f16d3409",
@@ -433,10 +433,6 @@
     {
       "plantId": "plant-7bc25fa3e9be8a",
       "latinName": "Philodendron xanadu"
-    },
-    {
-      "plantId": "plant-cd6a1900e36428",
-      "latinName": "Phormium 'Special Red'"
     },
     {
       "plantId": "plant-92631072292c87",
@@ -963,10 +959,6 @@
       "latinName": "Hamamelis × intermedia 'Pallida'"
     },
     {
-      "plantId": "plant-68aef8a8ff08a4",
-      "latinName": "Hamamelis × intermedia 'Westerstede'"
-    },
-    {
       "plantId": "plant-d3c3152986d7fb",
       "latinName": "Hamamelis × intermedia 'Yamina'"
     },
@@ -1103,15 +1095,11 @@
       "latinName": "Cupressocyparis leylandii 'Tweeduizendéén'"
     },
     {
-      "plantId": "plant-reviewed-9ae8c499f41db06d4e46",
-      "latinName": "Picea pungens 'Super Blue'"
-    },
-    {
       "plantId": "plant-reviewed-59c6c6451cfd03e8a686",
       "latinName": "Cornus 'Eddie's White Wonder'"
     }
   ],
-  "coveragePercent": 74.44,
+  "coveragePercent": 74.72,
   "activeOffers": 5971,
-  "remainingOffers": 578
+  "remainingOffers": 574
 }
