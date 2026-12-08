@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1081,
+  "requests": 1057,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 294,
-      "succeeded": 293,
+      "requests": 291,
+      "succeeded": 290,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,23 +21,23 @@
       }
     },
     "www.willaert.be": {
-      "requests": 293,
-      "succeeded": 293,
+      "requests": 290,
+      "succeeded": 290,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
       "requestIntervalSeconds": 1.0
     },
     "catalogue.vannuccipiante.it": {
-      "requests": 19,
-      "succeeded": 19,
+      "requests": 18,
+      "succeeded": 18,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "commons.wikimedia.org": {
-      "requests": 290,
-      "succeeded": 290,
+      "requests": 289,
+      "succeeded": 289,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -52,13 +52,6 @@
     "webshop.vannuccipiante.it": {
       "requests": 26,
       "succeeded": 26,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "innocentiemangonipiante.it": {
-      "requests": 70,
-      "succeeded": 64,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -84,6 +77,13 @@
       "httpErrors": {},
       "stopped": false
     },
+    "innocentiemangonipiante.it": {
+      "requests": 54,
+      "succeeded": 48,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
+    },
     "biojela.rs": {
       "requests": 2,
       "succeeded": 2,
@@ -101,7 +101,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-08T02:30:33Z",
+    "checkedAt": "2026-12-08T15:50:40Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
@@ -1205,6 +1205,6 @@
     "remainingOffers": 574
   },
   "nonPhotoDataUnchanged": true,
-  "newlyVerified": 3,
+  "newlyVerified": 0,
   "refreshCandidates": 0
 }
