@@ -765,15 +765,41 @@ body.control-room .record-footer-mark .control-hero-mark{
     padding-bottom:calc(var(--dock-height) + var(--dock-bottom) + 34px)!important;
     min-height:calc(100dvh - 84px);
   }
-  /* Leave the full viewport to the search field while the keyboard is active. */
-  body.control-room[data-view="search"]:has(#plant-search:focus) #index-primary-nav{
-    visibility:hidden;
-  }
   /* Botanical watermark: large, right-aligned and fully within the hero.
      The SVG's native viewBox is preserved without clipping or distortion. */
   body.control-room[data-view="search"] #search-intro .control-hero-mark{
     left:auto;right:0;top:0;bottom:0;
     width:min(82%,340px);height:100%;max-width:100%;
     color:#FA593B;opacity:.075;
+  }
+}
+
+/* 13 — Fluid mobile dock: compact controls follow the live suggestion ledger.
+   Visual viewport coordinates keep the navigation above the virtual keyboard. */
+@media screen and (max-width:760px){
+  body.control-room{--dock-height:52px}
+  body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"]) .app-header #index-primary-nav{
+    top:var(--dock-adaptive-top,auto);
+    bottom:var(--dock-adaptive-bottom,var(--dock-bottom));
+    visibility:visible;
+  }
+  body.control-room.has-home-menu .app-header #index-primary-nav > :is(a,button){
+    gap:3px;padding:4px 2px!important;
+    font:600 clamp(10px,2.8vw,12px)/1.15 var(--sans)!important;
+  }
+  body.control-room.has-home-menu .app-header #index-primary-nav > :is(a,button)::before{
+    width:18px;height:18px;flex-basis:18px;
+  }
+  body.control-room.has-home-menu .app-header #index-primary-nav #my-quote-count{
+    top:3px;right:5px;
+  }
+  body.control-room[data-view="search"] #search-popup:not([hidden]){
+    box-sizing:border-box;
+    max-height:var(--dock-suggestions-max,none);
+    overflow-y:auto;overscroll-behavior-y:contain;
+    background:#fff;
+  }
+  body.control-room[data-view="search"] #search-popup .suggestion{
+    min-height:44px;padding-block:7px;
   }
 }
