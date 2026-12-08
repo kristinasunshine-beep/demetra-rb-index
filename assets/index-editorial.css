@@ -759,12 +759,6 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room.has-home-menu .app-header #index-primary-nav > :is(a,button):focus-visible{
     outline:2px solid #FFFFFF;outline-offset:-4px;
   }
-  body.control-room[data-view="search"] #main.workspace,
-  body.control-room[data-view="recommendation"] #quick-recommendation-view,
-  body.control-room[data-view="quote"] #my-quote-view{
-    padding-bottom:calc(var(--dock-height) + var(--dock-bottom) + 34px)!important;
-    min-height:calc(100dvh - 84px);
-  }
   /* Botanical watermark: large, right-aligned and fully within the hero.
      The SVG's native viewBox is preserved without clipping or distortion. */
   body.control-room[data-view="search"] #search-intro .control-hero-mark{
@@ -774,13 +768,10 @@ body.control-room .record-footer-mark .control-hero-mark{
   }
 }
 
-/* 13 — Fluid mobile dock: compact controls follow the live suggestion ledger.
-   Visual viewport coordinates keep the navigation above the virtual keyboard. */
+/* 13 — Compact mobile navigation controls. */
 @media screen and (max-width:760px){
   body.control-room{--dock-height:52px}
   body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"]) .app-header #index-primary-nav{
-    top:var(--dock-adaptive-top,auto);
-    bottom:var(--dock-adaptive-bottom,var(--dock-bottom));
     visibility:visible;
   }
   body.control-room.has-home-menu .app-header #index-primary-nav > :is(a,button){
@@ -795,11 +786,36 @@ body.control-room .record-footer-mark .control-hero-mark{
   }
   body.control-room[data-view="search"] #search-popup:not([hidden]){
     box-sizing:border-box;
-    max-height:var(--dock-suggestions-max,none);
+    max-height:55dvh;
     overflow-y:auto;overscroll-behavior-y:contain;
     background:#fff;
   }
   body.control-room[data-view="search"] #search-popup .suggestion{
     min-height:44px;padding-block:7px;
+  }
+}
+
+/* 14 — Header navigation: three compact controls directly below the wordmark.
+   In normal page flow, never overlay the search suggestions. */
+@media screen and (max-width:760px){
+  body.control-room .app-header,body.control-room[data-view="search"] .app-header{
+    background:transparent;
+  }
+  body.control-room .header-inner,body.control-room[data-view="search"] .header-inner{
+    padding:0;grid-template-columns:minmax(0,1fr);row-gap:6px;
+  }
+  body.control-room .app-header .brand,body.control-room[data-view="search"] .app-header .brand{
+    box-sizing:border-box;width:100%;max-width:none;min-width:0;
+    padding:14px max(10px,calc(var(--index-gutter) - 12px));
+    min-height:72px;background:#041D10;color:#fff;justify-self:stretch;
+  }
+  body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"]) .app-header #index-primary-nav{
+    display:grid!important;position:static;inset:auto;
+    grid-column:1/-1;justify-self:stretch;width:100%;min-width:0;max-width:none;
+    margin:0;padding:0;grid-template-columns:repeat(3,minmax(0,1fr));
+    grid-auto-rows:var(--dock-height);gap:0;z-index:auto;visibility:visible;
+  }
+  body.control-room[data-view="search"] .workspace{
+    min-height:calc(100dvh - 142px);
   }
 }
