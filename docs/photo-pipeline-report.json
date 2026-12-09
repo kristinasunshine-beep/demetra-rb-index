@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1057,
+  "requests": 1055,
   "workers": 8,
   "events": [],
   "sourceHealth": {
@@ -50,11 +50,19 @@
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 26,
-      "succeeded": 26,
+      "requests": 24,
+      "succeeded": 23,
       "retries": 0,
-      "httpErrors": {},
-      "stopped": false
+      "httpErrors": {
+        "503": 1
+      },
+      "stopped": true,
+      "lastFailure": {
+        "source": "https://webshop.vannuccipiante.it/product/liquidambar-styraciflua-gum-ball/",
+        "reason": "http_error",
+        "detail": "Source returned HTTP 503.",
+        "httpStatus": 503
+      }
     },
     "www.vdberk.com": {
       "requests": 2,
@@ -63,16 +71,16 @@
       "httpErrors": {},
       "stopped": false
     },
-    "www.lorberg.com": {
-      "requests": 33,
-      "succeeded": 33,
+    "smitsbv.nl": {
+      "requests": 6,
+      "succeeded": 6,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
-    "smitsbv.nl": {
-      "requests": 6,
-      "succeeded": 6,
+    "www.lorberg.com": {
+      "requests": 33,
+      "succeeded": 33,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -101,7 +109,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-08T15:50:40Z",
+    "checkedAt": "2026-12-09T02:05:27Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
