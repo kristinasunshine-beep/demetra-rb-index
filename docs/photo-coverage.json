@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-09T02:05:27Z",
+  "checkedAt": "2026-12-09T18:13:54Z",
   "status": "partial",
   "plants": 1080,
   "plantsInventoried": 1080,
-  "plantsWithPhoto": 807,
+  "plantsWithPhoto": 808,
   "plantsWithoutPhoto": [
     {
       "plantId": "plant-9030e7f16d3409",
@@ -545,10 +545,6 @@
     {
       "plantId": "plant-b7d7f967c5af0d",
       "latinName": "Ginkgo biloba 'Menhir'"
-    },
-    {
-      "plantId": "plant-c366d96244df9d",
-      "latinName": "Hamamelis × intermedia 'Ruby Glow'"
     },
     {
       "plantId": "plant-047658d0d1d3cb",
@@ -1099,7 +1095,7 @@
       "latinName": "Cornus 'Eddie's White Wonder'"
     }
   ],
-  "coveragePercent": 74.72,
+  "coveragePercent": 74.81,
   "activeOffers": 5971,
-  "remainingOffers": 574
+  "remainingOffers": 573
 }

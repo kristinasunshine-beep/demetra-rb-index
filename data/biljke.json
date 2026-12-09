@@ -11210,7 +11210,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-bc3c44d1bef9b4a0693b5ea8.jpg",
+        "sourceUrl": "https://innocentiemangonipiante.it/en/hamamelis-x-intermedia-ruby-glow/"
+      }
     },
     {
       "id": "plant-4ba213b505262b",

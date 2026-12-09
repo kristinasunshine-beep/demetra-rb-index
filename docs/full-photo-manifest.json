@@ -20942,6 +20942,28 @@
       "sha256": "206dec4033756ee255ab4492b3f7c90d714db3c707a9754bff4142824020970c",
       "checkedAt": "2026-12-08T02:30:24Z",
       "matchLevel": "exact"
+    },
+    "plant-c366d96244df9d": {
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "innocenti-mangoni",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/hamamelis-x-intermedia-ruby-glow.webp",
+      "sourceUrl": "https://innocentiemangonipiante.it/en/hamamelis-x-intermedia-ruby-glow/",
+      "matchedName": "Hamamelis × intermedia 'Ruby Glow'",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Hamamelis × intermedia 'Ruby Glow'"
+      },
+      "imageHosts": [
+        "innocentiemangonipiante.it"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "hamamelis x intermedia ruby glow",
+      "latinName": "Hamamelis × intermedia 'Ruby Glow'",
+      "image": "assets/biljke/reference-bc3c44d1bef9b4a0693b5ea8.jpg",
+      "sha256": "bc3c44d1bef9b4a0693b5ea86804c60b3b39e23b9f18d0b61d72c710f87bf11a",
+      "checkedAt": "2026-12-09T18:13:14Z",
+      "matchLevel": "exact"
     }
   },
   "retiredReferences": {
