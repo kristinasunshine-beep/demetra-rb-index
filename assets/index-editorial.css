@@ -855,10 +855,14 @@ body.control-room .record-offer-pickers .offer-picker-chevron{
   }
 }
 
-/* Sage offer action: retain a distinct pale state for offers already added. */
-body.control-room .record-offer-pickers .offer-picker-quote-add:not(.is-added):not(:disabled){
-  background:#A8B7A3!important;border-color:#A8B7A3!important;color:#041D10!important;
+/* Precisely target only the add-to-quote button inside the plant record. */
+body.control-room #plant-dialog-content .record-offer-pickers button.offer-picker-quote-add[data-action="add-to-quote"]:not(.is-added):not(:disabled){
+  background:#A8B7A3!important;
+  border-color:#A8B7A3!important;
+  color:#FFFFFF!important;
 }
-body.control-room .record-offer-pickers .offer-picker-quote-add:not(.is-added):not(:disabled):is(:hover,:focus-visible){
-  background:#B9C6B5!important;border-color:#B9C6B5!important;color:#041D10!important;
+body.control-room #plant-dialog-content .record-offer-pickers button.offer-picker-quote-add[data-action="add-to-quote"]:not(.is-added):not(:disabled):is(:hover,:focus-visible){
+  background:#B9C6B5!important;
+  border-color:#B9C6B5!important;
+  color:#FFFFFF!important;
 }
