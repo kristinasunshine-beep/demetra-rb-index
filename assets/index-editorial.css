@@ -857,12 +857,12 @@ body.control-room .record-offer-pickers .offer-picker-chevron{
 
 /* Precisely target only the add-to-quote button inside the plant record. */
 body.control-room #plant-dialog-content .record-offer-pickers button.offer-picker-quote-add[data-action="add-to-quote"]:not(.is-added):not(:disabled){
-  background:#A8B7A3!important;
-  border-color:#A8B7A3!important;
+  background:#6D8068!important;
+  border-color:#6D8068!important;
   color:#FFFFFF!important;
 }
 body.control-room #plant-dialog-content .record-offer-pickers button.offer-picker-quote-add[data-action="add-to-quote"]:not(.is-added):not(:disabled):is(:hover,:focus-visible){
-  background:#B9C6B5!important;
-  border-color:#B9C6B5!important;
+  background:#5E7259!important;
+  border-color:#5E7259!important;
   color:#FFFFFF!important;
 }
