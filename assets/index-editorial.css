@@ -832,3 +832,15 @@ body.control-room .record-footer-mark .control-hero-mark{
     background:#B9C6B5!important;color:var(--forest)!important;border-color:#B9C6B5!important;
   }
 }
+
+/* 16 — Desktop empty quote: larger, more legible primary action. */
+@media screen and (min-width:761px){
+  body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]{
+    box-sizing:border-box;min-width:186px;min-height:48px;padding:12px 22px;
+    font:600 14px/1.3 var(--mono);color:#FFFFFF!important;
+  }
+  body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]:hover,
+  body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]:focus-visible{
+    color:#FFFFFF!important;
+  }
+}
