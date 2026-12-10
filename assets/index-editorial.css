@@ -819,3 +819,16 @@ body.control-room .record-footer-mark .control-hero-mark{
     min-height:calc(100dvh - 142px);
   }
 }
+
+/* 15 — Desktop: sage recommendation navigation card, matching the mobile identity. */
+@media screen and (min-width:761px){
+  body.control-room .app-header #index-primary-nav #open-quick-recommendation{
+    background:var(--sage)!important;color:var(--forest)!important;border-color:var(--sage)!important;
+  }
+  body.control-room .app-header #index-primary-nav #open-quick-recommendation>.nav-num{
+    color:var(--forest)!important;
+  }
+  body.control-room .app-header #index-primary-nav #open-quick-recommendation:hover{
+    background:#B9C6B5!important;color:var(--forest)!important;border-color:#B9C6B5!important;
+  }
+}
