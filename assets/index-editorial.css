@@ -53,7 +53,7 @@ body.control-room .recommend-navigation button:not(:disabled),body.control-room 
 body.control-room .recommend-navigation button:not(:disabled):hover,body.control-room #recommend-pagination button:not(:disabled):hover{background:#294437;border-color:#294437;color:#fff}
 body.control-room .search-popup .suggestion:hover,body.control-room .search-popup .suggestion.selected{background:#FFF0E5}
 body.control-room[data-view="search"] .search-popup .suggestion:hover,body.control-room[data-view="search"] .search-popup .suggestion.selected{background:#FFF0E5}
-body.control-room .record-offer-pickers .offer-picker-chevron{border-right-color:#B66539;border-bottom-color:#B66539}
+body.control-room .record-offer-pickers .offer-picker-chevron{border-right-color:#FA593B;border-bottom-color:#FA593B}
 body.control-room .record-offer-pickers .offer-picker-option-index{color:var(--accent-text)}
 /* Preserve the deliberately requested red selection indicator in offer records;
    light apricot is a design/action accent, not an error or selection state. */
@@ -842,5 +842,15 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]:hover,
   body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]:focus-visible{
     color:#FFFFFF!important;
+  }
+}
+
+/* 17 — Restore original coral and strengthen supplier dropdown chevrons. */
+body.control-room .record-offer-pickers .offer-picker-chevron{
+  border-right:5px solid #FA593B;border-bottom:5px solid #FA593B;
+}
+@media screen and (max-width:760px){
+  body.control-room .record-offer-pickers .offer-picker-chevron{
+    border-right-width:4px;border-bottom-width:4px;
   }
 }
