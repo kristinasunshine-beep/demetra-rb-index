@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "plants": {
     "plant-00339b9c73cb8d": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642086614.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/morus-alba.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/morus-alba/",
       "matchedName": "Morus alba",
       "identityEvidence": {
@@ -14,17 +14,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "morus alba",
       "latinName": "Morus alba",
-      "image": "assets/biljke/reference-fc5724abeee161d703c3e77a.jpg",
-      "sha256": "fc5724abeee161d703c3e77a57c99346a910558f6dd12a55430bf93f2dabbf67",
-      "checkedAt": "2026-11-10T09:59:04Z",
-      "matchLevel": "exact",
-      "taxonKey": "morus alba"
+      "image": "assets/biljke/reference-10aee933d0f7faaa69d37117.jpg",
+      "sha256": "10aee933d0f7faaa69d37117973c0d79c31faa5fc644e7b28a042ec3bbf604f1",
+      "checkedAt": "2026-12-11T06:07:46Z",
+      "matchLevel": "exact"
     },
     "plant-0110deb474ec57": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/8790/Ribes-uva-crispa-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2153/ribes-uva-crispa",
@@ -36,19 +36,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "ribes uva crispa",
       "latinName": "Ribes uva-crispa",
       "image": "assets/biljke/reference-3c24e29bb824f2470512d0ea.jpg",
       "sha256": "3c24e29bb824f2470512d0ea9fb727d8c31ae8002bc3ad5edc5c4f723952976f",
-      "checkedAt": "2026-11-10T09:59:05Z",
-      "matchLevel": "exact",
-      "taxonKey": "ribes uva crispa"
+      "checkedAt": "2026-12-11T06:07:40Z",
+      "matchLevel": "exact"
     },
     "plant-0162fff99b173d": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642764911.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/ulmus-glabra-pendula.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/ulmus-glabra-pendula/",
       "matchedName": "Ulmus glabra 'Pendula'",
       "identityEvidence": {
@@ -58,14 +58,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "ulmus glabra pendula",
       "latinName": "Ulmus glabra 'Pendula'",
-      "image": "assets/biljke/reference-e270b200cdd952533e3b43cf.jpg",
-      "sha256": "e270b200cdd952533e3b43cf04b00f40aa92bff3db34c2416e5c242eb881852b",
-      "checkedAt": "2026-11-10T09:59:07Z",
-      "matchLevel": "exact",
-      "taxonKey": "ulmus glabra pendula"
+      "image": "assets/biljke/reference-dd9b853e06b957ea83b4da2e.jpg",
+      "sha256": "dd9b853e06b957ea83b4da2e67edc670650857a16822cd5e368c41143fff8a98",
+      "checkedAt": "2026-12-11T06:07:54Z",
+      "matchLevel": "exact"
     },
     "plant-022d6a0c76b4f1": {
       "provider": "supplying_nursery",
@@ -80,17 +80,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pinus sylvestris",
       "latinName": "Pinus sylvestris",
       "image": "assets/biljke/reference-a2cbd012b4168b884198e6f7.jpg",
       "sha256": "a2cbd012b4168b884198e6f736a379259b982af6a89029e49c8c766e05e6802b",
-      "checkedAt": "2026-11-10T09:59:08Z",
-      "matchLevel": "exact",
-      "taxonKey": "pinus sylvestris"
+      "checkedAt": "2026-12-11T06:07:44Z",
+      "matchLevel": "exact"
     },
     "plant-02331224c7eab5": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/5801/Euonymus-fortunei-Minimus-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/922/euonymus-fortunei-minimus",
@@ -102,19 +102,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "euonymus fortunei minimus",
       "latinName": "Euonymus fortunei 'Minimus'",
       "image": "assets/biljke/reference-a40e652ef9b98e9f7b265930.jpg",
       "sha256": "a40e652ef9b98e9f7b265930a8273cd654949283be6ff84509b834d784a913b3",
-      "checkedAt": "2026-11-10T09:59:09Z",
-      "matchLevel": "exact",
-      "taxonKey": "euonymus fortunei minimus"
+      "checkedAt": "2026-12-11T06:07:46Z",
+      "matchLevel": "exact"
     },
     "plant-02a4706b880817": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/11/1697104409.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/pinus-wallichiana-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/pinus-wallichiana/",
       "matchedName": "Pinus wallichiana",
       "identityEvidence": {
@@ -124,19 +124,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pinus wallichiana",
       "latinName": "Pinus wallichiana",
-      "image": "assets/biljke/reference-da461c8f8b888737ba3d6163.jpg",
-      "sha256": "da461c8f8b888737ba3d61638de3b11c11e3e6147c25cbca25a066be4f55bc64",
-      "checkedAt": "2026-11-10T09:59:13Z",
-      "matchLevel": "exact",
-      "taxonKey": "pinus wallichiana"
+      "image": "assets/biljke/reference-fb507c3a833f0a658896ee5e.jpg",
+      "sha256": "fb507c3a833f0a658896ee5ef6cfd4d6c6486140421867c43c1eb8a35213a53a",
+      "checkedAt": "2026-12-11T06:07:58Z",
+      "matchLevel": "exact"
     },
     "plant-03312243daa50f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1642156832.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/pennisetum-alopecuroides-hameln.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/pennisetum-alopecuroides-hameln/",
       "matchedName": "Pennisetum alopecuroides 'Hameln'",
       "identityEvidence": {
@@ -146,14 +146,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pennisetum alopecuroides hameln",
       "latinName": "Pennisetum alopecuroides 'Hameln'",
-      "image": "assets/biljke/reference-77a43e06b4997f508a717735.jpg",
-      "sha256": "77a43e06b4997f508a71773543f7b7925e63ce02a6bb001da38fdf6a5688b175",
-      "checkedAt": "2026-11-10T09:59:15Z",
-      "matchLevel": "exact",
-      "taxonKey": "pennisetum alopecuroides hameln"
+      "image": "assets/biljke/reference-731da5f891059b8ee27f44f2.jpg",
+      "sha256": "731da5f891059b8ee27f44f27227df2ccb9c4b76a2f36595af7b32113e2dbea9",
+      "checkedAt": "2026-12-11T06:08:02Z",
+      "matchLevel": "exact"
     },
     "plant-03be2c36cba9f4": {
       "provider": "supplying_nursery",
@@ -168,17 +168,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "betula utilis doorenbos",
       "latinName": "Betula utilis 'Doorenbos'",
       "image": "assets/biljke/reference-b11e4bdfae4d4618e3ccd799.jpg",
       "sha256": "b11e4bdfae4d4618e3ccd799ddbd84b2c8c264f55669424484fd8fea71e1f391",
-      "checkedAt": "2026-11-10T09:59:17Z",
-      "matchLevel": "exact",
-      "taxonKey": "betula utilis doorenbos"
+      "checkedAt": "2026-12-11T06:07:53Z",
+      "matchLevel": "exact"
     },
     "plant-04dbe62d941796": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1664180401-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/picea-pungens-glauca/",
@@ -190,17 +190,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "picea pungens f glauca",
       "latinName": "Picea pungens 'Glauca'",
       "image": "assets/biljke/reference-b07fa6450415a635e8d009cf.jpg",
       "sha256": "b07fa6450415a635e8d009cfc6291c40a020a02bc807906f5670a3d1139b740e",
-      "checkedAt": "2026-11-10T09:59:19Z",
-      "matchLevel": "exact",
-      "taxonKey": "picea pungens f glauca"
+      "checkedAt": "2026-12-11T06:08:06Z",
+      "matchLevel": "exact"
     },
     "plant-0664aa4cd74365": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/Magnolia-Galaxy-4m.webp",
       "sourceUrl": "https://smitsbv.nl/producten/magnolia-galaxy/",
@@ -212,14 +212,14 @@
       "imageHosts": [
         "smitsbv.nl"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "magnolia galaxy",
       "latinName": "Magnolia 'Galaxy'",
       "image": "assets/biljke/reference-f43666bd4c5011b0a814c5f8.jpg",
       "sha256": "f43666bd4c5011b0a814c5f8633fc8e77475baef352746b15bac2797370c4749",
-      "checkedAt": "2026-11-10T09:59:22Z",
-      "matchLevel": "exact",
-      "taxonKey": "magnolia galaxy"
+      "checkedAt": "2026-12-11T06:08:01Z",
+      "matchLevel": "exact"
     },
     "plant-072321aa05ca04": {
       "provider": "other_catalogue_nursery",
@@ -244,7 +244,7 @@
       "matchLevel": "exact"
     },
     "plant-073869c49ff921": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/5666/Hypericum-patulum-Hidcote-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/de-de/hypericum-hidcote",
@@ -256,17 +256,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hypericum hidcote",
       "latinName": "Hypericum 'Hidcote'",
       "image": "assets/biljke/reference-da978e72a2c1662b6b073c48.jpg",
       "sha256": "da978e72a2c1662b6b073c48fbc979c8cfd693221870382ca702bb7c39a2e445",
-      "checkedAt": "2026-11-10T09:59:24Z",
-      "matchLevel": "exact",
-      "taxonKey": "hypericum hidcote"
+      "checkedAt": "2026-12-11T06:08:02Z",
+      "matchLevel": "exact"
     },
     "plant-07e6882afb9fc1": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/12367/Mentha-x-piperita-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2802/mentha-x-piperita",
@@ -278,17 +278,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "mentha x piperita",
       "latinName": "Mentha x piperita",
       "image": "assets/biljke/reference-de963467560772c4841c9d53.jpg",
       "sha256": "de963467560772c4841c9d53c7582a00f37b1b27922dcdf06d8eae0b38a382a7",
-      "checkedAt": "2026-11-10T09:59:27Z",
-      "matchLevel": "exact",
-      "taxonKey": "mentha x piperita"
+      "checkedAt": "2026-12-11T06:08:03Z",
+      "matchLevel": "exact"
     },
     "plant-0a3abb2853fe35": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642159585.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/physocarpus-opulifolius-diabolo/",
@@ -300,19 +300,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "physocarpus opulifolius diabolo",
       "latinName": "Physocarpus opulifolius 'Diabolo'",
       "image": "assets/biljke/reference-83db5460602252398ef7a155.jpg",
       "sha256": "83db5460602252398ef7a155d8fcdd0752ae73ec459fc7e735c1c318eb291dce",
-      "checkedAt": "2026-11-10T09:59:28Z",
-      "matchLevel": "exact",
-      "taxonKey": "physocarpus opulifolius diabolo"
+      "checkedAt": "2026-12-11T06:08:14Z",
+      "matchLevel": "exact"
     },
     "plant-0a3d0ef06ffdbf": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641212827-1.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/heptacodium-miconioides-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/heptacodium-miconioides/",
       "matchedName": "Heptacodium miconioides",
       "identityEvidence": {
@@ -322,19 +322,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "heptacodium miconioides",
       "latinName": "Heptacodium miconioides",
-      "image": "assets/biljke/reference-34f5ae5f0dff9e3244afd623.jpg",
-      "sha256": "34f5ae5f0dff9e3244afd6232cc54965c2b6f48636fd3beec1405d968838c6d1",
-      "checkedAt": "2026-11-10T09:59:29Z",
-      "matchLevel": "exact",
-      "taxonKey": "heptacodium miconioides"
+      "image": "assets/biljke/reference-117a7dd396a7a1298d8035c1.jpg",
+      "sha256": "117a7dd396a7a1298d8035c1fc4c3ac59ab970327e8de2dd7ca0560098606ba7",
+      "checkedAt": "2026-12-11T06:08:15Z",
+      "matchLevel": "exact"
     },
     "plant-0bdbfa7f9fdc91": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1694614545-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/prunus-sargentii-rancho.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-sargentii-rancho/",
       "matchedName": "Prunus sargentii 'Rancho'",
       "identityEvidence": {
@@ -344,19 +344,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus sargentii rancho",
       "latinName": "Prunus sargentii 'Rancho'",
-      "image": "assets/biljke/reference-c1c668983c1d9e7b0b3f1c69.jpg",
-      "sha256": "c1c668983c1d9e7b0b3f1c69f5b8dc4d40097bc4fee26cf452161d2793cafe54",
-      "checkedAt": "2026-11-10T09:59:37Z",
-      "matchLevel": "exact",
-      "taxonKey": "prunus sargentii rancho"
+      "image": "assets/biljke/reference-9b67050c0d81ad47cf770929.jpg",
+      "sha256": "9b67050c0d81ad47cf770929e9511aa6d423f7758a0e173a1de5a9e3fd9bf5c1",
+      "checkedAt": "2026-12-11T06:08:16Z",
+      "matchLevel": "exact"
     },
     "plant-0cae0f5b9d2345": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642760300.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/taxus-x-media-hicksii.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/taxus-x-media-hicksii/",
       "matchedName": "Taxus x media 'Hicksii'",
       "identityEvidence": {
@@ -366,17 +366,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "taxus x media hicksii",
       "latinName": "Taxus x media 'Hicksii'",
-      "image": "assets/biljke/reference-7cd36efffc1deab7cc8cb521.jpg",
-      "sha256": "7cd36efffc1deab7cc8cb521ab0d2a58b8f33a48c5b938d46b240d10b7e9a0ed",
-      "checkedAt": "2026-11-10T09:59:38Z",
-      "matchLevel": "exact",
-      "taxonKey": "taxus x media hicksii"
+      "image": "assets/biljke/reference-ca8eeaa424e7b34518ce0c45.jpg",
+      "sha256": "ca8eeaa424e7b34518ce0c45a78837dde493fb6473239be0c137c5711241c469",
+      "checkedAt": "2026-12-11T06:08:18Z",
+      "matchLevel": "exact"
     },
     "plant-0d0d6c85274665": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/6378/Euphorbia-palustris-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1120/euphorbia-palustris",
@@ -388,19 +388,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "euphorbia palustris",
       "latinName": "Euphorbia palustris",
       "image": "assets/biljke/reference-4452f4c0ce8f8fcac2f8be66.jpg",
       "sha256": "4452f4c0ce8f8fcac2f8be661ce0f973953020ed3f7a386b3493a523fb1418e0",
-      "checkedAt": "2026-11-10T09:59:39Z",
-      "matchLevel": "exact",
-      "taxonKey": "euphorbia palustris"
+      "checkedAt": "2026-12-11T06:08:08Z",
+      "matchLevel": "exact"
     },
     "plant-0dbd46667617fb": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639651043.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/betula-pendula-youngii.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/betula-pendula-youngii/",
       "matchedName": "Betula pendula 'Youngii'",
       "identityEvidence": {
@@ -410,17 +410,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "betula pendula youngii",
       "latinName": "Betula pendula 'Youngii'",
-      "image": "assets/biljke/reference-112633e9e2d9fcd52408f51e.jpg",
-      "sha256": "112633e9e2d9fcd52408f51ef77c90b0661b013facfa53aa94ccc1bca4a5960c",
-      "checkedAt": "2026-11-10T09:59:41Z",
-      "matchLevel": "exact",
-      "taxonKey": "betula pendula youngii"
+      "image": "assets/biljke/reference-bc1c3768ad0ae61d7b1f8a90.jpg",
+      "sha256": "bc1c3768ad0ae61d7b1f8a9090282682ab2220ed85b1722717ffa044ff5af3c3",
+      "checkedAt": "2026-12-11T06:08:19Z",
+      "matchLevel": "exact"
     },
     "plant-0ec567cfdd440e": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/10243/Tiarella-wherryi-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2626/tiarella-wherryi",
@@ -432,14 +432,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "tiarella wherryi",
       "latinName": "Tiarella wherryi",
       "image": "assets/biljke/reference-89d664b9756e309e7e2a96e1.jpg",
       "sha256": "89d664b9756e309e7e2a96e1bdbba5ce77920b39c749b6b9bfc52b39b53af5c7",
-      "checkedAt": "2026-11-10T09:59:43Z",
-      "matchLevel": "exact",
-      "taxonKey": "tiarella wherryi"
+      "checkedAt": "2026-12-11T06:08:12Z",
+      "matchLevel": "exact"
     },
     "plant-0f3e1593ad5099": {
       "provider": "other_catalogue_nursery",
@@ -8567,36 +8567,26 @@
       ]
     },
     "plant-c025339a5938e8": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1664180401-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/picea-pungens-glauca/",
       "matchedName": "Picea pungens 'Glauca'",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Picea pungens 'Glauca'"
+        "canonicalName": "Picea pungens f.glauca"
       },
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "picea pungens f glauca",
       "latinName": "Picea pungens f.glauca",
       "image": "assets/biljke/reference-b07fa6450415a635e8d009cf.jpg",
       "sha256": "b07fa6450415a635e8d009cfc6291c40a020a02bc807906f5670a3d1139b740e",
-      "checkedAt": "2026-11-10T09:59:19Z",
-      "matchLevel": "exact",
-      "taxonKey": "picea pungens f glauca",
-      "sharedFromPlantId": "plant-04dbe62d941796",
-      "synonymEvidence": [
-        {
-          "name": "Picea pungens 'Glauca'",
-          "evidenceUrls": [
-            "https://www.rhs.org.uk/plants/224541/picea-pungens-glauca/details"
-          ],
-          "targetPlantId": "plant-04dbe62d941796"
-        }
-      ]
+      "checkedAt": "2026-12-11T06:08:05Z",
+      "matchLevel": "exact"
     },
     "plant-b8d96ee6a098c5": {
       "provider": "supplying_nursery",
