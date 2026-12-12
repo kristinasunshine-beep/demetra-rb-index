@@ -442,7 +442,7 @@
       "matchLevel": "exact"
     },
     "plant-0f3e1593ad5099": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/6164/Chimonanthus-praecox-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1060/chimonanthus-praecox",
@@ -454,17 +454,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "chimonanthus praecox",
       "latinName": "Chimonanthus praecox",
       "image": "assets/biljke/reference-bdfc85893b92b2f26b56376b.jpg",
       "sha256": "bdfc85893b92b2f26b56376bc13b5d2156710677b9f5004061afc3d2e8b0d452",
-      "checkedAt": "2026-11-10T09:59:44Z",
-      "matchLevel": "exact",
-      "taxonKey": "chimonanthus praecox"
+      "checkedAt": "2026-12-12T01:48:16Z",
+      "matchLevel": "exact"
     },
     "plant-1010016b842751": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1644500702-scaled.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/matteuccia-struthiopteris/",
@@ -476,17 +476,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "matteuccia struthiopteris",
       "latinName": "Matteuccia struthiopteris",
       "image": "assets/biljke/reference-70e83c01bfae0f195f1acb97.jpg",
       "sha256": "70e83c01bfae0f195f1acb97e96127f140fb0ef6f50c8134ac76d9053807f266",
-      "checkedAt": "2026-11-10T09:59:45Z",
-      "matchLevel": "exact",
-      "taxonKey": "matteuccia struthiopteris"
+      "checkedAt": "2026-12-12T01:48:21Z",
+      "matchLevel": "exact"
     },
     "plant-1031756fae45f1": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/6223/Heuchera-micrantha-Palace-Purple-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1077/heuchera-micrantha-palace-purple",
@@ -498,14 +498,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "heuchera micrantha palace purple",
       "latinName": "Heuchera micrantha 'Palace Purple'",
       "image": "assets/biljke/reference-54d8f444d6ffa949734d9542.jpg",
       "sha256": "54d8f444d6ffa949734d9542bf68403099b6484be310e8d89d3f4d39ff5257ea",
-      "checkedAt": "2026-11-10T09:59:46Z",
-      "matchLevel": "exact",
-      "taxonKey": "heuchera micrantha palace purple"
+      "checkedAt": "2026-12-12T01:48:18Z",
+      "matchLevel": "exact"
     },
     "plant-1050d874688cb0": {
       "provider": "supplying_nursery",
@@ -520,17 +520,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "betula nigra",
       "latinName": "Betula nigra",
       "image": "assets/biljke/reference-cb6eb9883b36fcb10b0d5440.jpg",
       "sha256": "cb6eb9883b36fcb10b0d5440343eb4e442650c8334f336b917972b0c64881b7f",
-      "checkedAt": "2026-11-10T09:59:47Z",
-      "matchLevel": "exact",
-      "taxonKey": "betula nigra"
+      "checkedAt": "2026-12-12T01:48:20Z",
+      "matchLevel": "exact"
     },
     "plant-107e4b1a9a5cc6": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643636092.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acanthus-mollis/",
@@ -542,14 +542,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acanthus mollis",
       "latinName": "Acanthus mollis",
       "image": "assets/biljke/reference-a34643df80566e861d794eb1.jpg",
       "sha256": "a34643df80566e861d794eb121dc5b02840a760c4ebe90b33c0fb49daf61bb69",
-      "checkedAt": "2026-11-10T09:59:48Z",
-      "matchLevel": "exact",
-      "taxonKey": "acanthus mollis"
+      "checkedAt": "2026-12-12T01:48:22Z",
+      "matchLevel": "exact"
     },
     "plant-10bc3331a85c07": {
       "provider": "supplying_nursery",
@@ -564,17 +564,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "malus evereste",
       "latinName": "Malus 'Evereste'",
       "image": "assets/biljke/reference-45b0071fd6a07265851724a8.jpg",
       "sha256": "45b0071fd6a07265851724a8c6789b6391aef1a1d6e070ef19067474ded9df3b",
-      "checkedAt": "2026-11-10T09:59:49Z",
-      "matchLevel": "exact",
-      "taxonKey": "malus evereste"
+      "checkedAt": "2026-12-12T01:48:24Z",
+      "matchLevel": "exact"
     },
     "plant-11060d9ab7a41d": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643300483.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/deschampsia-cespitosa/",
@@ -586,17 +586,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "deschampsia cespitosa",
       "latinName": "Deschampsia cespitosa",
       "image": "assets/biljke/reference-540af9e8cbf2d08ca0829e52.jpg",
       "sha256": "540af9e8cbf2d08ca0829e52d1e9a69f274ec6a31c64c71f76e8868091bd57d7",
-      "checkedAt": "2026-11-10T09:59:50Z",
-      "matchLevel": "exact",
-      "taxonKey": "deschampsia cespitosa"
+      "checkedAt": "2026-12-12T01:48:26Z",
+      "matchLevel": "exact"
     },
     "plant-11206706c5be95": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/7955/Potentilla-fruticosa-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1795/potentilla-fruticosa",
@@ -608,17 +608,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "potentilla fruticosa",
       "latinName": "Potentilla fruticosa",
       "image": "assets/biljke/reference-7dfb6a3db07cb7187fc87de3.jpg",
       "sha256": "7dfb6a3db07cb7187fc87de3f9ce7575725420fe8cc88617a5ffb8b9c9c60fa6",
-      "checkedAt": "2026-11-10T09:59:51Z",
-      "matchLevel": "exact",
-      "taxonKey": "potentilla fruticosa"
+      "checkedAt": "2026-12-12T01:48:24Z",
+      "matchLevel": "exact"
     },
     "plant-12d6406940e4ed": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641224752.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/hydrangea-paniculata-grandiflora/",
@@ -630,17 +630,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hydrangea paniculata grandiflora",
       "latinName": "Hydrangea paniculata 'Grandiflora'",
       "image": "assets/biljke/reference-848f817504141916d7984591.jpg",
       "sha256": "848f817504141916d79845913a13990080425cac15df1543202596829d483bad",
-      "checkedAt": "2026-11-10T10:00:04Z",
-      "matchLevel": "exact",
-      "taxonKey": "hydrangea paniculata grandiflora"
+      "checkedAt": "2026-12-12T01:48:27Z",
+      "matchLevel": "exact"
     },
     "plant-12fca694ce4bb5": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643365760.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/hakonechloa-macra-all-gold/",
@@ -652,17 +652,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hakonechloa macra all gold",
       "latinName": "Hakonechloa macra 'All Gold'",
       "image": "assets/biljke/reference-c48b94e06733bb63d38332b8.jpg",
       "sha256": "c48b94e06733bb63d38332b80e95003b3465c03ce28c54d8089085c51d5b2f0d",
-      "checkedAt": "2026-11-10T10:00:06Z",
-      "matchLevel": "exact",
-      "taxonKey": "hakonechloa macra all gold"
+      "checkedAt": "2026-12-12T01:48:28Z",
+      "matchLevel": "exact"
     },
     "plant-138cb9bcaeeb45": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/14265/Fraxinus-angustifolia-Raywood-12-14-16-2-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/674/fraxinus-angustifolia-raywood",
@@ -674,19 +674,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "fraxinus angustifolia raywood",
       "latinName": "Fraxinus angustifolia 'Raywood'",
       "image": "assets/biljke/reference-37dc3264d4d5cc80fdb39582.jpg",
       "sha256": "37dc3264d4d5cc80fdb395829218d16fbfed7bbd05feccc3ca76b73482018c40",
-      "checkedAt": "2026-11-10T10:00:17Z",
-      "matchLevel": "exact",
-      "taxonKey": "fraxinus angustifolia raywood"
+      "checkedAt": "2026-12-12T01:48:27Z",
+      "matchLevel": "exact"
     },
     "plant-13b826e519c11e": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642762114.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/thuja-occidentalis-danica.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/thuja-occidentalis-danica/",
       "matchedName": "Thuja occidentalis 'Danica'",
       "identityEvidence": {
@@ -696,17 +696,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "thuja occidentalis danica",
       "latinName": "Thuja occidentalis 'Danica'",
-      "image": "assets/biljke/reference-e8ab797622c75837de1affbe.jpg",
-      "sha256": "e8ab797622c75837de1affbeec10241a08c568a38df80830714f6ec0a42285a1",
-      "checkedAt": "2026-11-10T10:00:18Z",
-      "matchLevel": "exact",
-      "taxonKey": "thuja occidentalis danica"
+      "image": "assets/biljke/reference-a293addd032d40d61c4e08bc.jpg",
+      "sha256": "a293addd032d40d61c4e08bc487e271ff94e19a2132fcf31afd517f95d6498f8",
+      "checkedAt": "2026-12-12T01:48:30Z",
+      "matchLevel": "exact"
     },
     "plant-14ae84899db7f4": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/9549/Syringa-meyeri-Palibin-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2431/syringa-meyeri-palibin",
@@ -718,17 +718,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "syringa meyeri palibin",
       "latinName": "Syringa meyeri 'Palibin'",
       "image": "assets/biljke/reference-09d3246ff74cdb0d77b94841.jpg",
       "sha256": "09d3246ff74cdb0d77b948412044386a4e285556d801da4b4634aa31829ebcbf",
-      "checkedAt": "2026-11-10T10:00:19Z",
-      "matchLevel": "exact",
-      "taxonKey": "syringa meyeri palibin"
+      "checkedAt": "2026-12-12T01:48:28Z",
+      "matchLevel": "exact"
     },
     "plant-1510312fa1fda0": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/11/1692795923-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/salix-caprea/",
@@ -740,14 +740,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "salix caprea",
       "latinName": "Salix caprea",
       "image": "assets/biljke/reference-47970e0dd1a1c0026b4778e7.jpg",
       "sha256": "47970e0dd1a1c0026b4778e78da46c573b25de365e86033f355fad5d7f69f70d",
-      "checkedAt": "2026-11-10T10:00:20Z",
-      "matchLevel": "exact",
-      "taxonKey": "salix caprea"
+      "checkedAt": "2026-12-12T01:48:31Z",
+      "matchLevel": "exact"
     },
     "plant-151e528fd62367": {
       "provider": "supplying_nursery",
@@ -762,14 +762,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "syringa vulgaris",
       "latinName": "Syringa vulgaris",
       "image": "assets/biljke/reference-4822d1dccc7f4812a330c7fe.jpg",
       "sha256": "4822d1dccc7f4812a330c7fe0bd953b3d649f91ed7cf22daff467baf7057086f",
-      "checkedAt": "2026-11-10T10:00:21Z",
-      "matchLevel": "exact",
-      "taxonKey": "syringa vulgaris"
+      "checkedAt": "2026-12-12T01:48:30Z",
+      "matchLevel": "exact"
     },
     "plant-1525f5bd93c042": {
       "provider": "supplying_nursery",
@@ -784,14 +784,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer palmatum bloodgood",
       "latinName": "Acer palmatum 'Bloodgood'",
       "image": "assets/biljke/reference-9ed83cf1599bc4b264064791.jpg",
       "sha256": "9ed83cf1599bc4b264064791a9de7ed89bdc0bf24c8edd67c7f47da803b49f7c",
-      "checkedAt": "2026-11-10T10:00:22Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer palmatum bloodgood"
+      "checkedAt": "2026-12-12T01:48:31Z",
+      "matchLevel": "exact"
     },
     "plant-15283a66fb7d3e": {
       "provider": "other_catalogue_nursery",
@@ -817,7 +817,7 @@
       "matchLevel": "exact"
     },
     "plant-166ddeecd217ea": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/6640/Lavandula-angustifolia-Munstead-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1200/lavandula-angustifolia-munstead",
@@ -829,17 +829,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "lavandula angustifolia munstead",
       "latinName": "Lavandula angustifolia 'Munstead'",
       "image": "assets/biljke/reference-0db522a44161e272e466986c.jpg",
       "sha256": "0db522a44161e272e466986ccb04a9c0d29525475ccef16524d33ff40ba92238",
-      "checkedAt": "2026-11-10T10:00:47Z",
-      "matchLevel": "exact",
-      "taxonKey": "lavandula angustifolia munstead"
+      "checkedAt": "2026-12-12T01:48:31Z",
+      "matchLevel": "exact"
     },
     "plant-16bee078ca7050": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/Betula-utilis-Jacquemontii-40-50cm-standard.webp",
       "sourceUrl": "https://smitsbv.nl/producten/betula-utilis-jacquemontii/",
@@ -851,19 +851,19 @@
       "imageHosts": [
         "smitsbv.nl"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "betula utilis jacquemontii",
       "latinName": "Betula utilis 'Jacquemontii'",
       "image": "assets/biljke/reference-4f89ac5fbcf754023679cadd.jpg",
       "sha256": "4f89ac5fbcf754023679cadd60c79d711c29e7365d0df800357bf4d12ccba40c",
-      "checkedAt": "2026-11-10T10:00:51Z",
-      "matchLevel": "exact",
-      "taxonKey": "betula utilis jacquemontii"
+      "checkedAt": "2026-12-12T01:48:33Z",
+      "matchLevel": "exact"
     },
     "plant-179b8eb495ffb2": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642689533.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/rhus-typhina.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/rhus-typhina/",
       "matchedName": "Rhus typhina",
       "identityEvidence": {
@@ -873,14 +873,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "rhus typhina",
       "latinName": "Rhus typhina",
-      "image": "assets/biljke/reference-1bc4fc7ed2b8cfbf73f1b335.jpg",
-      "sha256": "1bc4fc7ed2b8cfbf73f1b335f24f7fc64525c9d4dc4bbd8c2e375d8ae39ee5c4",
-      "checkedAt": "2026-11-10T10:00:53Z",
-      "matchLevel": "exact",
-      "taxonKey": "rhus typhina"
+      "image": "assets/biljke/reference-fad42053e7a3d384bc6b7a41.jpg",
+      "sha256": "fad42053e7a3d384bc6b7a41756dfe4f386e72dfd6d5046c1b9477631435baf2",
+      "checkedAt": "2026-12-12T01:48:33Z",
+      "matchLevel": "exact"
     },
     "plant-1e781821e75a12": {
       "provider": "other_catalogue_nursery",
@@ -8310,36 +8310,26 @@
       ]
     },
     "plant-d267c555326f7d": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/Betula-utilis-Jacquemontii-40-50cm-standard.webp",
       "sourceUrl": "https://smitsbv.nl/producten/betula-utilis-jacquemontii/",
       "matchedName": "Betula utilis 'Jacquemontii'",
       "identityEvidence": {
         "method": "page_primary_image",
-        "canonicalName": "Betula utilis 'Jacquemontii'"
+        "canonicalName": "Betula utilis 'Jaquemontii'"
       },
       "imageHosts": [
         "smitsbv.nl"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "betula utilis jacquemontii",
       "latinName": "Betula utilis 'Jaquemontii'",
       "image": "assets/biljke/reference-4f89ac5fbcf754023679cadd.jpg",
       "sha256": "4f89ac5fbcf754023679cadd60c79d711c29e7365d0df800357bf4d12ccba40c",
-      "checkedAt": "2026-11-10T10:00:51Z",
-      "matchLevel": "exact",
-      "taxonKey": "betula utilis jacquemontii",
-      "sharedFromPlantId": "plant-16bee078ca7050",
-      "synonymEvidence": [
-        {
-          "name": "Betula utilis 'Jacquemontii'",
-          "evidenceUrls": [
-            "https://www.rhs.org.uk/plants/203972/betula-utilis-var-jaquemontii/details"
-          ],
-          "targetPlantId": "plant-16bee078ca7050"
-        }
-      ]
+      "checkedAt": "2026-12-12T01:48:33Z",
+      "matchLevel": "exact"
     },
     "plant-449b4a7757cfcb": {
       "provider": "supplying_nursery",
