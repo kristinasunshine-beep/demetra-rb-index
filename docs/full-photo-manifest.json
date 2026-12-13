@@ -1303,7 +1303,7 @@
     "plant-302baa4f441456": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642173332.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/pinus-sylvestris-glauca.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/pinus-sylvestris-glauca/",
       "matchedName": "Pinus sylvestris 'Glauca'",
       "identityEvidence": {
@@ -1313,14 +1313,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pinus sylvestris glauca",
       "latinName": "Pinus sylvestris 'Glauca'",
-      "image": "assets/biljke/reference-15d40ac2269023ee11376ae1.jpg",
-      "sha256": "15d40ac2269023ee11376ae1c1d6c7b94d39168082dfbb9f03ff3530aaa3c168",
-      "checkedAt": "2026-11-10T10:03:38Z",
-      "matchLevel": "exact",
-      "taxonKey": "pinus sylvestris glauca"
+      "image": "assets/biljke/reference-142d3cb8b3a170a3b89f5f48.jpg",
+      "sha256": "142d3cb8b3a170a3b89f5f48428c2671cacb221f3237eb83118bdab848674d83",
+      "checkedAt": "2026-12-13T08:53:12Z",
+      "matchLevel": "exact"
     },
     "plant-30d9970c3195a1": {
       "plantId": "plant-30d9970c3195a1",
@@ -1348,9 +1348,9 @@
       "matchLevel": "exact"
     },
     "plant-30e1ad5d1f2fc3": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642086748.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1635493415-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/morus-alba-pendula/",
       "matchedName": "Morus alba 'Pendula'",
       "identityEvidence": {
@@ -1360,17 +1360,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "morus alba pendula",
       "latinName": "Morus alba 'Pendula'",
-      "image": "assets/biljke/reference-ecdb3bdf2e1d84cf1a62d144.jpg",
-      "sha256": "ecdb3bdf2e1d84cf1a62d144c39254813da5c424f0c6011feebbd06dd74a03f9",
-      "checkedAt": "2026-11-10T10:03:41Z",
-      "matchLevel": "exact",
-      "taxonKey": "morus alba pendula"
+      "image": "assets/biljke/reference-a34778cf1c52c1abc8ac341f.jpg",
+      "sha256": "a34778cf1c52c1abc8ac341f0160bead3db226105ca1d6f9215c322859e16dbd",
+      "checkedAt": "2026-12-13T08:53:14Z",
+      "matchLevel": "exact"
     },
     "plant-317c04c4be9a39": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/7995/Pachysandra-terminalis-Green-Carpet-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1810/pachysandra-terminalis-green-carpet",
@@ -1382,19 +1382,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pachysandra terminalis green carpet",
       "latinName": "Pachysandra terminalis 'Green Carpet'",
       "image": "assets/biljke/reference-e7d5a7710011c4ff857adca5.jpg",
       "sha256": "e7d5a7710011c4ff857adca58f83c0e03bb1f7a5f1cb03b0bd3307acd32e888e",
-      "checkedAt": "2026-11-10T10:03:42Z",
-      "matchLevel": "exact",
-      "taxonKey": "pachysandra terminalis green carpet"
+      "checkedAt": "2026-12-13T08:53:11Z",
+      "matchLevel": "exact"
     },
     "plant-31f98aa9849f69": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640250154-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/cotinus-coggygria-royal-purple.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cotinus-coggygria-royal-purple/",
       "matchedName": "Cotinus coggygria 'Royal Purple'",
       "identityEvidence": {
@@ -1404,19 +1404,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cotinus coggygria royal purple",
       "latinName": "Cotinus coggygria 'Royal Purple'",
-      "image": "assets/biljke/reference-51dad2d566ef0d8f65109247.jpg",
-      "sha256": "51dad2d566ef0d8f651092472c315d2ec443b57a25611388e68e46aa69044fef",
-      "checkedAt": "2026-11-10T10:03:44Z",
-      "matchLevel": "exact",
-      "taxonKey": "cotinus coggygria royal purple"
+      "image": "assets/biljke/reference-49adb7c63e3b9f5ce5dc9529.jpg",
+      "sha256": "49adb7c63e3b9f5ce5dc95299d223cbec6ecde44ed4063f2f203c3eff28a7b5e",
+      "checkedAt": "2026-12-13T08:53:18Z",
+      "matchLevel": "exact"
     },
     "plant-3216d42af9a597": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642762752.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/thuja-plicata-atrovirens.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/thuja-plicata-atrovirens/",
       "matchedName": "Thuja plicata 'Atrovirens'",
       "identityEvidence": {
@@ -1426,19 +1426,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "thuja plicata atrovirens",
       "latinName": "Thuja plicata 'Atrovirens'",
-      "image": "assets/biljke/reference-009d67ce7e61e2568f549399.jpg",
-      "sha256": "009d67ce7e61e2568f5493993fe7c26e25f268cda2bbe7fcc71f130e335a63fb",
-      "checkedAt": "2026-11-10T10:03:45Z",
-      "matchLevel": "exact",
-      "taxonKey": "thuja plicata atrovirens"
+      "image": "assets/biljke/reference-ee8fb26815f5689641b7d8a6.jpg",
+      "sha256": "ee8fb26815f5689641b7d8a6e83cb1c6097675c2957654dda7b9ac25252fdc9a",
+      "checkedAt": "2026-12-13T08:53:18Z",
+      "matchLevel": "exact"
     },
     "plant-32eeafd998af25": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1645096313.jpeg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/betula-pendula-magical-globe.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/betula-pendula-magical-globe/",
       "matchedName": "Betula pendula 'Magical Globe'",
       "identityEvidence": {
@@ -1448,19 +1448,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "betula pendula magical globe",
       "latinName": "Betula pendula 'Magical Globe'",
-      "image": "assets/biljke/reference-3faaf72cb5a1800cad5a7c53.jpg",
-      "sha256": "3faaf72cb5a1800cad5a7c53ce4ae7856f687827e94f257c5cc7811b3e1a5298",
-      "checkedAt": "2026-11-10T10:03:47Z",
-      "matchLevel": "exact",
-      "taxonKey": "betula pendula magical globe"
+      "image": "assets/biljke/reference-9714f40debce12c5f4e972be.jpg",
+      "sha256": "9714f40debce12c5f4e972bec10d3bbbc3cb34fe589598e9a4b720909ef1386b",
+      "checkedAt": "2026-12-13T08:53:19Z",
+      "matchLevel": "exact"
     },
     "plant-33d399ef2aa84f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1662189209-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/perovskia-atriplicifolia-blue-spire.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/perovskia-atriplicifolia-blue-spire/",
       "matchedName": "Perovskia atriplicifolia 'Blue spire'",
       "identityEvidence": {
@@ -1470,14 +1470,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "perovskia atriplicifolia blue spire",
       "latinName": "Perovskia atriplicifolia 'Blue spire'",
-      "image": "assets/biljke/reference-08de8564de8ceed03482ee3c.jpg",
-      "sha256": "08de8564de8ceed03482ee3c4d3e68ef55c81fcbde9101e4717010eb69985ab8",
-      "checkedAt": "2026-11-10T10:03:49Z",
-      "matchLevel": "exact",
-      "taxonKey": "perovskia atriplicifolia blue spire"
+      "image": "assets/biljke/reference-ed43fe2e06e099d93f65c3d9.jpg",
+      "sha256": "ed43fe2e06e099d93f65c3d98a57cfb64ca5314c96c14fa8a230c7ee44daa95a",
+      "checkedAt": "2026-12-13T08:53:22Z",
+      "matchLevel": "exact"
     },
     "plant-344c699f8d0e4c": {
       "provider": "other_catalogue_nursery",
@@ -1505,7 +1505,7 @@
     "plant-34d5c3899b3339": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642063484.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/liriodendron-tulipifera-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/liriodendron-tulipifera/",
       "matchedName": "Liriodendron tulipifera",
       "identityEvidence": {
@@ -1515,17 +1515,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "liriodendron tulipifera",
       "latinName": "Liriodendron tulipifera",
-      "image": "assets/biljke/reference-d48663425ba60144065c4003.jpg",
-      "sha256": "d48663425ba60144065c4003c7b78cb4310f210a1843eda7a2aeae991cc2db0d",
-      "checkedAt": "2026-11-10T10:04:10Z",
-      "matchLevel": "exact",
-      "taxonKey": "liriodendron tulipifera"
+      "image": "assets/biljke/reference-84386603e581005da4c55899.jpg",
+      "sha256": "84386603e581005da4c558998c0de64023afb828c28ca96ae7620cb09dada51e",
+      "checkedAt": "2026-12-13T08:53:22Z",
+      "matchLevel": "exact"
     },
     "plant-364875c7fa2f8d": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643905531.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/helleborus-niger/",
@@ -1537,17 +1537,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "helleborus niger",
       "latinName": "Helleborus niger",
       "image": "assets/biljke/reference-1f18a540e2a3f88441774dbc.jpg",
       "sha256": "1f18a540e2a3f88441774dbcde6c7b8434d6e7dc3dc2637524af095e2358cf24",
-      "checkedAt": "2026-11-10T10:04:15Z",
-      "matchLevel": "exact",
-      "taxonKey": "helleborus niger"
+      "checkedAt": "2026-12-13T08:53:23Z",
+      "matchLevel": "exact"
     },
     "plant-36c333221f633e": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641225119.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/hydrangea-paniculata-limelight/",
@@ -1559,14 +1559,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hydrangea paniculata limelight",
       "latinName": "Hydrangea paniculata 'Limelight'",
       "image": "assets/biljke/reference-01a15b23104b6ea85a3f1762.jpg",
       "sha256": "01a15b23104b6ea85a3f1762f7a40ded8589027fa618d2ed4aad88ab6d505dbd",
-      "checkedAt": "2026-11-10T10:04:24Z",
-      "matchLevel": "exact",
-      "taxonKey": "hydrangea paniculata limelight"
+      "checkedAt": "2026-12-13T08:53:23Z",
+      "matchLevel": "exact"
     },
     "plant-3790186abdcdff": {
       "provider": "supplying_nursery",
@@ -1581,14 +1581,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "sophora japonica",
       "latinName": "Sophora japonica",
       "image": "assets/biljke/reference-f8422adc84336b7322e01d3b.jpg",
       "sha256": "f8422adc84336b7322e01d3b5b76bea87240182f66e88ac2077f4d98c95ee0ee",
-      "checkedAt": "2026-11-10T10:04:26Z",
-      "matchLevel": "exact",
-      "taxonKey": "sophora japonica"
+      "checkedAt": "2026-12-13T08:53:21Z",
+      "matchLevel": "exact"
     },
     "plant-37d70ea5aaf3d4": {
       "provider": "supplying_nursery",
@@ -1603,19 +1603,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "parrotia persica",
       "latinName": "Parrotia persica",
       "image": "assets/biljke/reference-f28139360e50dc9eaf63fa34.jpg",
       "sha256": "f28139360e50dc9eaf63fa3443b47a67c893d3ae6460b416736e22c1aa081624",
-      "checkedAt": "2026-11-10T10:04:27Z",
-      "matchLevel": "exact",
-      "taxonKey": "parrotia persica"
+      "checkedAt": "2026-12-13T08:53:23Z",
+      "matchLevel": "exact"
     },
     "plant-384cc15e70c86c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640621454-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/euonymus-japonicus-benkomasaki.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/euonymus-japonicus-benkomasaki/",
       "matchedName": "Euonymus japonicus 'Benkomasaki'",
       "identityEvidence": {
@@ -1625,14 +1625,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "euonymus japonicus benkomasaki",
       "latinName": "Euonymus japonicus 'Benkomasaki'",
-      "image": "assets/biljke/reference-d5fe34ece16e33e42c20210a.jpg",
-      "sha256": "d5fe34ece16e33e42c20210a8bdc4b1fef03a81ed6271fc09419c95fdfff89d7",
-      "checkedAt": "2026-11-10T10:04:28Z",
-      "matchLevel": "exact",
-      "taxonKey": "euonymus japonicus benkomasaki"
+      "image": "assets/biljke/reference-fd33b114e4f3d0d7b01accb5.jpg",
+      "sha256": "fd33b114e4f3d0d7b01accb57110a76b29da655175625fff4f55f5c275ef4ff3",
+      "checkedAt": "2026-12-13T08:53:26Z",
+      "matchLevel": "exact"
     },
     "plant-388d067861908f": {
       "provider": "supplying_nursery",
@@ -1647,14 +1647,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "gleditsia triacanthos sunburst",
       "latinName": "Gleditsia triacanthos 'Sunburst'",
       "image": "assets/biljke/reference-ab66ab7bf12c72ed22b39848.jpg",
       "sha256": "ab66ab7bf12c72ed22b39848639cab6113c0baf295b0a0e148e7f42e783b1b48",
-      "checkedAt": "2026-11-10T10:04:29Z",
-      "matchLevel": "exact",
-      "taxonKey": "gleditsia triacanthos sunburst"
+      "checkedAt": "2026-12-13T08:53:24Z",
+      "matchLevel": "exact"
     },
     "plant-38ed2c84f780a6": {
       "provider": "supplying_nursery",
@@ -1669,14 +1669,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "berberis thunbergii atropurpurea",
       "latinName": "Berberis thunbergii 'Atropurpurea'",
       "image": "assets/biljke/reference-abf985d5f08a7f11e39790f2.jpg",
       "sha256": "abf985d5f08a7f11e39790f2ca4eee33c6de3d7ff704dd5ec87eec8ad6e93e5d",
-      "checkedAt": "2026-11-10T10:04:30Z",
-      "matchLevel": "exact",
-      "taxonKey": "berberis thunbergii atropurpurea"
+      "checkedAt": "2026-12-13T08:53:25Z",
+      "matchLevel": "exact"
     },
     "plant-3911669b036d7c": {
       "provider": "other_catalogue_nursery",
@@ -1701,7 +1701,7 @@
       "matchLevel": "exact"
     },
     "plant-39abdb89d9bcb2": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1647362257.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/perovskia-atriplicifolia-little-spire/",
@@ -1713,19 +1713,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "perovskia atriplicifolia little spire",
       "latinName": "Perovskia atriplicifolia 'Little Spire'",
       "image": "assets/biljke/reference-a5a57fa307e87b37fd926e83.jpg",
       "sha256": "a5a57fa307e87b37fd926e83b12da9baea613e80bb5a8219fc29519e1fc572d4",
-      "checkedAt": "2026-11-10T10:04:32Z",
-      "matchLevel": "exact",
-      "taxonKey": "perovskia atriplicifolia little spire"
+      "checkedAt": "2026-12-13T08:53:27Z",
+      "matchLevel": "exact"
     },
     "plant-3a1aeb3df1ce96": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642161556-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/photinia-x-fraseri-red-robin-6.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/photinia-x-fraseri-red-robin/",
       "matchedName": "Photinia x fraseri 'Red Robin'",
       "identityEvidence": {
@@ -1735,17 +1735,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "photinia fasserii red robin p",
       "latinName": "Photinia x fraseri 'Red Robin'",
-      "image": "assets/biljke/reference-c632ff202971177619bc41d4.jpg",
-      "sha256": "c632ff202971177619bc41d4b61d68d94d45cbb790f6cdbf837ad67cd1ea795e",
-      "checkedAt": "2026-11-10T10:04:33Z",
-      "matchLevel": "exact",
-      "taxonKey": "photinia fasserii red robin p"
+      "image": "assets/biljke/reference-c2de1494b49f357541a206d8.jpg",
+      "sha256": "c2de1494b49f357541a206d81cc8bc138d822016cac8df49951ab8b6d76a759a",
+      "checkedAt": "2026-12-13T08:53:28Z",
+      "matchLevel": "exact"
     },
     "plant-3a72282de5ba3a": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1633336623-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/pinus-strobus/",
@@ -1757,14 +1757,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pinus strobus",
       "latinName": "Pinus strobus",
       "image": "assets/biljke/reference-636233e7b7d77cdcb3a067f6.jpg",
       "sha256": "636233e7b7d77cdcb3a067f6d1dc029e35d660f62a215fa26c75017802557362",
-      "checkedAt": "2026-11-10T10:04:35Z",
-      "matchLevel": "exact",
-      "taxonKey": "pinus strobus"
+      "checkedAt": "2026-12-13T08:53:29Z",
+      "matchLevel": "exact"
     },
     "plant-3b9f382100ae9a": {
       "provider": "other_catalogue_nursery",
@@ -8495,66 +8495,46 @@
     "plant-068e30358a9671": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642161556-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/photinia-x-fraseri-red-robin-6.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/photinia-x-fraseri-red-robin/",
       "matchedName": "Photinia x fraseri 'Red Robin'",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Photinia x fraseri 'Red Robin'"
+        "canonicalName": "Photinia x Fraserii Red robin"
       },
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
-      "latinName": "Photinia x Fraserii Red robin",
-      "image": "assets/biljke/reference-c632ff202971177619bc41d4.jpg",
-      "sha256": "c632ff202971177619bc41d4b61d68d94d45cbb790f6cdbf837ad67cd1ea795e",
-      "checkedAt": "2026-11-10T10:04:33Z",
-      "matchLevel": "exact",
       "taxonKey": "photinia fasserii red robin p",
-      "sharedFromPlantId": "plant-3a1aeb3df1ce96",
-      "synonymEvidence": [
-        {
-          "name": "Photinia x fraseri 'Red Robin'",
-          "evidenceUrls": [
-            "https://www.rhs.org.uk/plants/photinia?type=0"
-          ],
-          "targetPlantId": "plant-3a1aeb3df1ce96"
-        }
-      ]
+      "latinName": "Photinia x Fraserii Red robin",
+      "image": "assets/biljke/reference-c2de1494b49f357541a206d8.jpg",
+      "sha256": "c2de1494b49f357541a206d81cc8bc138d822016cac8df49951ab8b6d76a759a",
+      "checkedAt": "2026-12-13T08:53:28Z",
+      "matchLevel": "exact"
     },
     "plant-6571823f601469": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642161556-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/photinia-x-fraseri-red-robin-6.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/photinia-x-fraseri-red-robin/",
       "matchedName": "Photinia x fraseri 'Red Robin'",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Photinia x fraseri 'Red Robin'"
+        "canonicalName": "Photinia x frasserii 'Red Robin'"
       },
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
-      "latinName": "Photinia x frasserii 'Red Robin'",
-      "image": "assets/biljke/reference-c632ff202971177619bc41d4.jpg",
-      "sha256": "c632ff202971177619bc41d4b61d68d94d45cbb790f6cdbf837ad67cd1ea795e",
-      "checkedAt": "2026-11-10T10:04:33Z",
-      "matchLevel": "exact",
       "taxonKey": "photinia fasserii red robin p",
-      "sharedFromPlantId": "plant-3a1aeb3df1ce96",
-      "synonymEvidence": [
-        {
-          "name": "Photinia x fraseri 'Red Robin'",
-          "evidenceUrls": [
-            "https://www.rhs.org.uk/plants/photinia?type=0"
-          ],
-          "targetPlantId": "plant-3a1aeb3df1ce96"
-        }
-      ]
+      "latinName": "Photinia x frasserii 'Red Robin'",
+      "image": "assets/biljke/reference-c2de1494b49f357541a206d8.jpg",
+      "sha256": "c2de1494b49f357541a206d81cc8bc138d822016cac8df49951ab8b6d76a759a",
+      "checkedAt": "2026-12-13T08:53:28Z",
+      "matchLevel": "exact"
     },
     "plant-c025339a5938e8": {
       "provider": "supplying_nursery",
