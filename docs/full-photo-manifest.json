@@ -1789,9 +1789,9 @@
       "matchLevel": "exact"
     },
     "plant-3c1bffda6d516f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642075547.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/metasequoia-glyptostroboides-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/metasequoia-glyptostroboides/",
       "matchedName": "Metasequoia glyptostroboides",
       "identityEvidence": {
@@ -1801,19 +1801,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "metasequoia glyptostroboides",
       "latinName": "Metasequoia glyptostroboides",
-      "image": "assets/biljke/reference-2b6e9f56ba1210eb7f4ea611.jpg",
-      "sha256": "2b6e9f56ba1210eb7f4ea61183b097466d1c9971c9a78d4abf7631d625bf9e50",
-      "checkedAt": "2026-11-10T10:04:41Z",
-      "matchLevel": "exact",
-      "taxonKey": "metasequoia glyptostroboides"
+      "image": "assets/biljke/reference-a725b0628b5f963eb55b1e30.jpg",
+      "sha256": "a725b0628b5f963eb55b1e301b488bc1857005cfd43ab98da7f4063ebcbeec58",
+      "checkedAt": "2026-12-14T04:01:15Z",
+      "matchLevel": "exact"
     },
     "plant-3ce77f82ccc311": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642773409.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/viburnum-tinus-eve-price-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/viburnum-tinus-eve-price/",
       "matchedName": "Viburnum tinus 'Eve Price'",
       "identityEvidence": {
@@ -1823,17 +1823,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "viburnum tinus eve price",
       "latinName": "Viburnum tinus 'Eve Price'",
-      "image": "assets/biljke/reference-1754b1df9368f3645f665d0e.jpg",
-      "sha256": "1754b1df9368f3645f665d0e44423b40e193d63e41bb34e0a6d34f26f8ccd13a",
-      "checkedAt": "2026-11-10T10:04:47Z",
-      "matchLevel": "exact",
-      "taxonKey": "viburnum tinus eve price"
+      "image": "assets/biljke/reference-eb94f3eb4d350c80c97e1c9b.jpg",
+      "sha256": "eb94f3eb4d350c80c97e1c9bc1b2d6a082f37eff90938e9fc38353ed44761a4e",
+      "checkedAt": "2026-12-14T04:01:20Z",
+      "matchLevel": "exact"
     },
     "plant-3d52c3673b7b37": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1645788076.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/sorbus-torminalis/",
@@ -1845,14 +1845,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "sorbus torminalis",
       "latinName": "Sorbus torminalis",
       "image": "assets/biljke/reference-179ac58d134c0110c6a253a3.jpg",
       "sha256": "179ac58d134c0110c6a253a3c89e4c20a8ba6beb601fd9a6d7518061429e1371",
-      "checkedAt": "2026-11-10T10:04:50Z",
-      "matchLevel": "exact",
-      "taxonKey": "sorbus torminalis"
+      "checkedAt": "2026-12-14T04:01:22Z",
+      "matchLevel": "exact"
     },
     "plant-3d9e89d595caec": {
       "provider": "supplying_nursery",
@@ -1867,19 +1867,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus serrulata amanogawa",
       "latinName": "Prunus serrulata 'Amanogawa'",
       "image": "assets/biljke/reference-6b435d7c5b3ab444cdf4f8d0.jpg",
       "sha256": "6b435d7c5b3ab444cdf4f8d0c267b39fe8559cc5f5ed1763421405e8c652bb57",
-      "checkedAt": "2026-11-10T10:04:53Z",
-      "matchLevel": "exact",
-      "taxonKey": "prunus serrulata amanogawa"
+      "checkedAt": "2026-12-14T04:01:21Z",
+      "matchLevel": "exact"
     },
     "plant-3dd9a62051ba64": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642696634.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/salix-purpurea-nana.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/salix-purpurea-nana/",
       "matchedName": "Salix purpurea 'Nana'",
       "identityEvidence": {
@@ -1889,19 +1889,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "salix purpurea nana",
       "latinName": "Salix purpurea 'Nana'",
-      "image": "assets/biljke/reference-e89b1bb5a59a0a9215c88a6d.jpg",
-      "sha256": "e89b1bb5a59a0a9215c88a6dfa01a98e522e94c85ffdf1aa03bb16bcb656f810",
-      "checkedAt": "2026-11-10T10:04:58Z",
-      "matchLevel": "exact",
-      "taxonKey": "salix purpurea nana"
+      "image": "assets/biljke/reference-eba68156b7ce9eb288facd3f.jpg",
+      "sha256": "eba68156b7ce9eb288facd3f74434cd39ab7df9e9940c8d0d188d9deb47a09bb",
+      "checkedAt": "2026-12-14T04:01:26Z",
+      "matchLevel": "exact"
     },
     "plant-3e13811d4a1229": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1694608638.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/cedrus-atlantica-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cedrus-atlantica/",
       "matchedName": "Cedrus atlantica",
       "identityEvidence": {
@@ -1911,14 +1911,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cedrus atlantica",
       "latinName": "Cedrus atlantica",
-      "image": "assets/biljke/reference-2145682e863bdd01b5d58c55.jpg",
-      "sha256": "2145682e863bdd01b5d58c559eff7941de9185118229217f7ca138e7de63f1f8",
-      "checkedAt": "2026-11-10T10:04:59Z",
-      "matchLevel": "exact",
-      "taxonKey": "cedrus atlantica"
+      "image": "assets/biljke/reference-10f4160f94f4c978314dd99a.jpg",
+      "sha256": "10f4160f94f4c978314dd99a241f465131f1bda32d7e9f61cce1e0d7ee54488d",
+      "checkedAt": "2026-12-14T04:01:25Z",
+      "matchLevel": "exact"
     },
     "plant-3f70a4b46ba024": {
       "provider": "supplying_nursery",
@@ -1933,17 +1933,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "lagerstroemia indica",
       "latinName": "Lagerstroemia indica",
       "image": "assets/biljke/reference-77964fd133962a8f6f561d37.jpg",
       "sha256": "77964fd133962a8f6f561d375316a3d90833b2f5a32dc3a0ea98be60a822adc6",
-      "checkedAt": "2026-11-10T10:05:04Z",
-      "matchLevel": "exact",
-      "taxonKey": "lagerstroemia indica"
+      "checkedAt": "2026-12-14T04:01:24Z",
+      "matchLevel": "exact"
     },
     "plant-3fb53eb599d3f7": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/10174/Vinca-minor-Alba-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2604/vinca-minor-alba",
@@ -1955,17 +1955,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "vinca minor alba",
       "latinName": "Vinca minor 'Alba'",
       "image": "assets/biljke/reference-95fa2562a0b17eb63f6cec51.jpg",
       "sha256": "95fa2562a0b17eb63f6cec516121f5087ae38e16de624568bc3b5f7b9f846df8",
-      "checkedAt": "2026-11-10T10:05:06Z",
-      "matchLevel": "exact",
-      "taxonKey": "vinca minor alba"
+      "checkedAt": "2026-12-14T04:01:28Z",
+      "matchLevel": "exact"
     },
     "plant-4059520f066f5f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/8372/Sorbus-aria-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1965/sorbus-aria",
@@ -1977,14 +1977,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "sorbus aria",
       "latinName": "Sorbus aria",
       "image": "assets/biljke/reference-eb7b316da39e64b6689e1ba8.jpg",
       "sha256": "eb7b316da39e64b6689e1ba8233601eaa64cc43d881976d23eb18731ca41191e",
-      "checkedAt": "2026-11-10T10:05:08Z",
-      "matchLevel": "exact",
-      "taxonKey": "sorbus aria"
+      "checkedAt": "2026-12-14T04:01:28Z",
+      "matchLevel": "exact"
     },
     "plant-40eb8ef6290b82": {
       "plantId": "plant-40eb8ef6290b82",
@@ -2012,7 +2012,7 @@
       "matchLevel": "exact"
     },
     "plant-41ae798227e143": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/7495/Phlox-subulata-Purple-Beauty-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1567/phlox-subulata-purple-beauty",
@@ -2024,14 +2024,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "phlox subulata purple beauty",
       "latinName": "Phlox subulata 'Purple beauty'",
       "image": "assets/biljke/reference-cc698d29e66052dbb9b2fe83.jpg",
       "sha256": "cc698d29e66052dbb9b2fe838bbf29fc65aed65d54e348834459dc5b372ad044",
-      "checkedAt": "2026-11-10T10:05:18Z",
-      "matchLevel": "exact",
-      "taxonKey": "phlox subulata purple beauty"
+      "checkedAt": "2026-12-14T04:01:31Z",
+      "matchLevel": "exact"
     },
     "plant-42a2a2c9bd0f7f": {
       "provider": "supplying_nursery",
@@ -2046,17 +2046,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "sequoiadendron giganteum",
       "latinName": "Sequoiadendron giganteum",
       "image": "assets/biljke/reference-65c4ef18961114fbc51efdb9.jpg",
       "sha256": "65c4ef18961114fbc51efdb9b7c3d3ad41b47f4fc1d1b40e97170c05b20d0599",
-      "checkedAt": "2026-11-10T10:05:19Z",
-      "matchLevel": "exact",
-      "taxonKey": "sequoiadendron giganteum"
+      "checkedAt": "2026-12-14T04:01:32Z",
+      "matchLevel": "exact"
     },
     "plant-42d1335bbb4045": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/6622/Geranium-sanguineum-Max-Frei-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2822/geranium-sanguineum-max-frei",
@@ -2068,14 +2068,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "geranium sanguineum max frei",
       "latinName": "Geranium sanguineum 'Max Frei'",
       "image": "assets/biljke/reference-a74d5512e4aaa289ecbf641b.jpg",
       "sha256": "a74d5512e4aaa289ecbf641b84a79597c206caa209cdbc9a0a176510905ccc10",
-      "checkedAt": "2026-11-10T10:05:24Z",
-      "matchLevel": "exact",
-      "taxonKey": "geranium sanguineum max frei"
+      "checkedAt": "2026-12-14T04:01:34Z",
+      "matchLevel": "exact"
     },
     "plant-435ab7e4419c14": {
       "provider": "supplying_nursery",
@@ -2090,17 +2090,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "gleditsia triacanthos skyline",
       "latinName": "Gleditsia triacanthos 'Skyline'",
       "image": "assets/biljke/reference-95b0be05f7c008ea5c11d0f5.jpg",
       "sha256": "95b0be05f7c008ea5c11d0f56a6a25e11c776e8527c35c234303d0c20e030809",
-      "checkedAt": "2026-11-10T10:05:47Z",
-      "matchLevel": "exact",
-      "taxonKey": "gleditsia triacanthos skyline"
+      "checkedAt": "2026-12-14T04:01:35Z",
+      "matchLevel": "exact"
     },
     "plant-436f94cedc6b35": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/8579/Malus-floribunda-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2052/malus-floribunda",
@@ -2112,19 +2112,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "malus floribunda",
       "latinName": "Malus floribunda",
       "image": "assets/biljke/reference-0dc514f3dcc71e307ec8095c.jpg",
       "sha256": "0dc514f3dcc71e307ec8095ccf611838cab9d370fea94ee5370c7b615d9db2e1",
-      "checkedAt": "2026-11-10T10:05:48Z",
-      "matchLevel": "exact",
-      "taxonKey": "malus floribunda"
+      "checkedAt": "2026-12-14T04:01:37Z",
+      "matchLevel": "exact"
     },
     "plant-44efd7cccf671a": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642763649.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/11/1662124754-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/tilia-x-europaea-pallida/",
       "matchedName": "Tilia x europaea 'Pallida'",
       "identityEvidence": {
@@ -2134,19 +2134,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "tilia europea palida",
       "latinName": "Tilia x europaea 'Pallida'",
-      "image": "assets/biljke/reference-b7d6987ec5d2383c55b97887.jpg",
-      "sha256": "b7d6987ec5d2383c55b978870a9ce6bf85c1ce742216306115d880c56849142c",
-      "checkedAt": "2026-11-10T10:05:58Z",
-      "matchLevel": "exact",
-      "taxonKey": "tilia europea palida"
+      "image": "assets/biljke/reference-62fff6758063962d6dc575be.jpg",
+      "sha256": "62fff6758063962d6dc575be9b46986f13b3512dca679aac6fd252d936099dc6",
+      "checkedAt": "2026-12-14T04:01:35Z",
+      "matchLevel": "exact"
     },
     "plant-451a380df8b137": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1640251342-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/corylus-avellana-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/corylus-avellana/",
       "matchedName": "Corylus avellana",
       "identityEvidence": {
@@ -2156,17 +2156,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "corylus avellana",
       "latinName": "Corylus avellana",
-      "image": "assets/biljke/reference-cb96ea3e3fabfdc7b5517f03.jpg",
-      "sha256": "cb96ea3e3fabfdc7b5517f0381fcff35c7edbc1fa5e3ddd0e87aed57df407bad",
-      "checkedAt": "2026-11-10T10:06:05Z",
-      "matchLevel": "exact",
-      "taxonKey": "corylus avellana"
+      "image": "assets/biljke/reference-e02eb506be2c0fb705e2609b.jpg",
+      "sha256": "e02eb506be2c0fb705e2609ba7cd6c381355507e6a919e0076c5ba172a68e6f0",
+      "checkedAt": "2026-12-14T04:01:35Z",
+      "matchLevel": "exact"
     },
     "plant-45f9cecaa5f3e5": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/Betula-maximowiciziana-12-14cm.webp",
       "sourceUrl": "https://smitsbv.nl/producten/betula-maximowicziana/",
@@ -2178,17 +2178,17 @@
       "imageHosts": [
         "smitsbv.nl"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "betula maximowicziana",
       "latinName": "Betula maximowicziana",
       "image": "assets/biljke/reference-35a1780e265d3539b72c1211.jpg",
       "sha256": "35a1780e265d3539b72c12118b5301522f52bdf5c705110cea3f4ced5b97a17d",
-      "checkedAt": "2026-11-10T10:06:10Z",
-      "matchLevel": "exact",
-      "taxonKey": "betula maximowicziana"
+      "checkedAt": "2026-12-14T04:01:38Z",
+      "matchLevel": "exact"
     },
     "plant-4653f1f15e0283": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/5426/Fraxinus-ornus-Mecsek-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/812/fraxinus-ornus-mecsek",
@@ -2200,17 +2200,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "fraxinus ornus mecsek",
       "latinName": "Fraxinus ornus 'Mecsek'",
       "image": "assets/biljke/reference-521218aed16bf5a262b9e7e2.jpg",
       "sha256": "521218aed16bf5a262b9e7e28b3a9f49b9f1262a287d45b2b9ce5be125178aba",
-      "checkedAt": "2026-11-10T10:06:11Z",
-      "matchLevel": "exact",
-      "taxonKey": "fraxinus ornus mecsek"
+      "checkedAt": "2026-12-14T04:01:38Z",
+      "matchLevel": "exact"
     },
     "plant-47815681828268": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/15019/Acer-platanoides-Autumn-Blaze-r1-1200x630-auto.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2991/acer-platanoides-autumn-blaze",
@@ -2222,14 +2222,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer platanoides autumn blaze",
       "latinName": "Acer platanoides 'Autumn Blaze'",
       "image": "assets/biljke/reference-88adb62cb55b102d024b75d6.jpg",
       "sha256": "88adb62cb55b102d024b75d662ebb1c78b879335210a49a7a1111ecbdd1bc7b6",
-      "checkedAt": "2026-11-10T10:06:17Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer platanoides autumn blaze"
+      "checkedAt": "2026-12-14T04:01:39Z",
+      "matchLevel": "exact"
     },
     "plant-4798564e86aac3": {
       "provider": "other_catalogue_nursery",
@@ -8403,29 +8403,19 @@
       "matchedName": "Lagerstroemia indica",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Lagerstroemia indica"
+        "canonicalName": "Lagerstroemia lndica"
       },
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "lagerstroemia indica",
       "latinName": "Lagerstroemia lndica",
       "image": "assets/biljke/reference-77964fd133962a8f6f561d37.jpg",
       "sha256": "77964fd133962a8f6f561d375316a3d90833b2f5a32dc3a0ea98be60a822adc6",
-      "checkedAt": "2026-11-10T10:05:04Z",
-      "matchLevel": "exact",
-      "taxonKey": "lagerstroemia indica",
-      "sharedFromPlantId": "plant-3f70a4b46ba024",
-      "synonymEvidence": [
-        {
-          "name": "Lagerstroemia indica",
-          "evidenceUrls": [
-            "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A553576-1"
-          ],
-          "targetPlantId": "plant-3f70a4b46ba024"
-        }
-      ]
+      "checkedAt": "2026-12-14T04:01:24Z",
+      "matchLevel": "exact"
     },
     "plant-65238cc4c86bd4": {
       "provider": "other_catalogue_nursery",
