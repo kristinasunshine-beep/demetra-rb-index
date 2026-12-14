@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1080,
+  "requests": 1079,
   "workers": 8,
   "events": [],
   "sourceHealth": {
@@ -71,15 +71,15 @@
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 56,
-      "succeeded": 56,
+      "requests": 41,
+      "succeeded": 41,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 56,
-      "succeeded": 56,
+      "requests": 68,
+      "succeeded": 68,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -97,11 +97,18 @@
       "retries": 0,
       "httpErrors": {},
       "stopped": false
+    },
+    "combinatiemauritz.com": {
+      "requests": 2,
+      "succeeded": 2,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
     }
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-14T04:01:47Z",
+    "checkedAt": "2026-12-14T21:24:31Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
