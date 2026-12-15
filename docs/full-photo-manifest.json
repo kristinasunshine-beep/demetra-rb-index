@@ -2657,9 +2657,9 @@
       "matchLevel": "exact"
     },
     "plant-5735647f622ef4": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1697018324-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-rubrum-redpointe.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-rubrum-redpointe/",
       "matchedName": "Acer rubrum 'Redpointe'",
       "identityEvidence": {
@@ -2669,19 +2669,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer rubrum frank jr",
       "latinName": "Acer rubrum 'Redpointe'",
-      "image": "assets/biljke/reference-6c6790d44ed1c340d30120ed.jpg",
-      "sha256": "6c6790d44ed1c340d30120ed8cc7fed1586a7ad0be9b6fc8c9b941b3cd5170e5",
-      "checkedAt": "2026-11-10T10:08:17Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer rubrum frank jr"
+      "image": "assets/biljke/reference-78e33544dc34f4ccdb7a4232.jpg",
+      "sha256": "78e33544dc34f4ccdb7a42320e2a7c927c062f6c19a10d65936d07665ec4159f",
+      "checkedAt": "2026-12-15T19:50:07Z",
+      "matchLevel": "exact"
     },
     "plant-57c8f17c2654e0": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642760238-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/taxus-baccata-fastigiata-aurea.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/taxus-baccata-fastigiata-aurea/",
       "matchedName": "Taxus baccata 'Fastigiata Aurea'",
       "identityEvidence": {
@@ -2691,17 +2691,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "taxus baccata fastigiata aurea",
       "latinName": "Taxus baccata 'Fastigiata Aurea'",
-      "image": "assets/biljke/reference-7e46c4abf122898a35a5a95d.jpg",
-      "sha256": "7e46c4abf122898a35a5a95dba9c5e5b48cec14824185caac93dbc89f9161a8b",
-      "checkedAt": "2026-11-10T10:08:18Z",
-      "matchLevel": "exact",
-      "taxonKey": "taxus baccata fastigiata aurea"
+      "image": "assets/biljke/reference-3d8df1829c497f1885f18cbc.jpg",
+      "sha256": "3d8df1829c497f1885f18cbc65cdcbf54ba80e300003a87ba1381132c92cc5de",
+      "checkedAt": "2026-12-15T19:50:17Z",
+      "matchLevel": "exact"
     },
     "plant-59fdabf256a103": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/14430/Tilia-platyphyllos-Rubra-16-18-2-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2643/tilia-platyphyllos-rubra",
@@ -2713,17 +2713,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "tilia platyphyllos rubra",
       "latinName": "Tilia platyphyllos 'Rubra'",
       "image": "assets/biljke/reference-2cd288c239aeddb3f4519d48.jpg",
       "sha256": "2cd288c239aeddb3f4519d4844792720dd6f9ca30fc618e6bb8fe9e1d50dc678",
-      "checkedAt": "2026-11-10T10:08:30Z",
-      "matchLevel": "exact",
-      "taxonKey": "tilia platyphyllos rubra"
+      "checkedAt": "2026-12-15T19:50:09Z",
+      "matchLevel": "exact"
     },
     "plant-5b3ddc482feec1": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/4407/Catalpa-bignonioides-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/503/catalpa-bignonioides-nana",
@@ -2735,19 +2735,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "catalpa bignonioides globosa",
       "latinName": "Catalpa bignonioides 'Nana'",
       "image": "assets/biljke/reference-da4d988f552f15565dfd0ade.jpg",
       "sha256": "da4d988f552f15565dfd0adedf3394d225a035611725ef2b95550e42e37d1e7a",
-      "checkedAt": "2026-11-10T10:08:32Z",
-      "matchLevel": "exact",
-      "taxonKey": "catalpa bignonioides globosa"
+      "checkedAt": "2026-12-15T19:50:09Z",
+      "matchLevel": "exact"
     },
     "plant-5b42929f0f6d8b": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1639150708.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-davidii.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-davidii/",
       "matchedName": "Acer davidii",
       "identityEvidence": {
@@ -2757,14 +2757,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer davidii",
       "latinName": "Acer davidii",
-      "image": "assets/biljke/reference-113a0d46065e445d69902b86.jpg",
-      "sha256": "113a0d46065e445d69902b861233c684a7dcbf40b6614f8639c5b3afb5f03b5c",
-      "checkedAt": "2026-11-10T10:08:34Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer davidii"
+      "image": "assets/biljke/reference-b882ad091cae332550366fd9.jpg",
+      "sha256": "b882ad091cae332550366fd90c145b0922f4abcffdc97c44359c710489c4875f",
+      "checkedAt": "2026-12-15T19:50:21Z",
+      "matchLevel": "exact"
     },
     "plant-5c2da33cccb7f8": {
       "plantId": "plant-5c2da33cccb7f8",
@@ -2792,7 +2792,7 @@
       "matchLevel": "exact"
     },
     "plant-5cd79cc08893a3": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/10221/Thymus-vulgaris-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2621/thymus-vulgaris-compactus",
@@ -2804,17 +2804,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "thymus vulgaris compactus",
       "latinName": "Thymus vulgaris 'Compactus'",
       "image": "assets/biljke/reference-640a0cadc31597a2354df407.jpg",
       "sha256": "640a0cadc31597a2354df40774e9a9c0cdb4c563248855b8e65d6259ed9783de",
-      "checkedAt": "2026-11-10T10:08:44Z",
-      "matchLevel": "exact",
-      "taxonKey": "thymus vulgaris compactus"
+      "checkedAt": "2026-12-15T19:50:12Z",
+      "matchLevel": "exact"
     },
     "plant-5dddb1e89ae2b9": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/6322/Larix-kaempferi-Puli-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1103/larix-kaempferi",
@@ -2826,17 +2826,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "larix kaempferi",
       "latinName": "Larix kaempferi",
       "image": "assets/biljke/reference-2a85ed536f114432cbae1218.jpg",
       "sha256": "2a85ed536f114432cbae12183014fc6d8089f3afe417751df827e8f3cd63b3cf",
-      "checkedAt": "2026-11-10T10:08:48Z",
-      "matchLevel": "exact",
-      "taxonKey": "larix kaempferi"
+      "checkedAt": "2026-12-15T19:50:15Z",
+      "matchLevel": "exact"
     },
     "plant-5f4a33b6aabab1": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1647515291.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-serrulata-pink-perfection/",
@@ -2848,19 +2848,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus serrulata pink perfection",
       "latinName": "Prunus serrulata 'Pink Perfection'",
       "image": "assets/biljke/reference-7735fbb856b4a929748e2a84.jpg",
       "sha256": "7735fbb856b4a929748e2a84a65f0566e6b8186b440b09949a465c0bd3917324",
-      "checkedAt": "2026-11-10T10:08:50Z",
-      "matchLevel": "exact",
-      "taxonKey": "prunus serrulata pink perfection"
+      "checkedAt": "2026-12-15T19:50:28Z",
+      "matchLevel": "exact"
     },
     "plant-5f4b7f388898d8": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1640103075.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/cornus-mas.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cornus-mas/",
       "matchedName": "Cornus mas",
       "identityEvidence": {
@@ -2870,19 +2870,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cornus mas",
       "latinName": "Cornus mas",
-      "image": "assets/biljke/reference-d2450a9dd9a4dfbdf4e648c4.jpg",
-      "sha256": "d2450a9dd9a4dfbdf4e648c4226c53508835d6d2cd4172dba4ed2746a79647f2",
-      "checkedAt": "2026-11-10T10:08:52Z",
-      "matchLevel": "exact",
-      "taxonKey": "cornus mas"
+      "image": "assets/biljke/reference-15af5dab50705b0329ebe55a.jpg",
+      "sha256": "15af5dab50705b0329ebe55ae4f3ca3ad74e3ee14d712aabecd1b4bc0dc388b8",
+      "checkedAt": "2026-12-15T19:50:30Z",
+      "matchLevel": "exact"
     },
     "plant-5f6a3fc29abc87": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1644507924.jpeg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-griseum.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-griseum/",
       "matchedName": "Acer griseum",
       "identityEvidence": {
@@ -2892,17 +2892,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer griseum",
       "latinName": "Acer griseum",
-      "image": "assets/biljke/reference-e0a42c53cc15751ea1e16fe9.jpg",
-      "sha256": "e0a42c53cc15751ea1e16fe9d1355d4b85f38ffb317399bdb6d350f0512731c3",
-      "checkedAt": "2026-11-10T10:08:53Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer griseum"
+      "image": "assets/biljke/reference-f4cafd43393d1a1c43a729c0.jpg",
+      "sha256": "f4cafd43393d1a1c43a729c09980255c7b93f085c3842504cb3ab11776c33f01",
+      "checkedAt": "2026-12-15T19:50:32Z",
+      "matchLevel": "exact"
     },
     "plant-6071cdfd4b5d8b": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643365612.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/hakonechloa-macra/",
@@ -2914,19 +2914,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hakonechloa macra",
       "latinName": "Hakonechloa macra",
       "image": "assets/biljke/reference-aa540173a9cad76c0ab63c10.jpg",
       "sha256": "aa540173a9cad76c0ab63c106676953fca9333dcc9d5558a52b7c3d52d715891",
-      "checkedAt": "2026-11-10T10:08:54Z",
-      "matchLevel": "exact",
-      "taxonKey": "hakonechloa macra"
+      "checkedAt": "2026-12-15T19:50:33Z",
+      "matchLevel": "exact"
     },
     "plant-638869610de28f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641401181.jpeg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/ligustrum-ovalifolium.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/ligustrum-ovalifolium/",
       "matchedName": "Ligustrum ovalifolium",
       "identityEvidence": {
@@ -2936,19 +2936,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "ligustrum ovalifolium",
       "latinName": "Ligustrum ovalifolium",
-      "image": "assets/biljke/reference-51773ae38a963c951575946c.jpg",
-      "sha256": "51773ae38a963c951575946c869aa790d9a89ddb9bdaa57476c8f5251a84ad16",
-      "checkedAt": "2026-11-10T10:09:06Z",
-      "matchLevel": "exact",
-      "taxonKey": "ligustrum ovalifolium"
+      "image": "assets/biljke/reference-7b14a0a4b25807ee61a0639e.jpg",
+      "sha256": "7b14a0a4b25807ee61a0639e2c68619a895769d308fbf3b3cbf0446ff4bd831b",
+      "checkedAt": "2026-12-15T19:50:37Z",
+      "matchLevel": "exact"
     },
     "plant-65d6c4007d282d": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642674033.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/prunus-serrulata-kanzan-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-serrulata-kanzan/",
       "matchedName": "Prunus serrulata 'Kanzan'",
       "identityEvidence": {
@@ -2958,14 +2958,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus serrulata kanzan",
       "latinName": "Prunus serrulata 'Kanzan'",
-      "image": "assets/biljke/reference-9a41d42607ff3c9c4598e7f9.jpg",
-      "sha256": "9a41d42607ff3c9c4598e7f9878da8b3b8a696e31c78f2b02705dbd6583c20d9",
-      "checkedAt": "2026-11-10T10:09:10Z",
-      "matchLevel": "exact",
-      "taxonKey": "prunus serrulata kanzan"
+      "image": "assets/biljke/reference-41449af0aa27d541f72990e7.jpg",
+      "sha256": "41449af0aa27d541f72990e7bab5fdcea794c56612a674f844281b8dd1ccb836",
+      "checkedAt": "2026-12-15T19:50:41Z",
+      "matchLevel": "exact"
     },
     "plant-66b798eaf0e1c0": {
       "provider": "other_catalogue_nursery",
@@ -2990,9 +2990,9 @@
       "matchLevel": "exact"
     },
     "plant-6775e8dd246cf2": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1694615202.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/spiraea-x-vanhouttei.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/spiraea-x-vanhouttei/",
       "matchedName": "Spiraea x vanhouttei",
       "identityEvidence": {
@@ -3002,17 +3002,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "spiraea x vanhouttei",
       "latinName": "Spiraea x vanhouttei",
-      "image": "assets/biljke/reference-eb1eadbcb5511a620049489e.jpg",
-      "sha256": "eb1eadbcb5511a620049489ea5bb51fd829030fee5437180234c8cc9ab414ada",
-      "checkedAt": "2026-11-10T10:09:13Z",
-      "matchLevel": "exact",
-      "taxonKey": "spiraea x vanhouttei"
+      "image": "assets/biljke/reference-ef0546973d3e23b04575ef20.jpg",
+      "sha256": "ef0546973d3e23b04575ef20da066e2de21eedb82d0f76834178b4e29b0c1518",
+      "checkedAt": "2026-12-15T19:50:46Z",
+      "matchLevel": "exact"
     },
     "plant-67fae93e32d551": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/5343/Berberis-julianae-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/789/berberis-julianae",
@@ -3024,19 +3024,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "berberis julianae",
       "latinName": "Berberis julianae",
       "image": "assets/biljke/reference-7daa780e8909c4a1d9de6ed0.jpg",
       "sha256": "7daa780e8909c4a1d9de6ed0b52a3780407f90aed4aeef1a521eee6f563a70fa",
-      "checkedAt": "2026-11-10T10:09:14Z",
-      "matchLevel": "exact",
-      "taxonKey": "berberis julianae"
+      "checkedAt": "2026-12-15T19:50:35Z",
+      "matchLevel": "exact"
     },
     "plant-6891eb612d224c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639149692.jpeg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-campestre-elegant.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-campestre-elegant/",
       "matchedName": "Acer campestre Elegant",
       "identityEvidence": {
@@ -3046,19 +3046,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer campestre elegant",
       "latinName": "Acer campestre Elegant",
-      "image": "assets/biljke/reference-137bb7ba1b4f20a286c07fff.jpg",
-      "sha256": "137bb7ba1b4f20a286c07fffb62450da5ca3081feff43ff17e25311f4e0514a4",
-      "checkedAt": "2026-11-10T10:09:16Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer campestre elegant"
+      "image": "assets/biljke/reference-c0f2a5aac4ae668c6b382ac2.jpg",
+      "sha256": "c0f2a5aac4ae668c6b382ac28c7adaba65854ac28fa73f781fd7d5fd4d875a7d",
+      "checkedAt": "2026-12-15T19:50:47Z",
+      "matchLevel": "exact"
     },
     "plant-69314df97d6bcd": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642672030.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/prunus-lusitanica-angustifolia-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-lusitanica-angustifolia/",
       "matchedName": "Prunus lusitanica 'Angustifolia'",
       "identityEvidence": {
@@ -3068,19 +3068,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus lusitanica angustifolia",
       "latinName": "Prunus lusitanica 'Angustifolia'",
-      "image": "assets/biljke/reference-19b90b8760a780c1aa0f6b36.jpg",
-      "sha256": "19b90b8760a780c1aa0f6b3605312f927c28d870331c823803049075a191bad1",
-      "checkedAt": "2026-11-10T10:09:18Z",
-      "matchLevel": "exact",
-      "taxonKey": "prunus lusitanica angustifolia"
+      "image": "assets/biljke/reference-469d434dea6084df0bb355e1.jpg",
+      "sha256": "469d434dea6084df0bb355e1745900029de527645f9da0500d1f50dc4153d2e8",
+      "checkedAt": "2026-12-15T19:50:51Z",
+      "matchLevel": "exact"
     },
     "plant-694e0718f3e975": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642699744.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/sorbus-aucuparia.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/sorbus-aucuparia/",
       "matchedName": "Sorbus aucuparia",
       "identityEvidence": {
@@ -3090,17 +3090,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "sorbus aucuparia",
       "latinName": "Sorbus aucuparia",
-      "image": "assets/biljke/reference-4b3c4155fa695f5ea1307964.jpg",
-      "sha256": "4b3c4155fa695f5ea1307964c1f8687ffdee55e8335038a12cdb0a1c3540196e",
-      "checkedAt": "2026-11-10T10:09:22Z",
-      "matchLevel": "exact",
-      "taxonKey": "sorbus aucuparia"
+      "image": "assets/biljke/reference-7257aea82774e4614737599e.jpg",
+      "sha256": "7257aea82774e4614737599e304b65b47ff03991ad09f06b9c4601a838d6fec9",
+      "checkedAt": "2026-12-15T19:50:49Z",
+      "matchLevel": "exact"
     },
     "plant-6ad5a61ae79ec8": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1646906264-scaled.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/hydrangea-quercifolia-ruby-slippers/",
@@ -3112,14 +3112,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hydrangea quercifolia ruby slippers",
       "latinName": "Hydrangea quercifolia 'Ruby Slippers'",
       "image": "assets/biljke/reference-41d3354d728af33f5550bd40.jpg",
       "sha256": "41d3354d728af33f5550bd403d3f910d6bb85b0df8330c29c2620a72e64f9598",
-      "checkedAt": "2026-11-10T10:09:27Z",
-      "matchLevel": "exact",
-      "taxonKey": "hydrangea quercifolia ruby slippers"
+      "checkedAt": "2026-12-15T19:50:48Z",
+      "matchLevel": "exact"
     },
     "plant-6b59a6dd768183": {
       "provider": "other_catalogue_nursery",
@@ -8541,35 +8541,24 @@
     "plant-b8d96ee6a098c5": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642674033.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/prunus-serrulata-kanzan-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-serrulata-kanzan/",
       "matchedName": "Prunus serrulata 'Kanzan'",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Prunus serrulata 'Kanzan'"
+        "canonicalName": "Prunus serulata 'Kanzan'"
       },
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
-      "latinName": "Prunus serulata 'Kanzan'",
-      "image": "assets/biljke/reference-9a41d42607ff3c9c4598e7f9.jpg",
-      "sha256": "9a41d42607ff3c9c4598e7f9878da8b3b8a696e31c78f2b02705dbd6583c20d9",
-      "checkedAt": "2026-11-10T10:09:10Z",
-      "matchLevel": "exact",
       "taxonKey": "prunus serrulata kanzan",
-      "sharedFromPlantId": "plant-65d6c4007d282d",
-      "synonymEvidence": [
-        {
-          "name": "Prunus serrulata 'Kanzan'",
-          "evidenceUrls": [
-            "https://innocentiemangonipiante.it/en/prunus-serrulata-kanzan/"
-          ],
-          "targetPlantId": "plant-65d6c4007d282d",
-          "review": "scoped spelling correction; full cultivar retained"
-        }
-      ]
+      "latinName": "Prunus serulata 'Kanzan'",
+      "image": "assets/biljke/reference-41449af0aa27d541f72990e7.jpg",
+      "sha256": "41449af0aa27d541f72990e7bab5fdcea794c56612a674f844281b8dd1ccb836",
+      "checkedAt": "2026-12-15T19:50:41Z",
+      "matchLevel": "exact"
     },
     "plant-f00c55bd78dd3e": {
       "provider": "supplying_nursery",

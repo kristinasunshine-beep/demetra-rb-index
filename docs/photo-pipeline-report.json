@@ -1,23 +1,22 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1079,
+  "requests": 907,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 290,
-      "succeeded": 289,
+      "requests": 118,
+      "succeeded": 116,
       "retries": 0,
       "httpErrors": {
         "404": 1
       },
-      "stopped": false,
+      "stopped": true,
       "lastFailure": {
-        "source": "https://portal.volentis.com/robots.txt",
-        "reason": "http_error",
-        "detail": "Source returned HTTP 404.",
-        "httpStatus": 404
+        "source": "https://portal.volentis.com/en/offers/1?SearchText=Metasequoia+glyptostroboides+%27Chubby%27",
+        "reason": "download_failed",
+        "detail": "<urlopen error [Errno 101] Network is unreachable>"
       }
     },
     "www.willaert.be": {
@@ -64,22 +63,22 @@
       "stopped": false
     },
     "smitsbv.nl": {
-      "requests": 8,
-      "succeeded": 8,
+      "requests": 6,
+      "succeeded": 6,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 41,
-      "succeeded": 41,
+      "requests": 43,
+      "succeeded": 43,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 68,
-      "succeeded": 68,
+      "requests": 70,
+      "succeeded": 70,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -97,18 +96,11 @@
       "retries": 0,
       "httpErrors": {},
       "stopped": false
-    },
-    "combinatiemauritz.com": {
-      "requests": 2,
-      "succeeded": 2,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
     }
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-14T21:24:31Z",
+    "checkedAt": "2026-12-15T19:50:59Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
