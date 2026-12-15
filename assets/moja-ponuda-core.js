@@ -313,12 +313,13 @@
       return tag.slice(0,-1)+` ht="${height}" customHeight="1"${height===0?' hidden="1"':''}>`;
     });
   }
-  async function buildXlsx(template, quoteValue, Zip, recommendationRows = null) {
+  async function buildXlsx(template, quoteValue, Zip, recommendationRows = null, rfq = false) {
     const recommendation = Array.isArray(recommendationRows);
     const quote = recommendation ? emptyQuote() : parseQuote(quoteValue), total = summarize(quote);
+    if(rfq && (!quote.items.length || quote.items.some(item=>!parseDecimal(item.quantity,{decimals:3,positive:true,max:100000}).valid))) throw new Error('Unesite ispravne količine za sve stavke.');
     if (recommendation && !recommendationRows.length) throw new Error('Nema stavki za izvoz.');
     if (!validDate(quote.meta.date)) throw new Error('Unesite ispravan datum ponude.');
-    if (!recommendation && !total.ready) throw new Error('Popunite ispravnu količinu i cenu za svaku stavku pre preuzimanja.');
+    if (!recommendation && !rfq && !total.ready) throw new Error('Popunite ispravnu količinu i cenu za svaku stavku pre preuzimanja.');
     const zip = await Zip.loadAsync(template, { checkCRC32: true });
     let main = spreadsheetXml(await zip.file('xl/worksheets/sheet1.xml').async('string'));
     // Portrait A4: compact memorandum and six visible table fields.
@@ -330,12 +331,12 @@
     const offerDate = meta.date.split('-').reverse().join('.') + '.';
     const join = (...parts) => parts.filter(value => String(value ?? '').trim()).join(' · ');
     const fields = {
-      A4: meta.description, A5: recommendation ? 'BRZA PREPORUKA' : (meta.number ? 'Ponuda br. ' + meta.number : 'PONUDA'),
-      E4: 'Matični broj: ' + COMPANY.registration + ' · PIB: ' + COMPANY.taxId,
+      A4: meta.description, A5: rfq ? 'RFQ / '+meta.number : recommendation ? 'BRZA PREPORUKA' : (meta.number ? 'Ponuda br. ' + meta.number : 'PONUDA'),
+      E4: (rfq ? 'Registration: ' : 'Matični broj: ') + COMPANY.registration + (rfq ? ' · Tax ID: ' : ' · PIB: ') + COMPANY.taxId,
       E5: COMPANY.address + ', ' + COMPANY.city,
       E6: join('T: ' + COMPANY.phone, COMPANY.email, COMPANY.website),
       E7: '', E8: '',
-      A8: 'U Beogradu, ' + offerDate,
+      A8: (rfq ? 'Belgrade, ' : 'U Beogradu, ') + offerDate,
       A9: meta.preparedBy ? 'Ponudu izradio/la: ' + meta.preparedBy : '',
       A10: meta.preparedPhone ? 'Br. tel.: ' + meta.preparedPhone : '',
       A11: '', A12: '', A13: '',
@@ -348,13 +349,13 @@
     const cols = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
     const allCols = cols.concat('I');
     const styles = rowStyles(main, 23, allCols), sumStyles = rowStyles(main, 24, allCols);
-    const totalStyles = await currencyTotalStyles(zip, recommendation ? [{currency:'EUR'}] : total.totals, recommendation ? styles[6] : sumStyles[7]);
+    const totalStyles = await currencyTotalStyles(zip, rfq ? [] : recommendation ? [{currency:'EUR'}] : total.totals, recommendation ? styles[6] : sumStyles[7]);
     const headerStyles = rowStyles(main, 22, allCols);
     main = compactQuoteHeader(main);
     // Quantity is a visible numeric field; currency remains internal.
     const tableColumns = ['A', 'B', 'D', 'F', 'G', 'H', 'J'];
     const fieldStyles = [0,1,2,5,4,6,7];
-    const headers = recommendation ? ['R.br.', 'Biljka', 'Parametri ponuđene biljke', 'Količina', 'Rasadnik', 'Nabavna cena', 'Poklapanje'] : ['R.br.', 'Biljka', 'Parametri sadnice', 'Količina', 'Jed.', 'Cena', 'Iznos'];
+    const headers = rfq ? ['No.', 'Plant', 'Specifications', 'Quantity', 'Unit', 'Unit price (EUR)', 'Amount (EUR)'] : recommendation ? ['R.br.', 'Biljka', 'Parametri ponuđene biljke', 'Količina', 'Rasadnik', 'Nabavna cena', 'Poklapanje'] : ['R.br.', 'Biljka', 'Parametri sadnice', 'Količina', 'Jed.', 'Cena', 'Iznos'];
     main = main.replace(/<row\b[^>]*\br="18"[^>]*>[\s\S]*?<\/row>/,
       '<row r="18" ht="30" customHeight="1">' + headers.map((value, index) =>
         cell(tableColumns[index] + '18', value, headerStyles[fieldStyles[index]])).join('') + '</row>');
@@ -394,20 +395,20 @@
       const result = total.rows[index];
       // Excel caps a row at 409 pt. Continue long descriptions in visible
       // rows of the same table instead of clipping or shrinking the text.
-      const chunks = readableChunks(compactParameters(item), 20, 24);
+      const chunks = readableChunks(rfq ? rfqParameters(item) : compactParameters(item), 20, 24);
       chunks.forEach((description, part) => {
         const number = nextRow++;
         const values = part ? ['', '', description, '', '', '', ''] :
-          [index + 1, item.latinName, description,result.quantity.value,item.unit,result.price.value,result.amount];
+          [index + 1, item.latinName, description,rfq ? parseDecimal(item.quantity,{decimals:3,positive:true,max:100000}).value : result.quantity.value,rfq && item.unit==='kom' ? 'pcs' : item.unit,rfq ? '' : result.price.value,rfq ? '' : result.amount];
         const height = lineHeight(values, [4, 21, 20, 10, 12, 13, 15], 30);
         rows += '<row r="'+number+'" ht="'+height+'" customHeight="1">' +
           values.map((value, column) => cell(tableColumns[column] + number, value, styles[fieldStyles[column]],
-            !part && column === 6 ? 'ROUND(F'+number+'*H'+number+',2)' : '')).join('') +
-          (!part ? cell('K'+number, item.currency, '4') : '') + '</row>';
+            !rfq && !part && column === 6 ? 'ROUND(F'+number+'*H'+number+',2)' : '')).join('') +
+          (!part ? cell('K'+number, rfq?'EUR':item.currency, '4') + (rfq?cell('L'+number,item.offerId,'4'):'') : '') + '</row>';
       });
     });
-    const lastData = nextRow - 1, lastRow = lastData + (recommendation ? 0 : total.totals.length);
-    total.totals.forEach((subtotal,index) => {
+    const lastData = nextRow - 1, lastRow = lastData + (recommendation || rfq ? 0 : total.totals.length);
+    (rfq ? [] : total.totals).forEach((subtotal,index) => {
       const sumRow = lastData + index + 1;
       const formula = total.totals.length === 1 ? 'SUM(J19:J'+lastData+')' :
         'SUMIF(K19:K'+lastData+',"'+subtotal.currency+'",J19:J'+lastData+')';
@@ -419,7 +420,7 @@
     main = main.replace(/sqref="F23"/g, 'sqref="F19:F'+lastData+'"')
       .replace(/sqref="G23"/g, 'sqref="H19:H'+lastData+'"');
     if (recommendation) main = main.replace(/<dataValidations\b[^>]*>[\s\S]*?<\/dataValidations>/g,'');
-    main = configureA4(main, lastRow, recommendation);
+    main = configureA4(main, lastRow, recommendation || rfq);
     zip.file('xl/worksheets/sheet1.xml', main);
     let drawing=await zip.file('xl/drawings/drawing1.xml').async('string');
     drawing=drawing.replace(/<xdr:ext cx="3048000" cy="471488"\s*\/>/,'<xdr:ext cx="2400000" cy="371250"/>');
@@ -432,6 +433,7 @@
     const printArea = '<definedNames><definedName name="_xlnm.Print_Area" localSheetId="0">\'Moja ponuda\'!$A$1:$J$' + lastRow + '</definedName><definedName name="_xlnm.Print_Titles" localSheetId="0">\'Moja ponuda\'!$18:$18</definedName></definedNames>';
     workbook = workbook.replace(/<definedNames\b[^>]*>[\s\S]*?<\/definedNames>/, '')
       .replace('</sheets>', () => '</sheets>' + printArea);
+    if(rfq) workbook=workbook.replace(/name="Moja ponuda"/g,'name="Request for quotation"').replace(/'Moja ponuda'!/g,"'Request for quotation'!");
     if(recommendation) workbook=workbook.replace(/name="Moja ponuda"/g,'name="Brza preporuka"').replace(/'Moja ponuda'!/g,"'Brza preporuka'!");
     zip.file('xl/workbook.xml', workbook);
     return zip.generateAsync({ type: 'uint8array', compression: 'DEFLATE',
@@ -509,6 +511,19 @@
     zip.file('xl/styles.xml',styles);
     return mapped;
   }
+  function rfqParameters(item) {
+    const labels = {'Obim':'Girth','Obim sadnice':'Girth','Visina':'Height','Visina sadnice':'Height','Visina biljke':'Height','Širina':'Width','Prečnik':'Diameter','Prečnik krošnje':'Crown diameter','Saksija':'Pot','Kontejner':'Container','Busen':'Root ball','Isporuka':'Delivery','Forma':'Form','Broj stabala':'Number of stems','Tip sadnice':'Plant type','Dimenzija iz ponude':'Size','Ponuđena veličina (izvorna oznaka)':'Size (supplier notation)'};
+    return item.parameters.filter(([k,v])=>v!==''&&v!==null&&!taxText(k+' '+v)&&!/^nije navedeno|^nepoznat/i.test(String(v))).map(([k,v])=>(labels[k]||k)+': '+v).concat(item.note?['Note: '+item.note]:[]).join('\n');
+  }
+  async function buildRfqXlsx(template, items, id, Zip) {
+    if (!/^RFQ-[A-Za-z0-9-]{1,80}$/.test(id)) throw new Error('Neispravna oznaka zahteva.');
+    const quote=emptyQuote();
+    quote.meta.number=id;
+    quote.meta.description='Landscape architecture, landscaping and maintenance.';
+    quote.meta.note='Dear Nursery Partner, we kindly invite you to quote the plants listed below. Please fill in the unit price in EUR and indicate availability, delivery lead time and delivery terms. If a requested plant is unavailable, please suggest a suitable alternative. Thank you for your cooperation.';
+    quote.items=items.map(item=>normalizeItem({...item,sourcePrice:null,price:'',priceEdited:true,nursery:'',nurseryId:'',country:'',details:[],currency:'EUR',sourcePriceCurrency:'EUR'}));
+    return buildXlsx(template,quote,Zip,null,true);
+  }
   function filename(meta, exportedAt = new Date()) {
     const number = text(meta.number, 80).normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
       .replace(/[^a-zA-Z0-9_-]+/g, '-').replace(/^-|-$/g, '');
@@ -516,5 +531,5 @@
   }
   return { VERSION, STORAGE_KEY, COMPANY, MAX_ITEMS, localDate, validDate, defaultMeta, normalizeMeta,
     emptyQuote, parseQuote, normalizeItem, addItem, refreshCatalogPrices, parseDecimal, lineResult, summarize, money,
-    compactParameters, buildXlsx, filename, xmlEscape };
+    compactParameters, buildXlsx, buildRfqXlsx, filename, xmlEscape };
 });
