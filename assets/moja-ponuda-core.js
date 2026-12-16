@@ -419,7 +419,7 @@
     main = replaceRows(main, 19, rows, 'L', lastRow);
     main = main.replace(/sqref="F23"/g, 'sqref="F19:F'+lastData+'"')
       .replace(/sqref="G23"/g, 'sqref="H19:H'+lastData+'"');
-    if (recommendation) main = main.replace(/<dataValidations\b[^>]*>[\s\S]*?<\/dataValidations>/g,'');
+    if (recommendation || rfq) main = main.replace(/<dataValidations\b[^>]*>[\s\S]*?<\/dataValidations>/g,'');
     main = configureA4(main, lastRow, recommendation || rfq);
     zip.file('xl/worksheets/sheet1.xml', main);
     let drawing=await zip.file('xl/drawings/drawing1.xml').async('string');
@@ -531,5 +531,5 @@
   }
   return { VERSION, STORAGE_KEY, COMPANY, MAX_ITEMS, localDate, validDate, defaultMeta, normalizeMeta,
     emptyQuote, parseQuote, normalizeItem, addItem, refreshCatalogPrices, parseDecimal, lineResult, summarize, money,
-    compactParameters, buildXlsx, buildRfqXlsx, filename, xmlEscape };
+    compactParameters, rfqParameters, buildXlsx, buildRfqXlsx, filename, xmlEscape };
 });
