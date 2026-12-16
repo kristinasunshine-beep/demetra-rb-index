@@ -3541,30 +3541,31 @@
     },
     "plant-7c13f4d3f2e8d1": {
       "provider": "other_catalogue_nursery",
-      "nurseryId": "lorberg",
-      "imageUrl": "https://www.lorberg.com/content/files/3201/Cotoneaster-dielsianus-1200x630-proportionalbiggest.webp",
-      "sourceUrl": "https://www.lorberg.com/en-gb/article/67/cotoneaster-salicifolius-parkteppich",
+      "nurseryId": "lorenz-von-ehren",
+      "imageUrl": "https://www.lve-baumschule.de/media/83/e0/ee/1648643140/6897293.JPG",
+      "sourceUrl": "https://www.lve-baumschule.de/cotoneaster-salicifolius-parkteppich/6353434",
       "matchedName": "Cotoneaster salicifolius 'Parkteppich'",
       "identityEvidence": {
         "method": "product_jsonld",
         "canonicalName": "Cotoneaster salicifolius 'Parkteppich'"
       },
       "imageHosts": [
-        "www.lorberg.com"
+        "www.lve-baumschule.de",
+        "www.lve.de"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cotoneaster salicifolius parkteppich",
       "latinName": "Cotoneaster salicifolius 'Parkteppich'",
-      "image": "assets/biljke/reference-20f16e575de18e802b2ea442.jpg",
-      "sha256": "20f16e575de18e802b2ea4427ffeeea129eee1a34746579e9889de9c00ea7bd4",
-      "checkedAt": "2026-11-10T10:10:26Z",
-      "matchLevel": "exact",
-      "taxonKey": "cotoneaster salicifolius parkteppich"
+      "image": "assets/biljke/reference-1e2ad72a181ca41c606b6639.jpg",
+      "sha256": "1e2ad72a181ca41c606b66396e8705134661e28cfc0235e1969186e5e7629a44",
+      "checkedAt": "2026-12-16T21:28:12Z",
+      "matchLevel": "exact"
     },
     "plant-7e3875bf4a1023": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641202729.jpeg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/fraxinus-angustifolia.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/fraxinus-angustifolia/",
       "matchedName": "Fraxinus angustifolia",
       "identityEvidence": {
@@ -3574,19 +3575,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "fraxinus angustifolia",
       "latinName": "Fraxinus angustifolia",
-      "image": "assets/biljke/reference-e2cf190cf9a9be5b54cd91f9.jpg",
-      "sha256": "e2cf190cf9a9be5b54cd91f9979d79f02368bcb04d1579d449885147b35e126d",
-      "checkedAt": "2026-11-10T10:10:31Z",
-      "matchLevel": "exact",
-      "taxonKey": "fraxinus angustifolia"
+      "image": "assets/biljke/reference-e503bac604d06ef4e31a141b.jpg",
+      "sha256": "e503bac604d06ef4e31a141b9f8fcc9d28f890a2629f3da12a39a10ba5780dc7",
+      "checkedAt": "2026-12-16T21:28:17Z",
+      "matchLevel": "exact"
     },
     "plant-7e5800de384123": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641202844.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/fraxinus-excelsior.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/fraxinus-excelsior/",
       "matchedName": "Fraxinus excelsior",
       "identityEvidence": {
@@ -3596,19 +3597,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "fraxinus excelsior",
       "latinName": "Fraxinus excelsior",
-      "image": "assets/biljke/reference-2c7c2fc1714a9dde6da76e02.jpg",
-      "sha256": "2c7c2fc1714a9dde6da76e026045ce314faddb4733a55fd5fd59da4c96ea355d",
-      "checkedAt": "2026-11-10T10:10:32Z",
-      "matchLevel": "exact",
-      "taxonKey": "fraxinus excelsior"
+      "image": "assets/biljke/reference-7539850d2a6de502c21d16fb.jpg",
+      "sha256": "7539850d2a6de502c21d16fb38dc903b430247638e4372a14b3aa5aad7068615",
+      "checkedAt": "2026-12-16T21:28:23Z",
+      "matchLevel": "exact"
     },
     "plant-7e5f3b9aa07d56": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642764268.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/tilia-tomentosa-brabant.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/tilia-tomentosa-brabant/",
       "matchedName": "Tilia tomentosa 'Brabant'",
       "identityEvidence": {
@@ -3618,19 +3619,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "tilia tomentosa brabant",
       "latinName": "Tilia tomentosa 'Brabant'",
-      "image": "assets/biljke/reference-22a53655274a8833e8faa58d.jpg",
-      "sha256": "22a53655274a8833e8faa58d8bbc6343fe0dd5fb776fc0462815a62154e4187c",
-      "checkedAt": "2026-11-10T10:10:33Z",
-      "matchLevel": "exact",
-      "taxonKey": "tilia tomentosa brabant"
+      "image": "assets/biljke/reference-82f871230e67bee181877c4c.jpg",
+      "sha256": "82f871230e67bee181877c4c20211dbc6d8ed911b9c3ce62c2941a11e3f6965e",
+      "checkedAt": "2026-12-16T21:28:26Z",
+      "matchLevel": "exact"
     },
     "plant-7e5fc654273568": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641393241.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/koelreuteria-paniculata-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/koelreuteria-paniculata/",
       "matchedName": "Koelreuteria paniculata",
       "identityEvidence": {
@@ -3640,14 +3641,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "koelreuteria paniculata",
       "latinName": "Koelreuteria paniculata",
-      "image": "assets/biljke/reference-59915ba4189ab614daaf1d1f.jpg",
-      "sha256": "59915ba4189ab614daaf1d1f5bd8513b205f37352d34c20531aaf2d105ae7fa7",
-      "checkedAt": "2026-11-10T10:10:35Z",
-      "matchLevel": "exact",
-      "taxonKey": "koelreuteria paniculata"
+      "image": "assets/biljke/reference-533a563668e3f778458345c9.jpg",
+      "sha256": "533a563668e3f778458345c96595b57fa1da565bb8d8f10dfcf1503578bbc50a",
+      "checkedAt": "2026-12-16T21:28:30Z",
+      "matchLevel": "exact"
     },
     "plant-80f1da5d27c0c6": {
       "provider": "other_catalogue_nursery",
@@ -3672,9 +3673,9 @@
       "matchLevel": "exact"
     },
     "plant-84a21a9e2b9275": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641227015.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/hypericum-calycinum.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/hypericum-calycinum/",
       "matchedName": "Hypericum calycinum",
       "identityEvidence": {
@@ -3684,19 +3685,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hypericum calycinum",
       "latinName": "Hypericum calycinum",
-      "image": "assets/biljke/reference-87aacd30e87c7b7c2ddaa5d5.jpg",
-      "sha256": "87aacd30e87c7b7c2ddaa5d5d24610f5d93880d55f4aa39384af85cc83d73b07",
-      "checkedAt": "2026-11-10T10:10:56Z",
-      "matchLevel": "exact",
-      "taxonKey": "hypericum calycinum"
+      "image": "assets/biljke/reference-2cad13399ff3f8feeed06d3f.jpg",
+      "sha256": "2cad13399ff3f8feeed06d3f7dfa692014ae3788dc55ef9c5ebf3e80bce26eb2",
+      "checkedAt": "2026-12-16T21:28:41Z",
+      "matchLevel": "exact"
     },
     "plant-856511bf345f31": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642674100.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/prunus-serrulata-royal-burgundy.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-serrulata-royal-burgundy/",
       "matchedName": "Prunus serrulata 'Royal Burgundy'",
       "identityEvidence": {
@@ -3706,61 +3707,83 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus serrulata royal burgundy",
       "latinName": "Prunus serrulata 'Royal Burgundy'",
-      "image": "assets/biljke/reference-a610454110d035c40534c6c2.jpg",
-      "sha256": "a610454110d035c40534c6c2ce0268e1882f6b8ade4da993f97c312927fdaf25",
-      "checkedAt": "2026-11-10T10:10:57Z",
-      "matchLevel": "exact",
-      "taxonKey": "prunus serrulata royal burgundy"
+      "image": "assets/biljke/reference-498aa9d5d9c04239ef1abfe5.jpg",
+      "sha256": "498aa9d5d9c04239ef1abfe58e753ed57f9e7dd3c3cdf03db2fc88380a4c513f",
+      "checkedAt": "2026-12-16T21:28:45Z",
+      "matchLevel": "exact"
     },
     "plant-858b60e9ed38f9": {
+      "nurseryId": "volentis",
       "provider": "other_catalogue_nursery",
-      "nurseryId": "lorberg",
-      "imageUrl": "https://www.lorberg.com/content/files/9690/Ulmus-Columella-1200x630-proportionalbiggest.webp",
-      "sourceUrl": "https://www.lorberg.com/en-gb/article/2464/ulmus-columella",
       "matchedName": "Ulmus 'Columella'",
+      "sourceUrl": "https://portal.volentis.com/en/offers/details/ulmus-columella-fullground-avenue",
+      "imageUrl": "https://cdn.volentis.com/d/1sJpRo2SalEnM_Jy95EQHKhAGHuBdjkmN/ulmus-columella-12-14.jpg?width=600&height=350&mode=max&anchor=top",
       "identityEvidence": {
-        "method": "product_jsonld",
+        "kind": "exact_named_offer_card",
+        "name": "Ulmus 'Columella'",
+        "pageUrl": "https://portal.volentis.com/en/offers/1?SearchText=Ulmus+%27Columella%27",
+        "detailUrl": "https://portal.volentis.com/en/offers/details/ulmus-columella-fullground-avenue",
+        "imageUrl": "https://cdn.volentis.com/d/1sJpRo2SalEnM_Jy95EQHKhAGHuBdjkmN/ulmus-columella-12-14.jpg?width=600&height=350&mode=max&anchor=top",
         "canonicalName": "Ulmus 'Columella'"
       },
+      "resolver": "volentis_offer_card",
+      "canonicalName": "Ulmus 'Columella'",
       "imageHosts": [
-        "www.lorberg.com"
+        "cdn.volentis.com",
+        "www.volentis.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {
+        "cdn.volentis.com": [
+          "/d/"
+        ]
+      },
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "ulmus columella",
       "latinName": "Ulmus 'Columella'",
-      "image": "assets/biljke/reference-06ed5c2a3f2cdbd724cb6e55.jpg",
-      "sha256": "06ed5c2a3f2cdbd724cb6e5501a1f44a2df430667fbc2060d448ec497f1e84e7",
-      "checkedAt": "2026-11-10T10:10:58Z",
-      "matchLevel": "exact",
-      "taxonKey": "ulmus columella"
+      "image": "assets/biljke/reference-39c89dc4dad4e4f29ee78871.jpg",
+      "sha256": "39c89dc4dad4e4f29ee788717f27ccef5cbf4141223a314bf6ae2cee0642638b",
+      "checkedAt": "2026-12-16T21:28:33Z",
+      "matchLevel": "exact"
     },
     "plant-8661e721217dbd": {
+      "nurseryId": "volentis",
       "provider": "other_catalogue_nursery",
-      "nurseryId": "lorberg",
-      "imageUrl": "https://www.lorberg.com/content/files/17546/_JOG1407-Prunus-schmittii-_-r1-1200x630-proportionalbiggest.webp",
-      "sourceUrl": "https://www.lorberg.com/de-de/prunus-schmittii",
       "matchedName": "Prunus schmittii",
+      "sourceUrl": "https://portal.volentis.com/en/offers/details/prunus-schmittii-fullground-avenue",
+      "imageUrl": "https://cdn.volentis.com/d/1TkwlbS-Nc4CNnfhHfZnXVNk69heb8neh/prunus-schmittii-12-14.jpg?width=600&height=350&mode=max&anchor=top",
       "identityEvidence": {
-        "method": "product_jsonld",
+        "kind": "exact_named_offer_card",
+        "name": "Prunus schmittii",
+        "pageUrl": "https://portal.volentis.com/en/offers/1?SearchText=Prunus+schmittii",
+        "detailUrl": "https://portal.volentis.com/en/offers/details/prunus-schmittii-fullground-avenue",
+        "imageUrl": "https://cdn.volentis.com/d/1TkwlbS-Nc4CNnfhHfZnXVNk69heb8neh/prunus-schmittii-12-14.jpg?width=600&height=350&mode=max&anchor=top",
         "canonicalName": "Prunus schmittii"
       },
+      "resolver": "volentis_offer_card",
+      "canonicalName": "Prunus schmittii",
       "imageHosts": [
-        "www.lorberg.com"
+        "cdn.volentis.com",
+        "www.volentis.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {
+        "cdn.volentis.com": [
+          "/d/"
+        ]
+      },
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus schmittii",
       "latinName": "Prunus schmittii",
-      "image": "assets/biljke/reference-5024d28b8c4f462390e81df0.jpg",
-      "sha256": "5024d28b8c4f462390e81df0693840fcba092a01f744997c26f321e7d6832b3e",
-      "checkedAt": "2026-11-10T10:11:00Z",
-      "matchLevel": "exact",
-      "taxonKey": "prunus schmittii"
+      "image": "assets/biljke/reference-d44aef03c0c10ac9236c25cd.jpg",
+      "sha256": "d44aef03c0c10ac9236c25cd0844f781ea8aaad0374deb460729266258b201b1",
+      "checkedAt": "2026-12-16T21:28:33Z",
+      "matchLevel": "exact"
     },
     "plant-877d8f26a774df": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/Acer-saccharinum-Pyramidalis-25-30-Std-CG.webp",
       "sourceUrl": "https://smitsbv.nl/producten/acer-saccharinum-pyramidale/",
@@ -3772,19 +3795,19 @@
       "imageHosts": [
         "smitsbv.nl"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer saccharinum pyramidale",
       "latinName": "Acer saccharinum 'Pyramidale'",
       "image": "assets/biljke/reference-e43aab7689e6448bf65b4743.jpg",
       "sha256": "e43aab7689e6448bf65b4743fb154881cc98a0b5ec0a827ff7d044e6c18aaf7f",
-      "checkedAt": "2026-11-10T10:11:04Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer saccharinum pyramidale"
+      "checkedAt": "2026-12-16T21:28:36Z",
+      "matchLevel": "exact"
     },
     "plant-89320c20562930": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641203338.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/fraxinus-excelsior-jaspidea.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/fraxinus-excelsior-jaspidea/",
       "matchedName": "Fraxinus excelsior 'Jaspidea'",
       "identityEvidence": {
@@ -3794,17 +3817,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "fraxinus excelsior jaspidea",
       "latinName": "Fraxinus excelsior 'Jaspidea'",
-      "image": "assets/biljke/reference-5483490aeacc497c429d5a1e.jpg",
-      "sha256": "5483490aeacc497c429d5a1e483f8ffed0170229f72137ffcdf615d04e0485f3",
-      "checkedAt": "2026-11-10T10:11:05Z",
-      "matchLevel": "exact",
-      "taxonKey": "fraxinus excelsior jaspidea"
+      "image": "assets/biljke/reference-5081041a9eff13351ec5639e.jpg",
+      "sha256": "5081041a9eff13351ec5639e48a36eb55f4aeb02fc5780fe4f919e7f51f1d496",
+      "checkedAt": "2026-12-16T21:28:46Z",
+      "matchLevel": "exact"
     },
     "plant-8adf9c15985fac": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1644491497.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/verbena-bonariensis/",
@@ -3816,17 +3839,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "verbena bonariensis",
       "latinName": "Verbena bonariensis",
       "image": "assets/biljke/reference-76706c033c27e3cd4a582b07.jpg",
       "sha256": "76706c033c27e3cd4a582b07c37a49124ba432ff5e0bde89ce818a3a20f5c3ee",
-      "checkedAt": "2026-11-10T10:11:06Z",
-      "matchLevel": "exact",
-      "taxonKey": "verbena bonariensis"
+      "checkedAt": "2026-12-16T21:28:46Z",
+      "matchLevel": "exact"
     },
     "plant-8b020c4491eaca": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642766306.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/viburnum-x-burkwoodii/",
@@ -3838,14 +3861,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "viburnum x burkwoodii",
       "latinName": "Viburnum x burkwoodii",
       "image": "assets/biljke/reference-c2121e04ad3f94abd44c07d9.jpg",
       "sha256": "c2121e04ad3f94abd44c07d9caf013cc5ce10865cf529e4aabb668dfb367c59e",
-      "checkedAt": "2026-11-10T10:11:07Z",
-      "matchLevel": "exact",
-      "taxonKey": "viburnum x burkwoodii"
+      "checkedAt": "2026-12-16T21:28:49Z",
+      "matchLevel": "exact"
     },
     "plant-8b16727918d7bf": {
       "provider": "supplying_nursery",
@@ -3870,7 +3893,7 @@
       "taxonKey": "prunus subhirtella accolade"
     },
     "plant-8b2e671fbca3d1": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639666922.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/caryopteris-x-clandonensis-heavenly-blue/",
@@ -3882,41 +3905,42 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "caryopteris x clandonensis heavenly blue",
       "latinName": "Caryopteris x clandonensis 'Heavenly Blue'",
       "image": "assets/biljke/reference-ded22fb0dd3e2ccc5dba308c.jpg",
       "sha256": "ded22fb0dd3e2ccc5dba308c7255a38d699361a3b1acccbb933288faf61b8f17",
-      "checkedAt": "2026-11-10T10:11:09Z",
-      "matchLevel": "exact",
-      "taxonKey": "caryopteris x clandonensis heavenly blue"
+      "checkedAt": "2026-12-16T21:28:53Z",
+      "matchLevel": "exact"
     },
     "plant-8bbfe5fab89603": {
       "provider": "other_catalogue_nursery",
-      "nurseryId": "lorberg",
-      "imageUrl": "https://www.lorberg.com/content/files/9642/Miscanthus-sinensis-Silberfeder-1200x630-proportionalbiggest.webp",
-      "sourceUrl": "https://www.lorberg.com/en-gb/article/2448/miscanthus-sinensis-silberfeder",
+      "nurseryId": "lorenz-von-ehren",
+      "imageUrl": "https://www.lve-baumschule.de/media/9a/b8/be/1646916596/7062678.JPG",
+      "sourceUrl": "https://www.lve-baumschule.de/miscanthus-sinensis-silberfeder/6354269",
       "matchedName": "Miscanthus sinensis 'Silberfeder'",
       "identityEvidence": {
         "method": "product_jsonld",
         "canonicalName": "Miscanthus sinensis 'Silberfeder'"
       },
       "imageHosts": [
-        "www.lorberg.com"
+        "www.lve-baumschule.de",
+        "www.lve.de"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "miscanthus sinensis silberfeder",
       "latinName": "Miscanthus sinensis 'Silberfeder'",
-      "image": "assets/biljke/reference-262d40fbb05595453bb345e5.jpg",
-      "sha256": "262d40fbb05595453bb345e55e18bd11dccbff69835908a074e9400edcba5dd1",
-      "checkedAt": "2026-11-10T10:11:11Z",
-      "matchLevel": "exact",
-      "taxonKey": "miscanthus sinensis silberfeder"
+      "image": "assets/biljke/reference-88a153873f731118f381b704.jpg",
+      "sha256": "88a153873f731118f381b70463392679829d7869341c9fce57d3b8087025c6b4",
+      "checkedAt": "2026-12-16T21:28:48Z",
+      "matchLevel": "exact"
     },
     "plant-8c2ae8ac7ff3af": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642174843.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/platanus-x-acerifolia.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/platanus-x-acerifolia/",
       "matchedName": "Platanus x acerifolia",
       "identityEvidence": {
@@ -3926,41 +3950,52 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "platanus x acerifolia",
       "latinName": "Platanus x acerifolia",
-      "image": "assets/biljke/reference-2168d489ecda8a6ea8a530ba.jpg",
-      "sha256": "2168d489ecda8a6ea8a530ba038cbfbeb881756300e31f5643c68129fbdaf9a9",
-      "checkedAt": "2026-11-10T10:11:12Z",
-      "matchLevel": "exact",
-      "taxonKey": "platanus x acerifolia"
+      "image": "assets/biljke/reference-7d3934141cebdb665cb21cc6.jpg",
+      "sha256": "7d3934141cebdb665cb21cc6f88d05b25ce1989aef5647ed5930967b46d04f30",
+      "checkedAt": "2026-12-16T21:28:53Z",
+      "matchLevel": "exact"
     },
     "plant-8c367f2493e355": {
+      "nurseryId": "volentis",
       "provider": "supplying_nursery",
-      "nurseryId": "lorberg",
-      "imageUrl": "https://www.lorberg.com/content/files/3324/Crataegus-pedicellata-1200x630-proportionalbiggest.webp",
-      "sourceUrl": "https://www.lorberg.com/en-gb/article/182/crataegus-monogyna",
       "matchedName": "Crataegus monogyna",
+      "sourceUrl": "https://portal.volentis.com/en/offers/details/crataegus-monogyna-fullground-avenue",
+      "imageUrl": "https://cdn.volentis.com/d/1d8PycUqFwkG33okfyk-h4kzXLOwwl61q/crataegus-monogyna-12-14.jpg?width=600&height=350&mode=max&anchor=top",
       "identityEvidence": {
-        "method": "product_jsonld",
+        "kind": "exact_named_offer_card",
+        "name": "Crataegus monogyna",
+        "pageUrl": "https://portal.volentis.com/en/offers/1?SearchText=Crataegus+monogyna",
+        "detailUrl": "https://portal.volentis.com/en/offers/details/crataegus-monogyna-fullground-avenue",
+        "imageUrl": "https://cdn.volentis.com/d/1d8PycUqFwkG33okfyk-h4kzXLOwwl61q/crataegus-monogyna-12-14.jpg?width=600&height=350&mode=max&anchor=top",
         "canonicalName": "Crataegus monogyna"
       },
+      "resolver": "volentis_offer_card",
+      "canonicalName": "Crataegus monogyna",
       "imageHosts": [
-        "www.lorberg.com"
+        "cdn.volentis.com",
+        "www.volentis.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {
+        "cdn.volentis.com": [
+          "/d/"
+        ]
+      },
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "crataegus monogyna",
       "latinName": "Crataegus monogyna",
-      "image": "assets/biljke/reference-a36f1a58bcefb959659b514b.jpg",
-      "sha256": "a36f1a58bcefb959659b514b20baef6b4bdf84ab7d66301e93a167445708b749",
-      "checkedAt": "2026-11-10T10:11:13Z",
-      "matchLevel": "exact",
-      "taxonKey": "crataegus monogyna"
+      "image": "assets/biljke/reference-9c049d4e7116a09315885066.jpg",
+      "sha256": "9c049d4e7116a09315885066ad337efbbe336b97adf7a2007e5e1025ed2fe681",
+      "checkedAt": "2026-12-16T21:28:48Z",
+      "matchLevel": "exact"
     },
     "plant-8dfcdbd9a06e2e": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642157595.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/philadelphus-coronarius.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/philadelphus-coronarius/",
       "matchedName": "Philadelphus coronarius",
       "identityEvidence": {
@@ -3970,14 +4005,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "philadelphus coronarius",
       "latinName": "Philadelphus coronarius",
-      "image": "assets/biljke/reference-4e00026e3d63cf0c97df90b0.jpg",
-      "sha256": "4e00026e3d63cf0c97df90b01d2642e84a777a786336a648b1a5a31815475a5e",
-      "checkedAt": "2026-11-10T10:11:16Z",
-      "matchLevel": "exact",
-      "taxonKey": "philadelphus coronarius"
+      "image": "assets/biljke/reference-a02428aa1b29d52d4ecdf3af.jpg",
+      "sha256": "a02428aa1b29d52d4ecdf3af31efcb70f1276bb458bec0cfdef685bbfbe0a388",
+      "checkedAt": "2026-12-16T21:28:54Z",
+      "matchLevel": "exact"
     },
     "plant-8eb0ab5cc3a8ca": {
       "provider": "other_catalogue_nursery",
@@ -8354,36 +8389,26 @@
       ]
     },
     "plant-778120af9b631f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641393241.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/koelreuteria-paniculata-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/koelreuteria-paniculata/",
       "matchedName": "Koelreuteria paniculata",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Koelreuteria paniculata"
+        "canonicalName": "Koelreuteria paniculuata"
       },
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
-      "latinName": "Koelreuteria paniculuata",
-      "image": "assets/biljke/reference-59915ba4189ab614daaf1d1f.jpg",
-      "sha256": "59915ba4189ab614daaf1d1f5bd8513b205f37352d34c20531aaf2d105ae7fa7",
-      "checkedAt": "2026-11-10T10:10:35Z",
-      "matchLevel": "exact",
       "taxonKey": "koelreuteria paniculata",
-      "sharedFromPlantId": "plant-7e5fc654273568",
-      "synonymEvidence": [
-        {
-          "name": "Koelreuteria paniculata",
-          "evidenceUrls": [
-            "https://www.vdberk.com/trees/koelreuteria-paniculata/"
-          ],
-          "targetPlantId": "plant-7e5fc654273568"
-        }
-      ]
+      "latinName": "Koelreuteria paniculuata",
+      "image": "assets/biljke/reference-533a563668e3f778458345c9.jpg",
+      "sha256": "533a563668e3f778458345c96595b57fa1da565bb8d8f10dfcf1503578bbc50a",
+      "checkedAt": "2026-12-16T21:28:31Z",
+      "matchLevel": "exact"
     },
     "plant-bd91b93fd2d499": {
       "provider": "supplying_nursery",
