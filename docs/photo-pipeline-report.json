@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1078,
+  "requests": 1080,
   "workers": 8,
   "events": [],
   "sourceHealth": {
@@ -64,22 +64,22 @@
       "stopped": false
     },
     "smitsbv.nl": {
-      "requests": 8,
-      "succeeded": 8,
+      "requests": 6,
+      "succeeded": 6,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 47,
-      "succeeded": 47,
+      "requests": 45,
+      "succeeded": 45,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 64,
-      "succeeded": 64,
+      "requests": 70,
+      "succeeded": 70,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -101,7 +101,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-17T08:44:19Z",
+    "checkedAt": "2026-12-17T15:24:42Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,

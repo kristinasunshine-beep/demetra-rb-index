@@ -4924,9 +4924,9 @@
       "matchLevel": "exact"
     },
     "plant-aa59d64c653919": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642691935.jpeg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/rosmarinus-officinalis.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/rosmarinus-officinalis/",
       "matchedName": "Rosmarinus officinalis",
       "identityEvidence": {
@@ -4936,17 +4936,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "rosmarinus officinalis",
       "latinName": "Rosmarinus officinalis",
-      "image": "assets/biljke/reference-2e3773deb1e122374061b930.jpg",
-      "sha256": "2e3773deb1e122374061b930e58cc7c6bb30045295e526290fcd41e5e8d80788",
-      "checkedAt": "2026-11-10T10:13:51Z",
-      "matchLevel": "exact",
-      "taxonKey": "rosmarinus officinalis"
+      "image": "assets/biljke/reference-42b9cf98b44609f1454fac34.jpg",
+      "sha256": "42b9cf98b44609f1454fac34bcd290a7edf403885787d82194d6600f02bdb476",
+      "checkedAt": "2026-12-17T15:24:08Z",
+      "matchLevel": "exact"
     },
     "plant-aab3e9af9da5eb": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639495690.png",
       "sourceUrl": "https://innocentiemangonipiante.it/en/alnus-glutinosa/",
@@ -4958,19 +4958,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "alnus glutinosa",
       "latinName": "Alnus glutinosa",
       "image": "assets/biljke/reference-4c53b98ea52f0e5eda61b8bd.jpg",
       "sha256": "4c53b98ea52f0e5eda61b8bd420a22d35c1fe1ee9a8f477fab14bb6533a1a256",
-      "checkedAt": "2026-11-10T10:13:53Z",
-      "matchLevel": "exact",
-      "taxonKey": "alnus glutinosa"
+      "checkedAt": "2026-12-17T15:24:10Z",
+      "matchLevel": "exact"
     },
     "plant-abf8db858504cf": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640104620.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/cotoneaster-horizontalis.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cotoneaster-horizontalis/",
       "matchedName": "Cotoneaster horizontalis",
       "identityEvidence": {
@@ -4980,17 +4980,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cotoneaster horizontalis",
       "latinName": "Cotoneaster horizontalis",
-      "image": "assets/biljke/reference-4af516ded102370f2df0a8bb.jpg",
-      "sha256": "4af516ded102370f2df0a8bbb18261726aaedec533b88c13693c5f024f4d902d",
-      "checkedAt": "2026-11-10T10:14:00Z",
-      "matchLevel": "exact",
-      "taxonKey": "cotoneaster horizontalis"
+      "image": "assets/biljke/reference-dcf4f0641e386021794b2d0b.jpg",
+      "sha256": "dcf4f0641e386021794b2d0b1ebd453dffd21564bdc9aed571130483ef1df844",
+      "checkedAt": "2026-12-17T15:24:11Z",
+      "matchLevel": "exact"
     },
     "plant-abies-concolor": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1644504341.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/abies-concolor/",
@@ -5002,19 +5002,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "abies concolor",
       "latinName": "Abies concolor",
       "image": "assets/biljke/reference-3c1ac32e788010552ce1f5b0.jpg",
       "sha256": "3c1ac32e788010552ce1f5b052dbc8826aec23cf097bd6436c34376b2e0c0a44",
-      "checkedAt": "2026-11-10T10:14:01Z",
-      "matchLevel": "exact",
-      "taxonKey": "abies concolor"
+      "checkedAt": "2026-12-17T15:24:15Z",
+      "matchLevel": "exact"
     },
     "plant-ac61a7840ed626": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642697605.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/santolina-chamaecyparissus.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/santolina-chamaecyparissus/",
       "matchedName": "Santolina chamaecyparissus",
       "identityEvidence": {
@@ -5024,19 +5024,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "santolina chamaecyparissus",
       "latinName": "Santolina chamaecyparissus",
-      "image": "assets/biljke/reference-adbc440a84eacaa7f262333c.jpg",
-      "sha256": "adbc440a84eacaa7f262333cfa304c9ced3c10f082cb506fbfa92a05e3b2947f",
-      "checkedAt": "2026-11-10T10:14:02Z",
-      "matchLevel": "exact",
-      "taxonKey": "santolina chamaecyparissus"
+      "image": "assets/biljke/reference-d11088a6192a441c5d0957fb.jpg",
+      "sha256": "d11088a6192a441c5d0957fbfb143299a5f9fadca65f6bd0794b0b193e74a36c",
+      "checkedAt": "2026-12-17T15:24:16Z",
+      "matchLevel": "exact"
     },
     "plant-ace8eb433170ee": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639655745-1.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/catalpa-bignonioides-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/catalpa-bignonioides/",
       "matchedName": "Catalpa bignonioides",
       "identityEvidence": {
@@ -5046,19 +5046,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "catalpa bignonioides",
       "latinName": "Catalpa bignonioides",
-      "image": "assets/biljke/reference-c3abe6e1de9b79c544c8bb9f.jpg",
-      "sha256": "c3abe6e1de9b79c544c8bb9f42425ea8c88fadcb1dbe833e527aa68cf47f739e",
-      "checkedAt": "2026-11-10T10:14:03Z",
-      "matchLevel": "exact",
-      "taxonKey": "catalpa bignonioides"
+      "image": "assets/biljke/reference-4e25b826fedb9accb08ba751.jpg",
+      "sha256": "4e25b826fedb9accb08ba751f60eb9dbac9ff94a45531b5e34dcdc2ae27052f2",
+      "checkedAt": "2026-12-17T15:24:19Z",
+      "matchLevel": "exact"
     },
     "plant-acer-campestre": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639148715.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-campestre.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-campestre/",
       "matchedName": "Acer campestre",
       "identityEvidence": {
@@ -5068,14 +5068,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer campestre",
       "latinName": "Acer campestre",
-      "image": "assets/biljke/reference-cf4b961ea220f3181c7deb15.jpg",
-      "sha256": "cf4b961ea220f3181c7deb1549a04b154fa8bc58e6d8d0c61827155de831ab90",
-      "checkedAt": "2026-11-10T10:14:04Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer campestre"
+      "image": "assets/biljke/reference-7bd41c60f6d528fa8bfe7691.jpg",
+      "sha256": "7bd41c60f6d528fa8bfe7691f3a6640b817c211e037c06a36680a84484ff970b",
+      "checkedAt": "2026-12-17T15:24:18Z",
+      "matchLevel": "exact"
     },
     "plant-acer-palmatum": {
       "provider": "supplying_nursery",
@@ -5090,14 +5090,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer palmatum",
       "latinName": "Acer palmatum",
       "image": "assets/biljke/reference-ebacbf6c936125dbcb4ca346.jpg",
       "sha256": "ebacbf6c936125dbcb4ca3462377f4534f10468e5b1a3120f9b5feeee6392fd1",
-      "checkedAt": "2026-11-10T10:14:05Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer palmatum"
+      "checkedAt": "2026-12-17T15:24:18Z",
+      "matchLevel": "exact"
     },
     "plant-acer-platanoides": {
       "provider": "archived_nursery",
@@ -5128,9 +5128,9 @@
       "taxonKey": "acer platanoides"
     },
     "plant-acer-platanoides-globosum": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639416486.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-platanoides-globosum.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-platanoides-globosum/",
       "matchedName": "Acer platanoides 'Globosum'",
       "identityEvidence": {
@@ -5140,14 +5140,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer platanoides globosa",
       "latinName": "Acer platanoides 'Globosum'",
-      "image": "assets/biljke/reference-ea6e5db75a1f0f08317522ac.jpg",
-      "sha256": "ea6e5db75a1f0f08317522ac778c861bc8ce712918dd5e5f30fecbce5abd8e4a",
-      "checkedAt": "2026-11-10T10:14:07Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer platanoides globosa"
+      "image": "assets/biljke/reference-52ef06b32ea5720f7d917024.jpg",
+      "sha256": "52ef06b32ea5720f7d917024a8212d8984d8685d4126544ef9a39c915eea852d",
+      "checkedAt": "2026-12-17T15:24:24Z",
+      "matchLevel": "exact"
     },
     "plant-acer-pseudoplatanus": {
       "provider": "supplying_nursery",
@@ -5162,17 +5162,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer pseudoplatanus",
       "latinName": "Acer pseudoplatanus",
       "image": "assets/biljke/reference-8069d0b3e548946f90cb9a81.jpg",
       "sha256": "8069d0b3e548946f90cb9a81015a187d76b429025c44f0a03c73f1f6f7e1e899",
-      "checkedAt": "2026-11-10T10:14:08Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer pseudoplatanus"
+      "checkedAt": "2026-12-17T15:24:20Z",
+      "matchLevel": "exact"
     },
     "plant-aded5452bee6d6": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1647606946.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/viburnum-tinus-variegatum/",
@@ -5184,14 +5184,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "viburnum tinus variegatum",
       "latinName": "Viburnum tinus 'Variegatum'",
       "image": "assets/biljke/reference-a60d41cc2a6385a8dbfd8eaa.jpg",
       "sha256": "a60d41cc2a6385a8dbfd8eaa6cb71e9c9fa2e252dfbb378c1e5bd4050f195a67",
-      "checkedAt": "2026-11-10T10:14:12Z",
-      "matchLevel": "exact",
-      "taxonKey": "viburnum tinus variegatum"
+      "checkedAt": "2026-12-17T15:24:26Z",
+      "matchLevel": "exact"
     },
     "plant-ae4e248ab385a3": {
       "provider": "supplying_nursery",
@@ -5206,17 +5206,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "quercus cerris",
       "latinName": "Quercus cerris",
       "image": "assets/biljke/reference-dae2de7928f1459f553d33fe.jpg",
       "sha256": "dae2de7928f1459f553d33fe68c642e0c9a8279c0a6af1aac2e715b33dfa0752",
-      "checkedAt": "2026-11-10T10:14:14Z",
-      "matchLevel": "exact",
-      "taxonKey": "quercus cerris"
+      "checkedAt": "2026-12-17T15:24:22Z",
+      "matchLevel": "exact"
     },
     "plant-aecc24943f988c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/10080/Thuja-occidentalis-Golden-Globe-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2590/thuja-occidentalis-golden-globe",
@@ -5228,19 +5228,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "thuja occidentalis golden globe",
       "latinName": "Thuja occidentalis 'Golden Globe'",
       "image": "assets/biljke/reference-78d18e0e2f5561e7f277c51d.jpg",
       "sha256": "78d18e0e2f5561e7f277c51dfebf5af59715100f9b5927fba1ced8f01cc20b11",
-      "checkedAt": "2026-11-10T10:14:14Z",
-      "matchLevel": "exact",
-      "taxonKey": "thuja occidentalis golden globe"
+      "checkedAt": "2026-12-17T15:24:22Z",
+      "matchLevel": "exact"
     },
     "plant-b00cd90a5cdfdb": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642677170.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/quercus-frainetto.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/quercus-frainetto/",
       "matchedName": "Quercus frainetto",
       "identityEvidence": {
@@ -5250,14 +5250,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "quercus frainetto",
       "latinName": "Quercus frainetto",
-      "image": "assets/biljke/reference-7901e6e114490d8b606e7c18.jpg",
-      "sha256": "7901e6e114490d8b606e7c18ad3519ce15fd6ca60be23806458d73086e43592e",
-      "checkedAt": "2026-11-10T10:14:23Z",
-      "matchLevel": "exact",
-      "taxonKey": "quercus frainetto"
+      "image": "assets/biljke/reference-d3b09ddb7cad0a383a9f997d.jpg",
+      "sha256": "d3b09ddb7cad0a383a9f997d4a7a070de642c09bce15af8f2fe346fe984c34b5",
+      "checkedAt": "2026-12-17T15:24:28Z",
+      "matchLevel": "exact"
     },
     "plant-b066984e3e4f72": {
       "provider": "other_catalogue_nursery",
@@ -5283,7 +5283,7 @@
       "matchLevel": "exact"
     },
     "plant-b0bc71eeccd9fc": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643359653-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/euonymus-japonicus-paloma-blanca/",
@@ -5295,19 +5295,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "euonymus japonicus paloma blanca",
       "latinName": "Euonymus japonicus 'Paloma Blanca'",
       "image": "assets/biljke/reference-5eddb1bb77cb27377dca6d38.jpg",
       "sha256": "5eddb1bb77cb27377dca6d38e1be195f833122bdad11119c4967b2e7d7a115e2",
-      "checkedAt": "2026-11-10T10:14:28Z",
-      "matchLevel": "exact",
-      "taxonKey": "euonymus japonicus paloma blanca"
+      "checkedAt": "2026-12-17T15:24:27Z",
+      "matchLevel": "exact"
     },
     "plant-b0e989a062b640": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643365892.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/hakonechloa-macra-aureola.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/hakonechloa-macra-aureola/",
       "matchedName": "Hakonechloa macra 'Aureola'",
       "identityEvidence": {
@@ -5317,19 +5317,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hakonechloa macra aureola",
       "latinName": "Hakonechloa macra 'Aureola'",
-      "image": "assets/biljke/reference-7fa7ab3913bdf68e09b777db.jpg",
-      "sha256": "7fa7ab3913bdf68e09b777dbf869247fa697813f7f0a4163ef44e3e021f05ae1",
-      "checkedAt": "2026-11-10T10:14:29Z",
-      "matchLevel": "exact",
-      "taxonKey": "hakonechloa macra aureola"
+      "image": "assets/biljke/reference-71a430a95339615ebf40cb0d.jpg",
+      "sha256": "71a430a95339615ebf40cb0d0e72ff1ace957b8bf9196d45745d4355eb698af3",
+      "checkedAt": "2026-12-17T15:24:31Z",
+      "matchLevel": "exact"
     },
     "plant-b16ae2ce695a79": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640620993-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/euonymus-japonicus.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/euonymus-japonicus/",
       "matchedName": "Euonymus japonicus",
       "identityEvidence": {
@@ -5339,17 +5339,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "euonymus japonicus",
       "latinName": "Euonymus japonicus",
-      "image": "assets/biljke/reference-7d770ac1406140363e210388.jpg",
-      "sha256": "7d770ac1406140363e2103883cf09b32e37b3dca1a8ec4922bc38d16f3ee6dc6",
-      "checkedAt": "2026-11-10T10:14:32Z",
-      "matchLevel": "exact",
-      "taxonKey": "euonymus japonicus"
+      "image": "assets/biljke/reference-7b55a148c678e71bbb8af9d8.jpg",
+      "sha256": "7b55a148c678e71bbb8af9d84b0fcb2da5e7411716c9fe894f9aa2a8f4916518",
+      "checkedAt": "2026-12-17T15:24:30Z",
+      "matchLevel": "exact"
     },
     "plant-b172de1747296d": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/17433/Phyllostachys-nigra-800-1000-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1727/phyllostachys-nigra",
@@ -5361,17 +5361,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "phyllostachys nigra",
       "latinName": "Phyllostachys nigra",
       "image": "assets/biljke/reference-2ae1c3aac403878c86a787dc.jpg",
       "sha256": "2ae1c3aac403878c86a787dc5d6ff841b9389c388af36be24e35a800b0988fdb",
-      "checkedAt": "2026-11-10T10:14:35Z",
-      "matchLevel": "exact",
-      "taxonKey": "phyllostachys nigra"
+      "checkedAt": "2026-12-17T15:24:28Z",
+      "matchLevel": "exact"
     },
     "plant-b1b4678ea8a72c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/15216/Aesculus-flava-Vestita-14-16-1-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1349/aesculus-flava-vestita",
@@ -5383,19 +5383,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "aesculus flava vestita",
       "latinName": "Aesculus flava 'Vestita'",
       "image": "assets/biljke/reference-c0aaa9530570ca8f4b324c77.jpg",
       "sha256": "c0aaa9530570ca8f4b324c77c29cf7600d19aaa3f6f4f15ab6b3254e94d8b778",
-      "checkedAt": "2026-11-10T10:14:37Z",
-      "matchLevel": "exact",
-      "taxonKey": "aesculus flava vestita"
+      "checkedAt": "2026-12-17T15:24:29Z",
+      "matchLevel": "exact"
     },
     "plant-b2061e49b04e37": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642156564.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/paulownia-tomentosa-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/paulownia-tomentosa/",
       "matchedName": "Paulownia tomentosa",
       "identityEvidence": {
@@ -5405,14 +5405,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "paulownia tomentosa",
       "latinName": "Paulownia tomentosa",
-      "image": "assets/biljke/reference-4ef6f662278371fc0e85b1ef.jpg",
-      "sha256": "4ef6f662278371fc0e85b1ef3832fd2c237008c26b9271e2dfa5c0145fd908bd",
-      "checkedAt": "2026-11-10T10:14:48Z",
-      "matchLevel": "exact",
-      "taxonKey": "paulownia tomentosa"
+      "image": "assets/biljke/reference-63ebd6f09f920887c669a5ad.jpg",
+      "sha256": "63ebd6f09f920887c669a5ad90880ce794c7f91a81461a5fc4e4c8a94e17c71a",
+      "checkedAt": "2026-12-17T15:24:32Z",
+      "matchLevel": "exact"
     },
     "plant-b272f5ab1c029d": {
       "provider": "other_catalogue_nursery",
