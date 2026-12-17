@@ -4478,7 +4478,7 @@
       "matchLevel": "exact"
     },
     "plant-9a807fda9905ea": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/3289/Fagus-sylvatica-Purpurea-Pendula-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/101/fagus-sylvatica-purpurea-pendula",
@@ -4490,19 +4490,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "fagus sylvatica purpurea pendula",
       "latinName": "Fagus sylvatica 'Purpurea Pendula'",
       "image": "assets/biljke/reference-658611854035dd0184f28124.jpg",
       "sha256": "658611854035dd0184f28124bd4adf9633620adea2784673268086e0d72fe3d7",
-      "checkedAt": "2026-11-10T10:12:37Z",
-      "matchLevel": "exact",
-      "taxonKey": "fagus sylvatica purpurea pendula"
+      "checkedAt": "2026-12-17T08:43:49Z",
+      "matchLevel": "exact"
     },
     "plant-9b2dff84bab129": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640620384.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/euonymus-alatus-compactus.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/euonymus-alatus-compactus/",
       "matchedName": "Euonymus alatus 'Compactus'",
       "identityEvidence": {
@@ -4512,19 +4512,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "euonymus alatus compactus",
       "latinName": "Euonymus alatus 'Compactus'",
-      "image": "assets/biljke/reference-424c12f5ddf8c3854c431750.jpg",
-      "sha256": "424c12f5ddf8c3854c4317500414e94ce27314a1c5ad8184a8ae9de192de1c79",
-      "checkedAt": "2026-11-10T10:12:41Z",
-      "matchLevel": "exact",
-      "taxonKey": "euonymus alatus compactus"
+      "image": "assets/biljke/reference-f9f999b47652fe840c79e35c.jpg",
+      "sha256": "f9f999b47652fe840c79e35ced3f9c45b41543407945e5b4e5029cb208ba9ed6",
+      "checkedAt": "2026-12-17T08:43:49Z",
+      "matchLevel": "exact"
     },
     "plant-9b99d8432e636b": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1642762538.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/thuja-occidentalis-smaragd.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/thuja-occidentalis-smaragd/",
       "matchedName": "Thuja occidentalis 'Smaragd'",
       "identityEvidence": {
@@ -4534,19 +4534,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "thuja occidentalis smaragd",
       "latinName": "Thuja occidentalis 'Smaragd'",
-      "image": "assets/biljke/reference-a795b1ce8fa04a0a624d8ee6.jpg",
-      "sha256": "a795b1ce8fa04a0a624d8ee61aec301e54ae718c6a9e3f2999b4d0ccf39d0df2",
-      "checkedAt": "2026-11-10T10:12:42Z",
-      "matchLevel": "exact",
-      "taxonKey": "thuja occidentalis smaragd"
+      "image": "assets/biljke/reference-ffb2d4ae6fc02e5d9f9f70f2.jpg",
+      "sha256": "ffb2d4ae6fc02e5d9f9f70f29a21e4cb22c75b48a6aaf5b3fd221f01e5f5e69a",
+      "checkedAt": "2026-12-17T08:43:56Z",
+      "matchLevel": "exact"
     },
     "plant-9bfd779b012c0c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1639133340.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/abies-concolor-glauca.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/abies-concolor-glauca/",
       "matchedName": "Abies concolor 'Glauca'",
       "identityEvidence": {
@@ -4556,19 +4556,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "abies concolor glauca",
       "latinName": "Abies concolor 'Glauca'",
-      "image": "assets/biljke/reference-2ec9d3ad561f91d508c357e2.jpg",
-      "sha256": "2ec9d3ad561f91d508c357e2c8ba9bd84c600d6a3540e6eedfc65abbdc6ed16b",
-      "checkedAt": "2026-11-10T10:12:43Z",
-      "matchLevel": "exact",
-      "taxonKey": "abies concolor glauca"
+      "image": "assets/biljke/reference-21980e8cd8830f7329d0cb3c.jpg",
+      "sha256": "21980e8cd8830f7329d0cb3c7aace8886e36f21a74d480b6c0fa2875d36e0bc0",
+      "checkedAt": "2026-12-17T08:43:54Z",
+      "matchLevel": "exact"
     },
     "plant-9d42e6565b93dd": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642150023-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/nandina-domestica-obsessed-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/nandina-domestica-obsessed/",
       "matchedName": "Nandina domestica 'Obsessed'",
       "identityEvidence": {
@@ -4578,17 +4578,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "nandina domestica obsessed",
       "latinName": "Nandina domestica 'Obsessed'",
-      "image": "assets/biljke/reference-dad3c15439182610d74bd914.jpg",
-      "sha256": "dad3c15439182610d74bd914a646e2d474addba52f3913e571b61246f84dd52f",
-      "checkedAt": "2026-11-10T10:12:48Z",
-      "matchLevel": "exact",
-      "taxonKey": "nandina domestica obsessed"
+      "image": "assets/biljke/reference-20f29a689c2c5d929a53254e.jpg",
+      "sha256": "20f29a689c2c5d929a53254eabcde24676202ca2e81268f8c5316970e2f8d407",
+      "checkedAt": "2026-12-17T08:43:53Z",
+      "matchLevel": "exact"
     },
     "plant-9e161083919896": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/84102.jpg",
       "sourceUrl": "https://smitsbv.nl/producten/pinus-nigra-nigra/",
@@ -4600,19 +4600,19 @@
       "imageHosts": [
         "smitsbv.nl"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pinus nigra nigra",
       "latinName": "Pinus nigra 'Nigra'",
       "image": "assets/biljke/reference-75b0499ebe175f14805768ae.jpg",
       "sha256": "75b0499ebe175f14805768ae313e91f1702b1ad97c0cccdcede20511a9bf9ea9",
-      "checkedAt": "2026-11-10T10:12:49Z",
-      "matchLevel": "exact",
-      "taxonKey": "pinus nigra nigra"
+      "checkedAt": "2026-12-17T08:43:51Z",
+      "matchLevel": "exact"
     },
     "plant-9e26fac40b589f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639420236.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-saccharinum.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-saccharinum/",
       "matchedName": "Acer saccharinum",
       "identityEvidence": {
@@ -4622,17 +4622,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer dasycarpum",
       "latinName": "Acer saccharinum",
-      "image": "assets/biljke/reference-7eeee0f3d8977cb33d47462b.jpg",
-      "sha256": "7eeee0f3d8977cb33d47462b7a8d8f0c4f9edf0123700b851144e899fa73781f",
-      "checkedAt": "2026-11-10T10:12:50Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer dasycarpum"
+      "image": "assets/biljke/reference-60c5c17999f56b4cb5f9b6ca.jpg",
+      "sha256": "60c5c17999f56b4cb5f9b6ca656a06be3aed2ca91368d184c537d4b38a9fd8c9",
+      "checkedAt": "2026-12-17T08:43:58Z",
+      "matchLevel": "exact"
     },
     "plant-9e29aabd847d02": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/3502/Echinops-ritro-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/163/echinops-ritro",
@@ -4644,14 +4644,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "echinops ritro",
       "latinName": "Echinops ritro",
       "image": "assets/biljke/reference-52bee50e6a1118f59225480b.jpg",
       "sha256": "52bee50e6a1118f59225480bbc549a4a427ce485a16142b213754ffffaf35564",
-      "checkedAt": "2026-11-10T10:12:51Z",
-      "matchLevel": "exact",
-      "taxonKey": "echinops ritro"
+      "checkedAt": "2026-12-17T08:43:55Z",
+      "matchLevel": "exact"
     },
     "plant-9e3b5ad9f052fd": {
       "provider": "archived_nursery",
@@ -4682,9 +4682,9 @@
       "taxonKey": "acer platanoides cleveland"
     },
     "plant-9e6c899748fd9e": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639666145.jpeg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/carpinus-betulus-lucas.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/carpinus-betulus-lucas/",
       "matchedName": "Carpinus betulus 'Lucas'",
       "identityEvidence": {
@@ -4694,17 +4694,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "carpinus betulus lucas",
       "latinName": "Carpinus betulus 'Lucas'",
-      "image": "assets/biljke/reference-f982a69493991490f3376cc4.jpg",
-      "sha256": "f982a69493991490f3376cc4a3058c40286bf2bd2a00630fc0e14113352da53a",
-      "checkedAt": "2026-11-10T10:12:57Z",
-      "matchLevel": "exact",
-      "taxonKey": "carpinus betulus lucas"
+      "image": "assets/biljke/reference-78f78d0c3067f2e927c1e5bd.jpg",
+      "sha256": "78f78d0c3067f2e927c1e5bd7506378ba18f8fd8c5e2d1ef31dff4702f8db2ba",
+      "checkedAt": "2026-12-17T08:44:00Z",
+      "matchLevel": "exact"
     },
     "plant-9f074452b6f82a": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642671943.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-lusitanica/",
@@ -4716,17 +4716,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus lusitanica",
       "latinName": "Prunus lusitanica",
       "image": "assets/biljke/reference-9ca358bb8b47b0cb574a9dad.jpg",
       "sha256": "9ca358bb8b47b0cb574a9dadae3b4a1884edede27ee9170e99aeb0dde8131dfd",
-      "checkedAt": "2026-11-10T10:13:09Z",
-      "matchLevel": "exact",
-      "taxonKey": "prunus lusitanica"
+      "checkedAt": "2026-12-17T08:44:03Z",
+      "matchLevel": "exact"
     },
     "plant-9f518cd5506407": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/7223/Nepeta-x-faassenii-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1454/nepeta-x-faassenii",
@@ -4738,19 +4738,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "nepeta x faassenii",
       "latinName": "Nepeta x faassenii",
       "image": "assets/biljke/reference-b5e76af79871ef2b968e013b.jpg",
       "sha256": "b5e76af79871ef2b968e013b3e04cf609780026a1738a47861d12a23b373c8a2",
-      "checkedAt": "2026-11-10T10:13:12Z",
-      "matchLevel": "exact",
-      "taxonKey": "nepeta x faassenii"
+      "checkedAt": "2026-12-17T08:43:59Z",
+      "matchLevel": "exact"
     },
     "plant-a025e9fd696fbb": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640606035.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/elaeagnus-angustifolia.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/elaeagnus-angustifolia/",
       "matchedName": "Elaeagnus angustifolia",
       "identityEvidence": {
@@ -4760,17 +4760,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "elaeagnus angustifolia",
       "latinName": "Elaeagnus angustifolia",
-      "image": "assets/biljke/reference-8f97e6f54d8058a232877d38.jpg",
-      "sha256": "8f97e6f54d8058a232877d38b675f71268f62a2c800be7c00a0e01fe84d4c063",
-      "checkedAt": "2026-11-10T10:13:14Z",
-      "matchLevel": "exact",
-      "taxonKey": "elaeagnus angustifolia"
+      "image": "assets/biljke/reference-60ed18d0ca37e95a709d8ede.jpg",
+      "sha256": "60ed18d0ca37e95a709d8ede9d5ab0f1d5380ede0ae677ee1133b997d44cd918",
+      "checkedAt": "2026-12-17T08:44:04Z",
+      "matchLevel": "exact"
     },
     "plant-a302242fe67967": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/14386/Leymus-arenarius-C5-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1315/leymus-arenarius",
@@ -4782,17 +4782,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "leymus arenarius",
       "latinName": "Leymus arenarius",
       "image": "assets/biljke/reference-d7b2c034989b6633f56936f1.jpg",
       "sha256": "d7b2c034989b6633f56936f1dd31040787cde861d01bb4fc237d81316120a732",
-      "checkedAt": "2026-11-10T10:13:17Z",
-      "matchLevel": "exact",
-      "taxonKey": "leymus arenarius"
+      "checkedAt": "2026-12-17T08:43:59Z",
+      "matchLevel": "exact"
     },
     "plant-a5058ab0237fd1": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/5626/Cortaderia-selloana-Pumila-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/877/cortaderia-selloana-pumila",
@@ -4804,19 +4804,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cortaderia selloana pumila",
       "latinName": "Cortaderia selloana 'Pumila'",
       "image": "assets/biljke/reference-3531f7e5be8f271784292e20.jpg",
       "sha256": "3531f7e5be8f271784292e202f832b26c571ac2e2e2266e26bce080052a10a16",
-      "checkedAt": "2026-11-10T10:13:22Z",
-      "matchLevel": "exact",
-      "taxonKey": "cortaderia selloana pumila"
+      "checkedAt": "2026-12-17T08:44:01Z",
+      "matchLevel": "exact"
     },
     "plant-a53598fc7291e7": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639672347.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1698157419-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cedrus-atlantica-glauca/",
       "matchedName": "Cedrus atlantica 'Glauca'",
       "identityEvidence": {
@@ -4826,17 +4826,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cedrus atlantica glauca",
       "latinName": "Cedrus atlantica 'Glauca'",
-      "image": "assets/biljke/reference-e5d1b6bc25e0842131dcbcce.jpg",
-      "sha256": "e5d1b6bc25e0842131dcbcce3dcfaa7353ed21f96b9591aac3a9a95e0f0bf76f",
-      "checkedAt": "2026-11-10T10:13:24Z",
-      "matchLevel": "exact",
-      "taxonKey": "cedrus atlantica glauca"
+      "image": "assets/biljke/reference-0253505667a1749f0588fe15.jpg",
+      "sha256": "0253505667a1749f0588fe154ca82e7823ae55c277f56f2b9743fce6f902863f",
+      "checkedAt": "2026-12-17T08:44:06Z",
+      "matchLevel": "exact"
     },
     "plant-a856d27df45b46": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/3640/Alchemilla-mollis-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/221/alchemilla-mollis",
@@ -4848,19 +4848,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "alchemilla mollis",
       "latinName": "Alchemilla mollis",
       "image": "assets/biljke/reference-2af3542078d1062d6db4ce86.jpg",
       "sha256": "2af3542078d1062d6db4ce864e1013fc2f0eb28dfc9c7c18babe7494164210ff",
-      "checkedAt": "2026-11-10T10:13:39Z",
-      "matchLevel": "exact",
-      "taxonKey": "alchemilla mollis"
+      "checkedAt": "2026-12-17T08:44:02Z",
+      "matchLevel": "exact"
     },
     "plant-a94595f719d660": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639672958.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/cedrus-deodara-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cedrus-deodara/",
       "matchedName": "Cedrus deodara",
       "identityEvidence": {
@@ -4870,17 +4870,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cedrus deodara",
       "latinName": "Cedrus deodara",
-      "image": "assets/biljke/reference-3ad3925892551beac35fa8f8.jpg",
-      "sha256": "3ad3925892551beac35fa8f886cd66bf64cb4d6f0bc6a9c03d15e6ab4a5b2e01",
-      "checkedAt": "2026-11-10T10:13:41Z",
-      "matchLevel": "exact",
-      "taxonKey": "cedrus deodara"
+      "image": "assets/biljke/reference-25a908105c8b306f037d80fd.jpg",
+      "sha256": "25a908105c8b306f037d80fd3e11b02a1a0ce307842e08dcff95c8dd974e08af",
+      "checkedAt": "2026-12-17T08:44:07Z",
+      "matchLevel": "exact"
     },
     "plant-a9bab8f6f9bf46": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/3458/Echinacea-purpurea-Magnus-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/151/echinacea-purpurea-magnus",
@@ -4892,17 +4892,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "echinacea purpurea magnus",
       "latinName": "Echinacea purpurea 'Magnus'",
       "image": "assets/biljke/reference-4b96f73d324f46ca75e62c09.jpg",
       "sha256": "4b96f73d324f46ca75e62c09d7b4d6ca25e65b720158e094eb9e4a915c7d2e1a",
-      "checkedAt": "2026-11-10T10:13:43Z",
-      "matchLevel": "exact",
-      "taxonKey": "echinacea purpurea magnus"
+      "checkedAt": "2026-12-17T08:44:03Z",
+      "matchLevel": "exact"
     },
     "plant-a9eb6107da9422": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641382851.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/juniperus-communis-green-carpet/",
@@ -4914,14 +4914,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "juniperus communis green carpet",
       "latinName": "Juniperus communis 'Green Carpet'",
       "image": "assets/biljke/reference-74f52a6b49ae5fc327d0103c.jpg",
       "sha256": "74f52a6b49ae5fc327d0103cdf35fe6f6b103017f5d42e0ec7b340e1239e124d",
-      "checkedAt": "2026-11-10T10:13:48Z",
-      "matchLevel": "exact",
-      "taxonKey": "juniperus communis green carpet"
+      "checkedAt": "2026-12-17T08:44:08Z",
+      "matchLevel": "exact"
     },
     "plant-aa59d64c653919": {
       "provider": "other_catalogue_nursery",
@@ -8249,36 +8249,26 @@
       "taxonKey": "tilia hybrida argentea"
     },
     "plant-42b6be0f9e8daf": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639420236.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-saccharinum.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-saccharinum/",
       "matchedName": "Acer saccharinum",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Acer saccharinum"
+        "canonicalName": "Acer dasycarpum"
       },
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
-      "latinName": "Acer dasycarpum",
-      "image": "assets/biljke/reference-7eeee0f3d8977cb33d47462b.jpg",
-      "sha256": "7eeee0f3d8977cb33d47462b7a8d8f0c4f9edf0123700b851144e899fa73781f",
-      "checkedAt": "2026-11-10T10:12:50Z",
-      "matchLevel": "exact",
       "taxonKey": "acer dasycarpum",
-      "sharedFromPlantId": "plant-9e26fac40b589f",
-      "synonymEvidence": [
-        {
-          "name": "Acer saccharinum",
-          "evidenceUrls": [
-            "https://www.nordic-baltic-genebanks.org/gringlobal/taxon/taxonomydetail?id=424405"
-          ],
-          "targetPlantId": "plant-9e26fac40b589f"
-        }
-      ]
+      "latinName": "Acer dasycarpum",
+      "image": "assets/biljke/reference-60c5c17999f56b4cb5f9b6ca.jpg",
+      "sha256": "60c5c17999f56b4cb5f9b6ca656a06be3aed2ca91368d184c537d4b38a9fd8c9",
+      "checkedAt": "2026-12-17T08:43:58Z",
+      "matchLevel": "exact"
     },
     "plant-3af4f8935b363e": {
       "provider": "supplying_nursery",
