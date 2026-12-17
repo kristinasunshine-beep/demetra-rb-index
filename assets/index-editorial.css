@@ -908,3 +908,46 @@ body.control-room #plant-dialog-content .offer-picker-procurement-add{background
  body.control-room #index-primary-nav #open-procurement{--dock-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7'%3E%3Cpath d='M4 7h16v14H4zM8 7V3h8v4M8 12h8M8 16h8'/%3E%3C/svg%3E")}
  body.control-room #procurement-view .quote-titlebar h1{font-size:clamp(35px,10vw,60px)}
 }
+
+/* Equal rectangular offer actions — shared dimensions on desktop and touch screens. */
+body.control-room #plant-dialog-content .record-offer-pickers .offer-picker-ledger-meta :is(button.offer-picker-quote-add,button.offer-picker-procurement-add){
+  box-sizing:border-box;
+  display:inline-flex;
+  flex:0 0 112px;
+  align-items:center;
+  justify-content:center;
+  align-self:center;
+  width:112px;
+  min-width:0;
+  max-width:100%;
+  height:34px;
+  min-height:34px;
+  max-height:34px;
+  padding:0 8px;
+  border-width:1px;
+  border-style:solid;
+  border-radius:0;
+  font:650 12px/1.25 var(--sans);
+  text-align:center;
+  white-space:nowrap;
+}
+@container (max-width:480px){
+  body.control-room #plant-dialog-content .record-offer-pickers .offer-picker-ledger-meta{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-template-areas:"date price" "quote procurement";
+    align-items:center;
+    gap:8px;
+  }
+  body.control-room #plant-dialog-content .record-offer-pickers .offer-picker-ledger-meta .offer-picker-date{grid-area:date;justify-self:start;align-self:center;text-align:left;margin:0}
+  body.control-room #plant-dialog-content .record-offer-pickers .offer-picker-ledger-meta .offer-picker-price-group{grid-area:price;justify-self:end;margin:0}
+  body.control-room #plant-dialog-content .record-offer-pickers .offer-picker-ledger-meta .offer-picker-quote-add{grid-area:quote}
+  body.control-room #plant-dialog-content .record-offer-pickers .offer-picker-ledger-meta .offer-picker-procurement-add{grid-area:procurement}
+  body.control-room #plant-dialog-content .record-offer-pickers .offer-picker-ledger-meta :is(button.offer-picker-quote-add,button.offer-picker-procurement-add){
+    width:100%;
+    height:44px;
+    min-height:44px;
+    max-height:44px;
+    justify-self:stretch;
+  }
+}
