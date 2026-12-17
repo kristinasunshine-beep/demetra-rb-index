@@ -1,3 +1,4 @@
+import {planQuoteRevision} from '../plan-nabavka-revision.mjs';
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import fs from 'node:fs';
@@ -102,4 +103,22 @@ test('all 28 contact entries have dated evidence and unresolved suppliers have n
  let confirmed=0;
  for(const n of nurseries.nurseries){const v=n.contactVerification;assert(v,n.id);assert.equal(v.checkedAt,'2026-12-17');assert(v.sourceUrls.length);assert(v.sourceUrls.every(u=>/^https?:\/\//.test(u)));assert.equal(v.deliveryTested,false);if(v.status==='verified_public_source'){assert.match(n.contact,/^[^\s@]+@[^\s@]+\.[^\s@]+$/);confirmed++;}else assert.equal(n.contact,'');}
  assert.equal(confirmed,23);
+});
+
+test('supplier revisions keep alternatives separate and route only ambiguous rows to review',()=>{
+ const row={position:'1',name:'Acer campestre',spec:'Girth: 18-20 cm',kind:'exact',unit:'piece',quantity:4,currency:'EUR',price:125};
+ const alt={...row,position:'1.1',alternativeFor:'1',kind:'alternative',spec:'Girth: 20-25 cm'};
+ const q={nurseryId:'test',projectKey:'test',quoteNumber:'42',date:'2026-12-03',rows:[row]};
+ const compare=(rows,date='2026-12-16')=>planQuoteRevision(q,{...q,date,rows}).map(r=>r.classification);
+ assert.deepEqual(compare([row,alt]),['unchanged','new-alternative']);
+ assert.deepEqual(compare([row,{...alt,alternativeFor:'2'}]),['unchanged','review']);
+ assert.deepEqual(compare([{...row,price:130}]),['revised']);
+ assert.deepEqual(compare([{...row,price:130}],'2026-12-03'),['review']);
+ assert.deepEqual(compare([{...row,currency:'CHF'}]),['review']);
+ assert.deepEqual(compare([{...row,spec:alt.spec}]),['review']);
+ assert.deepEqual(compare([{...row,availability:'unavailable',price:null}]),['unavailable']);
+ assert.deepEqual(compare([{...row,availability:'unavailable',price:null}],'2026-12-03'),['review']);
+ assert.deepEqual(compare([row,row]),['review']);
+ assert.deepEqual(compare([]),['absent']);
+ assert.deepEqual(compare([row],'2026-12-03'),['unchanged']);
 });
