@@ -14,7 +14,29 @@ Samostalni dokument mora imati nedvosmislene kolone: `Botanical name` / `Plant` 
 
 PDF rasporedi i OCR nisu univerzalni: nejasne kolone, pomešane valute, neoznačene mere ili sken koji nije čitljiv zahtevaju pregled i ispravnu tabelarnu ponudu. PDF ima limit 100 strana i ograničenje veličine slike za OCR. RFQ identitet se proverava iz originalnog Excel odgovora; PDF se obrađuje kao samostalna ponuda. Cena i parametri iz OCR-a zahtevaju istu ručnu potvrdu kao Excel.
 
-Paket čuva naziv dokumenta, SHA-256, list ili stranu, broj reda, datum i vreme potvrde. Ponovni uvoz identičnog izvornog reda istog rasadnika ne pravi duplikat. Drugi dokument predstavlja novu istorijsku ponudu i ostaje odvojen. Datum provere nije datum cene; dostupnost se ne pretpostavlja.
+Paket čuva naziv dokumenta, SHA-256, list ili stranu, broj reda, datum i vreme potvrde. Ponovni uvoz identičnog izvornog reda istog rasadnika ne pravi duplikat. Drugi dokument ne mora biti nova komercijalna ponuda; pre upisa uporediti dobavljača, broj ponude, projekat i pozicije. Datum provere nije datum cene; dostupnost se ne pretpostavlja.
+
+## Protokol za revizije i alternative
+
+Ovo je pravilo za automatizaciju, ne tvrdnja da je povezana sa poštom ili objavom. Trenutni planer daje **pregled bez upisa** iz dve već izvučene i normalizovane verzije iste ponude. Ne unositi poslovne originale, zaglavlja mejla ili izlaz planera u javni repozitorijum.
+
+| Ishod | Postupak |
+| --- | --- |
+| Ponovljen fajl ili nov PDF sa istim pozicijama, specifikacijama i uslovima | Bez nove aktivne cene i bez ručnog pregleda. |
+| Ista potvrđena pozicija i specifikacija, novija cena/količina/uslovi | Pripremiti novu važeću verziju i sačuvati staru kao istoriju; ne ostaviti dve aktivne za isti identitet. |
+| Nova tačna stavka sa potpunim dokazom | Pronaći postojeću karticu po potvrđenom identitetu ili predložiti novu, bez dupliranja kartice. |
+| Jasno označena i povezana alternativa | Evidentirati odvojeno kao **Alternativa**, uz razliku u odnosu na zahtev. Ne zamenjuje osnovnu stavku, ne ulazi u tačna poklapanja ni u izvoz bez izričitog izbora. Ručno se odlučuje o korišćenju, ne o svakom prijemu. |
+| Nejasna veza, različita specifikacija na istoj poziciji, konflikt iste datumske verzije, valuta, jedinica ili nedovršeni dokazi | Zaustaviti samo taj red za stručnu proveru. Ne pogađati vrednost. |
+| Dobavljač izričito označi nedostupno | Evidentirati izjavu sa datumom i izvorom; ne postavljati cenu na nulu. |
+| Ranija pozicija izostavljena iz novog dokumenta | Zabeležiti izostanak, ne izvoditi zaključak o lageru i ne brisati istoriju. |
+
+Kada se poveže, tok je: potvrđeni poslovni sandučić → identifikacija rasadnika, projekta i broja ponude → parsiranje i validacija → poređenje revizija → red za izuzetke → potvrđena promena kartice i provera da Brza preporuka ne koristi alternativu kao tačno poklapanje. Javna objava mora da koristi samo podatke predviđene za javni katalog. Za ovu fazu ne uvoditi privatni hosting, rezervno udaljeno skladište niti plaćeni servis; autorizaciju i mogućnost bezbedne objave iz GitHub Actions proveriti odvojeno.
+
+```sh
+node scripts/plan-nabavka-revision.mjs previous.json incoming.json
+```
+
+Ulaz: dva JSON dokumenta sa istim `nurseryId`, `quoteNumber`, `projectKey`, datumom `YYYY-MM-DD` i nizom `rows`. Red sadrži izvornu `position`, `name`, `spec`, numeričke `price` i `quantity`, `currency`, `unit: "piece"`, `kind: "exact" | "alternative"` i po potrebi `alternativeFor`, `terms` ili dokazano `availability: "unavailable"`. Vezu alternative preuzeti iz izvora ili potvrđenog mapiranja, ne iz pretpostavke. Planer ne menja JSON ulaz, katalog ni GitHub.
 
 ## Dodavanje u zajednički javni katalog
 
