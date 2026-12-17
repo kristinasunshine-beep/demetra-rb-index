@@ -18,7 +18,7 @@ Paket čuva naziv dokumenta, SHA-256, list ili stranu, broj reda, datum i vreme 
 
 ## Protokol za revizije i alternative
 
-Ovo je pravilo za automatizaciju, ne tvrdnja da je povezana sa poštom ili objavom. Trenutni planer daje **pregled bez upisa** iz dve već izvučene i normalizovane verzije iste ponude. Ne unositi poslovne originale, zaglavlja mejla ili izlaz planera u javni repozitorijum.
+U Nabavci izaberi **Lorberg**, upiši datum sa ponude i učitaj samostalni tekstualni PDF za **Bristol Park**. Za prepoznatu ponudu sa prethodnom verzijom u katalogu, INDEX prikazuje razlike i link do kartice kada isti botanički naziv može da poveže jednoznačno. Link do kartice nije potvrda da varijanta ispunjava zahtev. Ovaj prikaz nema dugme za upis cena. Drugačiji format, sken i ostali rasadnici ostaju na opštem putu pregleda. Planer je dostupan i odvojeno iz dva normalizovana JSON dokumenta. Pošta nije povezana ovim korakom. Ne unositi poslovne originale, zaglavlja mejla ili izlaz planera u javni repozitorijum.
 
 | Ishod | Postupak |
 | --- | --- |
