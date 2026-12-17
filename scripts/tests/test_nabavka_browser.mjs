@@ -45,6 +45,7 @@ try{
  await page.locator('[data-import-select]').waitFor();assert.equal(await page.locator('[data-import-select]').count(),1);
  assert.equal(await page.locator('#rfq-import-apply').isDisabled(),true);
  await page.locator('[data-import-select]').check();await page.locator('#rfq-import-confirm').check();await page.locator('#rfq-import-apply').click();
+ await page.waitForFunction(()=>document.getElementById('rfq-import-status').textContent.includes('Rezervna kopija je automatski sačuvana.'));
  assert.match(await page.locator('#rfq-import-status').textContent(),/Sačuvano lokalno: 0 novih kartica i 1 cena/);
  const first=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),ledgerKey);assert.equal(first.offers.length,1);assert.equal(first.offers[0].price,1);
  await page.reload();await page.locator('#rfq-import-file').waitFor();
@@ -76,17 +77,27 @@ try{
  await page.locator('#rfq-import-request').selectOption('');
  await page.locator('#rfq-import-file').setInputFiles(join(qa,'offer-text.pdf'));await page.locator('[data-import-select]').first().waitFor();
  await page.locator('[data-import-select]').first().check();await page.locator('#rfq-import-confirm').check();await page.locator('#rfq-import-apply').click();
+ await page.waitForFunction(()=>document.getElementById('rfq-import-status').textContent.includes('Rezervna kopija je automatski sačuvana.'));
  assert.match(await page.locator('#rfq-import-status').textContent(),/1 novih kartica i 1 cena/);
  assert.equal(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).offers.length,ledgerKey),2);
  const newCard=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).plants[0].id,ledgerKey);
  await page.evaluate(id=>window.DemetraNavigation.openPlant(id),newCard);await page.locator('#plant-dialog[open]').waitFor();
  assert.match(await page.locator('#plant-dialog-content').textContent(),/Quercus testensis/);
  await page.evaluate(()=>document.getElementById('plant-dialog').close());await page.locator('#open-procurement').click();
- // Restore the downloadable ledger in a fresh browser context, then repeat safely.
- const exported=page.waitForEvent('download');await page.locator('#rfq-import-backup').click();const backup=await exported;const backupPath=join(qa,'import-backup.json');await backup.saveAs(backupPath);
- const second=await browser.newPage();await second.goto(origin+'/index.html#nabavka');await second.locator('#rfq-import-restore').waitFor();
- await second.locator('#rfq-import-restore').setInputFiles(backupPath);await second.locator('#rfq-restore-confirm').waitFor();await second.locator('#rfq-restore-confirm').check();await second.locator('#rfq-restore-apply').click();
- assert.equal(await second.evaluate(k=>JSON.parse(localStorage.getItem(k)).offers.length,ledgerKey),2);await second.close();
+ // Backup is automatic; recover from loss of the primary ledger in the same browser.
+ await page.waitForFunction(()=>new Promise(resolve=>{
+  const req=indexedDB.open('demetra-rb-index:nabavka-backup:v1',1);
+  req.onerror=()=>resolve(false);
+  req.onsuccess=()=>{const db=req.result;try{const tx=db.transaction('snapshots','readonly'),get=tx.objectStore('snapshots').get('latest');get.onsuccess=()=>resolve(get.result?.offers?.length===2);get.onerror=()=>resolve(false);tx.oncomplete=()=>db.close();}catch{db.close();resolve(false);}};
+ }));
+ assert.equal(await page.locator('#rfq-import-backup,#rfq-import-restore').count(),0);
+ await page.evaluate(k=>localStorage.removeItem(k),ledgerKey);
+ await page.reload();await page.waitForFunction(()=>document.getElementById('plant-search').getAttribute('aria-busy')===null);
+ await page.locator('#rfq-import-file').waitFor();
+ assert.equal(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).offers.length,ledgerKey),2);
+ await page.evaluate(id=>window.DemetraNavigation.openPlant(id),newCard);await page.locator('#plant-dialog[open]').waitFor();
+ assert.match(await page.locator('#plant-dialog-content').textContent(),/Quercus testensis/);
+ await page.evaluate(()=>document.getElementById('plant-dialog').close());await page.locator('#open-procurement').click();
  report.backupRestored=true;
  // Failure to store must never create an in-memory phantom price.
  await page.locator('#rfq-import-nursery').selectOption('arbor');await page.locator('#rfq-import-date').fill('2026-12-16');

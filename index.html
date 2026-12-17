@@ -1285,8 +1285,8 @@ body.control-room #plant-dialog-content:not(:has(.offer-picker-option:hover)) .o
     <script src="./assets/moja-ponuda.js?v=procurement-20261215"></script>
     <link rel="stylesheet" href="./assets/nabavka-import.css?v=rfq-r3-20261217">
     <script src="./assets/nabavka-import-core.js?v=rfq-r3-20261217"></script>
-    <script src="./assets/nabavka-import-ui.js?v=rfq-r4-clean-20261217"></script>
-    <script src="./assets/nabavka.js?v=rfq-r3-20261217"></script>
+    <script src="./assets/nabavka-import-ui.js?v=rfq-r5-autobackup-20261217"></script>
+    <script src="./assets/nabavka.js?v=rfq-r5-autobackup-20261217"></script>
     <script src="./assets/brza-preporuka-core.js?v=rfq-r3-20261217"></script>
     <script src="./assets/brza-preporuka.js?v=distinct-offers-r11-20261125"></script>
     <script type="module">
@@ -2588,7 +2588,7 @@ async function init() {
       return years.length > 0 && years.every(year => year === '2025' || year === '2026');
     });
     const original={schemaVersion:1,sourcePolicy:offers.sourcePolicy,plants:plants.plants,nurseries:nurseries.nurseries,offers:offers.offers,updatedAt:offers.updatedAt,favorites:[]};
-    state.sourceCatalog=freezeDeep(procurementApp.restoreCatalog(original));
+    state.sourceCatalog=freezeDeep(await procurementApp.restoreCatalog(original));
     updateProcurementCatalog(state.sourceCatalog);
     setPhotoIdentities(photoIdentities);
     quoteApp?.refresh();

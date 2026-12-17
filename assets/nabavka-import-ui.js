@@ -57,9 +57,49 @@ async function readDocument(file,request,onProgress=()=>{},signal){
  if(!rows.length)throw Error(warnings.join(' ')||'Nema jednoznačno prepoznatih cenovnih redova. Proveri kolone i originalni dokument.');
  return {rows,warnings,hash,fileName:file.name,extension};
 }
+
+ // Independent local copy of confirmed rows, not the original supplier documents.
+ const backupDB='demetra-rb-index:nabavka-backup:v1',backupStore='snapshots';
+ function includesLedger(a,b){
+  return ['plants','offers'].every(k=>{
+   const ids=new Map(a[k].map(v=>[v.id,JSON.stringify(v)]));
+   return b[k].every(v=>ids.get(v.id)===JSON.stringify(v));
+  });
+ }
+ function backupTransaction(next){
+  return new Promise((resolve,reject)=>{
+   let db,tx,finished=false,result=null;
+   const finish=(error)=>{
+    if(finished)return;finished=true;clearTimeout(timer);if(db)db.close();
+    error?reject(error):resolve(result);
+   };
+   const timer=setTimeout(()=>{try{tx?.abort()}catch{}finish(Error('Rezervno čuvanje nije dostupno.'));},3000);
+   try{
+    const open=indexedDB.open(backupDB,1);
+    open.onupgradeneeded=()=>{if(!open.result.objectStoreNames.contains(backupStore))open.result.createObjectStore(backupStore);};
+    open.onerror=()=>finish(open.error||Error('Rezervno čuvanje nije dostupno.'));
+    open.onsuccess=()=>{
+     db=open.result;if(finished){db.close();return;}
+     try{
+      tx=db.transaction(backupStore,next?'readwrite':'readonly');
+      const store=tx.objectStore(backupStore),get=store.get('latest');
+      tx.oncomplete=()=>finish();
+      tx.onabort=tx.onerror=()=>finish(tx.error||Error('Rezervna kopija nije sačuvana.'));
+      get.onsuccess=()=>{
+       result=get.result??null;if(!next)return;
+       try{
+        if(result&&!includesLedger(next,result)){tx.abort();return;}
+        store.put(next,'latest');
+       }catch{tx.abort();}
+      };
+     }catch(e){finish(e);}
+    };
+   }catch(e){finish(e);}
+  });
+ }
+
 function create(config){
- let ledger=empty(),storageError='',preview=null,busy=false,controller=null,generation=0;
- try{const raw=localStorage.getItem(KEY);if(raw)ledger=JSON.parse(raw)}catch{storageError='Sačuvani lokalni uvozi nisu čitljivi. Obrati se administratoru pre nove obrade.';}
+ let ledger=empty(),storageError='',backupWarning='',primaryRaw=null,ready=false,preview=null,busy=false,controller=null,generation=0;
  let host;
  const el=id=>host?.querySelector('#'+id);
  const status=m=>{if(el('rfq-import-status'))el('rfq-import-status').textContent=m;};
@@ -68,13 +108,13 @@ function create(config){
   const catalog=config.getCatalog(),nurseries=catalog?.nurseries||[],history=config.getHistory();
   host.innerHTML='<h2>Uvezi ponudu rasadnika</h2><p>Dokument se obrađuje na ovom uređaju. Potvrđene stavke dodaju nove cene i kartice; raniji zapisi ostaju sačuvani. Lokalni uvozi nisu automatski objavljeni u zajedničkom katalogu.</p>'+
    '<div class="rfq-import-fields"><label>Rasadnik<select id="rfq-import-nursery"><option value="">Izaberi izdavača ponude</option>'+nurseries.map(n=>'<option value="'+escape(n.id)+'">'+escape(n.name)+'</option>').join('')+'</select></label><label>Datum na ponudi<input type="date" id="rfq-import-date" min="2025-01-01" max="'+window.DemetraQuoteCore.localDate()+'"></label><label>Vrsta dokumenta<select id="rfq-import-request"><option value="">Samostalna ponuda / cenovnik</option>'+history.map(h=>'<option value="'+escape(h.id)+'">Odgovor na '+escape(h.id)+'</option>').join('')+'</select></label></div>'+
-   '<label class="rfq-file-label">Izaberi Excel ili PDF<input type="file" id="rfq-import-file" accept=".xlsx,.xls,.ods,.pdf"></label><button type="button" id="rfq-import-cancel" hidden>Prekini obradu</button><p id="rfq-import-status" role="status" aria-live="polite">'+escape(storageError)+'</p><div id="rfq-import-preview"></div>';
+   '<label class="rfq-file-label">Izaberi Excel ili PDF<input type="file" id="rfq-import-file" accept=".xlsx,.xls,.ods,.pdf"></label><button type="button" id="rfq-import-cancel" hidden>Prekini obradu</button><p id="rfq-import-status" role="status" aria-live="polite">'+escape(storageError||backupWarning)+'</p><div id="rfq-import-preview"></div>';
   host.addEventListener('change',onChange);host.addEventListener('click',onClick);
   if(preview){el('rfq-import-nursery').value=preview.meta.nurseryId;el('rfq-import-date').value=preview.meta.date;el('rfq-import-request').value=preview.meta.requestId;renderPreview();}
   setBusy(busy);
  }
- function setBusy(value){busy=value;if(!host)return;host.setAttribute('aria-busy',String(value));for(const id of ['rfq-import-file','rfq-import-nursery','rfq-import-date','rfq-import-request','rfq-import-restore'])if(el(id))el(id).disabled=value;el('rfq-import-cancel').hidden=!value;updateApply();}
- function updateApply(){if(el('rfq-import-apply'))el('rfq-import-apply').disabled=busy||!!storageError||!el('rfq-import-confirm')?.checked||!preview?.rows.some(r=>r.eligible&&r.selected);}
+ function setBusy(value){busy=value;if(!host)return;host.setAttribute('aria-busy',String(value));for(const id of ['rfq-import-file','rfq-import-nursery','rfq-import-date','rfq-import-request'])if(el(id))el(id).disabled=value;el('rfq-import-cancel').hidden=!value;updateApply();}
+ function updateApply(){if(el('rfq-import-apply'))el('rfq-import-apply').disabled=busy||!ready||!!storageError||!el('rfq-import-confirm')?.checked||!preview?.rows.some(r=>r.eligible&&r.selected);}
  function renderPreview(){
   if(!preview)return;
   el('rfq-import-preview').innerHTML='<h3>'+escape(preview.fileName)+'</h3><p>'+preview.rows.filter(r=>r.eligible).length+' validnih / '+preview.rows.length+' prepoznatih redova. Ručno označi stavke za unos.</p>'+(preview.warnings.length?'<p class="rfq-import-warning">'+escape(preview.warnings.join(' '))+'</p>':'')+
@@ -84,6 +124,7 @@ function create(config){
  }
  async function importFile(file){
   if(busy)return;
+  if(!ready){status('Katalog se još učitava.');return;}
   preview=null;el('rfq-import-preview').innerHTML='';
   const nurseryId=el('rfq-import-nursery').value,date=el('rfq-import-date').value,requestId=el('rfq-import-request').value;
   if(!nurseryId||!Core.validDate(date)||date>window.DemetraQuoteCore.localDate()){status('Prvo izaberi rasadnik i potvrđeni datum ponude.');el('rfq-import-file').value='';return;}
@@ -108,41 +149,58 @@ function create(config){
   const next={...empty(),plants:[...ledger.plants,...clean.plants],offers:[...ledger.offers,...clean.offers]};
   const serialized=JSON.stringify(next);if(serialized.length>4*1024*1024)throw Error('Lokalni prostor je popunjen. Ništa novo nije upisano; obrati se administratoru.');
   const previous=localStorage.getItem(KEY);
+  if(previous!==primaryRaw)throw Error('Lokalni unosi su promenjeni u drugom prozoru. Osveži Index pre novog unosa.');
   try{localStorage.setItem(KEY,serialized)}catch{throw Error('Nema dovoljno lokalnog prostora ili je čuvanje blokirano. Ništa nije dodato; obrati se administratoru.');}
   try{config.applyBatch(clean)}catch(e){if(previous===null)localStorage.removeItem(KEY);else localStorage.setItem(KEY,previous);throw e;}
-  ledger=next;return clean;
+  ledger=next;primaryRaw=serialized;return clean;
  }
- async function restore(file){
-  if(busy||!file)return;if(file.size>5*1024*1024){status('Rezervna kopija prelazi 5 MB.');return;}
-  preview=null;host.restoreBatch=null;el('rfq-import-preview').innerHTML='';setBusy(true);try{
-   const batch=JSON.parse(await file.text()),clean=Core.validateBatch(batch,config.getCatalog());
-   if(!clean.offers.length){status('Svi zapisi su već u katalogu.');return;}
-   // A backup still needs explicit review; never silently write uploaded JSON.
-   preview=null;el('rfq-import-preview').innerHTML='<h3>Rezervna kopija</h3><p>'+clean.plants.length+' novih kartica i '+clean.offers.length+' novih cena.</p><div class="rfq-table-wrap"><table class="rfq-table"><thead><tr><th>Biljka</th><th>Cena EUR</th><th>Datum / izvor</th></tr></thead><tbody>'+clean.offers.map(o=>'<tr><td>'+escape([...config.getCatalog().plants,...clean.plants].find(p=>p.id===o.plantId)?.latinName)+'</td><td>'+o.price+'</td><td>'+escape(o.sourceDate+' / '+o.sourceFile)+'</td></tr>').join('')+'</tbody></table></div><label><input type="checkbox" id="rfq-restore-confirm"> Potvrđujem vraćanje ovih zapisa bez promene postojeće istorije.</label><button type="button" id="rfq-restore-apply" disabled>Dodaj zapise iz rezervne kopije</button>';
-   host.restoreBatch=clean;status('Pregledaj rezervnu kopiju pre upisa.');
-  }catch(e){status(e.message)}finally{setBusy(false);}
- }
- function downloadLedger(){const url=URL.createObjectURL(new Blob([JSON.stringify(ledger,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='demetra-nabavka-uvozi-'+window.DemetraQuoteCore.localDate()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);status('Preuzet paket lokalnih unosa. Originalni Excel/PDF čuvaj odvojeno.');}
  function onChange(e){
   const t=e.target;
   if(t.id==='rfq-import-file')void importFile(t.files[0]);
-  else if(t.id==='rfq-import-restore')void restore(t.files[0]);
   else if(t.hasAttribute('data-import-select')){if(preview)preview.rows[Number(t.dataset.importSelect)].selected=t.checked;updateApply();}
   else if(t.id==='rfq-import-confirm')updateApply();
-  else if(t.id==='rfq-restore-confirm')el('rfq-restore-apply').disabled=!t.checked;
   else if(['rfq-import-nursery','rfq-import-date','rfq-import-request'].includes(t.id)){preview=null;el('rfq-import-preview').innerHTML='';el('rfq-import-file').value='';status('Podaci su promenjeni. Ponovo izaberi dokument za proveru.');}
  }
- function onClick(e){
+ async function onClick(e){
   const t=e.target.closest('button');if(!t)return;
   if(t.id==='rfq-import-cancel'){controller?.abort();return;}
-  if(t.id==='rfq-import-backup'){downloadLedger();return;}
-  if(t.id==='rfq-restore-apply'&&el('rfq-restore-confirm')?.checked){try{const result=commit(host.restoreBatch);el('rfq-import-preview').innerHTML='';status('Dodato lokalno: '+result.plants.length+' kartica i '+result.offers.length+' cena.')}catch(err){status(err.message)}return;}
-  if(t.id!=='rfq-import-apply'||busy||!preview||!el('rfq-import-confirm')?.checked)return;
-  try{const batch=Core.makeBatch(preview.rows.filter(r=>r.selected),config.getCatalog(),preview.meta),result=commit(batch);preview=null;el('rfq-import-preview').innerHTML='';status('Sačuvano lokalno: '+result.plants.length+' novih kartica i '+result.offers.length+' cena. Istorija je očuvana. Unosi su sačuvani u ovom pregledaču.');}catch(err){status(err.message||'Upis nije uspeo; postojeći katalog nije izmenjen.');}
+  if(t.id!=='rfq-import-apply'||busy||!ready||!preview||!el('rfq-import-confirm')?.checked)return;
+  setBusy(true);
+  try{
+   const batch=Core.makeBatch(preview.rows.filter(r=>r.selected),config.getCatalog(),preview.meta),result=commit(batch);
+   preview=null;el('rfq-import-preview').innerHTML='';
+   const saved='Sačuvano lokalno: '+result.plants.length+' novih kartica i '+result.offers.length+' cena. Istorija je očuvana.';
+   status(saved+' Čuvam dodatnu kopiju…');
+   try{await backupTransaction(ledger);backupWarning='';status(saved+' Rezervna kopija je automatski sačuvana.');}
+   catch{backupWarning='Dodatna rezervna kopija nije ažurirana. Primarni lokalni unosi su sačuvani; pokušaj će se ponoviti pri sledećem otvaranju.';status(saved+' '+backupWarning);}
+  }catch(err){status(err.message||'Upis nije uspeo; postojeći katalog nije izmenjen.');}
+  finally{setBusy(false);}
  }
- function restoreCatalog(catalog){
-  if(storageError)return catalog;
-  try{return Core.mergeCatalog(catalog,ledger)}catch(e){storageError='Lokalni uvozi nisu učitani: '+e.message+' Sačuvani podaci su zadržani za proveru.';return catalog;}
+ async function restoreCatalog(catalog){
+  let primary=null,backup=null,primaryFailed=false,backupFailed=false;
+  try{
+   primaryRaw=localStorage.getItem(KEY);
+   if(primaryRaw!==null){primary=JSON.parse(primaryRaw);Core.validateBatch(primary,catalog);}
+  }catch{primary=null;primaryFailed=true;storageError='Primarni lokalni unosi nisu čitljivi. Obrati se administratoru pre novih unosa.';}
+  try{backup=await backupTransaction();if(backup)Core.validateBatch(backup,catalog);}
+  catch{backup=null;backupFailed=true;backupWarning='Dodatna lokalna kopija trenutno nije dostupna.';}
+  try{
+   if(primary&&backup&&!includesLedger(primary,backup)&&!includesLedger(backup,primary)){
+    ledger=primary;storageError='Lokalne kopije se razlikuju. Oba zapisa su zadržana; potrebna je provera pre novog unosa.';
+   }else if(backup&&(!primary||!includesLedger(primary,backup))){
+    ledger=backup;
+    if(!primaryFailed){
+     try{if(localStorage.getItem(KEY)!==primaryRaw)throw Error('changed');const raw=JSON.stringify(ledger);localStorage.setItem(KEY,raw);primaryRaw=raw;}
+     catch{storageError='Podaci su učitani iz rezervne kopije, ali primarno čuvanje nije dostupno. Osveži Index pre novih unosa.';}
+    }else{storageError='Podaci su učitani iz rezervne kopije. Oštećeni primarni zapis je zadržan; obrati se administratoru pre novih unosa.';}
+   }else if(primary){ledger=primary;}
+   if(!storageError&&ledger.offers.length&&(!backup||!includesLedger(backup,ledger))&&!backupFailed){
+    try{await backupTransaction(ledger);backupWarning='';}
+    catch{backupWarning='Dodatna lokalna kopija nije ažurirana. Primarni unosi su sačuvani.';}
+   }
+   return Core.mergeCatalog(catalog,ledger);
+  }catch(e){storageError='Lokalni uvozi nisu učitani: '+e.message+' Sačuvani podaci su zadržani za proveru.';return catalog;}
+  finally{ready=true;if(host){status(storageError||backupWarning);updateApply();}}
  }
  return {render,restoreCatalog};
 }

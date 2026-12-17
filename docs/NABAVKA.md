@@ -8,7 +8,7 @@ Izdanje 17.12.2026. Javni katalog ostaje na postojećem GitHub Pages sajtu, bez 
 2. Izaberite XLSX, XLS, ODS ili PDF do 25 MB. Obrada dokumenta i OCR rade na uređaju, bez slanja dokumenta serveru. Prvi PDF/OCR zahteva da se lokalne biblioteke sajta preuzmu preko interneta. Ne obećava se potpuno offline učitavanje.
 3. Pregledajte sve redove. Automatski nije označen nijedan red. Neispravne cene, valute, jedinice, formule, konfliktne mere i već uvezeni redovi ne mogu se potvrditi.
 4. Označite proverene redove i potvrdite podatke prema originalu. Dugme dodaje nove cene i, kada naziv ne postoji, nove kartice **u ovom pregledaču**. Ponovno učitavanje stranice zadržava te unose.
-5. Preuzmite paket lokalnih uvoza. Originalne ponude čuvajte odvojeno. Brisanje podataka pregledača briše i lokalne unose; paket omogućava vraćanje sa pregledom pre potvrde.
+5. Dodatna rezervna kopija potvrđenih unosa automatski se čuva u IndexedDB, bez dugmadi. Pri otvaranju aplikacije validira se i obnavlja nedostajući primarni lokalni zapis; konflikt se ne prepisuje. Originalne ponude čuvajte odvojeno. Brisanje svih podataka sajta, gubitak uređaja ili profila pregledača može obrisati obe lokalne kopije. Ovo nije udaljena rezervna kopija.
 
 Samostalni dokument mora imati nedvosmislene kolone: `Botanical name` / `Plant` / `Latinski naziv`, `Specifications` / `Specifikacija`, `Unit` / `Jedinica`, `Unit price (EUR)` / `Cena (EUR)`. Za cenu bez valute u zaglavlju potrebna je kolona `Currency` / `Valuta` sa EUR. Podržane jedinice označavaju komad. Specifikacija mora imati imenovane parametre, npr. `Height: 300 cm; Girth: 18-20 cm; Pot: 90 L`. Vrednosti `1.234` i `1,234` se odbijaju jer su dvosmislene; `1.234,56` je prihvaćeno kao 1234,56. Cena 1 EUR je validna kod nove potvrđene ponude.
 
@@ -18,7 +18,7 @@ Paket čuva naziv dokumenta, SHA-256, list ili stranu, broj reda, datum i vreme 
 
 ## Dodavanje u zajednički javni katalog
 
-Pregledač nema GitHub token i ne objavljuje automatski. Potvrđeni paket se primenjuje u lokalnoj kopiji repozitorijuma:
+Pregledač nema GitHub token i ne objavljuje automatski. Automatska objava i udaljena kopija zahtevaju autorizovani privatni servis koji još nije aktiviran. Administrator može izdvojiti potvrđeni JSON iz lokalnog skladišta za postojeći pregledani postupak. Potvrđeni paket se primenjuje u lokalnoj kopiji repozitorijuma:
 
 ```sh
 node scripts/apply-nabavka-import.mjs /putanja/demetra-nabavka-uvozi.json
@@ -33,7 +33,7 @@ Automatsko internet osvežavanje cena ostaje isključeno. Ručni dokumentovani u
 
 ## Provere i preostali uslovi
 
-Izvršeni su stvarni binarni Excel izvoz/uvoz iz postojećeg memoranduma, tekstualni PDF i skenirani PDF/OCR u Chromiumu, čuvanje nakon reload-a, duplikati, vraćanje rezervne kopije, odbijanje formula i neuspeh lokalnog čuvanja. To su **kontrolisani testni dokumenti**, a ne novoprimljene komercijalne ponude. U ovom radu nisu bile dostupne originalne datoteke ranije ZIP arhive; završna provera njihovih konkretnih rasporeda ostaje uslov pre masovnog uvoza.
+Pre automatizacije izvršeni su stvarni binarni Excel izvoz/uvoz iz postojećeg memoranduma, tekstualni PDF i skenirani PDF/OCR u Chromiumu, čuvanje nakon reload-a, duplikati, vraćanje rezervne kopije, odbijanje formula i neuspeh lokalnog čuvanja. Test pregledača je dopunjen proverom automatske IndexedDB kopije i oporavka nakon gubitka primarnog zapisa; rezultat nove provere treba potvrditi izvršavanjem. To su **kontrolisani testni dokumenti**, a ne novoprimljene komercijalne ponude. U ovom radu nisu bile dostupne originalne datoteke ranije ZIP arhive; završna provera njihovih konkretnih rasporeda ostaje uslov pre masovnog uvoza.
 
 Ponovljive provere:
 
