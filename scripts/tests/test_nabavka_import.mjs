@@ -1,3 +1,4 @@
+import {extractLorbergBristol,previewLorbergRevision} from '../../assets/nabavka-revision.mjs';
 import {planQuoteRevision} from '../plan-nabavka-revision.mjs';
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
@@ -121,4 +122,25 @@ test('supplier revisions keep alternatives separate and route only ambiguous row
  assert.deepEqual(compare([row,row]),['review']);
  assert.deepEqual(compare([]),['absent']);
  assert.deepEqual(compare([row],'2026-12-03'),['unchanged']);
+});
+
+test('Lorberg PDF text preview links plant records but cannot mutate offers',()=>{
+ const pages=[{page:2,ocr:false,rows:[
+  ['Lorberg Quality Plants','date','16.12.2026'],
+  ['Quotation no.','332807'],
+  ['Bristol Park // ex nursery'],
+  ['pos.','quant. unit','description / quality','UP / EUR','TP / EUR'],
+  ['1','3 Stk.','Acer campestre','120,00','360,00'],
+  ['Sol 5xv mDb','20-25'],
+  ['1.1','3 Stk.','- Alternativposition -','200,00','(600,00)'],
+  ['Acer campestre'],
+  ['Sol 5xv mDb 25-30']
+ ]}];
+ const quote=extractLorbergBristol(pages,'2026-12-16');
+ assert.throws(()=>extractLorbergBristol(pages,'2026-12-03'),/datum/);
+ assert.equal(extractLorbergBristol([{...pages[0],ocr:true}],'2026-12-16'),null);
+ const catalog={plants:[{id:'plant-maple',latinName:'Acer campestre'}],offers:[{plantId:'plant-maple',nurseryId:'lorberg',price:120,currency:'EUR',availability:'Ponuđeno 3 kom',specification:'Sol 5xv mDb 20-25',sourceDate:'2026-12-03',sourceEvidence:{row:'1',sourceFile:'Angebot-Nr 332807.pdf',offeredName:'Acer campestre'}}]};
+ const before=JSON.stringify(catalog),results=previewLorbergRevision(quote,catalog);
+ assert.deepEqual(results.map(r=>[r.classification,r.existingPlantId]),[['unchanged','plant-maple'],['new-alternative','plant-maple']]);
+ assert.equal(JSON.stringify(catalog),before);
 });
