@@ -1285,7 +1285,7 @@ body.control-room #plant-dialog-content:not(:has(.offer-picker-option:hover)) .o
     <script src="./assets/moja-ponuda.js?v=procurement-20261215"></script>
     <link rel="stylesheet" href="./assets/nabavka-import.css?v=rfq-r3-20261217">
     <script src="./assets/nabavka-import-core.js?v=rfq-r3-20261217"></script>
-    <script src="./assets/nabavka-import-ui.js?v=rfq-r3-20261217"></script>
+    <script src="./assets/nabavka-import-ui.js?v=rfq-r4-clean-20261217"></script>
     <script src="./assets/nabavka.js?v=rfq-r3-20261217"></script>
     <script src="./assets/brza-preporuka-core.js?v=rfq-r3-20261217"></script>
     <script src="./assets/brza-preporuka.js?v=distinct-offers-r11-20261125"></script>
@@ -2256,7 +2256,7 @@ function offerPickerMarkup(nursery,variants,offerPhotos=new Map()){
             '<button type="button" class="offer-picker-quote-add" data-action="add-to-quote"'+
               ' data-offer-id="'+escapeHTML(offer.id)+'" aria-label="Dodaj varijantu u Moju ponudu">'+
               'Moja ponuda</button>'+
-            '<button type="button" class="offer-picker-procurement-add" data-action="add-to-procurement" data-offer-id="'+escapeHTML(offer.id)+'" aria-label="Dodaj varijantu u nabavku">Nabavka +</button>'+
+            '<button type="button" class="offer-picker-procurement-add" data-action="add-to-procurement" data-offer-id="'+escapeHTML(offer.id)+'" aria-label="Dodaj varijantu u nabavku">Nabavka</button>'+
           '</div>'+
         '</article>').join('')+
       '</div>'+

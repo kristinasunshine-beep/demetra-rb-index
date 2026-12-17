@@ -59,7 +59,7 @@ async function readDocument(file,request,onProgress=()=>{},signal){
 }
 function create(config){
  let ledger=empty(),storageError='',preview=null,busy=false,controller=null,generation=0;
- try{const raw=localStorage.getItem(KEY);if(raw)ledger=JSON.parse(raw)}catch{storageError='Sačuvani lokalni uvozi nisu čitljivi. Izvezi rezervnu kopiju pre nove obrade.';}
+ try{const raw=localStorage.getItem(KEY);if(raw)ledger=JSON.parse(raw)}catch{storageError='Sačuvani lokalni uvozi nisu čitljivi. Obrati se administratoru pre nove obrade.';}
  let host;
  const el=id=>host?.querySelector('#'+id);
  const status=m=>{if(el('rfq-import-status'))el('rfq-import-status').textContent=m;};
@@ -68,8 +68,7 @@ function create(config){
   const catalog=config.getCatalog(),nurseries=catalog?.nurseries||[],history=config.getHistory();
   host.innerHTML='<h2>Uvezi ponudu rasadnika</h2><p>Dokument se obrađuje na ovom uređaju. Potvrđene stavke dodaju nove cene i kartice; raniji zapisi ostaju sačuvani. Lokalni uvozi nisu automatski objavljeni u zajedničkom katalogu.</p>'+
    '<div class="rfq-import-fields"><label>Rasadnik<select id="rfq-import-nursery"><option value="">Izaberi izdavača ponude</option>'+nurseries.map(n=>'<option value="'+escape(n.id)+'">'+escape(n.name)+'</option>').join('')+'</select></label><label>Datum na ponudi<input type="date" id="rfq-import-date" min="2025-01-01" max="'+window.DemetraQuoteCore.localDate()+'"></label><label>Vrsta dokumenta<select id="rfq-import-request"><option value="">Samostalna ponuda / cenovnik</option>'+history.map(h=>'<option value="'+escape(h.id)+'">Odgovor na '+escape(h.id)+'</option>').join('')+'</select></label></div>'+
-   '<label class="rfq-file-label">Izaberi Excel ili PDF<input type="file" id="rfq-import-file" accept=".xlsx,.xls,.ods,.pdf"></label><button type="button" id="rfq-import-cancel" hidden>Prekini obradu</button><p id="rfq-import-status" role="status" aria-live="polite">'+escape(storageError)+'</p><div id="rfq-import-preview"></div>'+
-   '<div class="rfq-actions"><button type="button" id="rfq-import-backup">Preuzmi lokalne uvoze / paket za objavu ↓</button><label class="rfq-file-label">Vrati rezervnu kopiju<input type="file" id="rfq-import-restore" accept=".json"></label></div><p><small>Paket sadrži samo lokalno dodate kartice i cene sa dokazima izvora. Za zajednički katalog paket se proverava i dodaje postojećim podacima; ovaj ekran nema GitHub pristupne podatke.</small></p>';
+   '<label class="rfq-file-label">Izaberi Excel ili PDF<input type="file" id="rfq-import-file" accept=".xlsx,.xls,.ods,.pdf"></label><button type="button" id="rfq-import-cancel" hidden>Prekini obradu</button><p id="rfq-import-status" role="status" aria-live="polite">'+escape(storageError)+'</p><div id="rfq-import-preview"></div>';
   host.addEventListener('change',onChange);host.addEventListener('click',onClick);
   if(preview){el('rfq-import-nursery').value=preview.meta.nurseryId;el('rfq-import-date').value=preview.meta.date;el('rfq-import-request').value=preview.meta.requestId;renderPreview();}
   setBusy(busy);
@@ -107,9 +106,9 @@ function create(config){
   if(storageError)throw Error(storageError);
   const clean=Core.validateBatch(batch,config.getCatalog());if(!clean.offers.length)return clean;
   const next={...empty(),plants:[...ledger.plants,...clean.plants],offers:[...ledger.offers,...clean.offers]};
-  const serialized=JSON.stringify(next);if(serialized.length>4*1024*1024)throw Error('Lokalni prostor je popunjen. Sačuvaj paket za objavu; ništa novo nije upisano.');
+  const serialized=JSON.stringify(next);if(serialized.length>4*1024*1024)throw Error('Lokalni prostor je popunjen. Ništa novo nije upisano; obrati se administratoru.');
   const previous=localStorage.getItem(KEY);
-  try{localStorage.setItem(KEY,serialized)}catch{throw Error('Nema dovoljno lokalnog prostora ili je čuvanje blokirano. Ništa nije dodato; preuzmi rezervnu kopiju.');}
+  try{localStorage.setItem(KEY,serialized)}catch{throw Error('Nema dovoljno lokalnog prostora ili je čuvanje blokirano. Ništa nije dodato; obrati se administratoru.');}
   try{config.applyBatch(clean)}catch(e){if(previous===null)localStorage.removeItem(KEY);else localStorage.setItem(KEY,previous);throw e;}
   ledger=next;return clean;
  }
@@ -139,7 +138,7 @@ function create(config){
   if(t.id==='rfq-import-backup'){downloadLedger();return;}
   if(t.id==='rfq-restore-apply'&&el('rfq-restore-confirm')?.checked){try{const result=commit(host.restoreBatch);el('rfq-import-preview').innerHTML='';status('Dodato lokalno: '+result.plants.length+' kartica i '+result.offers.length+' cena.')}catch(err){status(err.message)}return;}
   if(t.id!=='rfq-import-apply'||busy||!preview||!el('rfq-import-confirm')?.checked)return;
-  try{const batch=Core.makeBatch(preview.rows.filter(r=>r.selected),config.getCatalog(),preview.meta),result=commit(batch);preview=null;el('rfq-import-preview').innerHTML='';status('Sačuvano lokalno: '+result.plants.length+' novih kartica i '+result.offers.length+' cena. Istorija je očuvana. Preuzmi paket za rezervnu kopiju ili zajedničku objavu.');}catch(err){status(err.message||'Upis nije uspeo; postojeći katalog nije izmenjen.');}
+  try{const batch=Core.makeBatch(preview.rows.filter(r=>r.selected),config.getCatalog(),preview.meta),result=commit(batch);preview=null;el('rfq-import-preview').innerHTML='';status('Sačuvano lokalno: '+result.plants.length+' novih kartica i '+result.offers.length+' cena. Istorija je očuvana. Unosi su sačuvani u ovom pregledaču.');}catch(err){status(err.message||'Upis nije uspeo; postojeći katalog nije izmenjen.');}
  }
  function restoreCatalog(catalog){
   if(storageError)return catalog;
