@@ -1,6 +1,7 @@
 import http from 'node:http';
 import { createHash, timingSafeEqual } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
+import {createCentral} from './central.mjs';
 
 const GRAPH = 'https://graph.microsoft.com/v1.0';
 const MAX_BODY = 4 * 1024 * 1024;
@@ -28,7 +29,13 @@ export function configFromEnv(env = process.env) {
   if (live && (!uuid(tenant) || !uuid(client) || !secret || !email(mailbox) || apiToken.length < 32 || !origins.length || !recipients.length)) throw Error('Live mode requires tenant, client, secret, mailbox, API token, origins and allowed recipients');
   const port = Number(env.PORT || 8787);
   if (!Number.isInteger(port) || port < 0 || port > 65535) throw Error('Invalid PORT');
-  return { live, apiToken, tenant, client, secret, mailbox, recipients, origins, host: env.HOST || '127.0.0.1', port };
+  const centralDir=env.DEMETRA_PRIVATE_DIR||'';
+  const centralSend=env.DEMETRA_SEND_ENABLED==='true';
+  const pollSeconds=Number(env.DEMETRA_POLL_SECONDS||0);
+  if(!Number.isInteger(pollSeconds)||pollSeconds<0||(pollSeconds>0&&pollSeconds<60))throw Error('Invalid poll interval');
+  if((centralSend||pollSeconds)&&(!centralDir||!live))throw Error('Central live functions require private storage and Graph authorization');
+  if(centralSend&&mailbox.toLowerCase()!=='office@demetrarb.com')throw Error('Central send requires the approved DEMETRA mailbox');
+  return { live, apiToken, tenant, client, secret, mailbox, recipients, origins, centralDir, centralSend, pollSeconds, host: env.HOST || '127.0.0.1', port };
 }
 
 function textField(value, name, limit) {
@@ -112,6 +119,7 @@ function createGraphClient(config, fetchImpl) {
       if (retry && /^\d{1,5}$/.test(retry)) err.retryAfter = retry;
       throw err;
     }
+    if(response.status===202||response.status===204)return {accepted:true};
     return JSON.parse((await readBounded(response.body, limit)).toString());
   };
 }
@@ -119,11 +127,12 @@ function createGraphClient(config, fetchImpl) {
 export function createService(config, { fetchImpl = globalThis.fetch } = {}) {
   const graph = createGraphClient(config, fetchImpl);
   const activeDrafts = new Set();
+  const central=createCentral(config,{graph});
   const idPart = value => {
     if (!value || value.length > 2048 || !/^[A-Za-z0-9_+=-]+$/.test(value)) throw failure(400, 'invalid_id');
     return encodeURIComponent(value);
   };
-  return http.createServer(async (req, res) => {
+  const server=http.createServer(async (req, res) => {
     const headers = { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Content-Type': 'application/json; charset=utf-8', Vary: 'Origin' };
     const send = (status, data, extra = {}) => { res.writeHead(status, { ...headers, ...extra }); res.end(JSON.stringify(data)); };
     try {
@@ -140,7 +149,15 @@ export function createService(config, { fetchImpl = globalThis.fetch } = {}) {
       if (config.apiToken.length < 32) throw failure(503, 'operator_token_not_configured');
       const authorization = req.headers.authorization || '';
       if (!equal(authorization, 'Bearer ' + config.apiToken)) throw failure(401, 'unauthorized');
-      // Deliberately unavailable, even in live mode. A later separately authorized release is required to send.
+      if(url.pathname.startsWith('/api/central/')){
+        if(!central)throw failure(503,'central_not_configured');
+        let input={};if(req.method==='POST'){
+          if(!(req.headers['content-type']||'').startsWith('application/json'))throw failure(415,'json_required');
+          try{input=JSON.parse((await readBounded(req,MAX_BODY)).toString());}catch(e){throw e.status?e:failure(400,'invalid_json');}
+        }
+        return send(200,await central.handle(req.method,url,input));
+      }
+      // Legacy send endpoints remain unavailable; central send requires separate approval.
       if (/(?:^|\/)send(?:Mail)?(?:\/|$)/i.test(url.pathname)) throw failure(403, 'sending_not_implemented');
       if (req.method === 'GET' && url.pathname === '/api/status') return send(200, { mode: config.live ? 'live-drafts-and-read' : 'preview', graphActivated: config.live, sendEnabled: false, mailbox: config.live ? config.mailbox : null });
       if (req.method === 'POST' && url.pathname === '/api/drafts') {
@@ -187,6 +204,8 @@ export function createService(config, { fetchImpl = globalThis.fetch } = {}) {
       else res.end();
     }
   });
+  if(central){server.on('listening',()=>central.start());server.on('close',()=>central.stop());}
+  return server;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
@@ -195,5 +214,5 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   server.requestTimeout = 30000;
   server.headersTimeout = 15000;
   server.maxRequestsPerSocket = 100;
-  server.listen(config.port, config.host, () => console.log(`Demetra Graph listening on ${config.host}:${config.port}; mode=${config.live ? 'drafts-and-read' : 'preview'}; sending=disabled`));
+  server.listen(config.port, config.host, () => console.log(`Demetra Graph listening on ${config.host}:${config.port}; mode=${config.live ? 'drafts-and-read' : 'preview'}; central sending=${config.centralSend ? "enabled" : "disabled"}`));
 }

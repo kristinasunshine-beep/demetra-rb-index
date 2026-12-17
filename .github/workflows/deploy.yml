@@ -82,7 +82,7 @@ jobs:
         run: |
           node --check assets/nabavka-import-ui.js
           node --check assets/nabavka.js
-          node --test scripts/tests/test_nabavka_import.mjs server/graph/service.test.mjs
+          node --test scripts/tests/test_nabavka_import.mjs server/graph/service.test.mjs server/graph/central.test.mjs
 
       # Full Chromium/OCR smoke test is retained for manually requested deep QA,
       # but does not block each normal content and CSS deployment.

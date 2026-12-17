@@ -1,0 +1,185 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {randomUUID,createHash} from 'node:crypto';
+import {createRequire} from 'node:module';
+import {fileURLToPath} from 'node:url';
+const require=createRequire(import.meta.url);
+const Core=require('../../assets/nabavka-import-core.js');
+const Quote=require('../../assets/moja-ponuda-core.js');
+const X=require('../../assets/vendor/xlsx-0.20.3.full.min.js');
+const Zip=require('../../assets/vendor/jszip-3.10.1.min.js');
+const repo=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
+const hash=b=>createHash('sha256').update(b).digest('hex');
+const now=()=>new Date().toISOString();
+const error=(status,code)=>Object.assign(Error(code),{status,code});
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const blank=()=>({version:1,requests:[],attachments:[],confirmed:{schemaVersion:1,kind:'demetra-rfq-import',createdAt:now(),plants:[],offers:[]}});
+const address=v=>typeof v==='string'?v.trim().toLowerCase():'';
+const sameSet=(a,b)=>Array.isArray(a)&&a.length===b.length&&JSON.stringify([...a].sort())===JSON.stringify([...b].sort());
+const safeId=v=>typeof v==='string'&&/^[A-Za-z0-9_+=-]{1,2048}$/.test(v);
+const fileName=v=>String(v||'').replace(/[\\/\r\n]/g,'_').slice(0,300);
+const baseCatalog=()=>({plants:read(path.join(repo,'data/biljke.json')).plants,offers:read(path.join(repo,'data/kataloske-stavke.json')).offers,nurseries:read(path.join(repo,'data/rasadnici.json')).nurseries});
+const workbook=async(items,id)=>Buffer.from(await Quote.buildRfqXlsx(fs.readFileSync(path.join(repo,'assets/moja-ponuda-template.xlsx')),items,id,Zip));
+export function createCentral(config,{graph,getCatalog=baseCatalog,buildWorkbook=workbook}={}){
+ if(!config.centralDir)return null;
+ const dir=path.resolve(config.centralDir);
+ if(!path.isAbsolute(config.centralDir)||dir===repo||dir.startsWith(repo+path.sep))throw Error('Private archive must be outside repository');
+ fs.mkdirSync(dir,{recursive:true,mode:0o700});
+ const real=fs.realpathSync(dir);if(real===repo||real.startsWith(repo+path.sep))throw Error('Private archive must be outside repository');
+ if(process.platform!=='win32'&&(fs.statSync(real).mode&0o077))throw Error('Private archive directory must have mode 0700');
+ const statePath=path.join(real,'registry.json'),files=path.join(real,'documents');fs.mkdirSync(files,{mode:0o700,recursive:true});
+ let state=fs.existsSync(statePath)?read(statePath):blank();
+ if(state.version!==1||!Array.isArray(state.requests)||!Array.isArray(state.attachments)||!Array.isArray(state.confirmed?.offers)||!Array.isArray(state.confirmed?.plants))throw Error('Invalid private registry');
+ let tail=Promise.resolve(),timer,stopping=false;
+ const serialize=fn=>{const next=tail.then(fn);tail=next.catch(()=>{});return next;};
+ function persist(next){
+  const tmp=path.join(real,'.registry-'+randomUUID());
+  try{const fd=fs.openSync(tmp,'wx',0o600);try{fs.writeFileSync(fd,JSON.stringify(next));fs.fsyncSync(fd);}finally{fs.closeSync(fd);}fs.renameSync(tmp,statePath);state=next;}
+  finally{if(fs.existsSync(tmp))fs.unlinkSync(tmp);}
+ }
+ function mutate(fn){const next=structuredClone(state);fn(next);persist(next);}
+ function saveBytes(bytes){
+  const sha=hash(bytes),p=path.join(files,sha);
+  if(!fs.existsSync(p)){const fd=fs.openSync(p,'wx',0o600);try{fs.writeFileSync(fd,bytes);fs.fsyncSync(fd);}finally{fs.closeSync(fd);}}
+  if(hash(fs.readFileSync(p))!==sha)throw Error('Archive checksum mismatch');
+  return sha;
+ }
+ function loadBytes(sha){if(!/^[a-f0-9]{64}$/.test(sha))throw error(400,'invalid_hash');const b=fs.readFileSync(path.join(files,sha));if(hash(b)!==sha)throw error(500,'archive_checksum_mismatch');return b;}
+ const merged=()=>Core.mergeCatalog(getCatalog(),state.confirmed);
+ const request=id=>{const r=state.requests.find(x=>x.id===id);if(!r)throw error(404,'request_not_found');return r;};
+ const attachment=id=>{const a=state.attachments.find(x=>x.id===id);if(!a)throw error(404,'attachment_not_found');return a;};
+ function parseExcel(a,r){
+  if(!/\.(xlsx|xls|ods)$/i.test(a.name))return {mode:'pdf-operator-review',rows:[],warnings:['PDF requires existing PDF/OCR module and operator review']};
+  const bytes=loadBytes(a.sha256),magic=bytes.subarray(0,8).toString('hex');
+  if(/\.xls$/i.test(a.name)?!magic.startsWith('d0cf11e0a1b11ae1'):!magic.startsWith('504b0304'))throw error(415,'invalid_workbook');
+  const book=X.read(bytes,{type:'buffer',cellFormula:true,cellDates:false});
+  if(book.SheetNames.length>50)throw error(413,'too_many_sheets');
+  const rows=[],warnings=[];
+  for(const [sheetIndex,name] of book.SheetNames.entries()){
+   const sheet=book.Sheets[name];if(!sheet['!ref'])continue;
+   const range=X.utils.decode_range(sheet['!ref']);if(range.e.r>15000||range.e.c>100)throw error(413,'workbook_too_large');
+   const raw=X.utils.sheet_to_json(sheet,{header:1,raw:true,defval:'',blankrows:true,range:0});
+   let parsed;try{parsed=Core.readRfq(raw,r,Quote.rfqParameters);}catch(e){warnings.push(name+': '+e.message);continue;}
+   for(const row of parsed){
+    for(let line=row.row-1;line<(row.endRow||row.row);line++)for(let col=0;col<=range.e.c;col++){
+     if(col===8)continue;const cell=sheet[X.utils.encode_cell({r:line,c:col})];
+     if(cell?.f||cell?.t==='e'){row.eligible=false;row.reason='Formula or spreadsheet error';}
+    }
+    rows.push({...row,sheet:name,sheetIndex});
+   }
+  }
+  if(rows.length>10000)throw error(413,'too_many_rows');
+  return {mode:'rfq-excel',rows,warnings};
+ }
+ async function poll(){
+  if(!config.live)throw error(409,'graph_not_activated');
+  let pages=0,added=0,partial=false,skip=0;
+  // Re-scan the bounded inbox; persistent attachment hashes make repeated scans idempotent.
+  for(;pages<40;pages++){
+   const page=await graph('/mailFolders/inbox/messages?$top=25&$skip='+skip+'&$orderby=receivedDateTime%20desc&$select=id,subject,from,receivedDateTime,hasAttachments');
+   for(const m of page.value||[]){
+    if(!m.hasAttachments||!safeId(m.id))continue;
+    const ids=String(m.subject||'').match(/\bRFQ-[A-Za-z0-9-]+\b/g)||[];
+    const sender=address(m.from?.emailAddress?.address);
+    const matches=state.requests.filter(r=>ids.includes(r.id)&&r.recipients.some(n=>n.email===sender&&['accepted','uncertain','sending'].includes(n.status)));
+    if(matches.length!==1)continue;
+    const r=matches[0],recipient=r.recipients.find(n=>n.email===sender);
+    const list=await graph('/messages/'+encodeURIComponent(m.id)+'/attachments?$select=id,name,contentType,size,isInline');
+    if(list['@odata.nextLink'])partial=true;
+    for(const item of list.value||[]){
+     if(item.isInline||!safeId(item.id)||!(/\.(xlsx|xls|ods|pdf)$/i.test(item.name||''))||item.size>10*1024*1024)continue;
+     if(state.attachments.some(a=>a.messageId===m.id&&a.graphId===item.id))continue;
+     const a=await graph('/messages/'+encodeURIComponent(m.id)+'/attachments/'+encodeURIComponent(item.id),{limit:16*1024*1024});
+     if(a['@odata.type']!=='#microsoft.graph.fileAttachment'||typeof a.contentBytes!=='string')continue;
+     const name=fileName(a.name),bytes=Buffer.from(a.contentBytes,'base64');
+     if(!/\.(xlsx|xls|ods|pdf)$/i.test(name)||!bytes.length||bytes.length>10*1024*1024)continue;
+     const sha256=saveBytes(bytes);
+     if(state.attachments.some(v=>v.requestId===r.id&&v.nurseryId===recipient.nurseryId&&v.sha256===sha256))continue;
+     const rec={id:randomUUID(),requestId:r.id,nurseryId:recipient.nurseryId,messageId:m.id,graphId:item.id,name,sha256,sender,receivedAt:m.receivedDateTime||null,archivedAt:now(),status:'review-required'};
+     try{rec.preview=parseExcel(rec,r);}catch{rec.preview={mode:'operator-review',rows:[],warnings:['Automatic parsing failed; inspect archived original.']};}
+     mutate(s=>s.attachments.push(rec));added++;
+    }
+   }
+   if(!page['@odata.nextLink'])break;
+   skip+=25;if(pages===39)partial=true;
+  }
+  return {added,partial,pages:Math.min(pages+1,40)};
+ }
+ async function route(method,url,input){
+  const p=url.pathname;
+  if(method==='GET'&&p==='/api/central/status')return {configured:true,live:config.live,sendEnabled:config.centralSend===true,pollSeconds:config.pollSeconds||0,requests:state.requests.length,attachments:state.attachments.length,confirmed:state.confirmed.offers.length};
+  if(method==='GET'&&p==='/api/central/requests')return {requests:state.requests};
+  if(method==='GET'&&p==='/api/central/inbox')return {attachments:state.attachments};
+  if(method==='GET'&&p==='/api/central/catalog')return {batch:state.confirmed};
+  const get=/^\/api\/central\/attachments\/([a-f0-9-]+)$/.exec(p);
+  if(method==='GET'&&get){const a=attachment(get[1]);return {...a,contentBytes:loadBytes(a.sha256).toString('base64')};}
+  if(method==='POST'&&p==='/api/central/requests'){
+   if(!Array.isArray(input?.items)||!input.items.length||input.items.length>500||!Array.isArray(input.recipients)||!input.recipients.length||input.recipients.length>100)throw error(400,'invalid_request');
+   const catalog=merged(),recipients=input.recipients.map(n=>{
+    const email=address(n.email);if(!config.recipients.includes(email)||!catalog.nurseries.some(x=>x.id===n.nurseryId))throw error(403,'recipient_not_allowed');
+    return {nurseryId:n.nurseryId,email,status:'prepared'};
+   });
+   if(new Set(recipients.map(n=>n.email)).size!==recipients.length||new Set(recipients.map(n=>n.nurseryId)).size!==recipients.length)throw error(400,'duplicate_recipient');
+   const items=input.items.map(x=>{
+    const offer=catalog.offers.find(o=>o.id===x.offerId),plant=catalog.plants.find(v=>v.id===x.plantId);
+    if(!offer||!plant||offer.plantId!==plant.id||plant.latinName!==x.latinName||!Number.isFinite(Number(String(x.quantity).replace(',','.')))||Number(String(x.quantity).replace(',','.'))<=0)throw error(400,'invalid_item');
+    const i=Quote.normalizeItem({...x,sourcePrice:null,price:'',priceEdited:true,details:[],note:''});
+    return {offerId:i.offerId,plantId:i.plantId,latinName:i.latinName,parameters:i.parameters,quantity:i.quantity};
+   });
+   if(new Set(items.map(i=>i.offerId)).size!==items.length)throw error(400,'duplicate_item');
+   const id='RFQ-'+now().slice(0,10).replace(/-/g,'')+'-'+randomUUID().slice(0,8).toUpperCase();
+   const bytes=await buildWorkbook(items,id);if(bytes.length>2*1024*1024)throw error(413,'request_workbook_too_large');
+   const r={id,createdAt:now(),items,recipients,workbookSha256:saveBytes(bytes)};
+   mutate(s=>s.requests.push(r));return r;
+  }
+  const send=/^\/api\/central\/requests\/(RFQ-[A-Za-z0-9-]+)\/send$/.exec(p);
+  if(method==='POST'&&send){
+   if(!config.live||!config.centralSend)throw error(409,'sending_not_activated');
+   const r=request(send[1]);
+   if(input?.approve!==true||!sameSet(input.recipientEmails,r.recipients.map(n=>n.email)))throw error(400,'explicit_approval_required');
+   const contentBytes=loadBytes(r.workbookSha256).toString('base64');
+   for(const recipient of r.recipients){
+    if(recipient.status!=='prepared')continue;
+    if(!config.recipients.includes(recipient.email))throw error(403,'recipient_not_allowed');
+    mutate(s=>{const n=s.requests.find(x=>x.id===r.id).recipients.find(x=>x.email===recipient.email);n.status='sending';n.approvedAt=now();});
+    try{
+     await graph('/sendMail',{method:'POST',body:{message:{subject:'Request for Quotation | DEMETRA RB | '+r.id,body:{contentType:'Text',content:'Dear Nursery Partner,\n\nPlease find attached our request for quotation.\n\nKind regards,\nDEMETRA RB\noffice@demetrarb.com'},toRecipients:[{emailAddress:{address:recipient.email}}],attachments:[{'@odata.type':'#microsoft.graph.fileAttachment',name:r.id+'.xlsx',contentType:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',contentBytes}]},saveToSentItems:true}});
+     mutate(s=>{const n=s.requests.find(x=>x.id===r.id).recipients.find(x=>x.email===recipient.email);n.status='accepted';n.acceptedAt=now();});
+    }catch{
+     mutate(s=>{const n=s.requests.find(x=>x.id===r.id).recipients.find(x=>x.email===recipient.email);n.status='uncertain';n.reviewRequiredAt=now();});
+     break; // No automatic retry or continuation after an ambiguous outcome.
+    }
+   }
+   return request(r.id);
+  }
+  if(method==='POST'&&p==='/api/central/poll')return poll();
+  const confirm=/^\/api\/central\/attachments\/([a-f0-9-]+)\/confirm$/.exec(p);
+  if(method==='POST'&&confirm){
+   if(input?.approve!==true)throw error(400,'explicit_approval_required');
+   const a=attachment(confirm[1]),r=request(a.requestId),catalog=merged();
+   if(a.status==='confirmed')return {alreadyConfirmed:true};
+   let batch;
+   if(a.preview.mode==='rfq-excel'){
+    if(!Array.isArray(input.rows)||!input.rows.length||input.rows.some(v=>typeof v!=='string'))throw error(400,'select_reviewed_rows');
+    const chosen=a.preview.rows.filter(v=>v.eligible&&input.rows.includes(v.sheetIndex+':'+v.row));
+    if(chosen.length!==new Set(input.rows).size)throw error(400,'invalid_reviewed_rows');
+    batch=Core.makeBatch(chosen,catalog,{hash:a.sha256,fileName:a.name,date:input.date,nurseryId:a.nurseryId,requestId:r.id});
+   }else{
+    // PDF/exception extraction is reviewed by the operator using the archived document.
+    batch=input.batch;
+    if(!Array.isArray(batch?.offers)||!batch.offers.length||batch.offers.some(o=>o.nurseryId!==a.nurseryId||o.sourceFile!==a.name||o.sourceEvidence?.sourceSha256!==a.sha256||o.sourceEvidence?.requestId!==r.id))throw error(400,'source_evidence_mismatch');
+   }
+   const clean=Core.validateBatch(batch,catalog);
+   mutate(s=>{s.confirmed.plants.push(...clean.plants);s.confirmed.offers.push(...clean.offers);const v=s.attachments.find(x=>x.id===a.id);v.status='confirmed';v.confirmedAt=now();v.offerIds=clean.offers.map(o=>o.id);});
+   return {added:{plants:clean.plants.length,offers:clean.offers.length},status:'confirmed-private-catalog'};
+  }
+  throw error(404,'not_found');
+ }
+ function start(){
+  if(config.live&&config.pollSeconds&&!timer&&!stopping){
+   timer=setInterval(()=>{if(!stopping&&!pollPending){pollPending=true;serialize(poll).catch(()=>{}).finally(()=>{pollPending=false;});}},config.pollSeconds*1000);timer.unref();
+  }
+ }
+ let pollPending=false;
+ return {handle:(method,url,input)=>serialize(()=>route(method,url,input)),start,stop(){stopping=true;if(timer)clearInterval(timer);}};
+}
