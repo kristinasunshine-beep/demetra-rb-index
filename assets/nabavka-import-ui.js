@@ -9,7 +9,7 @@ async function loadXlsx(){
  if(!xlsxLoading)xlsxLoading=new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=new URL('./assets/vendor/xlsx-0.20.3.full.min.js',document.baseURI).href;s.onload=()=>resolve(window.XLSX);s.onerror=()=>{xlsxLoading=null;reject(Error('Excel modul nije dostupan.'));};document.head.append(s);});
  return xlsxLoading;
 }
-async function readDocument(file,request,onProgress=()=>{},signal){
+async function readDocument(file,request,onProgress=()=>{},signal,revisionContext){
  if(!file||file.size>25*1024*1024||!file.size)throw Error('Izaberi dokument do 25 MB.');
  const extension=file.name.split('.').at(-1).toLowerCase();if(!['xlsx','xls','ods','pdf'].includes(extension))throw Error('Podržani su XLSX, XLS, ODS i PDF dokumenti.');
  const bytes=await file.arrayBuffer(),hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(x=>x.toString(16).padStart(2,'0')).join('');
@@ -20,6 +20,11 @@ async function readDocument(file,request,onProgress=()=>{},signal){
   const {extractPdfRows}=await import('./pdf-import.mjs');
   const pages=[];
   await extractPdfRows(bytes,{signal,onProgress,onPage:p=>pages.push(p)});
+  if(revisionContext?.nurseryId==='lorberg'){
+   const {extractLorbergBristol,previewLorbergRevision}=await import('./nabavka-revision.mjs?v=20261217-1');
+   const quote=extractLorbergBristol(pages,revisionContext.date);
+   if(quote)return {rows:[],warnings,hash,fileName:file.name,extension,revision:{quote,decisions:previewLorbergRevision(quote,revisionContext.catalog)}};
+  }
   let lastHeader=null;
   for(const p of pages){
    let sourceRows=p.rows,offset=0,parsed;
@@ -117,10 +122,25 @@ function create(config){
  function updateApply(){if(el('rfq-import-apply'))el('rfq-import-apply').disabled=busy||!ready||!!storageError||!el('rfq-import-confirm')?.checked||!preview?.rows.some(r=>r.eligible&&r.selected);}
  function renderPreview(){
   if(!preview)return;
+  if(preview.revision){renderRevision();return;}
   el('rfq-import-preview').innerHTML='<h3>'+escape(preview.fileName)+'</h3><p>'+preview.rows.filter(r=>r.eligible).length+' validnih / '+preview.rows.length+' prepoznatih redova. Ručno označi stavke za unos.</p>'+(preview.warnings.length?'<p class="rfq-import-warning">'+escape(preview.warnings.join(' '))+'</p>':'')+
-   '<div class="rfq-table-wrap"><table class="rfq-table"><thead><tr><th>Unesi</th><th>List / strana / red</th><th>Biljka i specifikacija</th><th>Cena EUR / kom</th><th>Provera</th></tr></thead><tbody>'+preview.rows.map((r,i)=>'<tr><td><input type="checkbox" aria-label="Unesi '+escape(r.name)+' red '+r.row+'" data-import-select="'+i+'" '+(r.selected?'checked ':'')+(r.eligible?'':'disabled')+'></td><td>'+escape(r.sheet)+' · '+r.row+(r.ocr?' · OCR':'')+'</td><td><strong>'+escape(r.name)+'</strong><small class="rfq-import-spec">'+escape(r.spec)+'</small></td><td>'+escape(r.price??'—')+'</td><td>'+escape(r.reason||'Proveri prema izvornom dokumentu')+'</td></tr>').join('')+'</tbody></table></div>'+
+   '<div class="rfq-table-wrap"><table class="rfq-table"><thead><tr><th>Unesi</th><th>List / strana / red</th><th>Biljka i specifikacija</th><th>Cena EUR / kom</th><th>Provera</th></tr></thead><tbody>'+preview.rows.map((r,i)=>'<tr><td><input type="checkbox" aria-label="Unesi '+escape(r.name)+' red '+r.row+'" data-import-select="'+i+'" '+(r.selected?'checked ':'')+(r.eligible?'':'disabled')+'></td><td>'+escape(r.sheet)+' · '+r.row+(r.ocr?' · OCR':'')+'</td><td><strong>'+escape(r.name)+'</strong><small class="rfq-import-spec">'+escape(r.spec)+'</small></td><td>'+escape(r.price??'—')+'</td><td>'+escape(r.reason||'Proveri prema izvornom dokumentu')+(r.existingPlantId?'<small class="rfq-import-spec">'+cardLink(r.existingPlantId)+'</small>':'')+'</td></tr>').join('')+'</tbody></table></div>'+
    '<label class="rfq-import-confirm"><input type="checkbox" id="rfq-import-confirm"> Potvrđujem izdavača, datum, naziv, parametre, cenu u EUR po komadu i označene redove prema originalnoj ponudi.</label><button type="button" id="rfq-import-apply" disabled>Dodaj potvrđene kartice i cene lokalno</button>';
   updateApply();
+ }
+
+ const revisionLabels={'unchanged':'Nepromenjeno','new-alternative':'Nova alternativa','new-exact':'Nova tačna stavka','revised':'Izmenjeni uslovi','absent':'Nije navedeno u ovoj verziji','unavailable':'Označeno kao nedostupno','review':'Potrebna provera'};
+ const revisionReasons={'alternative-without-base-position':'Nije navedena veza sa osnovnom stavkom','unknown-or-ambiguous-base-position':'Osnovna stavka nije jednoznačna','identity-or-specification-changed':'Promenjen naziv, specifikacija ili uloga stavke','same-day-conflict':'Različiti podaci sa istim datumom','duplicate-position':'Duplirana oznaka pozicije','incomplete-source-row':'Izvorni red nije potpuno pročitan','unconfirmed-price-quantity-or-currency':'Cena, količina ili valuta nije potvrđena'};
+ function cardLink(id){return id?'<a href="#plant='+encodeURIComponent(id)+'">Otvori postojeću karticu</a>':'Kartica nije jednoznačno pronađena';}
+ function renderRevision(){
+  const {quote,decisions}=preview.revision;
+  const counts=new Map();for(const d of decisions)counts.set(d.classification,(counts.get(d.classification)||0)+1);
+  const labels=[...counts].map(([key,n])=>n+' · '+(revisionLabels[key]||key)).join(' | ');
+  const rows=decisions.filter(d=>d.classification!=='unchanged');
+  el('rfq-import-preview').innerHTML='<h3>Lorberg '+escape(quote.quoteNumber)+' · poređenje verzija</h3><p>'+escape(labels)+'</p>'+
+   '<p>Samo pregled. Alternative ne zamenjuju tražene stavke. Izostavljeni red nije dokaz o dostupnosti. Cene u katalogu nisu menjane.</p>'+
+   '<div class="rfq-table-wrap"><table class="rfq-table"><thead><tr><th>Pozicija</th><th>Biljka / specifikacija</th><th>Prethodna / nova cena (EUR)</th><th>Ishod</th><th>INDEX</th></tr></thead><tbody>'+
+   rows.map(d=>{const r=d.incoming||d.previous;return '<tr><td>'+escape(d.position)+(d.incoming?.page?' · PDF '+escape(d.incoming.page):'')+'</td><td><strong>'+escape(r?.name)+'</strong><small class="rfq-import-spec">'+escape(r?.spec)+'</small></td><td>'+escape(d.previous?.price??'—')+' / '+escape(d.incoming?.price??'—')+'</td><td>'+escape(revisionLabels[d.classification]||d.classification)+(d.reason?'<small class="rfq-import-spec">'+escape(revisionReasons[d.reason]||d.reason)+'</small>':'')+'</td><td>'+cardLink(d.existingPlantId)+'</td></tr>';}).join('')+'</tbody></table></div>';
  }
  async function importFile(file){
   if(busy)return;
@@ -132,12 +152,16 @@ function create(config){
   if(request&&!request.suppliers.some(n=>n.id===nurseryId)){status('Izabrani rasadnik nije primalac ovog evidentiranog zahteva.');el('rfq-import-file').value='';return;}
   const token=++generation;controller=new AbortController();setBusy(true);status('Čitam dokument…');
   try{
-   const result=await readDocument(file,request,status,controller.signal);if(token!==generation)return;
-   const catalog=config.getCatalog(),existing=new Set(catalog.offers.filter(o=>o.sourceEvidence).map(o=>Core.sourceKey(o.sourceEvidence,o.nurseryId)));
+   const catalog=config.getCatalog();
+   const result=await readDocument(file,request,status,controller.signal,{nurseryId,date,catalog});if(token!==generation)return;
+   if(result.revision){preview={...result,meta:{date,nurseryId,requestId}};renderPreview();status('Poređenje je spremno. Ništa nije upisano.');return;}
+   const existing=new Set(catalog.offers.filter(o=>o.sourceEvidence).map(o=>Core.sourceKey(o.sourceEvidence,o.nurseryId)));
    for(const r of result.rows){
     const key=Core.sourceKey({sourceSha256:result.hash,sheetIndex:r.sheetIndex,row:r.row},nurseryId);
     if(existing.has(key)){r.eligible=false;r.reason='Ovaj izvorni red je već unet.';}
     if(r.eligible){try{Core.makeBatch([r],catalog,{hash:result.hash,fileName:result.fileName,date,nurseryId,requestId})}catch(e){r.eligible=false;r.reason=e.message;}}
+    const exact=catalog.plants.filter(p=>Core.norm(p.latinName)===Core.norm(r.name));
+    r.existingPlantId=exact.length===1?exact[0].id:null;
     r.selected=false;
    }
    preview={...result,meta:{hash:result.hash,fileName:result.fileName,date,nurseryId,requestId,extension:result.extension}};renderPreview();status('Pregled je spreman. Proveri original i označi stavke. Ništa još nije upisano.');
@@ -164,7 +188,7 @@ function create(config){
  async function onClick(e){
   const t=e.target.closest('button');if(!t)return;
   if(t.id==='rfq-import-cancel'){controller?.abort();return;}
-  if(t.id!=='rfq-import-apply'||busy||!ready||!preview||!el('rfq-import-confirm')?.checked)return;
+  if(t.id!=='rfq-import-apply'||busy||!ready||!preview||preview.revision||!el('rfq-import-confirm')?.checked)return;
   setBusy(true);
   try{
    const batch=Core.makeBatch(preview.rows.filter(r=>r.selected),config.getCatalog(),preview.meta),result=commit(batch);
