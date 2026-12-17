@@ -5415,7 +5415,7 @@
       "matchLevel": "exact"
     },
     "plant-b272f5ab1c029d": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1645620354-scaled.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cotinus-coggygria-golden-spirit/",
@@ -5427,17 +5427,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cotinus coggygria golden spirit",
       "latinName": "Cotinus coggygria 'Golden Spirit'",
       "image": "assets/biljke/reference-a7eb2d2a3627875dfeb17fc4.jpg",
       "sha256": "a7eb2d2a3627875dfeb17fc4087861660a3b1978d175b8cd823a934c280225f4",
-      "checkedAt": "2026-11-10T10:14:50Z",
-      "matchLevel": "exact",
-      "taxonKey": "cotinus coggygria golden spirit"
+      "checkedAt": "2026-12-17T20:48:32Z",
+      "matchLevel": "exact"
     },
     "plant-b31ab73e8f982d": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641209928.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/hamamelis-mollis/",
@@ -5449,19 +5449,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hamamelis mollis",
       "latinName": "Hamamelis mollis",
       "image": "assets/biljke/reference-5ba3f6793d9606d22cc9d55b.jpg",
       "sha256": "5ba3f6793d9606d22cc9d55b4b8584aa54f33c2a4e65e3ebebf2689c12467f15",
-      "checkedAt": "2026-11-10T10:14:52Z",
-      "matchLevel": "exact",
-      "taxonKey": "hamamelis mollis"
+      "checkedAt": "2026-12-17T20:48:31Z",
+      "matchLevel": "exact"
     },
     "plant-b35f577a88766f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639414839.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-platanoides-crimson-king.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-platanoides-crimson-king/",
       "matchedName": "Acer platanoides 'Crimson King'",
       "identityEvidence": {
@@ -5471,19 +5471,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer platanoides crimson king",
       "latinName": "Acer platanoides 'Crimson King'",
-      "image": "assets/biljke/reference-2afc2065d1bbd9f9ad75ee25.jpg",
-      "sha256": "2afc2065d1bbd9f9ad75ee2535e10e2f76b657de963c73e816bdee4271a720ab",
-      "checkedAt": "2026-11-10T10:14:54Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer platanoides crimson king"
+      "image": "assets/biljke/reference-0b56f20dba32282f90f47416.jpg",
+      "sha256": "0b56f20dba32282f90f4741601b788fd41bce72c172988ebd66ab92ba8bece00",
+      "checkedAt": "2026-12-17T20:48:34Z",
+      "matchLevel": "exact"
     },
     "plant-b50f4e6010238c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641211201.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/hedera-helix.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/hedera-helix/",
       "matchedName": "Hedera helix",
       "identityEvidence": {
@@ -5493,17 +5493,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hedera helix",
       "latinName": "Hedera helix",
-      "image": "assets/biljke/reference-a6aad8e57a97c108178fc70c.jpg",
-      "sha256": "a6aad8e57a97c108178fc70c3fc6665cb2d5cfe5a7d6337d1098607154bf363c",
-      "checkedAt": "2026-11-10T10:15:19Z",
-      "matchLevel": "exact",
-      "taxonKey": "hedera helix"
+      "image": "assets/biljke/reference-c777716d9f98e24e422516f3.jpg",
+      "sha256": "c777716d9f98e24e422516f387b09e08d8ae41730f32b0c190c3d1574fa7f48d",
+      "checkedAt": "2026-12-17T20:48:36Z",
+      "matchLevel": "exact"
     },
     "plant-b6e9c6a5542801": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/8881/Salvia-nemorosa-Caradonna-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2199/salvia-nemorosa-caradonna",
@@ -5515,17 +5515,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "salvia nemorosa caradonna",
       "latinName": "Salvia nemorosa 'Caradonna'",
       "image": "assets/biljke/reference-d762e7f8e818c95baad6cac6.jpg",
       "sha256": "d762e7f8e818c95baad6cac61ec9d2e0ea20c2d75e3ba257ced2d12ed490eb4a",
-      "checkedAt": "2026-11-10T10:15:21Z",
-      "matchLevel": "exact",
-      "taxonKey": "salvia nemorosa caradonna"
+      "checkedAt": "2026-12-17T20:48:36Z",
+      "matchLevel": "exact"
     },
     "plant-b7230da7de389f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/5136/Fraxinus-americana-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/700/fraxinus-excelsior-altena",
@@ -5537,17 +5537,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "fraxinus excelsior altena",
       "latinName": "Fraxinus excelsior 'Altena'",
       "image": "assets/biljke/reference-2ca867c785b1dbfcc217f8ba.jpg",
       "sha256": "2ca867c785b1dbfcc217f8ba764bb127aa4ec8dffff2b3e4cf72eb5d7355fd80",
-      "checkedAt": "2026-11-10T10:15:22Z",
-      "matchLevel": "exact",
-      "taxonKey": "fraxinus excelsior altena"
+      "checkedAt": "2026-12-17T20:48:38Z",
+      "matchLevel": "exact"
     },
     "plant-b914fa34095584": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1642085484.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/miscanthus-sinensis-gracillimus/",
@@ -5559,17 +5559,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "miscanthus sinensis gracillimus",
       "latinName": "Miscanthus sinensis 'Gracillimus'",
       "image": "assets/biljke/reference-ea91c1d408a69ebb6e60ad03.jpg",
       "sha256": "ea91c1d408a69ebb6e60ad03dc27b38511a38da5c0ff264c6b40ed26fe32de6d",
-      "checkedAt": "2026-11-10T10:15:24Z",
-      "matchLevel": "exact",
-      "taxonKey": "miscanthus sinensis gracillimus"
+      "checkedAt": "2026-12-17T20:48:38Z",
+      "matchLevel": "exact"
     },
     "plant-b9588aa3055145": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/Quercus-nigra-35-40-Std-CG.webp",
       "sourceUrl": "https://smitsbv.nl/producten/quercus-nigra/",
@@ -5581,19 +5581,19 @@
       "imageHosts": [
         "smitsbv.nl"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "quercus nigra",
       "latinName": "Quercus nigra",
       "image": "assets/biljke/reference-2ed105b39be805f5822cb185.jpg",
       "sha256": "2ed105b39be805f5822cb18548c2a878a6cc3a0192d112bcb3dbda259c8dd335",
-      "checkedAt": "2026-11-10T10:15:26Z",
-      "matchLevel": "exact",
-      "taxonKey": "quercus nigra"
+      "checkedAt": "2026-12-17T20:48:39Z",
+      "matchLevel": "exact"
     },
     "plant-ba23bb5bf35b89": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642691493.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/robinia-pseudoacacia-umbraculifera.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/robinia-pseudoacacia-umbraculifera/",
       "matchedName": "Robinia pseudoacacia 'Umbraculifera'",
       "identityEvidence": {
@@ -5603,17 +5603,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "robinia pseudoacacia umbraculifera",
       "latinName": "Robinia pseudoacacia 'Umbraculifera'",
-      "image": "assets/biljke/reference-c9be194032c751167733fafd.jpg",
-      "sha256": "c9be194032c751167733fafd251d7ded0b817d23df069cf07b5092c8a7e99a32",
-      "checkedAt": "2026-11-10T10:15:30Z",
-      "matchLevel": "exact",
-      "taxonKey": "robinia pseudoacacia umbraculifera"
+      "image": "assets/biljke/reference-89d8ddd4adc9d492dd1326ac.jpg",
+      "sha256": "89d8ddd4adc9d492dd1326ac59dc33a8bfdd307f5c01f9c173368f8958d54141",
+      "checkedAt": "2026-12-17T20:48:40Z",
+      "matchLevel": "exact"
     },
     "plant-bae60cfb03bcc0": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/3525/Brunnera-macrophylla-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/171/brunnera-macrophylla",
@@ -5625,19 +5625,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "brunnera macrophylla",
       "latinName": "Brunnera macrophylla",
       "image": "assets/biljke/reference-900467eaf753c45dad08cbbe.jpg",
       "sha256": "900467eaf753c45dad08cbbe599423a6703e1036a29411a0f4e618c1409a67b3",
-      "checkedAt": "2026-11-10T10:15:33Z",
-      "matchLevel": "exact",
-      "taxonKey": "brunnera macrophylla"
+      "checkedAt": "2026-12-17T20:48:42Z",
+      "matchLevel": "exact"
     },
     "plant-bb35a2c8b69864": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640253881.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/corylus-colurna.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/corylus-colurna/",
       "matchedName": "Corylus colurna",
       "identityEvidence": {
@@ -5647,14 +5647,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "corylus colurna",
       "latinName": "Corylus colurna",
-      "image": "assets/biljke/reference-40ca46d070fc0a5900bd6575.jpg",
-      "sha256": "40ca46d070fc0a5900bd6575fe2bb9df1b525b9b85ae55be9ef1dc2cdd99fe7f",
-      "checkedAt": "2026-11-10T10:15:36Z",
-      "matchLevel": "exact",
-      "taxonKey": "corylus colurna"
+      "image": "assets/biljke/reference-62ecaca6e6ecb8df66b13203.jpg",
+      "sha256": "62ecaca6e6ecb8df66b13203e7c8f70aa10dc3490a962b4d95481401c08c9c35",
+      "checkedAt": "2026-12-17T20:48:42Z",
+      "matchLevel": "exact"
     },
     "plant-betula-pendula": {
       "provider": "supplying_nursery",
@@ -5669,17 +5669,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "betula pendula",
       "latinName": "Betula pendula",
       "image": "assets/biljke/reference-1fd4e0cf0bcc6cd1b8a61b1b.jpg",
       "sha256": "1fd4e0cf0bcc6cd1b8a61b1b34267561e99494bc2f3c1c33ce4185a7bbf3180c",
-      "checkedAt": "2026-11-10T10:15:49Z",
-      "matchLevel": "exact",
-      "taxonKey": "betula pendula"
+      "checkedAt": "2026-12-17T20:48:42Z",
+      "matchLevel": "exact"
     },
     "plant-bfa31129a69bce": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/7807/Prunus-serrulata-Kiku-shidare-zakura-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1711/prunus-serrulata-kiku-shidare-zakura",
@@ -5691,17 +5691,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus kiku shidare zakura",
       "latinName": "Prunus serrulata 'Kiku-Shidare-Zakura'",
       "image": "assets/biljke/reference-d19b1dd5f6fcd97a63bcbf1f.jpg",
       "sha256": "d19b1dd5f6fcd97a63bcbf1ff41b1fe43fde288795b48a72b604d409620dd65c",
-      "checkedAt": "2026-11-10T10:15:49Z",
-      "matchLevel": "exact",
-      "taxonKey": "prunus kiku shidare zakura"
+      "checkedAt": "2026-12-17T20:48:44Z",
+      "matchLevel": "exact"
     },
     "plant-c049b88381debf": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/58464.jpg",
       "sourceUrl": "https://smitsbv.nl/producten/cryptomeria-japonica/",
@@ -5713,19 +5713,19 @@
       "imageHosts": [
         "smitsbv.nl"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cryptomeria japonica",
       "latinName": "Cryptomeria japonica",
       "image": "assets/biljke/reference-55339d230ffe36dd6a956441.jpg",
       "sha256": "55339d230ffe36dd6a9564417f880133b9afbcc62990ad6496b9f7d59d93eb9e",
-      "checkedAt": "2026-11-10T10:15:53Z",
-      "matchLevel": "exact",
-      "taxonKey": "cryptomeria japonica"
+      "checkedAt": "2026-12-17T20:48:45Z",
+      "matchLevel": "exact"
     },
     "plant-c055ddac0a8ad6": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1641379497.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/imperata-cylindrica-red-baron.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/imperata-cylindrica-red-baron/",
       "matchedName": "Imperata cylindrica 'Red Baron'",
       "identityEvidence": {
@@ -5735,19 +5735,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "imperata cylindrica red baron",
       "latinName": "Imperata cylindrica 'Red Baron'",
-      "image": "assets/biljke/reference-db008c32637543a0b2bd9ea9.jpg",
-      "sha256": "db008c32637543a0b2bd9ea9943c5db2ba9758608c82af8a541b7e1628687478",
-      "checkedAt": "2026-11-10T10:15:55Z",
-      "matchLevel": "exact",
-      "taxonKey": "imperata cylindrica red baron"
+      "image": "assets/biljke/reference-3333580a8312b93e98ecd153.jpg",
+      "sha256": "3333580a8312b93e98ecd15306c2010f87098fe58bfd566934707e12dfde4b60",
+      "checkedAt": "2026-12-17T20:48:45Z",
+      "matchLevel": "exact"
     },
     "plant-c1682a0147cdbb": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/11/Calamagrostis-x-acutiflora-Karl-Foerster-AdobeStock_666719971-scaled.jpeg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/calamagrostis-x-acutiflora-karl-foerster.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/calamagrostis-x-acutiflora-karl-foerster/",
       "matchedName": "Calamagrostis x acutiflora 'Karl Foerster'",
       "identityEvidence": {
@@ -5757,17 +5757,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "calamagrostis x acutiflora karl foerster",
       "latinName": "Calamagrostis x acutiflora 'Karl Foerster'",
-      "image": "assets/biljke/reference-1e07a345c17b2dd6aef07a43.jpg",
-      "sha256": "1e07a345c17b2dd6aef07a43a66ea78473c509675085b715afe97071af536456",
-      "checkedAt": "2026-11-10T10:16:00Z",
-      "matchLevel": "exact",
-      "taxonKey": "calamagrostis x acutiflora karl foerster"
+      "image": "assets/biljke/reference-d714cda01496bf0b0cc4cdeb.jpg",
+      "sha256": "d714cda01496bf0b0cc4cdeb2d241c784ae8f476e86c96d158ce31a0509e6476",
+      "checkedAt": "2026-12-17T20:48:46Z",
+      "matchLevel": "exact"
     },
     "plant-c175d5bac333ba": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/11/1697019547-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/salix-alba-chermesina/",
@@ -5779,17 +5779,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "salix alba chermesina",
       "latinName": "Salix alba 'Chermesina'",
       "image": "assets/biljke/reference-a7aa16fd7c503d29e7ac0819.jpg",
       "sha256": "a7aa16fd7c503d29e7ac0819b39eaa15abde4a9e8196afe7752ae343ebfda219",
-      "checkedAt": "2026-11-10T10:16:01Z",
-      "matchLevel": "exact",
-      "taxonKey": "salix alba chermesina"
+      "checkedAt": "2026-12-17T20:48:46Z",
+      "matchLevel": "exact"
     },
     "plant-c18a6ed6995adb": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642753830.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/spiraea-japonica-little-princess/",
@@ -5801,19 +5801,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "spiraea japonica little princess",
       "latinName": "Spiraea japonica 'Little Princess'",
       "image": "assets/biljke/reference-68f39f31c47104c31530dc65.jpg",
       "sha256": "68f39f31c47104c31530dc65339068b674cf852e524955d5217fd1fb60a78d64",
-      "checkedAt": "2026-11-10T10:16:02Z",
-      "matchLevel": "exact",
-      "taxonKey": "spiraea japonica little princess"
+      "checkedAt": "2026-12-17T20:48:48Z",
+      "matchLevel": "exact"
     },
     "plant-c2ed2a21528e06": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1642760172-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/taxus-baccata-fastigiata.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/taxus-baccata-fastigiata/",
       "matchedName": "Taxus baccata 'Fastigiata'",
       "identityEvidence": {
@@ -5823,14 +5823,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "taxus baccata fastigiata",
       "latinName": "Taxus baccata 'Fastigiata'",
-      "image": "assets/biljke/reference-9ce6d9dd4f286bd2b83799af.jpg",
-      "sha256": "9ce6d9dd4f286bd2b83799af3c5018553dc3105e6950d2eec8dd823912740125",
-      "checkedAt": "2026-11-10T10:16:04Z",
-      "matchLevel": "exact",
-      "taxonKey": "taxus baccata fastigiata"
+      "image": "assets/biljke/reference-f5ad0032340756533e0a7734.jpg",
+      "sha256": "f5ad0032340756533e0a77343868fe090bc1b27679a89bc2cd81efca8998db86",
+      "checkedAt": "2026-12-17T20:48:48Z",
+      "matchLevel": "exact"
     },
     "plant-c359ac3598d2df": {
       "provider": "other_catalogue_nursery",
@@ -8354,29 +8354,19 @@
       "matchedName": "Betula pendula",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Betula pendula"
+        "canonicalName": "Betula verrucosa"
       },
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "betula pendula",
       "latinName": "Betula verrucosa",
       "image": "assets/biljke/reference-1fd4e0cf0bcc6cd1b8a61b1b.jpg",
       "sha256": "1fd4e0cf0bcc6cd1b8a61b1b34267561e99494bc2f3c1c33ce4185a7bbf3180c",
-      "checkedAt": "2026-11-10T10:15:49Z",
-      "matchLevel": "exact",
-      "taxonKey": "betula pendula",
-      "sharedFromPlantId": "plant-betula-pendula",
-      "synonymEvidence": [
-        {
-          "name": "Betula pendula",
-          "evidenceUrls": [
-            "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A295230-1"
-          ],
-          "targetPlantId": "plant-betula-pendula"
-        }
-      ]
+      "checkedAt": "2026-12-17T20:48:42Z",
+      "matchLevel": "exact"
     },
     "plant-778120af9b631f": {
       "provider": "supplying_nursery",
