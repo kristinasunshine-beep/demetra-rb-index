@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-17",
+  "baselineCommit": "f6eafcd6e6f87aa1932adf567ef36b0a11fe4dbb",
+  "catalog": {"plants":1080,"nurseries":28,"offers":6103,"plantAndOfferFilesChanged":false},
+  "tests": {
+    "nabavkaImportAndPublication": {"passed":6,"failed":0},
+    "graphLocalHttpWithMockMicrosoft": {"passed":12,"failed":0},
+    "recommendationPriceAndExportRegression": {"passed":38,"failed":0},
+    "existingQuoteExport": "passed",
+    "catalogPreservation": "passed",
+    "catalogValidationAndRealCardRenderer": "passed",
+    "discoverabilityArchiveCoveragePhotoRendering": "passed",
+    "chromium": {
+      "realTemplateXlsxExportFilledResponseImport":true,
+      "textPdfTwoPages":true,
+      "scannedPdfOcr":true,
+      "explicitSelectionAndConfirmation":true,
+      "duplicateBlockedAfterReload":true,
+      "formulaBlocked":true,
+      "backupRestoredInFreshContext":true,
+      "storageFailurePreservesExistingLedger":true,
+      "mobile390AndDesktop1440NoHorizontalOverflow":true,
+      "uncaughtBrowserErrors":0,
+      "pdfjs":"4.10.38","tesseract":"6.0.1"
+    },
+    "knownPreexistingUnrelatedFailure": "test_pwa_assets.mjs: manifest theme/background is #041D10, older test expects #151918. No color design change made. Other six PWA assertions passed."
+  },
+  "documentProvenance": "Synthetic controlled XLSX/PDF documents; original private supplier files from the prior ZIP were unavailable. No synthetic prices published.",
+  "contacts": {"audited":28,"officialPublicAddress":23,"unresolvedIdentity":4,"officialSiteUnavailable":1,"deliveryTested":false},
+  "graph": {"realTenantCalls":0,"emailsSent":0,"hostActivated":false,"paidServicesActivated":0,"sendEndpointImplemented":false},
+  "blockers": ["IT Exchange/Entra authorization and mailbox scope","Hosting and private operator access for live service","Original supplier documents for layout-specific acceptance testing","Five unresolved contacts"]
+}

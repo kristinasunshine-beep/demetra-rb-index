@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+server/graph/private/
+*.pem
+*.pfx
+*.p12
+__pycache__/
+assets/vendor/pdf-runtime/
+.nabavka-import.lock
+work/

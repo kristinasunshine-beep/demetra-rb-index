@@ -1283,8 +1283,11 @@ body.control-room #plant-dialog-content:not(:has(.offer-picker-option:hover)) .o
     <script src="./assets/narodni-nazivi.js?v=20261116"></script>
     <script src="./assets/moja-ponuda-core.js?v=rfq-r2-20261215"></script>
     <script src="./assets/moja-ponuda.js?v=procurement-20261215"></script>
-    <script src="./assets/nabavka.js?v=rfq-r2-20261215"></script>
-    <script src="./assets/brza-preporuka-core.js?v=distinct-offers-r11-20261125"></script>
+    <link rel="stylesheet" href="./assets/nabavka-import.css?v=rfq-r3-20261217">
+    <script src="./assets/nabavka-import-core.js?v=rfq-r3-20261217"></script>
+    <script src="./assets/nabavka-import-ui.js?v=rfq-r3-20261217"></script>
+    <script src="./assets/nabavka.js?v=rfq-r3-20261217"></script>
+    <script src="./assets/brza-preporuka-core.js?v=rfq-r3-20261217"></script>
     <script src="./assets/brza-preporuka.js?v=distinct-offers-r11-20261125"></script>
     <script type="module">
 // BEGIN CATALOG CORE
@@ -1501,11 +1504,22 @@ function validateOffer(item, index, plantIds, nurseryIds) {
     throw new Error(`${label}: broj presađivanja mora biti ceo broj iz ponude ili prazan.`);
   }
   const dataOrigin = textValue(item.dataOrigin, `${label}, poreklo podataka`, { max: 40 });
-  if (dataOrigin !== 'rasadnici-ponude-zip' || priceKind === 'public') {
+  if (!['rasadnici-ponude-zip','rasadnici-rfq-odgovor'].includes(dataOrigin) || priceKind === 'public') {
     throw new Error(`${label}: podaci kartice moraju poticati iz dostavljenih ponuda.`);
   }
   if (item.matureHeight || item.matureCrownWidth || item.parameterObservation) {
     throw new Error(`${label}: botaničke mere iz online kataloga nisu podaci iz ponude.`);
+  }
+  if(dataOrigin==='rasadnici-rfq-odgovor'){
+    const e=item.sourceEvidence;
+    if(e?.kind!=='confirmed_supplier_document'||!/^[a-f0-9]{64}$/.test(e.sourceSha256||'')||
+       !e.sourceFile||e.sourceFile!==item.sourceFile||e.sourceDate!==item.sourceDate||
+       !Number.isInteger(e.row)||e.row<1||!Number.isInteger(e.sheetIndex)||e.sheetIndex<0||
+       typeof e.sheet!=='string'||e.sheet.length>300||!Number.isFinite(Date.parse(e.confirmedAt))||
+       e.page!==undefined&&(!Number.isInteger(e.page)||e.page<1)||
+       priceKind!=='quoted'||currency!=='EUR'||currencyStatus!=='confirmed'||item.unit!=='kom'||!(price>0))
+      throw new Error(`${label}: nedostaje potvrđen dokaz novog dokumenta.`);
+    dateValue(e.sourceDate,`${label}, datum ponude`);
   }
   const historicalAmountWithoutCurrency = priceKind === 'historical' &&
     currencyStatus === 'not_stated' && Boolean(priceNote);
@@ -1554,6 +1568,7 @@ function validateOffer(item, index, plantIds, nurseryIds) {
     available: typeof item.available === 'boolean' ? item.available : null,
     priceKind, priceNote,
     dataOrigin,
+    ...(dataOrigin==='rasadnici-rfq-odgovor'?{sourceEvidence:{...item.sourceEvidence}}:{}),
     transplantCount,
     transplantCodes: arrayValue(item.transplantCodes || transplantEvidence?.raw || [], `${label}, izvorne oznake presađivanja`, 30)
       .map((code) => textValue(code, `${label}, oznaka presađivanja`, { required: true, max: 100 })),
@@ -1627,6 +1642,12 @@ function validateImport(obj) {
       country: textValue(item.country, `Rasadnik ${i + 1}, država`, { max: 100 }),
       website: safeURL(item.website, `Rasadnik ${i + 1}, sajt`),
       contact: textValue(item.contact, `Rasadnik ${i + 1}, kontakt`, { max: 1000 }),
+      ...(item.contactVerification?{contactVerification:{
+        status:textValue(item.contactVerification.status,'Status kontakta',{max:50}),
+        checkedAt:dateValue(item.contactVerification.checkedAt,'Datum provere kontakta'),
+        sourceUrls:arrayValue(item.contactVerification.sourceUrls||[],'Izvori kontakta',10).map(u=>safeURL(u,'Izvor kontakta')),
+        note:textValue(item.contactVerification.note,'Napomena o kontaktu',{max:2000})
+      }}:{}),
       demo: boolValue(item.demo, `Rasadnik ${i + 1}, demo`)
     };
   });
@@ -2566,7 +2587,9 @@ async function init() {
       const years = String(offer.sourcePeriod || '').match(/\b(?:19|20)\d{2}\b/g) || [];
       return years.length > 0 && years.every(year => year === '2025' || year === '2026');
     });
-    state.catalog = freezeDeep(window.DemetraRecommendCore.cleanCatalog({...result.data, offers: activeOffers}));
+    const original={schemaVersion:1,sourcePolicy:offers.sourcePolicy,plants:plants.plants,nurseries:nurseries.nurseries,offers:offers.offers,updatedAt:offers.updatedAt,favorites:[]};
+    state.sourceCatalog=freezeDeep(procurementApp.restoreCatalog(original));
+    updateProcurementCatalog(state.sourceCatalog);
     setPhotoIdentities(photoIdentities);
     quoteApp?.refresh();
     procurementApp?.refresh();
@@ -2591,7 +2614,15 @@ const recommendationApp = window.DemetraRecommendation?.create({
   onOpen() { procurementApp?.hide(); quoteApp?.hide(); closeSuggestions(); if (dialog.open) dialog.close(); document.querySelector('.control-nav-search')?.classList.remove('is-current'); },
   onClose() { returnToSearch(); input.focus({preventScroll:true}); }
 });
-const procurementApp = window.DemetraProcurement?.create({getCatalog:()=>state.catalog,getItem:makeQuoteItem,getQuote:()=>quoteApp.snapshot(),loadZip:()=>quoteApp.loadZip(),home:navigateHome,onOpen(){quoteApp?.hide();recommendationApp?.hide();closeSuggestions();if(dialog.open)dialog.close();document.querySelector('.control-nav-search')?.classList.remove('is-current');}});
+function updateProcurementCatalog(source){
+  const data=validateImport(source).data;
+  const active=data.offers.filter(o=>o.dataOrigin==='rasadnici-rfq-odgovor'||/^(?:2025|2026)-/.test(o.sourceDate||'')||
+    (!o.sourceDate&&String(o.sourcePeriod||'').match(/\b(?:19|20)\d{2}\b/g)?.every(y=>y==='2025'||y==='2026')));
+  state.catalog=freezeDeep(window.DemetraRecommendCore.cleanCatalog({...data,offers:active}));
+}
+const procurementApp = window.DemetraProcurement?.create({getCatalog:()=>state.sourceCatalog||state.catalog,getItem:makeQuoteItem,getQuote:()=>quoteApp.snapshot(),loadZip:()=>quoteApp.loadZip(),home:navigateHome,
+  applyBatch(batch){const merged=window.DemetraRfqImport.mergeCatalog(state.sourceCatalog,batch);updateProcurementCatalog(merged);state.sourceCatalog=freezeDeep(merged);quoteApp?.refresh();if(input.value.trim())updateSearch();},
+  onOpen(){quoteApp?.hide();recommendationApp?.hide();closeSuggestions();if(dialog.open)dialog.close();document.querySelector('.control-nav-search')?.classList.remove('is-current');}});
 init();
 
     </script>

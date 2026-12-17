@@ -1,0 +1,13 @@
+.rfq-import{margin-top:3rem;border-top:1px solid #d7dcd1;padding-top:2rem}
+.rfq-import-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.5rem 0}
+.rfq-import label{display:block;font-size:.9rem}
+.rfq-import select,.rfq-import input[type=date]{display:block;width:100%;min-height:44px;margin-top:.5rem;padding:.65rem;border:1px solid #899582;background:#fff;color:#18241a;font:inherit}
+.rfq-import button{min-height:44px;padding:.7rem 1rem;border:1px solid #30462c;background:#30462c;color:#fff;cursor:pointer;font:inherit}
+.rfq-import button:disabled{opacity:.45;cursor:not-allowed}
+.rfq-file-label{padding:.6rem 0}.rfq-file-label input{display:block;max-width:100%;margin-top:.5rem}
+.rfq-import-spec{white-space:pre-wrap;min-width:180px}.rfq-import-confirm{margin:1.2rem 0;max-width:780px}
+.rfq-import input[type=checkbox]{width:20px;height:20px;vertical-align:middle;margin-right:.5rem}
+.rfq-import-warning{padding:1rem;background:#fff0dc}.rfq-import table td{vertical-align:top}
+.rfq-import [role=status]{margin:1rem 0;white-space:pre-line}
+.rfq-contact-proof{display:block;grid-column:1/-1;line-height:1.5;color:#43513f;margin:.3rem 0 .7rem}
+@media(max-width:760px){.rfq-import-fields{grid-template-columns:1fr}.rfq-import .rfq-table{min-width:720px}}

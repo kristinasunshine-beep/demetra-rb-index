@@ -12,7 +12,9 @@ function create(config){
  const suppliers=()=>config.getCatalog()?.nurseries||[];
  const asset=n=>window.DemetraQuoteAssets?.[n]||new URL('./assets/'+n,document.baseURI).href;
  const chosen=()=>suppliers().filter(n=>saved.selected.includes(n.id));
- const contact=n=>String(saved.contacts[n.id]||n.contact||'').trim();
+ const importer=window.DemetraRfqImportUI.create({getCatalog:config.getCatalog,getHistory:()=>saved.history,applyBatch:config.applyBatch});
+ const contact=n=>String(Object.hasOwn(saved.contacts,n.id)?saved.contacts[n.id]:n.contact||'').trim();
+ const contactProof=n=>{const v=n.contactVerification;if(!v)return '';const manual=Object.hasOwn(saved.contacts,n.id)&&saved.contacts[n.id]!==n.contact;return '<small class="rfq-contact-proof">'+(manual?'Ručno unet kontakt. ':v.status==='verified_public_source'?'Adresa objavljena u službenom izvoru. ':'Kontakt nije potvrđen. ')+esc(v.note||'')+' '+(v.sourceUrls?.[0]?'<a href="'+esc(v.sourceUrls[0])+'" target="_blank" rel="noopener noreferrer">Izvor provere ↗</a>':'')+'</small>';};
  const status=m=>{const e=root.querySelector('#rfq-status');if(e)e.textContent=m;};
  function render(){
  const all=suppliers();
@@ -24,8 +26,10 @@ function create(config){
  saved.items.map((x,i)=>'<tr><td>'+String(i+1).padStart(2,'0')+'</td><td><strong>'+esc(x.latinName)+'</strong><small>'+esc(x.parameters.map(p=>p.join(': ')).join(' · '))+'</small></td><td><input aria-label="Količina '+esc(x.latinName)+'" inputmode="decimal" data-rfq-qty="'+i+'" value="'+esc(x.quantity)+'"></td><td></td><td><button type="button" data-rfq-remove="'+i+'" aria-label="Ukloni stavku">×</button></td></tr>').join('')+
  '</tbody></table></div>'+(!saved.items.length?'<p>Nema stavki. Dodaj iz kartice biljke ili prekopiraj postojeću ponudu.</p>':'')+
  '<details class="rfq-suppliers"><summary>Izaberi rasadnike — '+chosen().length+' / '+all.length+'</summary><div class="rfq-actions"><button type="button" data-rfq="all">Izaberi sve</button><button type="button" data-rfq="none">Poništi izbor</button></div>'+
- all.map(n=>'<div class="rfq-supplier"><label><input type="checkbox" data-rfq-supplier="'+esc(n.id)+'" '+(saved.selected.includes(n.id)?'checked':'')+'> <strong>'+esc(n.name)+'</strong> <small>'+esc(n.country)+'</small></label><input type="email" aria-label="Potvrđena email adresa za '+esc(n.name)+'" placeholder="Potvrđena email adresa" data-rfq-contact="'+esc(n.id)+'" value="'+esc(contact(n))+'"></div>').join('')+
+ all.map(n=>'<div class="rfq-supplier"><label><input type="checkbox" data-rfq-supplier="'+esc(n.id)+'" '+(saved.selected.includes(n.id)?'checked':'')+'> <strong>'+esc(n.name)+'</strong> <small>'+esc(n.country)+'</small></label><input type="email" aria-label="Potvrđena email adresa za '+esc(n.name)+'" placeholder="Potvrđena email adresa" data-rfq-contact="'+esc(n.id)+'" value="'+esc(contact(n))+'">'+contactProof(n)+'</div>').join('')+
  '</details><p id="rfq-status" role="status"></p><h2>Evidencija zahteva</h2><div id="rfq-history">'+saved.history.map(h=>'<article class="rfq-history"><strong>'+esc(h.id)+'</strong> · '+esc(h.date)+'<p>'+esc(h.suppliers.map(s=>s.name).join(', '))+'</p><small>Pripremljen — nije poslat preko INDEX-a</small><div class="rfq-actions">'+h.suppliers.filter(n=>emailOk(n.email)).map(n=>'<button type="button" data-rfq-draft="'+esc(h.id)+'" data-rfq-recipient="'+esc(n.id)+'">Otvori mejl: '+esc(n.name)+'</button>').join('')+'</div></article>').join('')+'</div>';
+ root.insertAdjacentHTML('beforeend','<section class="rfq-import" id="rfq-import-host"></section>');
+ importer.render(root.querySelector('#rfq-import-host'));
  }
  function hide(){opened=false;root.hidden=true;nav.setAttribute('aria-expanded','false')}
  function open(){opened=true;config.onOpen?.();root.hidden=false;main.hidden=true;document.body.dataset.view='procurement';nav.setAttribute('aria-expanded','true');document.title='Nabavka · demetra rb index';if(location.hash!=='#nabavka')history.pushState({demetraNav:true},'','#nabavka');render();root.querySelector('h1').focus({preventScroll:true});window.scrollTo(0,0)}
@@ -48,7 +52,7 @@ function create(config){
  root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-rfq-draft')){const h=saved.history.find(x=>x.id===b.dataset.rfqDraft),n=h?.suppliers.find(x=>x.id===b.dataset.rfqRecipient);if(n&&emailOk(n.email)){const subject='Request for Quotation | DEMETRA RB | '+h.id;const body='Dear Nursery Partner,\n\nPlease find attached our request for quotation.\n\nKind regards,\nDEMETRA RB\noffice@demetrarb.com\nhttps://demetrarb.com/BG/\n+381 11 3112798';location.href='mailto:'+encodeURIComponent(n.email)+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);status('U Outlooku ručno priloži '+h.id+'.xlsx i proveri adresu pošiljaoca.');}return;}if(b.hasAttribute('data-rfq-remove')){saved.items.splice(Number(b.dataset.rfqRemove),1);persist();render();return}switch(b.dataset.rfq){case 'copy':for(const x of config.getQuote().items)add(x);render();break;case 'search':config.home();break;case 'all':saved.selected=suppliers().map(n=>n.id);persist();render();root.querySelector('details').open=true;break;case 'none':saved.selected=[];persist();render();root.querySelector('details').open=true;break;case 'export':prepare();break;}});
  nav.addEventListener('click',open);
  document.addEventListener('click',e=>{const b=e.target.closest('[data-action="add-to-procurement"]');if(!b)return;try{const ok=add(config.getItem(b.dataset.offerId));b.textContent=ok?'Dodato u nabavku':'Već u nabavci';}catch(err){b.textContent='Nije dodato';}});
- return {open,hide,isOpen:()=>opened,refresh:()=>{if(opened)render()}};
+ return {open,hide,restoreCatalog:importer.restoreCatalog,isOpen:()=>opened,refresh:()=>{if(opened)render()}};
 }
 window.DemetraProcurement={create};
 })();

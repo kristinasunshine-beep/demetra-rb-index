@@ -38,7 +38,7 @@ export function layoutRows(items,previous=null){
   }
   return {rows,columns};
 }
-export async function extractPdfRows(bytes,{signal,onProgress=()=>{},hasBotanicalRows=null}={}){
+export async function extractPdfRows(bytes,{signal,onProgress=()=>{},hasBotanicalRows=null,onPage=()=>{},maxPages=100}={}){
   cancelled(signal);
   const pdfjs=await import(url('pdfjs/pdf.min.mjs'));
   pdfjs.GlobalWorkerOptions.workerSrc=url('pdfjs/pdf.worker.min.mjs');
@@ -47,11 +47,11 @@ export async function extractPdfRows(bytes,{signal,onProgress=()=>{},hasBotanica
   const abort=()=>{void loading.destroy();if(ocr)void ocr.terminate();};
   signal?.addEventListener('abort',abort,{once:true});
   try{
-    doc=await loading.promise;const rows=[];let columns=null;
+    doc=await loading.promise;if(doc.numPages>maxPages)throw new Error('PDF ima više od '+maxPages+' strana. Podeli dokument na manje celine.');const rows=[];let columns=null;
     for(let n=1;n<=doc.numPages;n++){
       cancelled(signal);onProgress('Čitam PDF · strana '+n+' / '+doc.numPages);
       const page=await doc.getPage(n),content=await page.getTextContent();
-      let items=content.items.filter(i=>i.str?.trim());
+      let items=content.items.filter(i=>i.str?.trim()),usedOcr=false;
       // A scan may contain only a page number or a short header text layer.
       const nativeRows=layoutRows(items,columns).rows;
       if(items.map(i=>i.str).join(' ').trim().length<35 || (hasBotanicalRows&&!hasBotanicalRows(nativeRows))){
@@ -66,6 +66,7 @@ export async function extractPdfRows(bytes,{signal,onProgress=()=>{},hasBotanica
         if(!ocr)ocr=await globalThis.Tesseract.createWorker('eng+srp_latn',1,{workerPath:url('tesseract/worker.min.js'),corePath:url('tesseract-core/'),langPath:url('lang/'),workerBlobURL:false,cacheMethod:'none'});
         cancelled(signal);
         const viewport=page.getViewport({scale:2.5}),canvas=document.createElement('canvas');
+        if(viewport.width*viewport.height>20000000)throw new Error('PDF strana je prevelika za lokalni OCR. Smanji rezoluciju izvornog dokumenta.');
         canvas.width=Math.ceil(viewport.width);canvas.height=Math.ceil(viewport.height);
         await page.render({canvasContext:canvas.getContext('2d'),viewport}).promise;
         const recognized=await ocr.recognize(canvas,{}, {text:true,blocks:true});
@@ -73,12 +74,12 @@ export async function extractPdfRows(bytes,{signal,onProgress=()=>{},hasBotanica
         const ocrItems=words.map(w=>({str:w.text,x:w.bbox.x0/2.5,y:(canvas.height-(w.bbox.y0+w.bbox.y1)/2)/2.5,width:(w.bbox.x1-w.bbox.x0)/2.5}));
         if(ocrItems.length){
           const ocrRows=layoutRows(ocrItems,columns).rows;
-          if(!hasBotanicalRows||hasBotanicalRows(ocrRows)||!items.length)items=ocrItems;
+          if(!hasBotanicalRows||hasBotanicalRows(ocrRows)||!items.length){items=ocrItems;usedOcr=true;}
         }
         if(!ocrItems.length&&recognized.data.text?.trim())for(const line of recognized.data.text.split(/\r?\n/))if(line.trim())rows.push([line.trim()]);
         canvas.width=canvas.height=0;
       }
-      const parsed=layoutRows(items,columns);columns=parsed.columns;rows.push(...parsed.rows);page.cleanup();
+      const parsed=layoutRows(items,columns);columns=parsed.columns;rows.push(...parsed.rows);onPage({page:n,rows:parsed.rows,ocr:usedOcr});page.cleanup();
     }
     cancelled(signal);if(!rows.length)throw new Error('PDF ne sadrži čitljiv tekst.');
     return rows;

@@ -66,7 +66,14 @@ try{
   }
   for(const offer of catalog.offers){
     if(offer.demo)fail('Demo zapis nije dozvoljen: '+offer.id);
-    if(offer.dataOrigin!=='rasadnici-ponude-zip')fail('Podaci nisu vezani za ZIP ponude: '+offer.id);
+    if(!['rasadnici-ponude-zip','rasadnici-rfq-odgovor'].includes(offer.dataOrigin))fail('Podaci nisu vezani za potvrđenu ponudu: '+offer.id);
+    if(offer.dataOrigin==='rasadnici-rfq-odgovor'){
+      const e=offer.sourceEvidence;
+      if(e?.kind!=='confirmed_supplier_document'||!/^[a-f0-9]{64}$/.test(e?.sourceSha256||'')||
+         !e.sourceFile||!e.sourceDate||!Number.isInteger(e.row)||e.row<1||
+         !Number.isFinite(Date.parse(e.confirmedAt))||offer.currency!=='EUR'||offer.unit!=='kom'||offer.priceKind!=='quoted')
+        fail('Nedostaje dokaz potvrđene nove ponude: '+offer.id);
+    }
     if(offer.priceKind==='public')fail('Online cenovni zapis nije dozvoljen: '+offer.id);
     if(!['','standard','multistem'].includes(offer.seedlingType ?? ''))fail('Nepoznat tip sadnice: '+offer.id);
     if(offer.matureHeight||offer.matureCrownWidth||offer.parameterObservation)fail('Online botanički parametri nisu dozvoljeni: '+offer.id);

@@ -1,5 +1,9 @@
 # demetra rb index
 
+## Nabavka — dopuna 17.12.2026.
+
+[Uputstvo za Nabavku](docs/NABAVKA.md) opisuje lokalni Excel/PDF uvoz sa pregledom, potvrdom, istorijom cena, rezervnom kopijom i eksplicitnim dodavanjem paketa u zajednički katalog. [Provera kontakata](docs/NABAVKA-CONTACTS.md) obuhvata svih 28 rasadnika (23 službeno objavljene adrese, pet nepotvrđenih). [Graph servis](docs/NABAVKA-GRAPH.md) je pripremljen i testiran bez stvarnih mejlova; IT autorizacija i hosting još nisu aktivirani. Ručno potvrđene nove ponude mogu dodavati kartice i cene; stara arhiva se ne prepisuje. Donji raniji izveštaji i brojke opisuju prethodna izdanja.
+
 Jedna stranica `index.html`, tri povezane datoteke u `data/` i lokalne fotografije/fontovi. Sve se nalazi u postojećem GitHub repozitorijumu i objavljuje kroz njegov GitHub Pages postupak.
 
 ## Izvor podataka

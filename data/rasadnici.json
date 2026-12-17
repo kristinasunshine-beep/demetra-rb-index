@@ -1,146 +1,286 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-26T11:21:32.190Z",
+  "updatedAt": "2026-12-17T00:00:00Z",
   "nurseries": [
     {
       "id": "vannucci-piante",
       "name": "Vannucci Piante",
       "country": "Italija",
       "website": "https://www.vannuccipiante.it/",
-      "contact": "",
+      "contact": "marketing@vannuccipiante.it",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_catalogue_and_quote_portal"
+      "catalogueAccess": "public_catalogue_and_quote_portal",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.vannuccipiante.it/en/about/"
+        ],
+        "emailRole": "quotation",
+        "deliveryTested": false,
+        "note": "Zvanični FAQ upućuje zahteve za ponudu na ovu adresu."
+      }
     },
     {
       "id": "innocenti-mangoni",
       "name": "Innocenti & Mangoni Piante",
       "country": "Italija",
       "website": "https://innocentiemangonipiante.it/",
-      "contact": "",
+      "contact": "info@innocentiemangonipiante.it",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_botanical_catalogue_professional_portal"
+      "catalogueAccess": "public_botanical_catalogue_professional_portal",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://innocentiemangonipiante.it/privacy-policy/"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Opšta adresa u politici privatnosti; prodajna nadležnost nije potvrđena. Prodajni formular: https://innocentiemangonipiante.it/area-commerciale/"
+      }
     },
     {
       "id": "vivai-reali",
       "name": "Vivai Reali",
       "country": "Italija",
       "website": "https://www.reali.it/",
-      "contact": "",
+      "contact": "info@reali.it",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_catalogue"
+      "catalogueAccess": "public_catalogue",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.reali.it/wp-content/uploads/2026/02/REL-Company-Profile-WEB.pdf#page=13"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Zvanični profil preduzeća iz 2026, potvrđen kroz indeksirani sadržaj dokumenta."
+      }
     },
     {
       "id": "lorberg",
       "name": "Lorberg Quality Plants GmbH & Co.",
       "country": "Nemačka",
       "website": "https://www.lorberg.com/",
-      "contact": "",
+      "contact": "tremmen@lorberg.com",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_products_and_business_portal"
+      "catalogueAccess": "public_products_and_business_portal",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.lorberg.com/en-gb/contact"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Kontakt centrale Tremmen. Na istoj stranici naveden je i poseban prodajni kontakt za Balkan."
+      }
     },
     {
       "id": "vf-pflanzen-von-falkenhayn",
       "name": "VF-Pflanzen von Falkenhayn",
       "country": "Nemačka",
       "website": "https://www.vf-pflanzen.de/",
-      "contact": "",
+      "contact": "info@vf-pflanzen.de",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_assortment"
+      "catalogueAccess": "public_assortment",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.vf-pflanzen.de/"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Poslovni sajt objavljuje info(at)vf-pflanzen.de."
+      }
     },
     {
       "id": "smits-boomkwekerij",
       "name": "Smits Boomkwekerij",
       "country": "Holandija",
       "website": "https://smitsbv.nl/",
-      "contact": "",
+      "contact": "info@smitsbv.nl",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_assortment_quote_on_request"
+      "catalogueAccess": "public_assortment_quote_on_request",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://smitsbv.nl/wp-content/uploads/2026/01/Instructie-Nieuwe-aanplant-Smits-Boomkwekerij.pdf.pdf#page=2"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Zvanično uputstvo za sadnju iz 2026 sadrži email; kontakt stranica prikazuje zaštićen email."
+      }
     },
     {
       "id": "volentis",
       "name": "Volentis",
       "country": "Holandija",
       "website": "https://www.volentis.com/",
-      "contact": "",
+      "contact": "info@volentis.com",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_assortment_portal_access_to_check"
+      "catalogueAccess": "public_assortment_portal_access_to_check",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.volentis.com/"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Opšta poslovna adresa u podnožju zvaničnog sajta."
+      }
     },
     {
       "id": "ebben",
       "name": "Ebben Nurseries",
       "country": "Holandija",
       "website": "https://www.ebben.nl/en/",
-      "contact": "",
+      "contact": "info@ebben.nl",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_botanical_reference"
+      "catalogueAccess": "public_botanical_reference",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.ebben.nl/en/"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Opšta adresa u odeljku CONTACT zvaničnog sajta."
+      }
     },
     {
       "id": "combinatie-mauritz",
       "name": "Combinatie Mauritz B.V.",
       "country": "Holandija",
       "website": "https://combinatiemauritz.com/",
-      "contact": "",
+      "contact": "info@combinatiemauritz.nl",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_assortment_stock_list_request_form"
+      "catalogueAccess": "public_assortment_stock_list_request_form",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://combinatiemauritz.com/"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Sajt upućuje pitanja o sadnom planu i vrstama na ovu adresu."
+      }
     },
     {
       "id": "arbor",
       "name": "Arbor Nurseries",
       "country": "Belgija",
       "website": "https://www.arbor.be/en",
-      "contact": "",
+      "contact": "info@arbor.be",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_range_reference_no_stock_list_found"
+      "catalogueAccess": "public_range_reference_no_stock_list_found",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.arbor.be/en"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Adresa belgijske centrale objavljena na zvaničnom sajtu."
+      }
     },
     {
       "id": "willaert",
       "name": "Willaert",
       "country": "Belgija",
       "website": "https://www.willaert.be/",
-      "contact": "",
+      "contact": "info@willaert.be",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_plant_guide"
+      "catalogueAccess": "public_plant_guide",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://jobs.willaert.be/nl"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Adresa u podnožju zvaničnog poddomena, potvrđena kroz indeksirani sadržaj; neposredno otvaranje nije uspelo."
+      }
     },
     {
       "id": "vardar",
       "name": "Vardar Fidancılık",
       "country": "Turska",
       "website": "https://vardarfidancilik.com.tr/",
-      "contact": "",
+      "contact": "info@vardarfidancilik.com.tr",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_catalogue_plugin_broken_stock_on_request"
+      "catalogueAccess": "public_catalogue_plugin_broken_stock_on_request",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://vardarfidancilik.com.tr/bize-ulasin/"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Indeksirani sadržaj zvanične kontakt stranice; neposredno otvaranje nije uspelo. Indeks sajta sadrži i nepovezane objave, pa pre slanja proveriti kontakt telefonom."
+      }
     },
     {
       "id": "vivers-planas",
       "name": "Vivers Planas",
       "country": "Španija",
       "website": "https://www.viversplanas.com/",
-      "contact": "",
+      "contact": "pubol@viversplanas.com",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_product_catalogue"
+      "catalogueAccess": "public_product_catalogue",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.viversplanas.com/ca/"
+        ],
+        "emailRole": "export",
+        "deliveryTested": false,
+        "note": "Adresa označena za VIVERS PLANAS EXPORT / PÚBOL; Celrà ima zasebnu adresu."
+      }
     },
     {
       "id": "zelena-plocica",
       "name": "Rasadnik Zelena Pločica",
       "country": "Srbija",
       "website": "https://www.zelenaplocica.rs/",
-      "contact": "",
+      "contact": "vlada@zelenaplocica.rs",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_assortment_and_catalogue"
+      "catalogueAccess": "public_assortment_and_catalogue",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.zelenaplocica.rs/kontakt.html"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Email naveden na zvaničnoj kontakt stranici."
+      }
     },
     {
       "id": "topalovic-unresolved",
@@ -150,7 +290,17 @@
       "contact": "",
       "demo": false,
       "verificationStatus": "ambiguous",
-      "catalogueAccess": "multiple_public_candidate_catalogues"
+      "catalogueAccess": "multiple_public_candidate_catalogues",
+      "contactVerification": {
+        "status": "unresolved_identity",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.topalovic.rs/",
+          "https://bracatopalovic.com/kontakt/"
+        ],
+        "deliveryTested": false,
+        "note": "Postoje različiti rasadnici Topalović. Bez pravnog naziva ili zaglavlja originalne ponude nijedan kontakt nije dodeljen ovom ID-u."
+      }
     },
     {
       "id": "rasadnik-zica",
@@ -160,7 +310,18 @@
       "contact": "",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "website_suspended"
+      "catalogueAccess": "website_suspended",
+      "contactVerification": {
+        "status": "unverified_unavailable",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.rasadnikzica.co.rs/cgi-sys/suspendedpage.cgi",
+          "https://mojafirma.co.rs/firma/23242/",
+          "https://poslovne-strane.rs/rasadnik-zica-veliki-siljegovac/"
+        ],
+        "deliveryTested": false,
+        "note": "Zvanični sajt prikazuje Account Suspended. Adresari navode različite adrese; nijedna nije prihvaćena kao aktuelni službeni kontakt. Webmaster adresa suspendovanog hostinga nije poslovni kontakt."
+      }
     },
     {
       "id": "rasadnik-tine-unresolved",
@@ -170,7 +331,17 @@
       "contact": "",
       "demo": false,
       "verificationStatus": "unresolved",
-      "catalogueAccess": "no_official_catalogue_found"
+      "catalogueAccess": "no_official_catalogue_found",
+      "contactVerification": {
+        "status": "unresolved_identity",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.rasadniktine.com/",
+          "https://www.companywall.rs/firma/doo-rasadnik-tine-veliki-siljegovac/MMedGzlq"
+        ],
+        "deliveryTested": false,
+        "note": "Nije potvrđena veza arhivskog izdavača sa pravnim licem. Kandidat postoji u poslovnom adresaru, ali zvanični sajt nije dostupan i email nije potvrđen u službenom izvoru."
+      }
     },
     {
       "id": "rasadnik-jugoslav-unresolved",
@@ -180,17 +351,36 @@
       "contact": "",
       "demo": false,
       "verificationStatus": "unresolved",
-      "catalogueAccess": "not_found"
+      "catalogueAccess": "not_found",
+      "contactVerification": {
+        "status": "unresolved_identity",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://rasadnik.ls.rs/rs/"
+        ],
+        "deliveryTested": false,
+        "note": "Adresarski kandidat SZR Rasadnik Ilić Jugoslav PR Kaonik; ime Jugoslav samo po sebi ne potvrđuje izdavača ponude. Službena email adresa nije potvrđena."
+      }
     },
     {
       "id": "biojela",
       "name": "Rasadnik BIOJela",
       "country": "Srbija",
       "website": "https://biojela.rs/",
-      "contact": "",
+      "contact": "info@biojela.rs",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_product_catalogue"
+      "catalogueAccess": "public_product_catalogue",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://biojela.rs/"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Email objavljen uz naziv Rasadnik BioJela D.O.O."
+      }
     },
     {
       "id": "omorika-unresolved",
@@ -200,34 +390,63 @@
       "contact": "",
       "demo": false,
       "verificationStatus": "unresolved",
-      "catalogueAccess": "no_official_taxon_catalogue_found"
+      "catalogueAccess": "no_official_taxon_catalogue_found",
+      "contactVerification": {
+        "status": "unresolved_identity",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.companywall.rs/firma/rasadnik-omorika-samostalna-radnja-za-uzgoj-ukrasnog-bilja-i-odrzavanje-zelenih-povrsina-sremcevic-b/MMhTbhJq"
+        ],
+        "deliveryTested": false,
+        "note": "Pronađen adresarski kandidat u Sremčici; bez potvrđenog identiteta izdavača i njegovog službenog kontakt izvora adresa ostaje prazna."
+      }
     },
     {
       "id": "rasadnik-gold",
       "name": "Rasadnik Gold",
       "country": "Srbija",
       "website": "https://rasadnikgold.com/",
-      "contact": "",
+      "contact": "info@rasadnikgold.com",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_assortment_no_prices_in_reviewed_cards"
+      "catalogueAccess": "public_assortment_no_prices_in_reviewed_cards",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.rasadnikgold.com/index/page/id/4/lg/sr"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Email objavljen na zvaničnoj kontakt stranici."
+      }
     },
     {
       "id": "rasadnik-vitorovic",
       "name": "Rasadnik Vitorović",
       "country": "Srbija",
       "website": "https://www.rasadnik-vitorovic.rs/",
-      "contact": "",
+      "contact": "rasadnikvitorovic@gmail.com",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "public_shop_linked_from_official_site"
+      "catalogueAccess": "public_shop_linked_from_official_site",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.rasadnik-vitorovic.rs/kontakt"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Zvanična kontakt stranica navodi adresu rasadnika; zaseban Refresh kontakt nije korišćen."
+      }
     },
     {
       "id": "royal-garden",
       "name": "Royal Garden",
       "country": "Srbija",
       "website": "",
-      "contact": "",
+      "contact": "blumen@royalgarden.co.rs",
       "demo": false,
       "verificationStatus": "verified_in_archive",
       "catalogueAccess": "archived_supplier_email_and_inquiry",
@@ -241,6 +460,16 @@
         "sourceDate": "2025-09-04",
         "issuerEvidence": "Odgovor na upit za Demetra RB; pošiljalac sa domena royalgarden.co.rs. Datoteka je u folderu Srbija/Royal/Ponude.",
         "emailDomain": "royalgarden.co.rs"
+      },
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://royalgarden.rs/"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Zvanični sajt Blumen Royal Garden navodi ovaj kontakt; email domen se poklapa sa postojećim dokazom izdavača u arhivi."
       }
     },
     {
@@ -248,7 +477,7 @@
       "name": "Baumschule Lorenz von Ehren",
       "country": "Nemačka",
       "website": "https://www.lve.de/",
-      "contact": "",
+      "contact": "lve@lve.de",
       "demo": false,
       "verificationStatus": "verified_in_archive",
       "catalogueAccess": "archived_supplier_quotation",
@@ -263,6 +492,16 @@
         "quoteReference": "42418134",
         "issuerEvidence": "Baumschule Lorenz von Ehren GmbH & Co. KG je naveden u zaglavlju ponude.",
         "issuer": "Baumschule Lorenz von Ehren GmbH & Co. KG"
+      },
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.lve-baumschule.de/service/kontakt/"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Opšti kontakt naveden na zvaničnoj stranici rasadnika."
       }
     },
     {
@@ -270,7 +509,7 @@
       "name": "Van den Berk Nurseries",
       "country": "Holandija",
       "website": "https://www.vdberk.com/",
-      "contact": "",
+      "contact": "info@vdberk.com",
       "demo": false,
       "verificationStatus": "verified",
       "catalogueAccess": "public_assortment_quote_on_request",
@@ -282,6 +521,16 @@
         "websitePrinted": "www.vdberk.com",
         "quoteReference": "3061180",
         "sourceDate": "2026-02-20"
+      },
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.vdberk.com/contact/"
+        ],
+        "emailRole": "professional",
+        "deliveryTested": false,
+        "note": "Zvanična stranica navodi adresu i za profesionalce u hortikulturi."
       }
     },
     {
@@ -289,7 +538,7 @@
       "name": "Viveros Las Cunas",
       "country": "Španija",
       "website": "https://www.viveroslascunas.es/",
-      "contact": "",
+      "contact": "casi@viveroslascunas.es",
       "demo": false,
       "verificationStatus": "verified_in_archive",
       "catalogueAccess": "private_offer",
@@ -299,6 +548,16 @@
         "text": "GRUPO VIVEROS LAS CUNAS (original printed logo)",
         "officialContactUrl": "https://www.viveroslascunas.es/en/contactenos",
         "officialCountryEvidence": "Vera, Spain; parent root verified official contact page."
+      },
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.viveroslascunas.es/es/content/11-showroom"
+        ],
+        "emailRole": "showroom",
+        "deliveryTested": false,
+        "note": "Zvanično objavljena adresa za posete showroom-u; nadležnost za RFQ nije potvrđena. Za usmeravanje ponude koristiti kontakt formular ili telefon 950 13 25 40."
       }
     },
     {
@@ -306,7 +565,7 @@
       "name": "Vivai Nord",
       "country": "Italija",
       "website": "https://www.vivainord.it/",
-      "contact": "",
+      "contact": "vivainord@tin.it",
       "demo": false,
       "verificationStatus": "verified_in_archive",
       "catalogueAccess": "private_offer",
@@ -317,6 +576,16 @@
         "officialHistoryUrl": "https://www.vivainord.it/chi-siamo/",
         "officialCountryEvidenceUrl": "https://planthealthportal.defra.gov.uk/assets/uploads/Copy-of-List-of-IT-place-of-production-free-from-Xf3.pdf",
         "verificationNote": "Parent root verified Sartori company identity, Italian production listing and Lurago d'Erba; no country inferred solely from directory name."
+      },
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.vivainord.it/contatti/"
+        ],
+        "emailRole": "wholesale",
+        "deliveryTested": false,
+        "note": "Zvanična kontakt stranica; veleprodaja samo profesionalcima i preduzećima."
       }
     },
     {
@@ -324,10 +593,21 @@
       "name": "Tricolor Plant",
       "country": "Holandija",
       "website": "https://www.tricolorplant.nl/",
-      "contact": "",
+      "contact": "info@tricolorplant.nl",
       "demo": false,
       "verificationStatus": "verified",
-      "catalogueAccess": "private_stocklist"
+      "catalogueAccess": "private_stocklist",
+      "contactVerification": {
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-17",
+        "sourceUrls": [
+          "https://www.tricolorplant.nl/contact.html"
+        ],
+        "emailRole": "general",
+        "deliveryTested": false,
+        "note": "Email objavljen na zvaničnoj kontakt stranici."
+      }
     }
-  ]
+  ],
+  "contactVerificationUpdatedAt": "2026-12-17"
 }

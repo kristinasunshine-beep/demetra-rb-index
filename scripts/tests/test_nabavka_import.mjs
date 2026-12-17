@@ -1,0 +1,105 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import fs from 'node:fs';
+import os from 'node:os';
+import {resolve,join} from 'node:path';
+import {createRequire} from 'node:module';
+import {createHash} from 'node:crypto';
+import {applyImport,FILES} from '../apply-nabavka-import.mjs';
+const require=createRequire(import.meta.url),root=resolve(import.meta.dirname,'../..');
+const C=require('../../assets/nabavka-import-core.js'),Q=require('../../assets/moja-ponuda-core.js');
+const X=require('../../assets/vendor/xlsx-0.20.3.full.min.js'),Zip=require('../../assets/vendor/jszip-3.10.1.min.js');
+const Recommend=require('../../assets/brza-preporuka-core.js');
+const hash=b=>createHash('sha256').update(b).digest('hex');
+const read=p=>JSON.parse(fs.readFileSync(join(root,p),'utf8'));
+const plants=read('data/biljke.json'),offers=read('data/kataloske-stavke.json'),nurseries=read('data/rasadnici.json');
+const catalog={plants:plants.plants,offers:offers.offers,nurseries:nurseries.nurseries};
+const p=plants.plants.find(p=>p.latinName==='Acer campestre');
+const items=[Q.normalizeItem({plantId:p.id,offerId:offers.offers.find(o=>o.plantId===p.id).id,latinName:p.latinName,quantity:'3',parameters:[['Tip sadnice','Standard'],['Obim sadnice','18–20 cm'],['Visina sadnice','300–350 cm'],['Veličina saksije','90 L']]}),Q.normalizeItem({plantId:'test-plant',offerId:'test-offer',latinName:'Tilia cordata',quantity:'2',parameters:[['Tip sadnice','Multistem'],['Visina sadnice','250–300 cm']]})];
+const request={id:'RFQ-QA-20261217',items};
+const meta={hash:'a'.repeat(64),fileName:'reviewed-offer.xlsx',nurseryId:'arbor',date:'2026-12-16'};
+const rows=[['Botanical name','Specification','Unit','Unit price (EUR)'],[p.latinName,'Height: 300 cm; Girth: 18-20 cm','pcs',1],['Quercus testensis','Height: 100 cm','pcs','12,50']];
+
+test('actual RFQ template exports and filled XLSX imports with exact variant identity',async()=>{
+ const bytes=Buffer.from(await Q.buildRfqXlsx(fs.readFileSync(join(root,'assets/moja-ponuda-template.xlsx')),items,request.id,Zip));
+ const book=X.read(bytes,{type:'buffer'}),sheet=book.Sheets[book.SheetNames[0]];
+ assert.equal(book.SheetNames.length,1);
+ let parsed=C.readRfq(X.utils.sheet_to_json(sheet,{header:1,defval:'',blankrows:true,range:0}),request,Q.rfqParameters);
+ assert.equal(parsed.length,2);assert(parsed.every(r=>!r.eligible));
+ for(const [i,r] of parsed.entries())sheet['H'+r.row]={t:'n',v:75+i};
+ const filled=X.write(book,{type:'buffer',bookType:'xlsx'});
+ const round=X.read(filled,{type:'buffer'});
+ parsed=C.readRfq(X.utils.sheet_to_json(round.Sheets[round.SheetNames[0]],{header:1,defval:'',blankrows:true,range:0}),request,Q.rfqParameters);
+ assert(parsed.every(r=>r.eligible),JSON.stringify(parsed));
+ assert.deepEqual(parsed.map(r=>r.offerId),items.map(i=>i.offerId));
+ assert.deepEqual(parsed.map(r=>r.price),[75,76]);
+ const content=await Zip.loadAsync(bytes,{checkCRC32:true});
+ assert((await content.file('xl/worksheets/sheet1.xml').async('string')).includes(request.id));
+ if(process.env.DEMETRA_QUOTE_TEST_OUTPUT){fs.mkdirSync(process.env.DEMETRA_QUOTE_TEST_OUTPUT,{recursive:true});fs.writeFileSync(join(process.env.DEMETRA_QUOTE_TEST_OUTPUT,'provera-nabavka.xlsx'),bytes);}
+});
+
+test('RFQ altered dimensions, name, quantity and identity are blocked',async()=>{
+ const bytes=await Q.buildRfqXlsx(fs.readFileSync(join(root,'assets/moja-ponuda-template.xlsx')),items,request.id,Zip);
+ const book=X.read(bytes,{type:'array'}),base=X.utils.sheet_to_json(book.Sheets[book.SheetNames[0]],{header:1,defval:'',blankrows:true,range:0});
+ for(const [col,value] of [[1,'Acer rubrum'],[3,'Height: 999 cm'],[5,500],[6,'kg'],[10,'USD'],[11,'wrong']]){
+  const changed=structuredClone(base);changed[18][7]=45;changed[18][col]=value;
+  assert.equal(C.readRfq(changed,request,Q.rfqParameters)[0].eligible,false);
+ }
+ assert.throws(()=>C.readRfq(base,{...request,id:'RFQ-WRONG'},Q.rfqParameters));
+});
+
+test('structured rows reject ambiguous prices, conflicting currencies and missing units/specifications',()=>{
+ assert.equal(C.price('1.234'),null);assert.equal(C.price('1,234'),null);assert.equal(C.price('1.234,56'),1234.56);
+ for(const value of ['=5+4','1e3',-1,0,NaN,Infinity])assert.equal(C.price(value),null);
+ assert.throws(()=>C.parseSpec('300 cm'));assert.throws(()=>C.parseSpec('Height: 300; Height: 500'));
+ const parsed=C.generic([...rows,['Quercus robur','Height: 300','kg',10],['Quercus robur','300','pcs',10]]);
+ assert.deepEqual(parsed.map(r=>r.eligible),[true,true,false,false]);
+ assert.equal(C.generic([['Plant','Specifications','Unit','Unit price (EUR)','Currency'],['Acer campestre','Height: 300','pcs',30,'USD']])[0].eligible,false);
+ assert.throws(()=>C.generic([['Plant','Price'],['Acer campestre',40]]));
+});
+
+test('append-only batch retains archive, adds a card and €1 price, and deduplicates document sheets',()=>{
+ const before=JSON.stringify(catalog),parsed=C.generic(rows).map(r=>({...r,sheet:'Offer',sheetIndex:0}));
+ const batch=C.makeBatch(parsed,catalog,meta),merged=C.mergeCatalog(catalog,batch);
+ assert.equal(batch.plants.length,1);assert.equal(batch.offers.length,2);assert.equal(JSON.stringify(catalog),before);
+ assert.deepEqual(merged.offers.slice(0,catalog.offers.length),catalog.offers);
+ assert.equal(Recommend.validPurchasePrice(batch.offers[0]),true);
+ assert.equal(Recommend.validPurchasePrice({...batch.offers[0],dataOrigin:'rasadnici-ponude-zip'}),false);
+ assert.equal(C.makeBatch(parsed,merged,meta).offers.length,0);
+ assert.equal(C.validateBatch(batch,merged).offers.length,0);
+ const sheet2=C.makeBatch(parsed.map(r=>({...r,sheet:'Other',sheetIndex:1})),merged,meta);
+ assert.equal(sheet2.offers.length,2);assert.equal(sheet2.plants.length,0);
+ for(const change of [{price:8},{sourceDate:'2026-12-15'},{height:'999 cm'}]){
+  const altered=structuredClone(batch);Object.assign(altered.offers[0],change);assert.throws(()=>C.validateBatch(altered,merged));
+ }
+ assert.throws(()=>C.makeBatch(parsed,catalog,{...meta,date:'2026-02-30'}));
+ assert.throws(()=>C.makeBatch(parsed,catalog,{...meta,date:'2099-01-01'}));
+ assert.throws(()=>C.makeBatch(parsed,catalog,{...meta,nurseryId:'unknown'}));
+});
+
+test('real catalog publication preview/write/repeat preserves every existing record and extends approved scope',()=>{
+ const dir=fs.mkdtempSync(join(os.tmpdir(),'demetra-import-'));
+ try{
+  for(const name of [...FILES,'data/rasadnici.json','index.html']){fs.mkdirSync(resolve(dir,name,'..'),{recursive:true});fs.copyFileSync(join(root,name),join(dir,name));}
+  const original=new Map(FILES.map(f=>[f,fs.readFileSync(join(dir,f),'utf8')]));
+  const batch=C.makeBatch(C.generic(rows).map(r=>({...r,sheet:'Offer',sheetIndex:0})),catalog,meta);
+  const preview=applyImport(dir,batch);assert.deepEqual(preview.added,{plants:1,offers:2});
+  for(const [file,value] of original)assert.equal(fs.readFileSync(join(dir,file),'utf8'),value);
+  const applied=applyImport(dir,batch,{write:true});assert.equal(applied.files.length,4);
+  const after=JSON.parse(fs.readFileSync(join(dir,'data/kataloske-stavke.json'),'utf8'));
+  assert.deepEqual(after.offers.slice(0,offers.offers.length),offers.offers);
+  assert.equal(after.offers.length,offers.offers.length+2);
+  assert.deepEqual(applyImport(dir,batch,{write:true}).files,[]);
+  const committed=FILES.map(f=>fs.readFileSync(join(dir,f),'utf8'));
+  const conflicting=structuredClone(batch);conflicting.offers[0].price=999;
+  assert.throws(()=>applyImport(dir,conflicting,{write:true}));
+  assert.deepEqual(FILES.map(f=>fs.readFileSync(join(dir,f),'utf8')),committed);
+ }finally{fs.rmSync(dir,{recursive:true,force:true});}
+});
+
+test('all 28 contact entries have dated evidence and unresolved suppliers have no autofilled email',()=>{
+ assert.equal(nurseries.nurseries.length,28);
+ let confirmed=0;
+ for(const n of nurseries.nurseries){const v=n.contactVerification;assert(v,n.id);assert.equal(v.checkedAt,'2026-12-17');assert(v.sourceUrls.length);assert(v.sourceUrls.every(u=>/^https?:\/\//.test(u)));assert.equal(v.deliveryTested,false);if(v.status==='verified_public_source'){assert.match(n.contact,/^[^\s@]+@[^\s@]+\.[^\s@]+$/);confirmed++;}else assert.equal(n.contact,'');}
+ assert.equal(confirmed,23);
+});

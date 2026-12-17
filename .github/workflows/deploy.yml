@@ -78,6 +78,12 @@ jobs:
       - name: Proveri PDF uvoz pre javne objave
         run: node --test scripts/tests/test_pdf_import.mjs
 
+      - name: Proveri Nabavku i Graph bez stvarnih mejlova
+        run: |
+          node --check assets/nabavka-import-ui.js
+          node --check assets/nabavka.js
+          node --test scripts/tests/test_nabavka_import.mjs server/graph/service.test.mjs
+
       # Full Chromium/OCR smoke test is retained for manually requested deep QA,
       # but does not block each normal content and CSS deployment.
       - name: Integraciona provera skeniranog PDF-a u Chromiumu
@@ -85,9 +91,11 @@ jobs:
         run: |
           python -m pip install --quiet reportlab pillow
           python scripts/tests/build_pdf_fixtures.py
+          python scripts/tests/build_nabavka_fixtures.py
           npm install --prefix "$RUNNER_TEMP/demetra-browser" --no-save --no-package-lock playwright@1.51.1
           "$RUNNER_TEMP/demetra-browser/node_modules/.bin/playwright" install --with-deps chromium
           PDF_PLAYWRIGHT_PATH="$RUNNER_TEMP/demetra-browser/node_modules/playwright" node scripts/tests/test_pdf_browser.mjs
+          PDF_PLAYWRIGHT_PATH="$RUNNER_TEMP/demetra-browser/node_modules/playwright" node scripts/tests/test_nabavka_browser.mjs
 
       - name: Proveri katalog i povezane fajlove
         run: |

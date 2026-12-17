@@ -1,0 +1,100 @@
+// Real Chromium, real XLSX/PDF/OCR, real UI + localStorage. No supplier emails or public writes.
+import assert from 'node:assert/strict';
+import {createServer} from 'node:http';
+import fs from 'node:fs';
+import {resolve,join,extname,sep} from 'node:path';
+import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url),root=resolve(import.meta.dirname,'../..');
+const option=name=>process.argv.find(a=>a.startsWith('--'+name+'='))?.slice(name.length+3);
+const {chromium}=require(option('playwright')||process.env.PDF_PLAYWRIGHT_PATH||'playwright');
+const X=require('../../assets/vendor/xlsx-0.20.3.full.min.js');
+const qa=resolve(option('qa')||process.env.DEMETRA_NABAVKA_QA||join(root,'work/nabavka-qa'));fs.mkdirSync(qa,{recursive:true});
+const mime={'.html':'text/html','.css':'text/css','.mjs':'text/javascript','.js':'text/javascript','.wasm':'application/wasm','.pdf':'application/pdf','.json':'application/json'};
+const server=createServer((req,res)=>{
+ try{const url=new URL(req.url,'http://localhost');const base=url.pathname.startsWith('/qa/')?qa:root;const path=resolve(base,'.'+(base===qa?url.pathname.slice(3):url.pathname));if(!path.startsWith(base+sep))throw Error('path');res.setHeader('Content-Type',mime[extname(path)]||'application/octet-stream');res.end(fs.readFileSync(path));}catch{res.statusCode=404;res.end();}
+});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+const executablePath=option('browser')||process.env.DEMETRA_CHROME_PATH;
+const browser=await chromium.launch({headless:true,...(executablePath?{executablePath}:{})});
+const page=await browser.newPage({acceptDownloads:true});
+const errors=[];page.on('pageerror',e=>{errors.push(e.message);console.error('Browser error:',e.message);});
+const origin='http://127.0.0.1:'+server.address().port;
+const ledgerKey='demetra-rb-index:nabavka-imports:v1';
+const report={};
+try{
+ await page.goto(origin+'/index.html');await page.waitForFunction(()=>document.getElementById('plant-search').getAttribute('aria-busy')===null);
+ assert.equal(await page.locator('#search-status').textContent(),'');
+ // Seed a request with genuine catalog identity, then use the visible production Export button.
+ await page.evaluate(async()=>{
+  const plants=await fetch('/data/biljke.json').then(r=>r.json()),offers=await fetch('/data/kataloske-stavke.json').then(r=>r.json());
+  const p=plants.plants.find(p=>p.latinName==='Acer campestre'),o=offers.offers.find(o=>o.plantId===p.id);
+  const item=window.DemetraQuoteCore.normalizeItem({plantId:p.id,offerId:o.id,latinName:p.latinName,quantity:'3',parameters:[['Tip sadnice','Standard'],['Visina sadnice','300 cm'],['Obim sadnice','18-20 cm']]});
+  localStorage.setItem('demetra-rb-index:nabavka:v1',JSON.stringify({items:[item],selected:['arbor'],contacts:{},history:[]}));
+ });
+ await page.reload();await page.waitForFunction(()=>document.getElementById('plant-search').getAttribute('aria-busy')===null);
+ await page.locator('#open-procurement').click();
+ assert.equal(await page.locator('#rfq-send').isDisabled(),true);
+ const download=page.waitForEvent('download');await page.locator('[data-rfq="export"]').click();
+ const file=await download;const requestPath=join(qa,file.suggestedFilename());await file.saveAs(requestPath);
+ const history=await page.evaluate(()=>JSON.parse(localStorage.getItem('demetra-rb-index:nabavka:v1')).history[0]);
+ const book=X.read(fs.readFileSync(requestPath),{type:'buffer'}),sheet=book.Sheets[book.SheetNames[0]];
+ assert.equal(sheet.H19?.v||'','');sheet.H19={t:'n',v:1};
+ const filled=X.write(book,{type:'buffer',bookType:'xlsx'});const filledPath=join(qa,'filled-response.xlsx');fs.writeFileSync(filledPath,filled);
+ await page.locator('#rfq-import-nursery').selectOption('arbor');await page.locator('#rfq-import-date').fill('2026-12-16');await page.locator('#rfq-import-request').selectOption(history.id);
+ await page.locator('#rfq-import-file').setInputFiles(filledPath);
+ await page.locator('[data-import-select]').waitFor();assert.equal(await page.locator('[data-import-select]').count(),1);
+ assert.equal(await page.locator('#rfq-import-apply').isDisabled(),true);
+ await page.locator('[data-import-select]').check();await page.locator('#rfq-import-confirm').check();await page.locator('#rfq-import-apply').click();
+ assert.match(await page.locator('#rfq-import-status').textContent(),/Sačuvano lokalno: 0 novih kartica i 1 cena/);
+ const first=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),ledgerKey);assert.equal(first.offers.length,1);assert.equal(first.offers[0].price,1);
+ await page.reload();await page.locator('#rfq-import-file').waitFor();
+ assert.equal(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).offers.length,ledgerKey),1);
+ await page.evaluate(id=>window.DemetraNavigation.openPlant(id),first.offers[0].plantId);
+ await page.locator('#plant-dialog[open]').waitFor();
+ assert(await page.locator('[data-offer-id="'+first.offers[0].id+'"]').count()>0,'Imported EUR 1 offer is available on the actual card');
+ await page.evaluate(()=>document.getElementById('plant-dialog').close());await page.locator('#open-procurement').click();
+ await page.locator('#rfq-import-nursery').selectOption('arbor');await page.locator('#rfq-import-date').fill('2026-12-16');await page.locator('#rfq-import-request').selectOption(history.id);
+ await page.locator('#rfq-import-file').setInputFiles(filledPath);await page.locator('[data-import-select]').waitFor();
+ assert.equal(await page.locator('[data-import-select]').isDisabled(),true);
+ report.xlsx={exported:true,filledAndImported:true,priceOneVisible:true,reload:true,duplicateBlocked:true};
+ // Formula cells are never treated as a trustworthy quoted amount.
+ sheet.H19={t:'n',v:75,f:'SUM(25,50)'};const formulaPath=join(qa,'formula.xlsx');fs.writeFileSync(formulaPath,X.write(book,{type:'buffer',bookType:'xlsx'}));
+ await page.locator('#rfq-import-file').setInputFiles(formulaPath);await page.waitForFunction(()=>document.getElementById('rfq-import-preview').textContent.includes('Formula'));
+ assert.equal(await page.locator('[data-import-select]').isDisabled(),true);report.formulaBlocked=true;
+ // Actual PDF.js and Tesseract, using the exact runtime installed for publication.
+ report.pdf=await page.evaluate(async()=>{
+  const result=[];
+  for(const name of ['offer-text.pdf','offer-scan.pdf']){
+   const blob=await fetch('/qa/'+name).then(r=>r.blob());
+   const parsed=await window.DemetraRfqDocuments.readDocument(new File([blob],name,{type:'application/pdf'}));
+   result.push({name,rows:parsed.rows.map(r=>({name:r.name,price:r.price,eligible:r.eligible,page:r.page,ocr:r.ocr,reason:r.reason}))});
+  }return result;
+ });
+ for(const pdf of report.pdf){assert(pdf.rows.some(r=>r.eligible&&r.price===12.5),JSON.stringify(pdf));}
+ assert.deepEqual(report.pdf[0].rows.filter(r=>r.eligible).map(r=>r.page),[1,2]);
+ assert(report.pdf[1].rows.some(r=>r.ocr));
+ await page.locator('#rfq-import-request').selectOption('');
+ await page.locator('#rfq-import-file').setInputFiles(join(qa,'offer-text.pdf'));await page.locator('[data-import-select]').first().waitFor();
+ await page.locator('[data-import-select]').first().check();await page.locator('#rfq-import-confirm').check();await page.locator('#rfq-import-apply').click();
+ assert.match(await page.locator('#rfq-import-status').textContent(),/1 novih kartica i 1 cena/);
+ assert.equal(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).offers.length,ledgerKey),2);
+ const newCard=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).plants[0].id,ledgerKey);
+ await page.evaluate(id=>window.DemetraNavigation.openPlant(id),newCard);await page.locator('#plant-dialog[open]').waitFor();
+ assert.match(await page.locator('#plant-dialog-content').textContent(),/Quercus testensis/);
+ await page.evaluate(()=>document.getElementById('plant-dialog').close());await page.locator('#open-procurement').click();
+ // Restore the downloadable ledger in a fresh browser context, then repeat safely.
+ const exported=page.waitForEvent('download');await page.locator('#rfq-import-backup').click();const backup=await exported;const backupPath=join(qa,'import-backup.json');await backup.saveAs(backupPath);
+ const second=await browser.newPage();await second.goto(origin+'/index.html#nabavka');await second.locator('#rfq-import-restore').waitFor();
+ await second.locator('#rfq-import-restore').setInputFiles(backupPath);await second.locator('#rfq-restore-confirm').waitFor();await second.locator('#rfq-restore-confirm').check();await second.locator('#rfq-restore-apply').click();
+ assert.equal(await second.evaluate(k=>JSON.parse(localStorage.getItem(k)).offers.length,ledgerKey),2);await second.close();
+ report.backupRestored=true;
+ // Failure to store must never create an in-memory phantom price.
+ await page.locator('#rfq-import-nursery').selectOption('arbor');await page.locator('#rfq-import-date').fill('2026-12-16');
+ await page.evaluate(()=>{window.originalSetItem=Storage.prototype.setItem;Storage.prototype.setItem=function(){throw new DOMException('quota','QuotaExceededError')};});
+ await page.locator('#rfq-import-file').setInputFiles(join(qa,'offer-scan.pdf'));await page.locator('[data-import-select]').first().waitFor();await page.locator('[data-import-select]').first().check();await page.locator('#rfq-import-confirm').check();await page.locator('#rfq-import-apply').click();
+ assert.equal(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).offers.length,ledgerKey),2);report.storageFailurePreserved=true;
+ await page.evaluate(()=>Storage.prototype.setItem=window.originalSetItem);
+ for(const width of [390,1440]){await page.setViewportSize({width,height:900});await page.screenshot({path:join(qa,'nabavka-'+width+'.png'),fullPage:true});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'viewport overflow '+width);}
+ assert.deepEqual(errors,[]);report.browserErrors=errors;
+ fs.writeFileSync(join(qa,'browser-report.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));
+}finally{await browser.close();await new Promise(r=>server.close(r));}

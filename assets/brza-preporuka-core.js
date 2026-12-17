@@ -540,7 +540,10 @@
   // source data in the repository for audit. A species with a valid variant stays.
   function validPurchasePrice(offer){
     const price=euroPrice(offer);
-    return Number.isFinite(price)&&price>0&&price!==1;
+    const confirmedRfq=offer.dataOrigin==='rasadnici-rfq-odgovor'&&
+      offer.sourceEvidence?.kind==='confirmed_supplier_document'&&
+      /^[a-f0-9]{64}$/.test(offer.sourceEvidence?.sourceSha256||'');
+    return Number.isFinite(price)&&price>0&&(price!==1||confirmedRfq);
   }
   function cleanCatalog(catalog){
     const offers=catalog.offers.filter(o=>validPurchasePrice(o)&&!['needs_review','superseded'].includes(o.recordStatus));
