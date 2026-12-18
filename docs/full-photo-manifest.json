@@ -6251,9 +6251,9 @@
       "matchLevel": "exact"
     },
     "plant-cercis-siliquastrum": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639733237.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/cercis-siliquastrum-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cercis-siliquastrum/",
       "matchedName": "Cercis siliquastrum",
       "identityEvidence": {
@@ -6263,17 +6263,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cercis siliquastrum",
       "latinName": "Cercis siliquastrum",
-      "image": "assets/biljke/reference-952228296faf5c302093ec32.jpg",
-      "sha256": "952228296faf5c302093ec326737570dfeb8a67151f895b9658cf55352ea6f3c",
-      "checkedAt": "2026-11-10T10:17:05Z",
-      "matchLevel": "exact",
-      "taxonKey": "cercis siliquastrum"
+      "image": "assets/biljke/reference-b75e4d8e39d3377b6b93d0d2.jpg",
+      "sha256": "b75e4d8e39d3377b6b93d0d28c0514c1612d813ff0e6b1a9fbb40ab0bd12aa1f",
+      "checkedAt": "2026-12-18T15:17:14Z",
+      "matchLevel": "exact"
     },
     "plant-cfbe4fb8f690dc": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/4649/Hydrangea-aspera-Macrophylla-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/535/hydrangea-aspera-macrophylla",
@@ -6285,17 +6285,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hydrangea aspera macrophylla",
       "latinName": "Hydrangea aspera 'Macrophylla'",
       "image": "assets/biljke/reference-32282cff45635c33af668175.jpg",
       "sha256": "32282cff45635c33af668175e1515c87b9dc90327da3fcc7ebfc1e4714d7a268",
-      "checkedAt": "2026-11-10T10:17:07Z",
-      "matchLevel": "exact",
-      "taxonKey": "hydrangea aspera macrophylla"
+      "checkedAt": "2026-12-18T15:17:06Z",
+      "matchLevel": "exact"
     },
     "plant-d2196554f65a34": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/10044/Viburnum-opulus-Compactum-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2578/viburnum-opulus-compactum",
@@ -6307,14 +6307,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "viburnum opulus compactum",
       "latinName": "Viburnum opulus 'Compactum'",
       "image": "assets/biljke/reference-151a9a4d1c29a54d3422e26b.jpg",
       "sha256": "151a9a4d1c29a54d3422e26bf0a6491aaac7b07ba79cb76b52a5e674011e66b1",
-      "checkedAt": "2026-11-10T10:17:13Z",
-      "matchLevel": "exact",
-      "taxonKey": "viburnum opulus compactum"
+      "checkedAt": "2026-12-18T15:17:08Z",
+      "matchLevel": "exact"
     },
     "plant-d22f43268706fa": {
       "plantId": "plant-d22f43268706fa",
@@ -6342,9 +6342,9 @@
       "matchLevel": "exact"
     },
     "plant-d27ee8a805459f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642695613.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/salix-babylonica.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/salix-babylonica/",
       "matchedName": "Salix babylonica",
       "identityEvidence": {
@@ -6354,19 +6354,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "salix babilonica",
       "latinName": "Salix babylonica",
-      "image": "assets/biljke/reference-1d8d9c32dc4b9c94ff733d0b.jpg",
-      "sha256": "1d8d9c32dc4b9c94ff733d0b973ac52853f68cb5fa9c5a337dce9dafcfbeb931",
-      "checkedAt": "2026-11-10T10:17:26Z",
-      "matchLevel": "exact",
-      "taxonKey": "salix babilonica"
+      "image": "assets/biljke/reference-6b3d3699a2e200ed59cd0e87.jpg",
+      "sha256": "6b3d3699a2e200ed59cd0e8737e8733567beb8520e4ade42652a6a5efc804457",
+      "checkedAt": "2026-12-18T15:17:23Z",
+      "matchLevel": "exact"
     },
     "plant-d32b3f49740cc5": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642070251-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/magnolia-x-soulangeana-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/magnolia-x-soulangeana/",
       "matchedName": "Magnolia x soulangeana",
       "identityEvidence": {
@@ -6376,19 +6376,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "magnolia x soulangeana",
       "latinName": "Magnolia x soulangeana",
-      "image": "assets/biljke/reference-d542da262eab84072dcada2e.jpg",
-      "sha256": "d542da262eab84072dcada2e6bcf1096ec0db21dd9d760732376ca755497b8b4",
-      "checkedAt": "2026-11-10T10:17:27Z",
-      "matchLevel": "exact",
-      "taxonKey": "magnolia x soulangeana"
+      "image": "assets/biljke/reference-ef418484d0b1cb5b3da7381f.jpg",
+      "sha256": "ef418484d0b1cb5b3da7381fd54fbb863e59e12c23bde8cd138f4b8cc3ead54a",
+      "checkedAt": "2026-12-18T15:17:26Z",
+      "matchLevel": "exact"
     },
     "plant-d33a9af081ce42": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640104164.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/cornus-stolonifera-flaviramea.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cornus-stolonifera-flaviramea/",
       "matchedName": "Cornus stolonifera 'Flaviramea'",
       "identityEvidence": {
@@ -6398,19 +6398,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cornus stolonifera flaviramea",
       "latinName": "Cornus stolonifera 'Flaviramea'",
-      "image": "assets/biljke/reference-dcdfcd1a3d6998abf2253c25.jpg",
-      "sha256": "dcdfcd1a3d6998abf2253c25501545a6a084cdd4d3d22285d14c107ee21c75c1",
-      "checkedAt": "2026-11-10T10:17:28Z",
-      "matchLevel": "exact",
-      "taxonKey": "cornus stolonifera flaviramea"
+      "image": "assets/biljke/reference-08f9358a9d6510ea6a33ddc9.jpg",
+      "sha256": "08f9358a9d6510ea6a33ddc9028cc7a7d29650da57df61eb7f6270b7ef894d71",
+      "checkedAt": "2026-12-18T15:17:26Z",
+      "matchLevel": "exact"
     },
     "plant-d40301463147e9": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1639417399.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-platanoides-royal-red.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-platanoides-royal-red/",
       "matchedName": "Acer platanoides 'Royal Red'",
       "identityEvidence": {
@@ -6420,17 +6420,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer platanoides royal red",
       "latinName": "Acer platanoides 'Royal Red'",
-      "image": "assets/biljke/reference-e40f070004650a1701ca8ce5.jpg",
-      "sha256": "e40f070004650a1701ca8ce5a6f74139ab290f05aec8ef55f7d4cf56c33e898e",
-      "checkedAt": "2026-11-10T10:17:29Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer platanoides royal red"
+      "image": "assets/biljke/reference-20ad7c778c41790c03ce2521.jpg",
+      "sha256": "20ad7c778c41790c03ce25210bfdabd9e2e0f648ef25e5be01999cfee10dc053",
+      "checkedAt": "2026-12-18T15:17:29Z",
+      "matchLevel": "exact"
     },
     "plant-d69ba2c451ed76": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/5227/Helictotrichon-sempervirens-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/734/helictotrichon-sempervirens",
@@ -6442,14 +6442,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "helictotrichon sempervirens",
       "latinName": "Helictotrichon sempervirens",
       "image": "assets/biljke/reference-2f178947071392507c4713c7.jpg",
       "sha256": "2f178947071392507c4713c7470c41896d4862a6c4d34dfae697eea8eae1195b",
-      "checkedAt": "2026-11-10T10:17:35Z",
-      "matchLevel": "exact",
-      "taxonKey": "helictotrichon sempervirens"
+      "checkedAt": "2026-12-18T15:17:25Z",
+      "matchLevel": "exact"
     },
     "plant-d6bc33f781049f": {
       "nurseryId": "volentis",
@@ -6484,7 +6484,7 @@
     "plant-d7147c29cd9c07": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640620295.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/euonymus-alatus.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/euonymus-alatus/",
       "matchedName": "Euonymus alatus",
       "identityEvidence": {
@@ -6494,17 +6494,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "euonymus alatus",
       "latinName": "Euonymus alatus",
-      "image": "assets/biljke/reference-e079b2064848292dc60b057b.jpg",
-      "sha256": "e079b2064848292dc60b057b6c61d26ce5e3d2a53c9a9fde47b2d81ee91abd9a",
-      "checkedAt": "2026-11-10T10:17:38Z",
-      "matchLevel": "exact",
-      "taxonKey": "euonymus alatus"
+      "image": "assets/biljke/reference-9efc07e43d2fdc1c03063906.jpg",
+      "sha256": "9efc07e43d2fdc1c03063906487fe87bf3a198878cf56ea3183d979f307a7296",
+      "checkedAt": "2026-12-18T15:17:33Z",
+      "matchLevel": "exact"
     },
     "plant-d75931aa1e87b7": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/5849/Acer-saccharinum-Laciniatum-Wieri-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/941/acer-saccharinum-laciniatum-wieri",
@@ -6516,17 +6516,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer saccharinum laciniatum wieri",
       "latinName": "Acer saccharinum 'Laciniatum Wieri'",
       "image": "assets/biljke/reference-27922d7cc51984211a536eb3.jpg",
       "sha256": "27922d7cc51984211a536eb30f0bcf11bc455812c10465f34f536d1e7bf4058e",
-      "checkedAt": "2026-11-10T10:17:40Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer saccharinum laciniatum wieri"
+      "checkedAt": "2026-12-18T15:17:28Z",
+      "matchLevel": "exact"
     },
     "plant-d9153e5bc9deca": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/14105/AstJapEur_BL_Astilbe_japonica_Europa_Japanische_Prachtspiere_Europa_Lorberg-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/452/astilbe-japonica-europa",
@@ -6538,17 +6538,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "astilbe japonica europa",
       "latinName": "Astilbe japonica 'Europa'",
       "image": "assets/biljke/reference-f20eeacedd5341cae3a8abbf.jpg",
       "sha256": "f20eeacedd5341cae3a8abbf5e2b2fb1e11e1681f30867a53e5e5388c51616ec",
-      "checkedAt": "2026-11-10T10:17:42Z",
-      "matchLevel": "exact",
-      "taxonKey": "astilbe japonica europa"
+      "checkedAt": "2026-12-18T15:17:28Z",
+      "matchLevel": "exact"
     },
     "plant-d9e2434bede7e4": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/14232/EpiyouRos_BL_Epimedium_youngianum_Roseum_Zierliche_Elfenblume_Roseum_Lorberg-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/373/epimedium-x-youngianum-roseum",
@@ -6560,19 +6560,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "epimedium x youngianum roseum",
       "latinName": "Epimedium x youngianum 'Roseum'",
       "image": "assets/biljke/reference-7c1ec9145103e7cc95010b85.jpg",
       "sha256": "7c1ec9145103e7cc95010b85f9be63d85f551b90340fadcb583c0db07b794627",
-      "checkedAt": "2026-11-10T10:17:43Z",
-      "matchLevel": "exact",
-      "taxonKey": "epimedium x youngianum roseum"
+      "checkedAt": "2026-12-18T15:17:31Z",
+      "matchLevel": "exact"
     },
     "plant-d9e71a558f3cb1": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640098588.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1662190204-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cornus-alba-elegantissima/",
       "matchedName": "Cornus alba 'Elegantissima'",
       "identityEvidence": {
@@ -6582,14 +6582,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cornus alba elegantissima",
       "latinName": "Cornus alba 'Elegantissima'",
-      "image": "assets/biljke/reference-b864e8a79093f5cc72216ea3.jpg",
-      "sha256": "b864e8a79093f5cc72216ea369abda1786def6c15a5a52104c3ba6a339d3645f",
-      "checkedAt": "2026-11-10T10:17:44Z",
-      "matchLevel": "exact",
-      "taxonKey": "cornus alba elegantissima"
+      "image": "assets/biljke/reference-daac6b17a8ccbd22471e1c71.jpg",
+      "sha256": "daac6b17a8ccbd22471e1c71193179b69522b1bb1d52dd76833b2ddcddce19ee",
+      "checkedAt": "2026-12-18T15:17:36Z",
+      "matchLevel": "exact"
     },
     "plant-da13581afa3d46": {
       "provider": "supplying_nursery",
@@ -6604,17 +6604,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "taxus baccata",
       "latinName": "Taxus baccata",
       "image": "assets/biljke/reference-72120922a2fc4378831e9256.jpg",
       "sha256": "72120922a2fc4378831e925664dea98b9b44de80029991c98c88eb3646191308",
-      "checkedAt": "2026-11-10T10:17:45Z",
-      "matchLevel": "exact",
-      "taxonKey": "taxus baccata"
+      "checkedAt": "2026-12-18T15:17:31Z",
+      "matchLevel": "exact"
     },
     "plant-da699c8718bcb2": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/5018/Juniperus-horizontalis-Glauca-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/662/juniperus-horizontalis-glauca",
@@ -6626,17 +6626,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "juniperus horizontalis glauca",
       "latinName": "Juniperus horizontalis 'Glauca'",
       "image": "assets/biljke/reference-8e44450a9e3e5f44ad7f0889.jpg",
       "sha256": "8e44450a9e3e5f44ad7f088921f0fe08e84798d7718a8a760e0272378724da37",
-      "checkedAt": "2026-11-10T10:17:46Z",
-      "matchLevel": "exact",
-      "taxonKey": "juniperus horizontalis glauca"
+      "checkedAt": "2026-12-18T15:17:31Z",
+      "matchLevel": "exact"
     },
     "plant-db4880291fcf31": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/3590/Carex-muskingumensis-Silberstreif-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/202/carex-muskingumensis",
@@ -6648,14 +6648,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "carex muskingumensis",
       "latinName": "Carex muskingumensis",
       "image": "assets/biljke/reference-5fdfb0fad89f759fdd2c2b6f.jpg",
       "sha256": "5fdfb0fad89f759fdd2c2b6fcf2cd12829acbb5c6b5f0f12d4ce8e70da34fb51",
-      "checkedAt": "2026-11-10T10:17:47Z",
-      "matchLevel": "exact",
-      "taxonKey": "carex muskingumensis"
+      "checkedAt": "2026-12-18T15:17:35Z",
+      "matchLevel": "exact"
     },
     "plant-dc12c2322be581": {
       "provider": "supplying_nursery",
@@ -6670,14 +6670,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "albizia julibrissin",
       "latinName": "Albizia julibrissin",
       "image": "assets/biljke/reference-8da432c976f3554048ff2317.jpg",
       "sha256": "8da432c976f3554048ff2317ebbcc0820b113ff00264458f771ee249ebacc54d",
-      "checkedAt": "2026-11-10T10:17:49Z",
-      "matchLevel": "exact",
-      "taxonKey": "albizia julibrissin"
+      "checkedAt": "2026-12-18T15:17:35Z",
+      "matchLevel": "exact"
     },
     "plant-dc277e6125caf5": {
       "provider": "supplying_nursery",
@@ -6692,17 +6692,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus cerasifera nigra",
       "latinName": "Prunus cerasifera nigra",
       "image": "assets/biljke/reference-92857bdf6f14b8880bf24503.jpg",
       "sha256": "92857bdf6f14b8880bf24503a36a089b35d733cda361954bca7098f3de3ecca0",
-      "checkedAt": "2026-11-10T10:17:50Z",
-      "matchLevel": "exact",
-      "taxonKey": "prunus cerasifera nigra"
+      "checkedAt": "2026-12-18T15:17:35Z",
+      "matchLevel": "exact"
     },
     "plant-dc6a3535906068": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/4417/Amelanchier-arborea-Robin-Hill-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/480/amelanchier-arborea-robin-hill",
@@ -6714,14 +6714,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "amelanchier arborea robin hill",
       "latinName": "Amelanchier arborea 'Robin Hill'",
       "image": "assets/biljke/reference-1ebead6ac047f80842005084.jpg",
       "sha256": "1ebead6ac047f808420050848d60258c877c72458384ae41c396144399eb6e34",
-      "checkedAt": "2026-11-10T10:17:51Z",
-      "matchLevel": "exact",
-      "taxonKey": "amelanchier arborea robin hill"
+      "checkedAt": "2026-12-18T15:17:36Z",
+      "matchLevel": "exact"
     },
     "plant-dc8a08ac87d62f": {
       "provider": "other_catalogue_nursery",
@@ -8578,37 +8578,26 @@
       ]
     },
     "plant-483b4280162863": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642695613.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/salix-babylonica.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/salix-babylonica/",
       "matchedName": "Salix babylonica",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Salix babylonica"
+        "canonicalName": "Salix babilonica"
       },
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
-      "latinName": "Salix babilonica",
-      "image": "assets/biljke/reference-1d8d9c32dc4b9c94ff733d0b.jpg",
-      "sha256": "1d8d9c32dc4b9c94ff733d0b973ac52853f68cb5fa9c5a337dce9dafcfbeb931",
-      "checkedAt": "2026-11-10T10:17:26Z",
-      "matchLevel": "exact",
       "taxonKey": "salix babilonica",
-      "sharedFromPlantId": "plant-d27ee8a805459f",
-      "synonymEvidence": [
-        {
-          "name": "Salix babylonica",
-          "evidenceUrls": [
-            "https://innocentiemangonipiante.it/en/salix-babylonica/"
-          ],
-          "targetPlantId": "plant-d27ee8a805459f",
-          "review": "scoped spelling correction; full cultivar retained"
-        }
-      ]
+      "latinName": "Salix babilonica",
+      "image": "assets/biljke/reference-6b3d3699a2e200ed59cd0e87.jpg",
+      "sha256": "6b3d3699a2e200ed59cd0e8737e8733567beb8520e4ade42652a6a5efc804457",
+      "checkedAt": "2026-12-18T15:17:22Z",
+      "matchLevel": "exact"
     },
     "plant-eceb6507153902": {
       "nurseryId": "volentis",
