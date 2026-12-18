@@ -21,7 +21,7 @@ async function readDocument(file,request,onProgress=()=>{},signal,revisionContex
   const pages=[];
   await extractPdfRows(bytes,{signal,onProgress,onPage:p=>pages.push(p)});
   if(revisionContext?.nurseryId==='lorberg'){
-   const {extractLorbergBristol,previewLorbergRevision}=await import('./nabavka-revision.mjs?v=20261217-1');
+   const {extractLorbergBristol,previewLorbergRevision}=await import('./nabavka-revision.mjs?v=20261218-1');
    const quote=extractLorbergBristol(pages,revisionContext.date);
    if(quote)return {rows:[],warnings,hash,fileName:file.name,extension,revision:{quote,decisions:previewLorbergRevision(quote,revisionContext.catalog)}};
   }
@@ -135,9 +135,10 @@ function create(config){
  function renderRevision(){
   const {quote,decisions}=preview.revision;
   const counts=new Map();for(const d of decisions)counts.set(d.classification,(counts.get(d.classification)||0)+1);
+  const firstOffer=decisions[0]?.firstOffer===true;
   const labels=[...counts].map(([key,n])=>n+' · '+(revisionLabels[key]||key)).join(' | ');
   const rows=decisions.filter(d=>d.classification!=='unchanged');
-  el('rfq-import-preview').innerHTML='<h3>Lorberg '+escape(quote.quoteNumber)+' · poređenje verzija</h3><p>'+escape(labels)+'</p>'+
+  el('rfq-import-preview').innerHTML='<h3>Lorberg '+escape(quote.quoteNumber)+(firstOffer?' · Prva ponuda — nema prethodne verzije':' · poređenje verzija')+'</h3><p>'+escape(labels)+'</p>'+
    '<p>Samo pregled. Alternative ne zamenjuju tražene stavke. Izostavljeni red nije dokaz o dostupnosti. Cene u katalogu nisu menjane.</p>'+
    '<div class="rfq-table-wrap"><table class="rfq-table"><thead><tr><th>Pozicija</th><th>Biljka / specifikacija</th><th>Prethodna / nova cena (EUR)</th><th>Ishod</th><th>INDEX</th></tr></thead><tbody>'+
    rows.map(d=>{const r=d.incoming||d.previous;return '<tr><td>'+escape(d.position)+(d.incoming?.page?' · PDF '+escape(d.incoming.page):'')+'</td><td><strong>'+escape(r?.name)+'</strong><small class="rfq-import-spec">'+escape(r?.spec)+'</small></td><td>'+escape(d.previous?.price??'—')+' / '+escape(d.incoming?.price??'—')+'</td><td>'+escape(revisionLabels[d.classification]||d.classification)+(d.reason?'<small class="rfq-import-spec">'+escape(revisionReasons[d.reason]||d.reason)+'</small>':'')+'</td><td>'+cardLink(d.existingPlantId)+'</td></tr>';}).join('')+'</tbody></table></div>';
@@ -154,7 +155,7 @@ function create(config){
   try{
    const catalog=config.getCatalog();
    const result=await readDocument(file,request,status,controller.signal,{nurseryId,date,catalog});if(token!==generation)return;
-   if(result.revision){preview={...result,meta:{date,nurseryId,requestId}};renderPreview();status('Poređenje je spremno. Ništa nije upisano.');return;}
+   if(result.revision){preview={...result,meta:{date,nurseryId,requestId}};renderPreview();status(result.revision.decisions[0]?.firstOffer?'Pregled prve ponude je spreman. Ništa nije upisano.':'Poređenje je spremno. Ništa nije upisano.');return;}
    const existing=new Set(catalog.offers.filter(o=>o.sourceEvidence).map(o=>Core.sourceKey(o.sourceEvidence,o.nurseryId)));
    for(const r of result.rows){
     const key=Core.sourceKey({sourceSha256:result.hash,sheetIndex:r.sheetIndex,row:r.row},nurseryId);
