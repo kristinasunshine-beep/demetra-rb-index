@@ -5833,7 +5833,7 @@
       "matchLevel": "exact"
     },
     "plant-c359ac3598d2df": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640100595.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cornus-florida-cherokee-chief/",
@@ -5845,19 +5845,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cornus florida cherokee chief",
       "latinName": "Cornus florida 'Cherokee Chief'",
       "image": "assets/biljke/reference-564511113e9e9ca3303deff2.jpg",
       "sha256": "564511113e9e9ca3303deff2d0b96ca9edb898246cc7e14a38007e3f656a60a4",
-      "checkedAt": "2026-11-10T10:16:05Z",
-      "matchLevel": "exact",
-      "taxonKey": "cornus florida cherokee chief"
+      "checkedAt": "2026-12-18T05:48:27Z",
+      "matchLevel": "exact"
     },
     "plant-c442e96076f1f5": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639419555-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-rubrum-red-sunset.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-rubrum-red-sunset/",
       "matchedName": "Acer rubrum 'Red Sunset'",
       "identityEvidence": {
@@ -5867,17 +5867,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer rubrum red sunset",
       "latinName": "Acer rubrum 'Red Sunset'",
-      "image": "assets/biljke/reference-861f637977cf458bf7711452.jpg",
-      "sha256": "861f637977cf458bf771145266bb8bfe6f6e240b8134396d6b2b1ace1c2e854f",
-      "checkedAt": "2026-11-10T10:16:10Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer rubrum red sunset"
+      "image": "assets/biljke/reference-232573641c0176fd9bd25cfd.jpg",
+      "sha256": "232573641c0176fd9bd25cfdd5924f4b4b88fd914728c3768a7fecd08822f6a2",
+      "checkedAt": "2026-12-18T05:48:29Z",
+      "matchLevel": "exact"
     },
     "plant-c5bfa414e6300e": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/9781/Molinia-arundinacea-Karl-Foerster-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2490/molinia-arundinacea-karl-foerster",
@@ -5889,19 +5889,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "molinia arundinacea karl foerster",
       "latinName": "Molinia arundinacea 'Karl Foerster'",
       "image": "assets/biljke/reference-c736dade107b4ad1c9b41c17.jpg",
       "sha256": "c736dade107b4ad1c9b41c17d164c4082c6547dafcd060df3816bee4e69b3566",
-      "checkedAt": "2026-11-10T10:16:16Z",
-      "matchLevel": "exact",
-      "taxonKey": "molinia arundinacea karl foerster"
+      "checkedAt": "2026-12-18T05:48:26Z",
+      "matchLevel": "exact"
     },
     "plant-c5c515ab916b60": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1645175274.jpeg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/castanea-sativa.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/castanea-sativa/",
       "matchedName": "Castanea sativa",
       "identityEvidence": {
@@ -5911,19 +5911,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "castanea sativa",
       "latinName": "Castanea sativa",
-      "image": "assets/biljke/reference-72d8c5d7289052bac3af84fb.jpg",
-      "sha256": "72d8c5d7289052bac3af84fbf64cca461770da5716fa4ed6017435ab5843d36c",
-      "checkedAt": "2026-11-10T10:16:19Z",
-      "matchLevel": "exact",
-      "taxonKey": "castanea sativa"
+      "image": "assets/biljke/reference-96a9a68a48ef7d5d2c21ac6b.jpg",
+      "sha256": "96a9a68a48ef7d5d2c21ac6ba9a358855d24efd0b4daa0c8dee89cd434d67362",
+      "checkedAt": "2026-12-18T05:48:35Z",
+      "matchLevel": "exact"
     },
     "plant-c6a3843c6983ac": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642155663.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/parrotia-persica-vanessa.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/parrotia-persica-vanessa/",
       "matchedName": "Parrotia persica 'Vanessa'",
       "identityEvidence": {
@@ -5933,17 +5933,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "parrotia persica vanessa",
       "latinName": "Parrotia persica 'Vanessa'",
-      "image": "assets/biljke/reference-328bde3bc6a5b26cf2734564.jpg",
-      "sha256": "328bde3bc6a5b26cf27345640db3c2dfc44e7100b11c677dc27e24ccb83dcb13",
-      "checkedAt": "2026-11-10T10:16:21Z",
-      "matchLevel": "exact",
-      "taxonKey": "parrotia persica vanessa"
+      "image": "assets/biljke/reference-1bee1e92284d0f2cf4bb600d.jpg",
+      "sha256": "1bee1e92284d0f2cf4bb600d6f207f91d4f9a52f0d3d23b0f254b69a7f2454be",
+      "checkedAt": "2026-12-18T05:48:37Z",
+      "matchLevel": "exact"
     },
     "plant-c70544f5f8cf54": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/3409/Crataegus-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/137/crataegus-laevigata",
@@ -5955,17 +5955,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "crataegus laevigata",
       "latinName": "Crataegus laevigata",
       "image": "assets/biljke/reference-889c9cad2c908023aef8c46e.jpg",
       "sha256": "889c9cad2c908023aef8c46ef7101ba5e06223e6f3046d7a7ec372a39733e1b2",
-      "checkedAt": "2026-11-10T10:16:22Z",
-      "matchLevel": "exact",
-      "taxonKey": "crataegus laevigata"
+      "checkedAt": "2026-12-18T05:48:30Z",
+      "matchLevel": "exact"
     },
     "plant-c72f83a9e95c28": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1639665026-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/euonymus-japonicus-green-spire/",
@@ -5977,14 +5977,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "euonymus japonicus green spire",
       "latinName": "Euonymus japonicus 'Green Spire'",
       "image": "assets/biljke/reference-28699d5f7519c3f0e32c5780.jpg",
       "sha256": "28699d5f7519c3f0e32c5780582b18cdcff8399854c1659fed130f2f314db2f7",
-      "checkedAt": "2026-11-10T10:16:24Z",
-      "matchLevel": "exact",
-      "taxonKey": "euonymus japonicus green spire"
+      "checkedAt": "2026-12-18T05:48:41Z",
+      "matchLevel": "exact"
     },
     "plant-c76014c0be2fb8": {
       "provider": "supplying_nursery",
@@ -5999,19 +5999,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pyrus calleryana chanticleer",
       "latinName": "Pyrus calleryana 'Chanticleer'",
       "image": "assets/biljke/reference-5237398d752aae8df8f81e71.jpg",
       "sha256": "5237398d752aae8df8f81e717353cfed1f8d4d8674f5c193c99fc00e627a352d",
-      "checkedAt": "2026-11-10T10:16:25Z",
-      "matchLevel": "exact",
-      "taxonKey": "pyrus calleryana chanticleer"
+      "checkedAt": "2026-12-18T05:48:32Z",
+      "matchLevel": "exact"
     },
     "plant-c780fe1ca2ecb2": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642777915.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/zelkova-serrata-green-vase.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/zelkova-serrata-green-vase/",
       "matchedName": "Zelkova serrata 'Green Vase'",
       "identityEvidence": {
@@ -6021,19 +6021,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "zelkova serrata green vase",
       "latinName": "Zelkova serrata 'Green Vase'",
-      "image": "assets/biljke/reference-c9d679f7f8f1c946b44dd400.jpg",
-      "sha256": "c9d679f7f8f1c946b44dd400cf9ef9a8124f6062176244ebe2ad67dd2604e534",
-      "checkedAt": "2026-11-10T10:16:26Z",
-      "matchLevel": "exact",
-      "taxonKey": "zelkova serrata green vase"
+      "image": "assets/biljke/reference-eb099ff465ee8341618e7db9.jpg",
+      "sha256": "eb099ff465ee8341618e7db945de8e16ff9850fde2b11fe461eea809dcc1ff71",
+      "checkedAt": "2026-12-18T05:48:44Z",
+      "matchLevel": "exact"
     },
     "plant-c8fcd44cf2573a": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640254110-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/corylus-maxima-purpurea.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/corylus-maxima-purpurea/",
       "matchedName": "Corylus maxima 'Purpurea'",
       "identityEvidence": {
@@ -6043,14 +6043,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "corylus maxima purpurea",
       "latinName": "Corylus maxima 'Purpurea'",
-      "image": "assets/biljke/reference-5e0128f477d1cfc8545850ca.jpg",
-      "sha256": "5e0128f477d1cfc8545850ca067c1a48ee6e14ce7d7238f453f2c6874ac1c3c9",
-      "checkedAt": "2026-11-10T10:16:28Z",
-      "matchLevel": "exact",
-      "taxonKey": "corylus maxima purpurea"
+      "image": "assets/biljke/reference-bf3ce3436da804257ebab178.jpg",
+      "sha256": "bf3ce3436da804257ebab17863f2ad580ded4aeb63e0ce28bba068378fb33cb0",
+      "checkedAt": "2026-12-18T05:48:48Z",
+      "matchLevel": "exact"
     },
     "plant-carpinus-betulus": {
       "provider": "supplying_nursery",
@@ -6065,17 +6065,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "carpinus betulus",
       "latinName": "Carpinus betulus",
       "image": "assets/biljke/reference-ec07eb4bee55b62396fab126.jpg",
       "sha256": "ec07eb4bee55b62396fab126c8b99ab0b8635a277a89fb51e5f04c3865146ff6",
-      "checkedAt": "2026-11-10T10:16:35Z",
-      "matchLevel": "exact",
-      "taxonKey": "carpinus betulus"
+      "checkedAt": "2026-12-18T05:48:40Z",
+      "matchLevel": "exact"
     },
     "plant-cb420bd8b9bff3": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/9170/Magnolia-liliiflora-Susan-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/de-de/magnolia-susan",
@@ -6087,17 +6087,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "magnolia susan",
       "latinName": "Magnolia 'Susan'",
       "image": "assets/biljke/reference-bd7eb2defc97c4d644a62713.jpg",
       "sha256": "bd7eb2defc97c4d644a62713f2ae4f3994a61862c8b937d424624dbaf2541522",
-      "checkedAt": "2026-11-10T10:16:39Z",
-      "matchLevel": "exact",
-      "taxonKey": "magnolia susan"
+      "checkedAt": "2026-12-18T05:48:39Z",
+      "matchLevel": "exact"
     },
     "plant-cbae7f1448bf7c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/12315/Liriope-muscari-Moneymaker-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2825/liriope-muscari-moneymaker",
@@ -6109,19 +6109,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "liriope muscari moneymaker",
       "latinName": "Liriope muscari 'Moneymaker'",
       "image": "assets/biljke/reference-9ad2604f786511bb7402b342.jpg",
       "sha256": "9ad2604f786511bb7402b34209f3cdbedc23442d984a512e614e9e515846b2cb",
-      "checkedAt": "2026-11-10T10:16:42Z",
-      "matchLevel": "exact",
-      "taxonKey": "liriope muscari moneymaker"
+      "checkedAt": "2026-12-18T05:48:42Z",
+      "matchLevel": "exact"
     },
     "plant-cc38ba5d6266ed": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642171998.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/pinus-mugo-mops.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/pinus-mugo-mops/",
       "matchedName": "Pinus mugo 'Mops'",
       "identityEvidence": {
@@ -6131,17 +6131,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pinus mugo mops",
       "latinName": "Pinus mugo 'Mops'",
-      "image": "assets/biljke/reference-02996e31bcc71d76955b5985.jpg",
-      "sha256": "02996e31bcc71d76955b5985b06a12bb6ce906ae441937d428241a5998922bcd",
-      "checkedAt": "2026-11-10T10:16:46Z",
-      "matchLevel": "exact",
-      "taxonKey": "pinus mugo mops"
+      "image": "assets/biljke/reference-016855d3b410cbea462b4027.jpg",
+      "sha256": "016855d3b410cbea462b4027a77dbe2897e98f07894d6de39da022b944beb8f6",
+      "checkedAt": "2026-12-18T05:48:50Z",
+      "matchLevel": "exact"
     },
     "plant-cca43d8f0f411f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/14411/Veronicastrum-virginicum-Pink-Glow-Bild_Nr-193941-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2882/veronicastrum-virginicum-pink-glow",
@@ -6153,19 +6153,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "veronicastrum virginicum pink glow",
       "latinName": "Veronicastrum virginicum 'Pink Glow'",
       "image": "assets/biljke/reference-df0e772ed873a23de7ca3edc.jpg",
       "sha256": "df0e772ed873a23de7ca3edc886b4994857d023f5a7231b6d9335bd78f2eb1ec",
-      "checkedAt": "2026-11-10T10:16:47Z",
-      "matchLevel": "exact",
-      "taxonKey": "veronicastrum virginicum pink glow"
+      "checkedAt": "2026-12-18T05:48:43Z",
+      "matchLevel": "exact"
     },
     "plant-cd7931ce209e95": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639150869.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-x-freemanii-autumn-blaze-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-x-freemanii-autumn-blaze/",
       "matchedName": "Acer x freemanii 'Autumn Blaze'",
       "identityEvidence": {
@@ -6175,17 +6175,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer freemanii jeffersred",
       "latinName": "Acer x freemanii 'Autumn Blaze'",
-      "image": "assets/biljke/reference-ae93ce0693527264bc9f18e8.jpg",
-      "sha256": "ae93ce0693527264bc9f18e84f1d88129da8116a67e864f7983d4d2c02dad9d0",
-      "checkedAt": "2026-11-10T10:16:50Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer freemanii jeffersred"
+      "image": "assets/biljke/reference-215519c57a5fdb28619584e5.jpg",
+      "sha256": "215519c57a5fdb28619584e5f0d84ec552f25086afe968c55cf59a94247e2fa9",
+      "checkedAt": "2026-12-18T05:48:54Z",
+      "matchLevel": "exact"
     },
     "plant-ce1d1852eac338": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/8162/Paeonia-officinalis-Rubra-Plena-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1892/paeonia-officinalis-rubra-plena",
@@ -6197,17 +6197,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "paeonia officinalis rubra plena",
       "latinName": "Paeonia officinalis 'Rubra Plena'",
       "image": "assets/biljke/reference-7476dfdcd214a16ddf2014e9.jpg",
       "sha256": "7476dfdcd214a16ddf2014e97066624866b48bf5df1a083fed439fce7a592a8e",
-      "checkedAt": "2026-11-10T10:16:51Z",
-      "matchLevel": "exact",
-      "taxonKey": "paeonia officinalis rubra plena"
+      "checkedAt": "2026-12-18T05:48:46Z",
+      "matchLevel": "exact"
     },
     "plant-cea8a5fee268c2": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643278577.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/allium-giganteum/",
@@ -6219,14 +6219,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "allium giganteum",
       "latinName": "Allium giganteum",
       "image": "assets/biljke/reference-6eae80b916800ba48a28b29c.jpg",
       "sha256": "6eae80b916800ba48a28b29c4bb69ecb644576259f4d3925ae9a2434808e30b7",
-      "checkedAt": "2026-11-10T10:17:00Z",
-      "matchLevel": "exact",
-      "taxonKey": "allium giganteum"
+      "checkedAt": "2026-12-18T05:48:55Z",
+      "matchLevel": "exact"
     },
     "plant-celtis-australis": {
       "provider": "supplying_nursery",
@@ -6241,14 +6241,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "celtis australis",
       "latinName": "Celtis australis",
       "image": "assets/biljke/reference-9bef4bb3e4e2315844427a34.jpg",
       "sha256": "9bef4bb3e4e2315844427a34ca2262428b8ad8e45cebd75d312eadebcdc5f22e",
-      "checkedAt": "2026-11-10T10:17:02Z",
-      "matchLevel": "exact",
-      "taxonKey": "celtis australis"
+      "checkedAt": "2026-12-18T05:48:49Z",
+      "matchLevel": "exact"
     },
     "plant-cercis-siliquastrum": {
       "provider": "other_catalogue_nursery",
@@ -8273,34 +8273,24 @@
     "plant-3af4f8935b363e": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639150869.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-x-freemanii-autumn-blaze-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-x-freemanii-autumn-blaze/",
       "matchedName": "Acer x freemanii 'Autumn Blaze'",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Acer x freemanii 'Autumn Blaze'"
+        "canonicalName": "Acer freemanii Jeffersred"
       },
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
-      "latinName": "Acer freemanii Jeffersred",
-      "image": "assets/biljke/reference-ae93ce0693527264bc9f18e8.jpg",
-      "sha256": "ae93ce0693527264bc9f18e84f1d88129da8116a67e864f7983d4d2c02dad9d0",
-      "checkedAt": "2026-11-10T10:16:50Z",
-      "matchLevel": "exact",
       "taxonKey": "acer freemanii jeffersred",
-      "sharedFromPlantId": "plant-cd7931ce209e95",
-      "synonymEvidence": [
-        {
-          "name": "Acer x freemanii 'Autumn Blaze'",
-          "evidenceUrls": [
-            "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=255063"
-          ],
-          "targetPlantId": "plant-cd7931ce209e95"
-        }
-      ]
+      "latinName": "Acer freemanii Jeffersred",
+      "image": "assets/biljke/reference-215519c57a5fdb28619584e5.jpg",
+      "sha256": "215519c57a5fdb28619584e5f0d84ec552f25086afe968c55cf59a94247e2fa9",
+      "checkedAt": "2026-12-18T05:48:53Z",
+      "matchLevel": "exact"
     },
     "plant-c4098de94f77ea": {
       "provider": "supplying_nursery",
