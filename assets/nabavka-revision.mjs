@@ -94,9 +94,8 @@ export function extractLorbergBristol(pages,selectedDate) {
 export function previewLorbergRevision(incoming,catalog) {
  const matches=catalog.offers.filter(o=>o.nurseryId==='lorberg'&&dateOk(o.sourceDate)&&o.sourceDate<=incoming.date&&str(o.sourceEvidence?.sourceFile).toLowerCase()==='angebot-nr '+incoming.quoteNumber+'.pdf'&&str(o.sourceEvidence?.row));
  const date=matches.map(o=>o.sourceDate).sort().at(-1);
- if(!date)throw Error('Nema evidentirane ranije verzije ove Lorberg ponude za poređenje.');
  const newByPosition=new Map(incoming.rows.map(r=>[r.position,r]));
- const previous={...incoming,date,rows:matches.filter(o=>o.sourceDate===date).map(o=>{
+ const previous={...incoming,date:date??incoming.date,rows:matches.filter(o=>o.sourceDate===date).map(o=>{
   const position=str(o.sourceEvidence.row),next=newByPosition.get(position);
   const alternative=position.includes('.')||next?.kind==='alternative';
   return {position,quantity:Number(String(o.availability??'').match(/Ponuđeno\s+(\d+)/i)?.[1]),unit:'piece',currency:o.currency,price:o.price,kind:alternative?'alternative':'exact',alternativeFor:alternative&&position.includes('.')?position.split('.')[0]:'',name:o.sourceEvidence.offeredName,spec:o.specification,plantId:o.plantId};
@@ -109,6 +108,6 @@ export function previewLorbergRevision(incoming,catalog) {
  const prev=new Map(previous.rows.map(r=>[r.position,r]));
  return decisions.map(d=>{
   const next=orig.get(d.position), prior=prev.get(d.position),link=next?plants.get(lnorm(next.name)):prior?.plantId;
-  return {...d,incoming:next??null,previous:prior??null,existingPlantId:link??null};
+  return {...d,incoming:next??null,previous:prior??null,existingPlantId:link??null,firstOffer:!date};
  });
 }
