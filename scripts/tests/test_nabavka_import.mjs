@@ -144,3 +144,17 @@ test('Lorberg PDF text preview links plant records but cannot mutate offers',()=
  assert.deepEqual(results.map(r=>[r.classification,r.existingPlantId]),[['unchanged','plant-maple'],['new-alternative','plant-maple']]);
  assert.equal(JSON.stringify(catalog),before);
 });
+
+test('first Lorberg offer finds cards without comparing unrelated offer numbers',()=>{
+ const line={position:'10',name:'Acer campestre',spec:'Sol 20-25',quantity:2,price:45,currency:'EUR',kind:'exact',unit:'piece'};
+ const incoming={date:'2026-12-18',quoteNumber:'999999',projectKey:'bristol-park',nurseryId:'lorberg',rows:[line,{...line,position:'10.1',kind:'alternative',alternativeFor:'10',spec:'Sol 25-30'},{...line,position:'11',name:'Tilia cordata'},{...line,position:'12',currency:'CHF'}]};
+ const unrelated={nurseryId:'lorberg',sourceDate:'2026-12-03',sourceEvidence:{sourceFile:'Angebot-Nr 332807.pdf',row:'10',offeredName:line.name},plantId:'maple',price:45,currency:'EUR',specification:line.spec,availability:'Ponuđeno 2 kom'};
+ for(const offers of [[],[unrelated]]){
+  const catalog={offers,plants:[{id:'maple',latinName:line.name}]};
+  const before=JSON.stringify(catalog);
+  assert.deepEqual(previewLorbergRevision(incoming,catalog).map(x=>[x.classification,x.existingPlantId,x.firstOffer]),[
+   ['new-exact','maple',true],['new-alternative','maple',true],['new-exact',null,true],['review','maple',true]
+  ]);
+  assert.equal(JSON.stringify(catalog),before);
+ }
+});
