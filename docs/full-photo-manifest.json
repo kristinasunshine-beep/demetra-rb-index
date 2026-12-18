@@ -6724,7 +6724,7 @@
       "matchLevel": "exact"
     },
     "plant-dc8a08ac87d62f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/Prunus-laurocerasus-3.5-4.0m-umbrella-2.webp",
       "sourceUrl": "https://smitsbv.nl/producten/prunus-laurocerasus/",
@@ -6736,17 +6736,17 @@
       "imageHosts": [
         "smitsbv.nl"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus laurocerasus",
       "latinName": "Prunus laurocerasus",
       "image": "assets/biljke/reference-86e4ed2277eac4438659bfd1.jpg",
       "sha256": "86e4ed2277eac4438659bfd1f59f8f65bff5fe61008ad65b7f4c6f1257ea268f",
-      "checkedAt": "2026-11-10T10:17:53Z",
-      "matchLevel": "exact",
-      "taxonKey": "prunus laurocerasus"
+      "checkedAt": "2026-12-18T20:48:07Z",
+      "matchLevel": "exact"
     },
     "plant-ddde23d8c4c7c9": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/8349/Sorbus-Dodong-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1955/sorbus-dodong",
@@ -6758,19 +6758,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "sorbus dodong",
       "latinName": "Sorbus 'Dodong'",
       "image": "assets/biljke/reference-00f0503d3210e480ef4a8b1c.jpg",
       "sha256": "00f0503d3210e480ef4a8b1c0f6a6f2490694e218992c68588cf8dd0af6fa459",
-      "checkedAt": "2026-11-10T10:17:55Z",
-      "matchLevel": "exact",
-      "taxonKey": "sorbus dodong"
+      "checkedAt": "2026-12-18T20:48:10Z",
+      "matchLevel": "exact"
     },
     "plant-dedd338dd3e783": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642172117.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/pinus-mugo-mughus-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/pinus-mugo-mughus/",
       "matchedName": "Pinus mugo 'Mughus'",
       "identityEvidence": {
@@ -6780,19 +6780,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pinus mugo mughus",
       "latinName": "Pinus mugo 'Mughus'",
-      "image": "assets/biljke/reference-476cd07611f8650c03521ead.jpg",
-      "sha256": "476cd07611f8650c03521ead767f46699d46459bb050510021021ce7b039698f",
-      "checkedAt": "2026-11-10T10:17:58Z",
-      "matchLevel": "exact",
-      "taxonKey": "pinus mugo mughus"
+      "image": "assets/biljke/reference-6e08b0968141cae74fc8f3c2.jpg",
+      "sha256": "6e08b0968141cae74fc8f3c2312338b05779d989dae2e993a68e6be16e2cce9a",
+      "checkedAt": "2026-12-18T20:48:13Z",
+      "matchLevel": "exact"
     },
     "plant-df2019301341a0": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1694609868-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/juglans-nigra.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/juglans-nigra/",
       "matchedName": "Juglans nigra",
       "identityEvidence": {
@@ -6802,17 +6802,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "juglans nigra",
       "latinName": "Juglans nigra",
-      "image": "assets/biljke/reference-d0ed704fd1b02aaf65990d28.jpg",
-      "sha256": "d0ed704fd1b02aaf65990d282b02e209f423bd14aee2a141531ce596fabbe38a",
-      "checkedAt": "2026-11-10T10:18:07Z",
-      "matchLevel": "exact",
-      "taxonKey": "juglans nigra"
+      "image": "assets/biljke/reference-eb9e2dafc99bcc4097c662ba.jpg",
+      "sha256": "eb9e2dafc99bcc4097c662ba8c7dfe09547bc002513c4705feca661dd5ae7e72",
+      "checkedAt": "2026-12-18T20:48:15Z",
+      "matchLevel": "exact"
     },
     "plant-df37dcb5c3253a": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/8103/Salix-alba-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1890/salix-alba-liempde",
@@ -6824,17 +6824,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "salix alba liempde",
       "latinName": "Salix alba Liempde",
       "image": "assets/biljke/reference-789504c9df2a75abf047b454.jpg",
       "sha256": "789504c9df2a75abf047b454e40e97afe3e491e7433864711721e13bc6719a12",
-      "checkedAt": "2026-11-10T10:18:11Z",
-      "matchLevel": "exact",
-      "taxonKey": "salix alba liempde"
+      "checkedAt": "2026-12-18T20:48:14Z",
+      "matchLevel": "exact"
     },
     "plant-dff5ea909b1ae3": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/6280/Cotinus-coggygria-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1092/cotinus-coggygria",
@@ -6846,14 +6846,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cotinus coggygria",
       "latinName": "Cotinus coggygria",
       "image": "assets/biljke/reference-32927774d3ff518729c42beb.jpg",
       "sha256": "32927774d3ff518729c42beb4501931581153ccea534ffab91ffb1d1f1b4efc4",
-      "checkedAt": "2026-11-10T10:18:15Z",
-      "matchLevel": "exact",
-      "taxonKey": "cotinus coggygria"
+      "checkedAt": "2026-12-18T20:48:14Z",
+      "matchLevel": "exact"
     },
     "plant-dff75bb196d8f1": {
       "provider": "supplying_nursery",
@@ -6868,19 +6868,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "magnolia kobus",
       "latinName": "Magnolia kobus",
       "image": "assets/biljke/reference-20ca7c00146e2790a934f793.jpg",
       "sha256": "20ca7c00146e2790a934f7932cd47d00ea3208d821591134d59268dd32aaea0d",
-      "checkedAt": "2026-11-10T10:18:17Z",
-      "matchLevel": "exact",
-      "taxonKey": "magnolia kobus"
+      "checkedAt": "2026-12-18T20:48:18Z",
+      "matchLevel": "exact"
     },
     "plant-e04a8258fa76d7": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643383098-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/muhlenbergia-capillaris.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/muhlenbergia-capillaris/",
       "matchedName": "Muhlenbergia capillaris",
       "identityEvidence": {
@@ -6890,19 +6890,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "muhlenbergia capilaris",
       "latinName": "Muhlenbergia capillaris",
-      "image": "assets/biljke/reference-7953d20c36c3ba10ee4f55b5.jpg",
-      "sha256": "7953d20c36c3ba10ee4f55b51af13f4bfac13415e5bd064198b4151bd687c0a3",
-      "checkedAt": "2026-11-10T10:18:24Z",
-      "matchLevel": "exact",
-      "taxonKey": "muhlenbergia capilaris"
+      "image": "assets/biljke/reference-ae8182a105e823aa15302d58.jpg",
+      "sha256": "ae8182a105e823aa15302d58dec278f519b6e17815f55054927aa28b4ab8e60f",
+      "checkedAt": "2026-12-18T20:48:19Z",
+      "matchLevel": "exact"
     },
     "plant-e0c98a176132c0": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642669117-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/prunus-avium.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-avium/",
       "matchedName": "Prunus avium",
       "identityEvidence": {
@@ -6912,19 +6912,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus avium",
       "latinName": "Prunus avium",
-      "image": "assets/biljke/reference-7810867c7e9e65d639fdb74a.jpg",
-      "sha256": "7810867c7e9e65d639fdb74a2e4d5994b8cfd38659e6ba5e2de6e8a2c31f38a3",
-      "checkedAt": "2026-11-10T10:18:27Z",
-      "matchLevel": "exact",
-      "taxonKey": "prunus avium"
+      "image": "assets/biljke/reference-9a51792b44c50d49685fe406.jpg",
+      "sha256": "9a51792b44c50d49685fe406d54f233f45336780bdb615ab13ae52a430326b25",
+      "checkedAt": "2026-12-18T20:48:22Z",
+      "matchLevel": "exact"
     },
     "plant-e256c38fec3941": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642773065-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/viburnum-plicatum-mariesii.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/viburnum-plicatum-mariesii/",
       "matchedName": "Viburnum plicatum 'Mariesii'",
       "identityEvidence": {
@@ -6934,14 +6934,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "viburnum plicatum mariesii",
       "latinName": "Viburnum plicatum 'Mariesii'",
-      "image": "assets/biljke/reference-9bb0049805b7b4e4933affe6.jpg",
-      "sha256": "9bb0049805b7b4e4933affe6545e51b6fca1acad5ebb61a78b76210fd8047456",
-      "checkedAt": "2026-11-10T10:18:29Z",
-      "matchLevel": "exact",
-      "taxonKey": "viburnum plicatum mariesii"
+      "image": "assets/biljke/reference-437018efe1e75c0f8c013ed0.jpg",
+      "sha256": "437018efe1e75c0f8c013ed024f7c70cb4066d9aa3efbb48970875550e5a774d",
+      "checkedAt": "2026-12-18T20:48:23Z",
+      "matchLevel": "exact"
     },
     "plant-e31efad7c4f189": {
       "provider": "supplying_nursery",
@@ -6956,19 +6956,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "alnus spaethii",
       "latinName": "Alnus spaethii",
       "image": "assets/biljke/reference-f85eedbf35558d37042e1772.jpg",
       "sha256": "f85eedbf35558d37042e177274d1ea118e5c9dc60380ea39078bca13fe3d1a27",
-      "checkedAt": "2026-11-10T10:18:30Z",
-      "matchLevel": "exact",
-      "taxonKey": "alnus spaethii"
+      "checkedAt": "2026-12-18T20:48:21Z",
+      "matchLevel": "exact"
     },
     "plant-e3cad3ae5fe65d": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642177443-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/punica-granatum-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/punica-granatum/",
       "matchedName": "Punica granatum",
       "identityEvidence": {
@@ -6978,17 +6978,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "punica granatum",
       "latinName": "Punica granatum",
-      "image": "assets/biljke/reference-59f901f793ce3cc232996f68.jpg",
-      "sha256": "59f901f793ce3cc232996f68483bf36a33a71b140a9abefe66ad6f80c724d054",
-      "checkedAt": "2026-11-10T10:18:32Z",
-      "matchLevel": "exact",
-      "taxonKey": "punica granatum"
+      "image": "assets/biljke/reference-4d69ada5a29fbaaec8806fcf.jpg",
+      "sha256": "4d69ada5a29fbaaec8806fcf3505ed13d8eb22e5e3407540c6724d1e96928b47",
+      "checkedAt": "2026-12-18T20:48:24Z",
+      "matchLevel": "exact"
     },
     "plant-e4692474ba5482": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/6563/Fagus-sylvatica-Atropunicea-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1176/fagus-sylvatica-atropunicea",
@@ -7000,17 +7000,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "fagus sylvatica atropunicea",
       "latinName": "Fagus sylvatica 'Atropunicea'",
       "image": "assets/biljke/reference-2b6fa66a1e23970c68c6a309.jpg",
       "sha256": "2b6fa66a1e23970c68c6a3098672308d12357fbb2e31e401c14a1f02705602ce",
-      "checkedAt": "2026-11-10T10:18:33Z",
-      "matchLevel": "exact",
-      "taxonKey": "fagus sylvatica atropunicea"
+      "checkedAt": "2026-12-18T20:48:24Z",
+      "matchLevel": "exact"
     },
     "plant-e4fc9e40988f75": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/10030/Thuja-occidentalis-Brabant-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2577/thuja-occidentalis-brabant",
@@ -7022,19 +7022,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "thuja occidentalis brabant",
       "latinName": "Thuja occidentalis 'Brabant'",
       "image": "assets/biljke/reference-8a3d7b7c9d9ff97022141084.jpg",
       "sha256": "8a3d7b7c9d9ff97022141084c275214ebd8398deb67b7d5a889157f9d3547c47",
-      "checkedAt": "2026-11-10T10:18:34Z",
-      "matchLevel": "exact",
-      "taxonKey": "thuja occidentalis brabant"
+      "checkedAt": "2026-12-18T20:48:25Z",
+      "matchLevel": "exact"
     },
     "plant-e637cd54010792": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641393624.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/kolkwitzia-amabilis-pink-cloud.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/kolkwitzia-amabilis-pink-cloud/",
       "matchedName": "Kolkwitzia amabilis 'Pink Cloud'",
       "identityEvidence": {
@@ -7044,19 +7044,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "kolkwitzia amabilis pink cloud",
       "latinName": "Kolkwitzia amabilis 'Pink Cloud'",
-      "image": "assets/biljke/reference-ded34b474c2d98edd2500242.jpg",
-      "sha256": "ded34b474c2d98edd250024205f8745d500a745e86f7c42168aca50fae166e3d",
-      "checkedAt": "2026-11-10T10:18:39Z",
-      "matchLevel": "exact",
-      "taxonKey": "kolkwitzia amabilis pink cloud"
+      "image": "assets/biljke/reference-bb7368743e1ee6d1fd5ba70d.jpg",
+      "sha256": "bb7368743e1ee6d1fd5ba70d2ecb22d66001b5b55b5ee521fef1fd93d5ca2413",
+      "checkedAt": "2026-12-18T20:48:28Z",
+      "matchLevel": "exact"
     },
     "plant-e7c062814b1f7c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639665866.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/carpinus-betulus-frans-fontaine.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/carpinus-betulus-frans-fontaine/",
       "matchedName": "Carpinus betulus 'Frans Fontaine'",
       "identityEvidence": {
@@ -7066,17 +7066,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "carpinus betulus frans fontaine",
       "latinName": "Carpinus betulus 'Frans Fontaine'",
-      "image": "assets/biljke/reference-f1ed1dc0b681ba56c29a334e.jpg",
-      "sha256": "f1ed1dc0b681ba56c29a334e5d3384329be95455561f1db84a9155a11a6dc780",
-      "checkedAt": "2026-11-10T10:18:41Z",
-      "matchLevel": "exact",
-      "taxonKey": "carpinus betulus frans fontaine"
+      "image": "assets/biljke/reference-4947fd39dc22583563e258bf.jpg",
+      "sha256": "4947fd39dc22583563e258bf4a1c026da8c6ab2c7a0bf460454d49c02122e33e",
+      "checkedAt": "2026-12-18T20:48:28Z",
+      "matchLevel": "exact"
     },
     "plant-e82f6006d12e5b": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1643898780-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/gaura-lindheimeri/",
@@ -7088,17 +7088,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "gaura lindheimeri",
       "latinName": "Gaura lindheimeri",
       "image": "assets/biljke/reference-5a8a8b90874be86c9bad6086.jpg",
       "sha256": "5a8a8b90874be86c9bad6086e5ea1c95ed7050bd6a84d1d64928561616a74e6d",
-      "checkedAt": "2026-11-10T10:18:42Z",
-      "matchLevel": "exact",
-      "taxonKey": "gaura lindheimeri"
+      "checkedAt": "2026-12-18T20:48:29Z",
+      "matchLevel": "exact"
     },
     "plant-ea47574ea62f62": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/8598/Ribes-rubrum-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2064/ribes-rubrum",
@@ -7110,17 +7110,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "ribes rubrum",
       "latinName": "Ribes rubrum",
       "image": "assets/biljke/reference-8ad32a7acf4e1118c7930200.jpg",
       "sha256": "8ad32a7acf4e1118c7930200d5f3f4aa9e0bc4e4d70dea85e93b26b6d2909d65",
-      "checkedAt": "2026-11-10T10:18:46Z",
-      "matchLevel": "exact",
-      "taxonKey": "ribes rubrum"
+      "checkedAt": "2026-12-18T20:48:26Z",
+      "matchLevel": "exact"
     },
     "plant-ea7813810eba38": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642696585.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/salix-matsudana-tortuosa/",
@@ -7132,14 +7132,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "salix matsudana tortuosa",
       "latinName": "Salix matsudana 'Tortuosa'",
       "image": "assets/biljke/reference-37389d4b4953dfe509684ef4.jpg",
       "sha256": "37389d4b4953dfe509684ef4f2d43879a5be74c0f6cf6c263dbda8dbb59baac4",
-      "checkedAt": "2026-11-10T10:18:47Z",
-      "matchLevel": "exact",
-      "taxonKey": "salix matsudana tortuosa"
+      "checkedAt": "2026-12-18T20:48:29Z",
+      "matchLevel": "exact"
     },
     "plant-eb1645a2cef42c": {
       "provider": "other_catalogue_nursery",
@@ -8425,37 +8425,26 @@
       "matchLevel": "exact"
     },
     "plant-85cf9a9e00e2bc": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643383098-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/muhlenbergia-capillaris.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/muhlenbergia-capillaris/",
       "matchedName": "Muhlenbergia capillaris",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Muhlenbergia capillaris"
+        "canonicalName": "Muhlenbergia capilaris"
       },
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
-      "latinName": "Muhlenbergia capilaris",
-      "image": "assets/biljke/reference-7953d20c36c3ba10ee4f55b5.jpg",
-      "sha256": "7953d20c36c3ba10ee4f55b51af13f4bfac13415e5bd064198b4151bd687c0a3",
-      "checkedAt": "2026-11-10T10:18:24Z",
-      "matchLevel": "exact",
       "taxonKey": "muhlenbergia capilaris",
-      "sharedFromPlantId": "plant-e04a8258fa76d7",
-      "synonymEvidence": [
-        {
-          "name": "Muhlenbergia capillaris",
-          "evidenceUrls": [
-            "https://innocentiemangonipiante.it/en/muhlenbergia-capillaris/"
-          ],
-          "targetPlantId": "plant-e04a8258fa76d7",
-          "review": "scoped spelling correction; full cultivar retained"
-        }
-      ]
+      "latinName": "Muhlenbergia capilaris",
+      "image": "assets/biljke/reference-ae8182a105e823aa15302d58.jpg",
+      "sha256": "ae8182a105e823aa15302d58dec278f519b6e17815f55054927aa28b4ab8e60f",
+      "checkedAt": "2026-12-18T20:48:19Z",
+      "matchLevel": "exact"
     },
     "plant-068e30358a9671": {
       "provider": "supplying_nursery",
