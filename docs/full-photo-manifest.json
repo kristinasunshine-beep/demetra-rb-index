@@ -7142,7 +7142,7 @@
       "matchLevel": "exact"
     },
     "plant-eb1645a2cef42c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1647607618.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/weigela-florida-variegata/",
@@ -7154,17 +7154,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "weigela florida variegata",
       "latinName": "Weigela florida 'Variegata'",
       "image": "assets/biljke/reference-a38dfe3a813db07e2dd4ccd8.jpg",
       "sha256": "a38dfe3a813db07e2dd4ccd8e0beb0390a32b8a15deaacfc2d1e4d4f8794ac0e",
-      "checkedAt": "2026-11-10T10:18:51Z",
-      "matchLevel": "exact",
-      "taxonKey": "weigela florida variegata"
+      "checkedAt": "2026-12-19T05:39:02Z",
+      "matchLevel": "exact"
     },
     "plant-eb4e2ea4455224": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/10136/Viburnum-tinus-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2598/viburnum-tinus",
@@ -7176,14 +7176,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "viburnum tinus",
       "latinName": "Viburnum tinus",
       "image": "assets/biljke/reference-b07582d88e2835d6b60dfb11.jpg",
       "sha256": "b07582d88e2835d6b60dfb11d41f9a8d0597f7d4edae88504bbe961b5c0f46b5",
-      "checkedAt": "2026-11-10T10:18:56Z",
-      "matchLevel": "exact",
-      "taxonKey": "viburnum tinus"
+      "checkedAt": "2026-12-19T05:39:01Z",
+      "matchLevel": "exact"
     },
     "plant-eb65fbb228d141": {
       "provider": "archived_nursery",
@@ -7215,9 +7215,9 @@
       "matchLevel": "exact"
     },
     "plant-eb681a076c5367": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641221849.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/hibiscus-syriacus-red-heart.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/hibiscus-syriacus-red-heart/",
       "matchedName": "Hibiscus syriacus 'Red Heart'",
       "identityEvidence": {
@@ -7227,19 +7227,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hibiscus syriacus red heart",
       "latinName": "Hibiscus syriacus 'Red Heart'",
-      "image": "assets/biljke/reference-0a33d31c37116853ee65e0e0.jpg",
-      "sha256": "0a33d31c37116853ee65e0e0cd4f9e46abfe0548d75e9ea31d233e5e58db4e76",
-      "checkedAt": "2026-11-10T10:18:59Z",
-      "matchLevel": "exact",
-      "taxonKey": "hibiscus syriacus red heart"
+      "image": "assets/biljke/reference-c628f891c5e15bc77b87bca5.jpg",
+      "sha256": "c628f891c5e15bc77b87bca53270a56474330154fbacddcd6b3bcf05d16b4283",
+      "checkedAt": "2026-12-19T05:39:08Z",
+      "matchLevel": "exact"
     },
     "plant-ecfe2b17e485e6": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641381729.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/juglans-regia.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/juglans-regia/",
       "matchedName": "Juglans regia",
       "identityEvidence": {
@@ -7249,19 +7249,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "juglans regia",
       "latinName": "Juglans regia",
-      "image": "assets/biljke/reference-bc3d98e1907ede489974bf81.jpg",
-      "sha256": "bc3d98e1907ede489974bf81590562eb46fa3ad82dc83032f032345a328e4fd8",
-      "checkedAt": "2026-11-10T10:19:03Z",
-      "matchLevel": "exact",
-      "taxonKey": "juglans regia"
+      "image": "assets/biljke/reference-21dbbea5b9f69dd5fed9c6ba.jpg",
+      "sha256": "21dbbea5b9f69dd5fed9c6ba539fd65985de899fbaf0d280d9869bc8ae4eea74",
+      "checkedAt": "2026-12-19T05:39:09Z",
+      "matchLevel": "exact"
     },
     "plant-edfcd0785401cb": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642668955.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/prunus-accolade-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-accolade/",
       "matchedName": "Prunus 'Accolade'",
       "identityEvidence": {
@@ -7271,17 +7271,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus accolade",
       "latinName": "Prunus 'Accolade'",
-      "image": "assets/biljke/reference-eb9833c8b2e0506587526596.jpg",
-      "sha256": "eb9833c8b2e05065875265966401f5ec16ad165149be0e356226715598c5a892",
-      "checkedAt": "2026-11-10T10:19:04Z",
-      "matchLevel": "exact",
-      "taxonKey": "prunus accolade"
+      "image": "assets/biljke/reference-43bf99229cb988688e4d29f6.jpg",
+      "sha256": "43bf99229cb988688e4d29f608e8f0731357af175fe2506abb4765a7537e1033",
+      "checkedAt": "2026-12-19T05:39:11Z",
+      "matchLevel": "exact"
     },
     "plant-ef7086d1f6252b": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641380113.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/jasminum-nudiflorum/",
@@ -7293,19 +7293,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "jasminum nudiflorum",
       "latinName": "Jasminum nudiflorum",
       "image": "assets/biljke/reference-7b5f5254f80c268eeb6b2c49.jpg",
       "sha256": "7b5f5254f80c268eeb6b2c49783933b1bc69101978e0939da4ee07f180ace746",
-      "checkedAt": "2026-11-10T10:19:05Z",
-      "matchLevel": "exact",
-      "taxonKey": "jasminum nudiflorum"
+      "checkedAt": "2026-12-19T05:39:12Z",
+      "matchLevel": "exact"
     },
     "plant-f01870e2e62f20": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641208493.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/gleditsia-triacanthos-inermis.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/gleditsia-triacanthos-inermis/",
       "matchedName": "Gleditsia triacanthos 'Inermis'",
       "identityEvidence": {
@@ -7315,19 +7315,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "gleditsia triacanthos inermis",
       "latinName": "Gleditsia triacanthos 'Inermis'",
-      "image": "assets/biljke/reference-c486852ee8e37387f2b28d9c.jpg",
-      "sha256": "c486852ee8e37387f2b28d9c8c5b94ee837da970ba3b5464654459a5712d8521",
-      "checkedAt": "2026-11-10T10:19:07Z",
-      "matchLevel": "exact",
-      "taxonKey": "gleditsia triacanthos inermis"
+      "image": "assets/biljke/reference-95ea208b2a1438c80b83c502.jpg",
+      "sha256": "95ea208b2a1438c80b83c50228a96068fc9ed3812da44cc6d8069a75ac733423",
+      "checkedAt": "2026-12-19T05:39:15Z",
+      "matchLevel": "exact"
     },
     "plant-f0bf19b932f227": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639145729.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/abies-nordmanniana-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/abies-nordmanniana/",
       "matchedName": "Abies nordmanniana",
       "identityEvidence": {
@@ -7337,14 +7337,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "abies nordmanniana",
       "latinName": "Abies nordmanniana",
-      "image": "assets/biljke/reference-de4ad012ade06ba5da7a0324.jpg",
-      "sha256": "de4ad012ade06ba5da7a03241dd12515f1557e98c3a9b91ff3dde9bd8c90962d",
-      "checkedAt": "2026-11-10T10:19:08Z",
-      "matchLevel": "exact",
-      "taxonKey": "abies nordmanniana"
+      "image": "assets/biljke/reference-fb57fce4e760ec16fcba17da.jpg",
+      "sha256": "fb57fce4e760ec16fcba17da71c1a24818401157fbf5ca9649f1c864aa6f9170",
+      "checkedAt": "2026-12-19T05:39:17Z",
+      "matchLevel": "exact"
     },
     "plant-f15e3e2208445c": {
       "provider": "other_catalogue_nursery",
@@ -7369,7 +7369,7 @@
       "matchLevel": "exact"
     },
     "plant-f174b6f4ab417f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/8194/Salix-alba-Tristis-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1904/salix-alba-tristis",
@@ -7381,19 +7381,19 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "salix alba tristis",
       "latinName": "Salix alba 'Tristis'",
       "image": "assets/biljke/reference-d791459aebd26f60aa71f029.jpg",
       "sha256": "d791459aebd26f60aa71f0294d53e9c178232e16a2d45b3a955eae5cdc3063b4",
-      "checkedAt": "2026-11-10T10:19:14Z",
-      "matchLevel": "exact",
-      "taxonKey": "salix alba tristis"
+      "checkedAt": "2026-12-19T05:39:14Z",
+      "matchLevel": "exact"
     },
     "plant-f36276709be0c4": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639479431.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/aesculus-x-carnea.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/aesculus-x-carnea/",
       "matchedName": "Aesculus x carnea",
       "identityEvidence": {
@@ -7403,19 +7403,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "aesculus x carnea",
       "latinName": "Aesculus x carnea",
-      "image": "assets/biljke/reference-e726e0a7fe862e8ddfad0fd4.jpg",
-      "sha256": "e726e0a7fe862e8ddfad0fd483a89e5b3e3e49c8292b5475d60c4efe20e5ca4e",
-      "checkedAt": "2026-11-10T10:19:24Z",
-      "matchLevel": "exact",
-      "taxonKey": "aesculus x carnea"
+      "image": "assets/biljke/reference-cc3198a40c7c84bb8bb2be80.jpg",
+      "sha256": "cc3198a40c7c84bb8bb2be80067b02c17118cb7f51f80171ca492af7f36fc939",
+      "checkedAt": "2026-12-19T05:39:18Z",
+      "matchLevel": "exact"
     },
     "plant-f4a8c1ba9fea2e": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1643625806.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/sarcococca-confusa.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/sarcococca-confusa/",
       "matchedName": "Sarcococca confusa",
       "identityEvidence": {
@@ -7425,19 +7425,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "sarcococca confusa",
       "latinName": "Sarcococca confusa",
-      "image": "assets/biljke/reference-2e7bf4da4baed65fffdef5af.jpg",
-      "sha256": "2e7bf4da4baed65fffdef5af167be7e156adacc81424e27e7742696406641c9c",
-      "checkedAt": "2026-11-10T10:19:28Z",
-      "matchLevel": "exact",
-      "taxonKey": "sarcococca confusa"
+      "image": "assets/biljke/reference-5d80ab13957fb7950c0e53de.jpg",
+      "sha256": "5d80ab13957fb7950c0e53de04a67cd34547f03cb149b45e0bcae8eb2247055d",
+      "checkedAt": "2026-12-19T05:39:19Z",
+      "matchLevel": "exact"
     },
     "plant-f4cc2f6bbf0319": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642175792-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/populus-tremula.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/populus-tremula/",
       "matchedName": "Populus tremula",
       "identityEvidence": {
@@ -7447,14 +7447,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "populus tremula",
       "latinName": "Populus tremula",
-      "image": "assets/biljke/reference-0c5dcbd5c3389081634cfc02.jpg",
-      "sha256": "0c5dcbd5c3389081634cfc0257e01eb553ccf377d96206c4059b53174ca463c1",
-      "checkedAt": "2026-11-10T10:19:31Z",
-      "matchLevel": "exact",
-      "taxonKey": "populus tremula"
+      "image": "assets/biljke/reference-b6277e4b88ed911420e1356c.jpg",
+      "sha256": "b6277e4b88ed911420e1356cd7239cddb9d5a169d68b6faf04d20ae45ceca5ff",
+      "checkedAt": "2026-12-19T05:39:22Z",
+      "matchLevel": "exact"
     },
     "plant-f528ac363e5c66": {
       "provider": "supplying_nursery",
@@ -7469,14 +7469,14 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cornus sanguinea midwinter fire",
       "latinName": "Cornus sanguinea 'Midwinter Fire'",
       "image": "assets/biljke/reference-fb97d89990d8f5871d88079d.jpg",
       "sha256": "fb97d89990d8f5871d88079d1d7948b0b8978a08a7f653e2f96fc45c342eccf7",
-      "checkedAt": "2026-11-10T10:19:34Z",
-      "matchLevel": "exact",
-      "taxonKey": "cornus sanguinea midwinter fire"
+      "checkedAt": "2026-12-19T05:39:18Z",
+      "matchLevel": "exact"
     },
     "plant-f5569fc2e224b3": {
       "plantId": "plant-f5569fc2e224b3",
@@ -7526,9 +7526,9 @@
       "matchLevel": "exact"
     },
     "plant-f7889a680e5bf0": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642072532-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/mahonia-x-media-charity-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/mahonia-x-media-charity/",
       "matchedName": "Mahonia x media 'Charity'",
       "identityEvidence": {
@@ -7538,17 +7538,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "mahonia x media charity",
       "latinName": "Mahonia x media 'Charity'",
-      "image": "assets/biljke/reference-8b717899f60b49a2b16cf32e.jpg",
-      "sha256": "8b717899f60b49a2b16cf32e0fa00103ffd2996e6fafb8a7ccbdab28848b48cd",
-      "checkedAt": "2026-11-10T10:19:49Z",
-      "matchLevel": "exact",
-      "taxonKey": "mahonia x media charity"
+      "image": "assets/biljke/reference-6b0f9e05b3704b9c1a33cfed.jpg",
+      "sha256": "6b0f9e05b3704b9c1a33cfed9ac64d408d540ccc66d729fd7038ca5057a2f5c6",
+      "checkedAt": "2026-12-19T05:39:23Z",
+      "matchLevel": "exact"
     },
     "plant-f99d11121cdc5f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643987535.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/vinca-minor/",
@@ -7560,17 +7560,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "vinca minor",
       "latinName": "Vinca minor",
       "image": "assets/biljke/reference-e19f01f3d0255de8c483cb4f.jpg",
       "sha256": "e19f01f3d0255de8c483cb4ff13089d72864aa4f1483ac751be437434c1a8a01",
-      "checkedAt": "2026-11-10T10:20:08Z",
-      "matchLevel": "exact",
-      "taxonKey": "vinca minor"
+      "checkedAt": "2026-12-19T05:39:25Z",
+      "matchLevel": "exact"
     },
     "plant-fa5e2e84b3b4c8": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/85347.jpg",
       "sourceUrl": "https://smitsbv.nl/producten/osmanthus-aquifolium/",
@@ -7582,17 +7582,17 @@
       "imageHosts": [
         "smitsbv.nl"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "osmanthus aquifolium",
       "latinName": "Osmanthus aquifolium",
       "image": "assets/biljke/reference-403fd5ead30f42ff9c0d10ed.jpg",
       "sha256": "403fd5ead30f42ff9c0d10ed3880d888b46130ec06cd681890a8901d2bbec2a5",
-      "checkedAt": "2026-11-10T10:20:13Z",
-      "matchLevel": "exact",
-      "taxonKey": "osmanthus aquifolium"
+      "checkedAt": "2026-12-19T05:39:20Z",
+      "matchLevel": "exact"
     },
     "plant-fa6c84ddbed96b": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643386342.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/pennisetum-setaceum-rubrum/",
@@ -7604,19 +7604,19 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pennisetum setaceum rubrum",
       "latinName": "Pennisetum setaceum 'Rubrum'",
       "image": "assets/biljke/reference-71f573c94a2c027cb33af341.jpg",
       "sha256": "71f573c94a2c027cb33af3411281542b6a9db126f0da574a9f996c2e88a9ad29",
-      "checkedAt": "2026-11-10T10:20:14Z",
-      "matchLevel": "exact",
-      "taxonKey": "pennisetum setaceum rubrum"
+      "checkedAt": "2026-12-19T05:39:26Z",
+      "matchLevel": "exact"
     },
     "plant-fa97d4a367f142": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642159403.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/physocarpus-opulifolius-darts-gold.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/physocarpus-opulifolius-darts-gold/",
       "matchedName": "Physocarpus opulifolius 'Dart's Gold'",
       "identityEvidence": {
@@ -7626,17 +7626,17 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "physocarpus opulifolius darts gold",
       "latinName": "Physocarpus opulifolius 'Dart's Gold'",
-      "image": "assets/biljke/reference-25da6be3c480e3bb947e1c37.jpg",
-      "sha256": "25da6be3c480e3bb947e1c373b6597257dbc1ef0cb4dd63a601e22962b2ecda6",
-      "checkedAt": "2026-11-10T10:20:15Z",
-      "matchLevel": "exact",
-      "taxonKey": "physocarpus opulifolius darts gold"
+      "image": "assets/biljke/reference-cb15d58a9fcd578a67866a42.jpg",
+      "sha256": "cb15d58a9fcd578a67866a4236e8b42168bbc1e58dc26fc25c7a5017170fa4fa",
+      "checkedAt": "2026-12-19T05:39:28Z",
+      "matchLevel": "exact"
     },
     "plant-fae889cd682b63": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/12274/Melissa-officinalis-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2781/melissa-officinalis",
@@ -7648,17 +7648,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "melissa officinalis",
       "latinName": "Melissa officinalis",
       "image": "assets/biljke/reference-51aaf44b259b86fe22131836.jpg",
       "sha256": "51aaf44b259b86fe22131836badf5b1aaa9e0d35a794a62889ed03fa790b8bf8",
-      "checkedAt": "2026-11-10T10:20:16Z",
-      "matchLevel": "exact",
-      "taxonKey": "melissa officinalis"
+      "checkedAt": "2026-12-19T05:39:21Z",
+      "matchLevel": "exact"
     },
     "plant-fagus-sylvatica": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640622663.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/fagus-sylvatica/",
@@ -7670,14 +7670,14 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "fagus sylvatica",
       "latinName": "Fagus sylvatica",
       "image": "assets/biljke/reference-20cdbe586c17efc2755bd26b.jpg",
       "sha256": "20cdbe586c17efc2755bd26b1725cd77cc782d48c3d67087da7f79ef1cda7f86",
-      "checkedAt": "2026-11-10T10:20:17Z",
-      "matchLevel": "exact",
-      "taxonKey": "fagus sylvatica"
+      "checkedAt": "2026-12-19T05:39:28Z",
+      "matchLevel": "exact"
     },
     "plant-fb17183cc97f0d": {
       "provider": "other_catalogue_nursery",
