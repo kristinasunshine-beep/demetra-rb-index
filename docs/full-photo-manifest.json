@@ -1323,28 +1323,31 @@
       "matchLevel": "exact"
     },
     "plant-30d9970c3195a1": {
-      "plantId": "plant-30d9970c3195a1",
-      "latinName": "Cotoneaster x suecicus 'Coral Beauty'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Cotoneaster x suecicus 'Coral Beauty'",
       "sourceUrl": "https://www.willaert.be/nl/plant/cotoneaster-x-suecicus-coral-beauty/coscbeau/",
-      "pageUrl": "https://www.willaert.be/nl/plant/cotoneaster-x-suecicus-coral-beauty/coscbeau/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/COSCBEAU_369_30122014121436.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Cotoneaster x suecicus 'Coral Beauty'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Cotoneaster++x+suecicus+%27Coral+Beauty%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/cotoneaster-x-suecicus-coral-beauty/coscbeau/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/COSCBEAU_369_30122014121436.jpg",
         "canonicalName": "Cotoneaster x suecicus 'Coral Beauty'"
       },
-      "taxonKey": "cotoneaster x suecicus coral beauty",
+      "canonicalName": "Cotoneaster x suecicus 'Coral Beauty'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cotoneaster x suecicus coral beauty",
+      "latinName": "Cotoneaster x suecicus 'Coral Beauty'",
       "image": "assets/biljke/reference-d90c72e2cd98e60200b460c6.jpg",
       "sha256": "d90c72e2cd98e60200b460c64454ea8e59c047884f8c190a4e2675a2f06c3644",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-19T23:22:21Z",
       "matchLevel": "exact"
     },
     "plant-30e1ad5d1f2fc3": {
@@ -1679,7 +1682,7 @@
       "matchLevel": "exact"
     },
     "plant-3911669b036d7c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/58069.jpg",
       "sourceUrl": "https://smitsbv.nl/producten/morus-alba-fruitless/",
@@ -1697,7 +1700,7 @@
       "latinName": "Morus alba 'Fruitless'",
       "image": "assets/biljke/reference-62334fd676ddaf2cb85e1bce.jpg",
       "sha256": "62334fd676ddaf2cb85e1bce9ba3decb1d41dcc6631de20341629f2bf1581645",
-      "checkedAt": "2026-11-11T11:56:32Z",
+      "checkedAt": "2026-12-19T23:21:33Z",
       "matchLevel": "exact"
     },
     "plant-39abdb89d9bcb2": {
@@ -2760,28 +2763,31 @@
       "matchLevel": "exact"
     },
     "plant-5c2da33cccb7f8": {
-      "plantId": "plant-5c2da33cccb7f8",
-      "latinName": "Helichrysum italicum",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Helichrysum italicum",
       "sourceUrl": "https://www.willaert.be/nl/plant/helichrysum-italicum/heitalic/",
-      "pageUrl": "https://www.willaert.be/nl/plant/helichrysum-italicum/heitalic/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HEITALIC_369_16052024165821.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Helichrysum italicum",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Helichrysum+italicum",
+        "detailUrl": "https://www.willaert.be/nl/plant/helichrysum-italicum/heitalic/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HEITALIC_369_16052024165821.jpg",
         "canonicalName": "Helichrysum italicum"
       },
-      "taxonKey": "helichrysum italicum",
+      "canonicalName": "Helichrysum italicum",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "helichrysum italicum",
+      "latinName": "Helichrysum italicum",
       "image": "assets/biljke/reference-437fc84976786e1d5e3a9a8c.jpg",
       "sha256": "437fc84976786e1d5e3a9a8c2008d2e282519d21d7b8d257caf5cfca7152c42c",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-19T23:22:43Z",
       "matchLevel": "exact"
     },
     "plant-5cd79cc08893a3": {
@@ -3644,7 +3650,7 @@
       "matchLevel": "exact"
     },
     "plant-80f1da5d27c0c6": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/85914.jpg",
       "sourceUrl": "https://smitsbv.nl/producten/acer-palmatum-sangokaku/",
@@ -3662,7 +3668,7 @@
       "latinName": "Acer palmatum 'Sangokaku'",
       "image": "assets/biljke/reference-0592a13ea060d08fe30716fa.jpg",
       "sha256": "0592a13ea060d08fe30716fa1a16c8f88418076c0d78bafbea4981332d167eaa",
-      "checkedAt": "2026-11-11T11:56:00Z",
+      "checkedAt": "2026-12-19T23:21:31Z",
       "matchLevel": "exact"
     },
     "plant-84a21a9e2b9275": {
@@ -6298,28 +6304,31 @@
       "matchLevel": "exact"
     },
     "plant-d22f43268706fa": {
-      "plantId": "plant-d22f43268706fa",
-      "latinName": "Cotoneaster dammeri",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Cotoneaster dammeri",
       "sourceUrl": "https://www.willaert.be/nl/plant/cotoneaster-dammeri/codammer/",
-      "pageUrl": "https://www.willaert.be/nl/plant/cotoneaster-dammeri/codammer/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CODAMMER_369_23122022112758.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Cotoneaster dammeri",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Cotoneaster++dammeri",
+        "detailUrl": "https://www.willaert.be/nl/plant/cotoneaster-dammeri/codammer/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CODAMMER_369_23122022112758.jpg",
         "canonicalName": "Cotoneaster dammeri"
       },
-      "taxonKey": "cotoneaster dammeri",
+      "canonicalName": "Cotoneaster dammeri",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cotoneaster dammeri",
+      "latinName": "Cotoneaster dammeri",
       "image": "assets/biljke/reference-fd729a68499bc165bc0d62a2.jpg",
       "sha256": "fd729a68499bc165bc0d62a2b73f5cdb3e1e08621d4cbd8e646430af5f7bb833",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-19T23:22:25Z",
       "matchLevel": "exact"
     },
     "plant-d27ee8a805459f": {
@@ -8627,78 +8636,87 @@
       "matchLevel": "exact"
     },
     "plant-0a77808e3edf13": {
-      "plantId": "plant-0a77808e3edf13",
-      "latinName": "Chamaecyparis lawsoniana 'Columnaris'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Chamaecyparis lawsoniana 'Columnaris'",
       "sourceUrl": "https://www.willaert.be/nl/plant/chamaecyparis-lawsoniana-columnaris/chlcolum/",
-      "pageUrl": "https://www.willaert.be/nl/plant/chamaecyparis-lawsoniana-columnaris/chlcolum/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CHLCOLUM_369_30122014112040.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Chamaecyparis lawsoniana 'Columnaris'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Chamaecyparis+lawsoniana+%27Columnaris%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/chamaecyparis-lawsoniana-columnaris/chlcolum/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CHLCOLUM_369_30122014112040.jpg",
         "canonicalName": "Chamaecyparis lawsoniana 'Columnaris'"
       },
-      "taxonKey": "chamaecyparis lawsoniana columnaris",
+      "canonicalName": "Chamaecyparis lawsoniana 'Columnaris'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "chamaecyparis lawsoniana columnaris",
+      "latinName": "Chamaecyparis lawsoniana 'Columnaris'",
       "image": "assets/biljke/reference-6589875e33a0ecaf7278bea4.jpg",
       "sha256": "6589875e33a0ecaf7278bea4a201c468340851f992b0e598a16ca6bb6a142771",
-      "checkedAt": "2026-11-16T10:51:40Z",
+      "checkedAt": "2026-12-19T23:21:53Z",
       "matchLevel": "exact"
     },
     "plant-f816663b421aad": {
-      "plantId": "plant-f816663b421aad",
-      "latinName": "Deutzia gracilis 'Nikko'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Deutzia gracilis 'Nikko'",
       "sourceUrl": "https://www.willaert.be/nl/plant/deutzia-gracilis-nikko/degnikko/",
-      "pageUrl": "https://www.willaert.be/nl/plant/deutzia-gracilis-nikko/degnikko/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/DEUTZIA_GRACILIS_'NIKKO'.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Deutzia gracilis 'Nikko'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Deutzia+gracilis+%27Nikko%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/deutzia-gracilis-nikko/degnikko/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/DEUTZIA_GRACILIS_'NIKKO'.jpg",
         "canonicalName": "Deutzia gracilis 'Nikko'"
       },
-      "taxonKey": "deutzia gracilis nikko",
+      "canonicalName": "Deutzia gracilis 'Nikko'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "deutzia gracilis nikko",
+      "latinName": "Deutzia gracilis 'Nikko'",
       "image": "assets/biljke/reference-65bd057462a9638bb5361046.jpg",
       "sha256": "65bd057462a9638bb53610460ce7e7af276277dd04b42b9398f5c5e6d0615836",
-      "checkedAt": "2026-11-16T10:51:40Z",
+      "checkedAt": "2026-12-19T23:21:59Z",
       "matchLevel": "exact"
     },
     "plant-8033602353d119": {
-      "plantId": "plant-8033602353d119",
-      "latinName": "Fargesia robusta 'Campbell'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Fargesia robusta 'Campbell'",
       "sourceUrl": "https://www.willaert.be/nl/plant/fargesia-robusta-campbell/farcampb/",
-      "pageUrl": "https://www.willaert.be/nl/plant/fargesia-robusta-campbell/farcampb/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/FARCAMPB_369_2904202417315.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Fargesia robusta 'Campbell'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Fargesia+robusta+%27Campbell%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/fargesia-robusta-campbell/farcampb/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/FARCAMPB_369_2904202417315.jpg",
         "canonicalName": "Fargesia robusta 'Campbell'"
       },
-      "taxonKey": "fargesia robusta campbell",
+      "canonicalName": "Fargesia robusta 'Campbell'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "fargesia robusta campbell",
+      "latinName": "Fargesia robusta 'Campbell'",
       "image": "assets/biljke/reference-54970bf0067f02162580d2c3.jpg",
       "sha256": "54970bf0067f02162580d2c39221967add490f306a5269c123280dc4a6464d2d",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-19T23:22:27Z",
       "matchLevel": "exact"
     },
     "plant-f7baf961ce141f": {
@@ -8747,28 +8765,31 @@
       "matchLevel": "exact"
     },
     "plant-8df6466e6a68e4": {
-      "plantId": "plant-8df6466e6a68e4",
-      "latinName": "Liriodendron tulipifera 'Aureomarginatum'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Liriodendron tulipifera 'Aureomarginatum'",
       "sourceUrl": "https://www.willaert.be/nl/plant/liriodendron-tulipifera-aureomarginatum/litaureo/",
-      "pageUrl": "https://www.willaert.be/nl/plant/liriodendron-tulipifera-aureomarginatum/litaureo/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/LIRIODENDRON_TULIPIFERA_'AUREOMARGINATUM'.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Liriodendron tulipifera 'Aureomarginatum'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Liriodendron+tulipifera+%27Aureomarginatum%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/liriodendron-tulipifera-aureomarginatum/litaureo/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/LIRIODENDRON_TULIPIFERA_'AUREOMARGINATUM'.jpg",
         "canonicalName": "Liriodendron tulipifera 'Aureomarginatum'"
       },
-      "taxonKey": "liriodendron tulipifera aureomarginatum",
+      "canonicalName": "Liriodendron tulipifera 'Aureomarginatum'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "liriodendron tulipifera aureomarginatum",
+      "latinName": "Liriodendron tulipifera 'Aureomarginatum'",
       "image": "assets/biljke/reference-081c127cd57ec417ab5dfa83.jpg",
       "sha256": "081c127cd57ec417ab5dfa8383620e9ae619b24178e29bc55efcd1ae6da0d939",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-19T23:22:45Z",
       "matchLevel": "exact"
     },
     "plant-d686f09be0b9bd": {
@@ -8839,28 +8860,31 @@
       "matchLevel": "exact"
     },
     "plant-43a8171726fcdd": {
-      "plantId": "plant-43a8171726fcdd",
-      "latinName": "Ajuga reptans 'Catlins Giant'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Ajuga reptans 'Catlins Giant'",
       "sourceUrl": "https://www.willaert.be/nl/plant/ajuga-reptans-catlins-giant/ajrcgian/",
-      "pageUrl": "https://www.willaert.be/nl/plant/ajuga-reptans-catlins-giant/ajrcgian/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/AJRCGIAN_369_10102018164625.JPG",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Ajuga reptans 'Catlin's Giant'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Ajuga+reptans+%27Catlin%27s+Giant%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/ajuga-reptans-catlins-giant/ajrcgian/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/AJRCGIAN_369_10102018164625.JPG",
         "canonicalName": "Ajuga reptans 'Catlins Giant'"
       },
-      "taxonKey": "ajuga reptans catlins giant",
+      "canonicalName": "Ajuga reptans 'Catlins Giant'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "ajuga reptans catlins giant",
+      "latinName": "Ajuga reptans 'Catlins Giant'",
       "image": "assets/biljke/reference-62bd2dc3540944cddff46719.jpg",
       "sha256": "62bd2dc3540944cddff467190dc5c548479eaaa49603200b3cbd85bb955262ef",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-19T23:22:19Z",
       "matchLevel": "exact"
     },
     "plant-02376b686cafbb": {
@@ -8887,53 +8911,59 @@
       "matchLevel": "exact"
     },
     "plant-6abc01a65c45b7": {
-      "plantId": "plant-6abc01a65c45b7",
-      "latinName": "Carex testacea 'Prairie Fire'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Carex testacea 'Prairie Fire'",
       "sourceUrl": "https://www.willaert.be/nl/plant/carex-testacea-prairie-fire/catpfire/",
-      "pageUrl": "https://www.willaert.be/nl/plant/carex-testacea-prairie-fire/catpfire/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CATPFIRE_369_28062018105013.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Carex testacea 'Prairie Fire'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Carex+testacea+%27Prairie+Fire%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/carex-testacea-prairie-fire/catpfire/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CATPFIRE_369_28062018105013.jpg",
         "canonicalName": "Carex testacea 'Prairie Fire'"
       },
-      "taxonKey": "carex testacea prairie fire",
+      "canonicalName": "Carex testacea 'Prairie Fire'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "carex testacea prairie fire",
+      "latinName": "Carex testacea 'Prairie Fire'",
       "image": "assets/biljke/reference-cec5e562868b5dbec8608989.jpg",
       "sha256": "cec5e562868b5dbec8608989c252cf62915e494312240a088f45b5bf33fa7b93",
-      "checkedAt": "2026-11-16T10:51:40Z",
+      "checkedAt": "2026-12-19T23:21:47Z",
       "matchLevel": "exact"
     },
     "plant-03332cc004a85e": {
-      "plantId": "plant-03332cc004a85e",
-      "latinName": "Cedrus libani 'Glauca Pendula'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Cedrus libani 'Glauca Pendula'",
       "sourceUrl": "https://www.willaert.be/nl/plant/cedrus-libani-glauca-pendula/celgpend/",
-      "pageUrl": "https://www.willaert.be/nl/plant/cedrus-libani-glauca-pendula/celgpend/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CELGPEND_369_30122014111751.JPG",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Cedrus libani 'Glauca Pendula'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Cedrus+libani++%27Glauca+Pendula%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/cedrus-libani-glauca-pendula/celgpend/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CELGPEND_369_30122014111751.JPG",
         "canonicalName": "Cedrus libani 'Glauca Pendula'"
       },
-      "taxonKey": "cedrus libani glauca pendula",
+      "canonicalName": "Cedrus libani 'Glauca Pendula'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
-      "image": "assets/biljke/reference-d2400979a0b7b818dd53c3d0.jpg",
-      "sha256": "d2400979a0b7b818dd53c3d04a1722155b6654d1f38591ea8de2b98d98721f55",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "taxonKey": "cedrus libani glauca pendula",
+      "latinName": "Cedrus libani 'Glauca Pendula'",
+      "image": "assets/biljke/reference-ea5ce40f3edf3032417ad779.jpg",
+      "sha256": "ea5ce40f3edf3032417ad7799d287e20f6df417a1900203e96fd5b4ef115269f",
+      "checkedAt": "2026-12-19T23:22:17Z",
       "matchLevel": "exact"
     },
     "plant-e5369db57b740e": {
@@ -9212,32 +9242,31 @@
       "matchLevel": "exact"
     },
     "plant-c1ccee0a920085": {
-      "plantId": "plant-c1ccee0a920085",
-      "latinName": "Hamamelis x intermedia 'Diane'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Hamamelis intermedia 'Diane'",
       "sourceUrl": "https://www.willaert.be/nl/plant/hamamelis-intermedia-diane/haidiane/",
-      "pageUrl": "https://www.willaert.be/nl/plant/hamamelis-intermedia-diane/haidiane/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HAMAMELIS_INTERMEDIA_'DIANE'.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Hamamelis intermedia 'Diane'",
-        "aliasEvidenceUrls": [
-          "https://api.gbif.org/v1/species/match?name=Hamamelis+x+intermedia&kingdom=Plantae&strict=true",
-          "https://www.gbif.org/species/3702531"
-        ],
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Hamamelis+intermedia+%27Diane%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/hamamelis-intermedia-diane/haidiane/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HAMAMELIS_INTERMEDIA_'DIANE'.jpg",
         "canonicalName": "Hamamelis x intermedia 'Diane'"
       },
-      "taxonKey": "hamamelis intermedia diane",
+      "canonicalName": "Hamamelis x intermedia 'Diane'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hamamelis intermedia diane",
+      "latinName": "Hamamelis x intermedia 'Diane'",
       "image": "assets/biljke/reference-96611e7eefe31b42b0363fd0.jpg",
       "sha256": "96611e7eefe31b42b0363fd0cf349aa4d8c25126cd0a6466bfbffd0b22e815d2",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-19T23:22:49Z",
       "matchLevel": "exact"
     },
     "plant-123479a69dd64f": {
@@ -9722,182 +9751,199 @@
       "matchLevel": "exact"
     },
     "plant-cc21d9ee76f153": {
-      "plantId": "plant-cc21d9ee76f153",
-      "latinName": "Acer palmatum 'Seiryu'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Acer palmatum 'Seiryu'",
       "sourceUrl": "https://www.willaert.be/nl/plant/acer-palmatum-seiryu/acpseiry/",
-      "pageUrl": "https://www.willaert.be/nl/plant/acer-palmatum-seiryu/acpseiry/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/ACPSEIRY_369_29122014175826.JPG",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Acer palmatum 'Seiryu'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Acer+palmatum+%27Seiryu%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/acer-palmatum-seiryu/acpseiry/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/ACPSEIRY_369_29122014175826.JPG",
         "canonicalName": "Acer palmatum 'Seiryu'"
       },
-      "taxonKey": "acer palmatum seiryu",
+      "canonicalName": "Acer palmatum 'Seiryu'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer palmatum seiryu",
+      "latinName": "Acer palmatum 'Seiryu'",
       "image": "assets/biljke/reference-eec9196bad382bb2b5bdf75b.jpg",
       "sha256": "eec9196bad382bb2b5bdf75b6087a0fab61d6d34d1fff07f684f8816eb9bec9b",
-      "checkedAt": "2026-11-16T10:51:40Z",
+      "checkedAt": "2026-12-19T23:21:38Z",
       "matchLevel": "exact"
     },
     "plant-79e5dadb762dfc": {
-      "plantId": "plant-79e5dadb762dfc",
-      "latinName": "Campanula portenschlagiana",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Campanula portenschlagiana",
       "sourceUrl": "https://www.willaert.be/nl/plant/campanula-portenschlagiana/caporten/",
-      "pageUrl": "https://www.willaert.be/nl/plant/campanula-portenschlagiana/caporten/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CAPORTEN_369_27102022141544.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Campanula portenschlagiana",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Campanula+portenschlagiana",
+        "detailUrl": "https://www.willaert.be/nl/plant/campanula-portenschlagiana/caporten/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CAPORTEN_369_27102022141544.jpg",
         "canonicalName": "Campanula portenschlagiana"
       },
-      "taxonKey": "campanula portenschlagiana",
+      "canonicalName": "Campanula portenschlagiana",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "campanula portenschlagiana",
+      "latinName": "Campanula portenschlagiana",
       "image": "assets/biljke/reference-2cc250e6f449084477e6dccb.jpg",
       "sha256": "2cc250e6f449084477e6dccb26635bf20cea07577bbe9193d6dd5eb3069398c4",
-      "checkedAt": "2026-11-16T10:51:40Z",
+      "checkedAt": "2026-12-19T23:21:45Z",
       "matchLevel": "exact"
     },
     "plant-b20f33d07166cb": {
-      "plantId": "plant-b20f33d07166cb",
-      "latinName": "Caryopteris x clandonensis 'Summer Sorbet'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Caryopteris clandonensis 'Summer Sorbet'",
       "sourceUrl": "https://www.willaert.be/nl/plant/caryopteris-clandonensis-summer-sorbet/cacssorb/",
-      "pageUrl": "https://www.willaert.be/nl/plant/caryopteris-clandonensis-summer-sorbet/cacssorb/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CACSSORB_369_1312202210540.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Caryopteris clandonensis 'Summer Sorbet'®",
-        "aliasEvidenceUrls": [
-          "https://api.gbif.org/v1/species/match?name=Caryopteris+x+clandonensis&kingdom=Plantae&strict=true",
-          "https://www.gbif.org/species/8654143"
-        ],
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Caryopteris+clandonensis+%27Summer+Sorbet%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/caryopteris-clandonensis-summer-sorbet/cacssorb/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CACSSORB_369_1312202210540.jpg",
         "canonicalName": "Caryopteris x clandonensis 'Summer Sorbet'"
       },
-      "taxonKey": "caryopteris clandonensis summer sorbet",
+      "canonicalName": "Caryopteris x clandonensis 'Summer Sorbet'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "caryopteris clandonensis summer sorbet",
+      "latinName": "Caryopteris x clandonensis 'Summer Sorbet'",
       "image": "assets/biljke/reference-8b919aabc463be17a1303667.jpg",
       "sha256": "8b919aabc463be17a1303667909edcb4f7c8c92919e403e4dbee3987d1247614",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-19T23:22:29Z",
       "matchLevel": "exact"
     },
     "plant-ad030630aebb83": {
-      "plantId": "plant-ad030630aebb83",
-      "latinName": "Euonymus fortunei 'Harlequin'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Euonymus fortunei 'Harlequin'",
       "sourceUrl": "https://www.willaert.be/nl/plant/euonymus-fortunei-harlequin/eufharle/",
-      "pageUrl": "https://www.willaert.be/nl/plant/euonymus-fortunei-harlequin/eufharle/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/EUFHARLE_116_19062015113959.JPG",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Euonymus fortunei 'Harlequin'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Euonymus+fortunei+%27Harlequin%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/euonymus-fortunei-harlequin/eufharle/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/EUFHARLE_116_19062015113959.JPG",
         "canonicalName": "Euonymus fortunei 'Harlequin'"
       },
-      "taxonKey": "euonymus fortunei harlequin",
+      "canonicalName": "Euonymus fortunei 'Harlequin'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
-      "image": "assets/biljke/reference-2d4692c6ce4a9eba09f81b3d.jpg",
-      "sha256": "2d4692c6ce4a9eba09f81b3dd53a5ae2b9bd988a7380c9cd4271f90151e8d0fd",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "taxonKey": "euonymus fortunei harlequin",
+      "latinName": "Euonymus fortunei 'Harlequin'",
+      "image": "assets/biljke/reference-c9031457072224788d2de910.jpg",
+      "sha256": "c9031457072224788d2de9107ce4663d5f165cf8466bd7884433f48e8d124ebb",
+      "checkedAt": "2026-12-19T23:22:15Z",
       "matchLevel": "exact"
     },
     "plant-4a39dc341bd2c6": {
-      "plantId": "plant-4a39dc341bd2c6",
-      "latinName": "Euonymus japonicus 'Microphyllus'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "supplying_nursery",
       "matchedName": "Euonymus japonicus 'Microphyllus'",
       "sourceUrl": "https://www.willaert.be/nl/plant/euonymus-japonicus-microphyllus/eujmicro/",
-      "pageUrl": "https://www.willaert.be/nl/plant/euonymus-japonicus-microphyllus/eujmicro/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/EUJMICRO_369_24082020153551.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Euonymus japonicus 'Microphyllus'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Euonymus+japonicus+%27Microphyllus%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/euonymus-japonicus-microphyllus/eujmicro/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/EUJMICRO_369_24082020153551.jpg",
         "canonicalName": "Euonymus japonicus 'Microphyllus'"
       },
-      "taxonKey": "euonymus japonicus microphyllus",
+      "canonicalName": "Euonymus japonicus 'Microphyllus'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "euonymus japonicus microphyllus",
+      "latinName": "Euonymus japonicus 'Microphyllus'",
       "image": "assets/biljke/reference-42ef4212dd5857bb03b38783.jpg",
       "sha256": "42ef4212dd5857bb03b387832ea94ed807f1469d8ca37f222e55734f0d94e472",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-19T23:22:23Z",
       "matchLevel": "exact"
     },
     "plant-4e7ed2976c3e5e": {
-      "plantId": "plant-4e7ed2976c3e5e",
-      "latinName": "Festuca glauca",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Festuca glauca",
       "sourceUrl": "https://www.willaert.be/nl/plant/festuca-glauca/feglauca/",
-      "pageUrl": "https://www.willaert.be/nl/plant/festuca-glauca/feglauca/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/FESTUCA_GLAUCA.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Festuca glauca",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Festuca+glauca",
+        "detailUrl": "https://www.willaert.be/nl/plant/festuca-glauca/feglauca/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/FESTUCA_GLAUCA.jpg",
         "canonicalName": "Festuca glauca"
       },
-      "taxonKey": "festuca glauca",
+      "canonicalName": "Festuca glauca",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "festuca glauca",
+      "latinName": "Festuca glauca",
       "image": "assets/biljke/reference-77c0612d14378fa3ec01da16.jpg",
       "sha256": "77c0612d14378fa3ec01da168ee33959fb810510180d27ea350901256df357a8",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-19T23:22:40Z",
       "matchLevel": "exact"
     },
     "plant-115062730a44a6": {
-      "plantId": "plant-115062730a44a6",
-      "latinName": "Lagerstroemia 'Tuscarora'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Lagerstroemia 'Tuscarora'",
       "sourceUrl": "https://www.willaert.be/nl/plant/lagerstroemia-tuscarora/latuscar/",
-      "pageUrl": "https://www.willaert.be/nl/plant/lagerstroemia-tuscarora/latuscar/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/LATUSCAR_369_15012024142640.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Lagerstroemia 'Tuscarora'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Lagerstroemia+%27Tuscarora%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/lagerstroemia-tuscarora/latuscar/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/LATUSCAR_369_15012024142640.jpg",
         "canonicalName": "Lagerstroemia 'Tuscarora'"
       },
-      "taxonKey": "lagerstroemia tuscarora",
+      "canonicalName": "Lagerstroemia 'Tuscarora'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "lagerstroemia tuscarora",
+      "latinName": "Lagerstroemia 'Tuscarora'",
       "image": "assets/biljke/reference-c7f0909e35578689fb526f67.jpg",
       "sha256": "c7f0909e35578689fb526f6758f747b249b0bcddbc59f1ebec5a0d1799d83dac",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-19T23:22:47Z",
       "matchLevel": "exact"
     },
     "plant-a673ae8c07c8a4": {
