@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1078,
+  "requests": 1099,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 290,
-      "succeeded": 289,
+      "requests": 298,
+      "succeeded": 297,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,16 +21,16 @@
       }
     },
     "www.willaert.be": {
-      "requests": 289,
-      "succeeded": 289,
+      "requests": 300,
+      "succeeded": 300,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
       "requestIntervalSeconds": 1.0
     },
     "catalogue.vannuccipiante.it": {
-      "requests": 17,
-      "succeeded": 17,
+      "requests": 24,
+      "succeeded": 24,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -50,8 +50,8 @@
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 25,
-      "succeeded": 25,
+      "requests": 32,
+      "succeeded": 32,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -64,22 +64,22 @@
       "stopped": false
     },
     "smitsbv.nl": {
-      "requests": 6,
-      "succeeded": 6,
+      "requests": 8,
+      "succeeded": 8,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 47,
-      "succeeded": 47,
+      "requests": 49,
+      "succeeded": 49,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 66,
-      "succeeded": 66,
+      "requests": 49,
+      "succeeded": 49,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -97,11 +97,18 @@
       "retries": 0,
       "httpErrors": {},
       "stopped": false
+    },
+    "cdn.volentis.com": {
+      "requests": 1,
+      "succeeded": 1,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
     }
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-19T14:31:17Z",
+    "checkedAt": "2026-12-19T20:02:33Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,

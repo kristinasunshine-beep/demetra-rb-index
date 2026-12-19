@@ -222,7 +222,7 @@
       "matchLevel": "exact"
     },
     "plant-072321aa05ca04": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/12534/Stipa-tenuissima-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2864/stipa-tenuissima",
@@ -234,13 +234,13 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "stipa tenuissima",
       "latinName": "Stipa tenuissima",
       "image": "assets/biljke/reference-dadc6c3fde309a89b72a5057.jpg",
       "sha256": "dadc6c3fde309a89b72a50578650d15cd88124e932fe8e576162c955d9d3db5a",
-      "checkedAt": "2026-11-10T11:15:49Z",
+      "checkedAt": "2026-12-19T20:02:19Z",
       "matchLevel": "exact"
     },
     "plant-073869c49ff921": {
@@ -1767,7 +1767,7 @@
       "matchLevel": "exact"
     },
     "plant-3b9f382100ae9a": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/8360/Picea-omorika-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1957/picea-omorika",
@@ -1779,13 +1779,13 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "picea omorika",
       "latinName": "Picea omorika",
       "image": "assets/biljke/reference-49913ab79c15331d97bcf579.jpg",
       "sha256": "49913ab79c15331d97bcf579867f7b24cd0451a809a8a076f46ed7090e082349",
-      "checkedAt": "2026-11-10T11:15:12Z",
+      "checkedAt": "2026-12-19T20:02:15Z",
       "matchLevel": "exact"
     },
     "plant-3c1bffda6d516f": {
@@ -2628,32 +2628,25 @@
       "matchLevel": "exact"
     },
     "plant-55e98a21d054d2": {
-      "provider": "archived_nursery",
-      "sourceUrl": "https://webshop.vannuccipiante.it/product/stipa-tenuissima-pony-tails/",
-      "imageUrl": "https://webshop.vannuccipiante.it/wp-content/uploads/2026/05/11419___Stipa__tenuissima__Pony_Tails___clt.0003-2.jpg",
+      "provider": "other_catalogue_nursery",
+      "nurseryId": "innocenti-mangoni",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/stipa-tenuissima-pony-tails.webp",
+      "sourceUrl": "https://innocentiemangonipiante.it/en/stipa-tenuissima-pony-tails/",
       "matchedName": "Stipa tenuissima 'Pony Tails'",
-      "nurseryId": "vannucci-piante",
-      "license": "existing_catalogue_source_policy",
-      "imageHosts": [
-        "webshop.vannuccipiante.it",
-        "www.vannuccipiante.it"
-      ],
-      "imagePathPrefixes": null,
       "identityEvidence": {
-        "method": "existing_archive_association_and_exact_canonical_url",
-        "canonicalName": "Stipa tenuissima 'Pony Tails'",
-        "archiveReferenceId": "web-public-295e879aab591652b4",
-        "archiveLocalPath": "assets/biljke/4fa9de99a5448c12ec19.jpg",
-        "freshRemotePageValidation": false,
-        "rawSha256": "1f866045a24dddc72329633d1aaadfe233188b8c510369e816aa98deb5ab5725",
-        "pixelSha256": "a8e47e760c0768db135add05566b23a3646baaa98a840fa165e92a3d1220e87e",
-        "jpegSha256": "9adc2c9ed2b0ccae22be650e611824bbb58ab397e5ea6e5efc519fdbe51d163e"
+        "method": "product_jsonld",
+        "canonicalName": "Stipa tenuissima 'Pony Tails'"
       },
+      "imageHosts": [
+        "innocentiemangonipiante.it"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
       "taxonKey": "stipa tenuissima pony tails",
       "latinName": "Stipa tenuissima 'Pony Tails'",
-      "image": "assets/biljke/reference-9adc2c9ed2b0ccae22be650e.jpg",
-      "sha256": "9adc2c9ed2b0ccae22be650e611824bbb58ab397e5ea6e5efc519fdbe51d163e",
-      "checkedAt": "2026-11-10T11:13:23Z",
+      "image": "assets/biljke/reference-dfff4cc1795f18427517a8a9.jpg",
+      "sha256": "dfff4cc1795f18427517a8a9d364afda6ff3876f88d46100e2436b547c4aaf58",
+      "checkedAt": "2026-12-19T20:02:17Z",
       "matchLevel": "exact"
     },
     "plant-5735647f622ef4": {
@@ -4654,32 +4647,26 @@
       "matchLevel": "exact"
     },
     "plant-9e3b5ad9f052fd": {
-      "provider": "archived_nursery",
-      "sourceUrl": "https://innocentiemangonipiante.it/en/acer-platanoides-cleveland/",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639415117-300x300.jpg",
-      "matchedName": "Acer platanoides 'Cleveland'",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "license": "existing_catalogue_source_policy",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639415117.jpg",
+      "sourceUrl": "https://innocentiemangonipiante.it/en/acer-platanoides-cleveland/",
+      "matchedName": "Acer platanoides 'Cleveland'",
+      "identityEvidence": {
+        "method": "product_jsonld",
+        "canonicalName": "Acer platanoides 'Cleveland'"
+      },
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
-      "identityEvidence": {
-        "method": "existing_archive_association_and_exact_canonical_url",
-        "canonicalName": "Acer platanoides 'Cleveland'",
-        "archiveReferenceId": "web-public-76b156a056a0c90084",
-        "archiveLocalPath": "assets/biljke/4cdbf2427ca6f5ded052.jpg",
-        "freshRemotePageValidation": false,
-        "rawSha256": "28f8300c90c5e9939bf381af7c25ffe3335f1d5bd6dfb4a9cfbc5e078607917e",
-        "pixelSha256": "886d78ada48d310f149ca6065997d7d5b6f1bd86cfa704c48ee4992f0cec501a",
-        "jpegSha256": "9ff90c751e6b04d709c1e6ad817b137c786f2c56fc911eb5cda4a1112f90d5c5"
-      },
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer platanoides cleveland",
       "latinName": "Acer platanoides 'Cleveland'",
-      "image": "assets/biljke/reference-9ff90c751e6b04d709c1e6ad.jpg",
-      "sha256": "9ff90c751e6b04d709c1e6ad817b137c786f2c56fc911eb5cda4a1112f90d5c5",
-      "checkedAt": "2026-11-10T10:26:13Z",
-      "matchLevel": "exact",
-      "taxonKey": "acer platanoides cleveland"
+      "image": "assets/biljke/reference-df218fe2e719ec448566c0f9.jpg",
+      "sha256": "df218fe2e719ec448566c0f9583a602883edc376e97b3fca400db99f185ac488",
+      "checkedAt": "2026-12-19T20:02:03Z",
+      "matchLevel": "exact"
     },
     "plant-9e6c899748fd9e": {
       "provider": "supplying_nursery",
@@ -7180,32 +7167,38 @@
       "matchLevel": "exact"
     },
     "plant-eb65fbb228d141": {
-      "provider": "archived_nursery",
-      "sourceUrl": "https://webshop.vannuccipiante.it/product/hibiscus-syriacus/",
-      "imageUrl": "https://webshop.vannuccipiante.it/wp-content/uploads/2026/05/4461___Hibiscus_syriacus___-2.jpg",
-      "matchedName": "Hibiscus syriacus",
       "nurseryId": "vannucci-piante",
-      "license": "existing_catalogue_source_policy",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Hibiscus syriacus",
+      "sourceUrl": "https://catalogue.vannuccipiante.it/data/species/4008360.json",
+      "imageUrl": "https://catalogue.vannuccipiante.it/images/hibiscus%20syriacus.jpg",
+      "resolver": "vannucci_public_catalogue",
+      "identityEvidence": {
+        "kind": "exact_public_catalogue_record",
+        "name": "Hibiscus syriacus",
+        "catalogueId": 4008360,
+        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
+        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4008360.json",
+        "imageUrl": "https://catalogue.vannuccipiante.it/images/hibiscus%20syriacus.jpg",
+        "canonicalName": "Hibiscus syriacus"
+      },
+      "canonicalName": "Hibiscus syriacus",
       "imageHosts": [
+        "catalogue.vannuccipiante.it",
         "webshop.vannuccipiante.it",
         "www.vannuccipiante.it"
       ],
-      "imagePathPrefixes": {},
-      "identityEvidence": {
-        "method": "existing_archive_association_and_exact_canonical_url",
-        "canonicalName": "Hibiscus syriacus",
-        "archiveReferenceId": "web-public-dfa27fa12a7a2b476e",
-        "archiveLocalPath": "assets/biljke/da75b099a1fe13be77db.jpg",
-        "freshRemotePageValidation": false,
-        "rawSha256": "f2dbefebf9e06cedf5d2e9771233cc5150886b62dd20e45e250b684c1e3311a1",
-        "pixelSha256": "b84e04794a84ac20b3d3e1ba71a9028c5d6df71c54712219be1edc0923c83c37",
-        "jpegSha256": "94baf70bea1145b17030d24cdcd3a6fe86e9b287d6977cef6f33234caa7919f9"
+      "imagePathPrefixes": {
+        "catalogue.vannuccipiante.it": [
+          "/images/"
+        ]
       },
+      "license": "existing_catalogue_source_policy",
       "taxonKey": "hibiscus syriacus",
       "latinName": "Hibiscus syriacus",
-      "image": "assets/biljke/reference-94baf70bea1145b17030d24c.jpg",
-      "sha256": "94baf70bea1145b17030d24cdcd3a6fe86e9b287d6977cef6f33234caa7919f9",
-      "checkedAt": "2026-11-11T07:48:56Z",
+      "image": "assets/biljke/reference-2a21a36a0d3eb9370b58b276.jpg",
+      "sha256": "2a21a36a0d3eb9370b58b27609efa6549b2f49818df02e1915c47000d47a250e",
+      "checkedAt": "2026-12-19T20:02:23Z",
       "matchLevel": "exact"
     },
     "plant-eb681a076c5367": {
@@ -7498,7 +7491,7 @@
       "matchLevel": "exact"
     },
     "plant-f6d69bad2051c1": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/6272/Larix-decidua-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1090/larix-decidua",
@@ -7510,13 +7503,13 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "larix decidua",
       "latinName": "Larix europaea",
       "image": "assets/biljke/reference-2b8dc5a4e548e8e32b82b714.jpg",
       "sha256": "2b8dc5a4e548e8e32b82b7145af59c8c815d6863d67a1dac411698e89ed86c9b",
-      "checkedAt": "2026-11-10T11:14:07Z",
+      "checkedAt": "2026-12-19T20:02:13Z",
       "matchLevel": "exact"
     },
     "plant-f7889a680e5bf0": {
@@ -8070,148 +8063,156 @@
       "matchLevel": "exact"
     },
     "plant-92c76d3e5b4c77": {
-      "provider": "archived_nursery",
-      "sourceUrl": "https://webshop.vannuccipiante.it/product/berberis-thunbergii-maria/",
-      "imageUrl": "https://webshop.vannuccipiante.it/wp-content/uploads/2026/05/217___Berberis_thunbergii____Maria_______-3.jpg",
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Berberis thunbergii 'Maria'",
-      "nurseryId": "vannucci-piante",
-      "license": "existing_catalogue_source_policy",
-      "imageHosts": [
-        "webshop.vannuccipiante.it",
-        "www.vannuccipiante.it"
-      ],
-      "imagePathPrefixes": null,
+      "sourceUrl": "https://www.willaert.be/nl/plant/berberis-thunbergii-maria/betmaria/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/BETMARIA_369_091220228447.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "method": "existing_archive_association_and_exact_canonical_url",
-        "canonicalName": "Berberis thunbergii 'Maria'",
-        "archiveReferenceId": "web-public-3ad666cee26179db6c",
-        "archiveLocalPath": "assets/biljke/cfb4a809e26cd811ee64.jpg",
-        "freshRemotePageValidation": false,
-        "rawSha256": "fb01b597135c9fae2315343a7b0e072f5de11ebf22c4bcd65a424998cda5fc24",
-        "pixelSha256": "61e7c09eeeb1c0fe5cdfb13278b3010e97998f26f30895cbaedd0ac4eafca14b",
-        "jpegSha256": "f01cf8e5dae61d9e49279cf2c7342d460db4eddf3021007a86e7140e1cd5acbe"
+        "kind": "exact_named_catalog_card",
+        "name": "Berberis thunbergii 'Maria' ®",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Berberis++thunbergii++%27Maria%27+%C2%AE",
+        "detailUrl": "https://www.willaert.be/nl/plant/berberis-thunbergii-maria/betmaria/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/BETMARIA_369_091220228447.jpg",
+        "canonicalName": "Berberis thunbergii 'Maria'"
       },
+      "canonicalName": "Berberis thunbergii 'Maria'",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "berberis thunbergii maria",
       "latinName": "Berberis thunbergii 'Maria'",
-      "image": "assets/biljke/reference-f01cf8e5dae61d9e49279cf2.jpg",
-      "sha256": "f01cf8e5dae61d9e49279cf2c7342d460db4eddf3021007a86e7140e1cd5acbe",
-      "checkedAt": "2026-11-10T10:26:13Z",
-      "matchLevel": "exact",
-      "taxonKey": "berberis thunbergii maria"
+      "image": "assets/biljke/reference-1d9f40674594053ed9119136.jpg",
+      "sha256": "1d9f40674594053ed9119136e435c379e8118aa766542929191068b1c3b6a48b",
+      "checkedAt": "2026-12-19T20:02:05Z",
+      "matchLevel": "exact"
     },
     "plant-c07e9b70fc9d7e": {
-      "provider": "archived_nursery",
-      "sourceUrl": "https://webshop.vannuccipiante.it/product/hydrangea-quercifolia-burgundy/",
-      "imageUrl": "https://webshop.vannuccipiante.it/wp-content/uploads/2026/05/9941___Hydrangea_quercifolia__Burgundy___-3.jpg",
-      "matchedName": "Hydrangea quercifolia 'Burgundy'",
       "nurseryId": "vannucci-piante",
-      "license": "existing_catalogue_source_policy",
+      "provider": "other_catalogue_nursery",
+      "matchedName": "Hydrangea quercifolia 'Burgundy'",
+      "sourceUrl": "https://catalogue.vannuccipiante.it/data/species/4018545.json",
+      "imageUrl": "https://catalogue.vannuccipiante.it/images/hydrangea_quercifolia_burgundy-3.jpg",
+      "resolver": "vannucci_public_catalogue",
+      "identityEvidence": {
+        "kind": "exact_public_catalogue_record",
+        "name": "Hydrangea quercifolia 'Burgundy'",
+        "catalogueId": 4018545,
+        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
+        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4018545.json",
+        "imageUrl": "https://catalogue.vannuccipiante.it/images/hydrangea_quercifolia_burgundy-3.jpg",
+        "canonicalName": "Hydrangea quercifolia 'Burgundy'"
+      },
+      "canonicalName": "Hydrangea quercifolia 'Burgundy'",
       "imageHosts": [
+        "catalogue.vannuccipiante.it",
         "webshop.vannuccipiante.it",
         "www.vannuccipiante.it"
       ],
-      "imagePathPrefixes": null,
-      "identityEvidence": {
-        "method": "existing_archive_association_and_exact_canonical_url",
-        "canonicalName": "Hydrangea quercifolia 'Burgundy'",
-        "archiveReferenceId": "web-public-5edc5fec8e83b04eee",
-        "archiveLocalPath": "assets/biljke/331179329f43b23e2819.jpg",
-        "freshRemotePageValidation": false,
-        "rawSha256": "847190b4c4d75f84be2e4c7a2bab7c8b288fdf5c841f2961c7579770cc3f5522",
-        "pixelSha256": "dd2e9de95c2cddd2fa3cd5b176bf6bdfd889b14c5cd9b43dc6d24ded5eb75b59",
-        "jpegSha256": "9663e67d07135f959b0f0285238b1d84681a437c3ddb44e61a6073df9cb9594f"
+      "imagePathPrefixes": {
+        "catalogue.vannuccipiante.it": [
+          "/images/"
+        ]
       },
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "hydrangea quercifolia burgundy",
       "latinName": "Hydrangea quercifolia 'Burgundy'",
-      "image": "assets/biljke/reference-9663e67d07135f959b0f0285.jpg",
-      "sha256": "9663e67d07135f959b0f0285238b1d84681a437c3ddb44e61a6073df9cb9594f",
-      "checkedAt": "2026-11-10T10:26:13Z",
-      "matchLevel": "exact",
-      "taxonKey": "hydrangea quercifolia burgundy"
+      "image": "assets/biljke/reference-b3052a3171e93929d4c7d452.jpg",
+      "sha256": "b3052a3171e93929d4c7d452aa547d31bdbe7c7efd06a6bebc1582905d5177ed",
+      "checkedAt": "2026-12-19T20:02:07Z",
+      "matchLevel": "exact"
     },
     "plant-9ef2a0110b94c3": {
-      "provider": "archived_nursery",
-      "sourceUrl": "https://webshop.vannuccipiante.it/product/lavandula-angustifolia-hidcote/",
-      "imageUrl": "https://webshop.vannuccipiante.it/wp-content/uploads/2026/05/2763___Lavandula_angustifolia__Hidcote___-1.jpg",
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Lavandula angustifolia 'Hidcote'",
-      "nurseryId": "vannucci-piante",
-      "license": "existing_catalogue_source_policy",
-      "imageHosts": [
-        "webshop.vannuccipiante.it",
-        "www.vannuccipiante.it"
-      ],
-      "imagePathPrefixes": null,
+      "sourceUrl": "https://www.willaert.be/nl/plant/lavandula-angustifolia-hidcote/laahidco/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/LAAHIDCO_369_14062023115813.JPG",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "method": "existing_archive_association_and_exact_canonical_url",
-        "canonicalName": "Lavandula angustifolia 'Hidcote'",
-        "archiveReferenceId": "web-public-ada3deb6c218141dc4",
-        "archiveLocalPath": "assets/biljke/fbd4cd453002cd0e95fc.jpg",
-        "freshRemotePageValidation": false,
-        "rawSha256": "4802cc5b9a9004039b272b9bb6062e665f6954effdb6724a134ff95cf09acfcf",
-        "pixelSha256": "f970000934e2d6d4c00d3d897b1384ae6da0a452e296d5b796903684b7d868c7",
-        "jpegSha256": "fa39a91a50508daa1acd7cda7767e5c44c232f295571bc7033decf20fb171608"
+        "kind": "exact_named_catalog_card",
+        "name": "Lavandula angustifolia 'Hidcote'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Lavandula+angustifolia+%27Hidcote%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/lavandula-angustifolia-hidcote/laahidco/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/LAAHIDCO_369_14062023115813.JPG",
+        "canonicalName": "Lavandula angustifolia 'Hidcote'"
       },
+      "canonicalName": "Lavandula angustifolia 'Hidcote'",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "lavandula angustifolia hidcote",
       "latinName": "Lavandula angustifolia 'Hidcote'",
-      "image": "assets/biljke/reference-fa39a91a50508daa1acd7cda.jpg",
-      "sha256": "fa39a91a50508daa1acd7cda7767e5c44c232f295571bc7033decf20fb171608",
-      "checkedAt": "2026-11-10T10:26:13Z",
-      "matchLevel": "exact",
-      "taxonKey": "lavandula angustifolia hidcote"
+      "image": "assets/biljke/reference-a98ed6656cfa0d4f326e4e99.jpg",
+      "sha256": "a98ed6656cfa0d4f326e4e9989501c1f11767c501f610f21db72210c53c5e6e4",
+      "checkedAt": "2026-12-19T20:02:11Z",
+      "matchLevel": "exact"
     },
     "plant-46b7494ce291cb": {
-      "provider": "archived_nursery",
-      "sourceUrl": "https://innocentiemangonipiante.it/en/lonicera-nitida-maigrun/",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642065400.jpeg",
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Lonicera nitida 'Maigrun'",
-      "nurseryId": "innocenti-mangoni",
-      "license": "existing_catalogue_source_policy",
-      "imageHosts": [
-        "innocentiemangonipiante.it"
-      ],
-      "imagePathPrefixes": null,
+      "sourceUrl": "https://www.willaert.be/nl/plant/lonicera-nitida-maigrun/lonmaigr/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/LONICERA_NITIDA_'MAIGRUN'.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "method": "existing_archive_association_and_exact_canonical_url",
-        "canonicalName": "Lonicera nitida 'Maigrun'",
-        "archiveReferenceId": "web-public-394e238cbbda06a38a",
-        "archiveLocalPath": "assets/biljke/3d447d977851781087db.jpg",
-        "freshRemotePageValidation": false,
-        "rawSha256": "82928e53c9cc2fabebe788833ebee18b9ce879cdcf79c550882a66944e28be19",
-        "pixelSha256": "28eeec11a571c088bbcca9349cbb38ac2cdec3452d15131e5630c8492675e3b5",
-        "jpegSha256": "c584f6c807eb302458009b88bb25562938a4e44177ed1bef2dd298b5988178ac"
+        "kind": "exact_named_catalog_card",
+        "name": "Lonicera nitida 'Maigrun'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Lonicera+nitida+%27Maigrun%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/lonicera-nitida-maigrun/lonmaigr/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/LONICERA_NITIDA_'MAIGRUN'.jpg",
+        "canonicalName": "Lonicera nitida 'Maigrun'"
       },
+      "canonicalName": "Lonicera nitida 'Maigrun'",
+      "imageHosts": [
+        "www.willaert.be"
+      ],
+      "imagePathPrefixes": {},
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "lonicera nitida maigrun",
       "latinName": "Lonicera nitida 'Maigrun'",
-      "image": "assets/biljke/reference-c584f6c807eb302458009b88.jpg",
-      "sha256": "c584f6c807eb302458009b88bb25562938a4e44177ed1bef2dd298b5988178ac",
-      "checkedAt": "2026-11-10T10:26:13Z",
-      "matchLevel": "exact",
-      "taxonKey": "lonicera nitida maigrun"
+      "image": "assets/biljke/reference-fbbaa7388a70196febbe018f.jpg",
+      "sha256": "fbbaa7388a70196febbe018f68f812732cab1591054c724ec5ce14754f3e253c",
+      "checkedAt": "2026-12-19T20:02:09Z",
+      "matchLevel": "exact"
     },
     "plant-4af5b01980e01c": {
-      "provider": "archived_nursery",
-      "sourceUrl": "https://webshop.vannuccipiante.it/product/quercus-robur-fastigiata/",
-      "imageUrl": "https://webshop.vannuccipiante.it/wp-content/uploads/2026/05/959___Quercus_robur__Fastigiata___-2.jpg",
+      "nurseryId": "volentis",
+      "provider": "supplying_nursery",
       "matchedName": "Quercus robur 'Fastigiata'",
-      "nurseryId": "vannucci-piante",
-      "license": "existing_catalogue_source_policy",
-      "imageHosts": [
-        "webshop.vannuccipiante.it",
-        "www.vannuccipiante.it"
-      ],
-      "imagePathPrefixes": null,
+      "sourceUrl": "https://portal.volentis.com/en/offers/details/quercus-robur-fastigiata-fullground-feathered",
+      "imageUrl": "https://cdn.volentis.com/d/1tcQaxTW3syUFwePMbp8LboUeGoYuISKm/quercus-robur-fastigiata-12-14-gev.jpg?width=600&height=350&mode=max&anchor=top",
       "identityEvidence": {
-        "method": "existing_archive_association_and_exact_canonical_url",
-        "canonicalName": "Quercus robur 'Fastigiata'",
-        "archiveReferenceId": "web-public-dd9246094e3ca574f5",
-        "archiveLocalPath": "assets/biljke/0fb8d6d6ffbecb95f8ff.jpg",
-        "freshRemotePageValidation": false,
-        "rawSha256": "87cdd3de8771ff0212e7776da537a45bbc3147322feb0c8f78d4893e3e50d16b",
-        "pixelSha256": "e5503c3ff91e7329c34d7c237612bf1e400dd15ac72b3140fd4cac83b8edc011",
-        "jpegSha256": "ee1a2d3900cf8a485352ee41f845e0c3c67711ba23b16e0d4d9640ed7f222656"
+        "kind": "exact_named_offer_card",
+        "name": "Quercus robur 'Fastigiata'",
+        "pageUrl": "https://portal.volentis.com/en/offers/1?SearchText=Quercus+robur+%27Fastigiata%27",
+        "detailUrl": "https://portal.volentis.com/en/offers/details/quercus-robur-fastigiata-fullground-feathered",
+        "imageUrl": "https://cdn.volentis.com/d/1tcQaxTW3syUFwePMbp8LboUeGoYuISKm/quercus-robur-fastigiata-12-14-gev.jpg?width=600&height=350&mode=max&anchor=top",
+        "canonicalName": "Quercus robur 'Fastigiata'"
       },
+      "resolver": "volentis_offer_card",
+      "canonicalName": "Quercus robur 'Fastigiata'",
+      "imageHosts": [
+        "cdn.volentis.com",
+        "www.volentis.com"
+      ],
+      "imagePathPrefixes": {
+        "cdn.volentis.com": [
+          "/d/"
+        ]
+      },
+      "license": "existing_catalogue_source_policy",
+      "taxonKey": "quercus robur fastigiata",
       "latinName": "Quercus robur 'Fastigiata'",
-      "image": "assets/biljke/reference-ee1a2d3900cf8a485352ee41.jpg",
-      "sha256": "ee1a2d3900cf8a485352ee41f845e0c3c67711ba23b16e0d4d9640ed7f222656",
-      "checkedAt": "2026-11-10T10:26:13Z",
-      "matchLevel": "exact",
-      "taxonKey": "quercus robur fastigiata"
+      "image": "assets/biljke/reference-48b5498ef0162673ea172e41.jpg",
+      "sha256": "48b5498ef0162673ea172e410a76b37676621b66eace05cb8196f2ae04019891",
+      "checkedAt": "2026-12-19T20:02:11Z",
+      "matchLevel": "exact"
     },
     "plant-45622fca5c603f": {
       "provider": "archived_nursery",
@@ -8724,7 +8725,7 @@
       "matchLevel": "exact"
     },
     "plant-1b51cad9a929f8": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/6272/Larix-decidua-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1090/larix-decidua",
@@ -8736,13 +8737,13 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "larix decidua",
       "latinName": "Larix europea",
       "image": "assets/biljke/reference-2b8dc5a4e548e8e32b82b714.jpg",
       "sha256": "2b8dc5a4e548e8e32b82b7145af59c8c815d6863d67a1dac411698e89ed86c9b",
-      "checkedAt": "2026-11-10T11:14:07Z",
+      "checkedAt": "2026-12-19T20:02:14Z",
       "matchLevel": "exact"
     },
     "plant-8df6466e6a68e4": {
@@ -8771,7 +8772,7 @@
       "matchLevel": "exact"
     },
     "plant-d686f09be0b9bd": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/14470/SpohetXXX_B_Sporobolus_heterolepis_Verschiedenschuppiges_Tropfengras_Lorberg-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2451/sporobolus-heterolepis",
@@ -8783,17 +8784,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "sporobolus heterolepis",
       "latinName": "Sporobolus heterolepsis",
       "image": "assets/biljke/reference-883bcfc8081129d689362b14.jpg",
       "sha256": "883bcfc8081129d689362b145ad730d36c8ce35e98c3b2fc4f3a39ce83c5e5f5",
-      "checkedAt": "2026-11-10T11:15:47Z",
+      "checkedAt": "2026-12-19T20:02:18Z",
       "matchLevel": "exact"
     },
     "plant-5396374d374aca": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/12534/Stipa-tenuissima-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2864/stipa-tenuissima",
@@ -8805,13 +8806,13 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "stipa tenuissima",
       "latinName": "Stipa tenussima",
       "image": "assets/biljke/reference-dadc6c3fde309a89b72a5057.jpg",
       "sha256": "dadc6c3fde309a89b72a50578650d15cd88124e932fe8e576162c955d9d3db5a",
-      "checkedAt": "2026-11-10T11:15:49Z",
+      "checkedAt": "2026-12-19T20:02:19Z",
       "matchLevel": "exact"
     },
     "plant-7fbdfd9e2dcc12": {
@@ -9145,7 +9146,7 @@
       "matchLevel": "exact"
     },
     "plant-742c2f18d43871": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/4233/Caryopteris-clandonensis-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/448/caryopteris-clandonensis-kew-blue",
@@ -9157,17 +9158,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "caryopteris clandonensis kew blue",
       "latinName": "Caryopteris x clandonensis 'Kew Blue'",
       "image": "assets/biljke/reference-f3d2ed32c08338df4cde2bda.jpg",
       "sha256": "f3d2ed32c08338df4cde2bda8f1a7aa6d1c06e9ebc90698ee2c1612bdc611f0e",
-      "checkedAt": "2026-11-10T11:34:48Z",
+      "checkedAt": "2026-12-19T20:02:21Z",
       "matchLevel": "exact"
     },
     "plant-b13d7ac3d86694": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/3119/Cotoneaster-dammeri-Eichholz-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/43/cotoneaster-dammeri-eichholz",
@@ -9179,17 +9180,17 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "cotoneaster dammeri eichholz",
       "latinName": "Cotoneaster dammerii 'Eichholz'",
       "image": "assets/biljke/reference-8debcf0e1c1222766e65981a.jpg",
       "sha256": "8debcf0e1c1222766e65981a056efead8d459fb167cafef2c571852dc4124b45",
-      "checkedAt": "2026-11-10T11:34:48Z",
+      "checkedAt": "2026-12-19T20:02:22Z",
       "matchLevel": "exact"
     },
     "plant-ad6ac6900a7429": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/89627.jpg",
       "sourceUrl": "https://smitsbv.nl/producten/crataegus-media-pauls-scarlet/",
@@ -9201,13 +9202,13 @@
       "imageHosts": [
         "smitsbv.nl"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "crataegus media pauls scarlet",
       "latinName": "Crataegus x media 'Paul's Scarlet'",
       "image": "assets/biljke/reference-5502d1c8372c4b893c806170.jpg",
       "sha256": "5502d1c8372c4b893c80617083c1108b15a5dda1cafb818b72929d689a589547",
-      "checkedAt": "2026-11-10T11:34:49Z",
+      "checkedAt": "2026-12-19T20:02:18Z",
       "matchLevel": "exact"
     },
     "plant-c1ccee0a920085": {
@@ -9329,7 +9330,7 @@
       "matchLevel": "exact"
     },
     "plant-49e30437b17525": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642674656-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-subhirtella-autumnalis-rosea/",
@@ -9341,13 +9342,13 @@
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "prunus subhirtella autumnalis rosea",
       "latinName": "Prunus x subhirtella 'Autumnalis Rosea'",
       "image": "assets/biljke/reference-2d6969a6c603cd679df5da18.jpg",
       "sha256": "2d6969a6c603cd679df5da181c403e62d8f5cb732035cc56e5ee0fe4fb034e6d",
-      "checkedAt": "2026-11-10T11:34:53Z",
+      "checkedAt": "2026-12-19T20:02:19Z",
       "matchLevel": "exact"
     },
     "plant-f909981347d7d7": {
@@ -9381,7 +9382,7 @@
       "matchLevel": "exact"
     },
     "plant-a14f511a15098e": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/10123/Viburnum-rhytidophyllum-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2596/viburnum-rhytidophyllum",
@@ -9393,13 +9394,13 @@
       "imageHosts": [
         "www.lorberg.com"
       ],
-      "imagePathPrefixes": null,
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "viburnum rhytidophillum",
       "latinName": "Viburnum rhytidophillum",
       "image": "assets/biljke/reference-a90291c76906dc2b5d0dbc4a.jpg",
       "sha256": "a90291c76906dc2b5d0dbc4a395795a06e055ac913102771d8579fdf04f9931b",
-      "checkedAt": "2026-11-10T11:34:59Z",
+      "checkedAt": "2026-12-19T20:02:23Z",
       "matchLevel": "exact"
     },
     "plant-43201d5e8991bc": {
