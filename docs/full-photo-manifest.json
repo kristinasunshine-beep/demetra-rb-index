@@ -10539,7 +10539,7 @@
       "matchLevel": "exact"
     },
     "plant-73234c6f4f2e5d": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/3935/Hosta-x-fortunei-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/318/hosta-sieboldiana-elegans",
@@ -10548,20 +10548,20 @@
         "method": "product_jsonld",
         "canonicalName": "Hosta sieboldiana 'Elegance'"
       },
-      "taxonKey": "hosta sieboldiana elegance",
       "imageHosts": [
         "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hosta sieboldiana elegance",
       "latinName": "Hosta sieboldiana 'Elegance'",
       "image": "assets/biljke/reference-62fed6be69984b54bc29bae7.jpg",
       "sha256": "62fed6be69984b54bc29bae718b9f234b99192e0d35b6c28a934dae448ff29c3",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "checkedAt": "2026-12-20T23:50:35Z",
       "matchLevel": "exact"
     },
     "plant-7e4d9af7322a93": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/3434/Carex-morrowii-ssp-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/191/carex-morrowii-variegata",
@@ -10570,20 +10570,20 @@
         "method": "product_jsonld",
         "canonicalName": "Carex morrovii 'Variegata'"
       },
-      "taxonKey": "carex morrovii variegata",
       "imageHosts": [
         "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "carex morrovii variegata",
       "latinName": "Carex morrovii 'Variegata'",
       "image": "assets/biljke/reference-15482e19465cc637b1675f38.jpg",
       "sha256": "15482e19465cc637b1675f386825163ae4fbd7297371408e5eb7cec807e7d519",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "checkedAt": "2026-12-20T23:50:28Z",
       "matchLevel": "exact"
     },
     "plant-fc32b5b27e23f7": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/12519/Salvia-nemorosa-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2862/salvia-nemorosa",
@@ -10592,20 +10592,20 @@
         "method": "product_jsonld",
         "canonicalName": "Salvia nemerosa"
       },
-      "taxonKey": "salvia nemerosa",
       "imageHosts": [
         "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "salvia nemerosa",
       "latinName": "Salvia nemerosa",
       "image": "assets/biljke/reference-3f0b63701cb46ae3dd0b0719.jpg",
       "sha256": "3f0b63701cb46ae3dd0b0719083624bf7d3338be2bb0ef39711e2e0ecb740af7",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "checkedAt": "2026-12-20T23:50:39Z",
       "matchLevel": "exact"
     },
     "plant-4bf5a1a6bdd8e0": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/7259/Pleioblastus-argenteostriatus-f-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/de-de/pleioblastus-pumilus",
@@ -10614,16 +10614,16 @@
         "method": "product_jsonld",
         "canonicalName": "Pleioblastus pumilis"
       },
-      "taxonKey": "pleioblastus pumilis",
       "imageHosts": [
         "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pleioblastus pumilis",
       "latinName": "Pleioblastus pumilis",
       "image": "assets/biljke/reference-7644268d44ccd73c61d714ef.jpg",
       "sha256": "7644268d44ccd73c61d714eff021651e1b1d61d0e8e6024ca91e01a9bf574ad2",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "checkedAt": "2026-12-20T23:50:37Z",
       "matchLevel": "exact"
     },
     "plant-19779e0433bfdf": {
@@ -10649,34 +10649,34 @@
       "matchLevel": "exact"
     },
     "plant-2ab84b946b895e": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/14200/DescesTau_P_Deschampsia_cespitosa_Tautraeger_Schmiele_Tautraeger_Lorberg-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/de-de/deschampsia-cespitosa-tautraeger",
       "matchedName": "Deschampsia cespitosa 'Tauträger'",
       "identityEvidence": {
         "method": "product_jsonld",
-        "exactH1": "Deschampsia cespitosa 'Tauträger'",
         "canonicalName": "Deschampsia cespitosa 'Trautrager'"
       },
-      "taxonKey": "deschampsia cespitosa tauträger",
       "imageHosts": [
         "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "deschampsia cespitosa tauträger",
       "latinName": "Deschampsia cespitosa 'Trautrager'",
       "image": "assets/biljke/reference-34aa6b959ba407ab824c5ddb.jpg",
       "sha256": "34aa6b959ba407ab824c5ddbd4bc23ca0ded549e48d7c01c51439a7aeccf1e6a",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "checkedAt": "2026-12-20T23:50:33Z",
       "matchLevel": "exact"
     },
     "plant-849f15111e5047": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/EUPATORIUM_MACULATUM_ATROPURPUREUM.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/eupatorium-maculatum-atropurpureum/eumatrop/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Eupatorium maculatum 'Atropurpureum'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/eupatorium-maculatum-atropurpureum/eumatrop/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/EUPATORIUM_MACULATUM_ATROPURPUREUM.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Eupatorium maculatum 'Atropurpureum'",
@@ -10685,25 +10685,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/EUPATORIUM_MACULATUM_ATROPURPUREUM.jpg",
         "canonicalName": "Eupatorium maculatum 'Atropurpurea'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "eupatorium maculatum atropurpurea",
+      "canonicalName": "Eupatorium maculatum 'Atropurpurea'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "eupatorium maculatum atropurpurea",
       "latinName": "Eupatorium maculatum 'Atropurpurea'",
       "image": "assets/biljke/reference-f6311c037e7492789bc019de.jpg",
       "sha256": "f6311c037e7492789bc019def8417ba661ba8fe00fcdd08aefe634069772a31b",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "checkedAt": "2026-12-20T23:50:35Z",
       "matchLevel": "exact"
     },
     "plant-98da30d6cdab1b": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/OPHIOPOGON_PLANISCAPUS_'NIGER'.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/ophiopogon-planiscapus-niger/oppniger/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Ophiopogon planiscapus 'Niger'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/ophiopogon-planiscapus-niger/oppniger/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/OPHIOPOGON_PLANISCAPUS_'NIGER'.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Ophiopogon planiscapus 'Niger'",
@@ -10712,36 +10713,36 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/OPHIOPOGON_PLANISCAPUS_'NIGER'.jpg",
         "canonicalName": "Ophiopogon planiscapus 'Nigrescens'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "ophiopogon planiscapus niger",
+      "canonicalName": "Ophiopogon planiscapus 'Nigrescens'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "ophiopogon planiscapus niger",
       "latinName": "Ophiopogon planiscapus 'Nigrescens'",
       "image": "assets/biljke/reference-ae05756d0f97a7fb14f78e9b.jpg",
       "sha256": "ae05756d0f97a7fb14f78e9b3755ef64ec93b7fd3e363cccb49092a71fb42975",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "checkedAt": "2026-12-20T23:50:43Z",
       "matchLevel": "exact"
     },
     "plant-99d1408b6679aa": {
-      "provider": "other_catalogue_nursery",
       "nurseryId": "vannucci-piante",
-      "imageUrl": "https://catalogue.vannuccipiante.it/images/pennisetum%20alopecuroides%20red%20head-2_AVX2312194.jpg",
-      "sourceUrl": "https://catalogue.vannuccipiante.it/data/species/4017460.json",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Pennisetum alopecuroides 'Red Head'",
+      "sourceUrl": "https://catalogue.vannuccipiante.it/data/species/4017460.json",
+      "imageUrl": "https://catalogue.vannuccipiante.it/images/pennisetum%20alopecuroides%20red%20head-2_AVX2312194.jpg",
+      "resolver": "vannucci_public_catalogue",
       "identityEvidence": {
-        "kind": "official_named_catalogue_json",
-        "speciesId": 4017460,
-        "genreName": "Pennisetum",
-        "speciesName": "alopecuroides",
-        "speciesVariety": "'Red Head'",
-        "imageField": "images[0]",
-        "metadataUrl": "https://catalogue.vannuccipiante.it/data/species/4017460.json",
+        "kind": "exact_public_catalogue_record",
+        "name": "Pennisetum alopecuroides 'Red Head'",
+        "catalogueId": 4017460,
+        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
+        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4017460.json",
+        "imageUrl": "https://catalogue.vannuccipiante.it/images/pennisetum%20alopecuroides%20red%20head-2_AVX2312194.jpg",
         "canonicalName": "Pennisetum alopecuroides 'Redhead'"
       },
-      "taxonKey": "pennisetum alopecuroides red head",
+      "canonicalName": "Pennisetum alopecuroides 'Redhead'",
       "imageHosts": [
         "catalogue.vannuccipiante.it",
         "webshop.vannuccipiante.it",
@@ -10753,16 +10754,12 @@
         ]
       },
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pennisetum alopecuroides red head",
       "latinName": "Pennisetum alopecuroides 'Redhead'",
       "image": "assets/biljke/reference-b02290dcc221e038291b1d45.jpg",
       "sha256": "b02290dcc221e038291b1d450ba5486ec391533189f94b9092830657153d3ef0",
-      "checkedAt": "2026-11-17T13:02:33Z",
-      "matchLevel": "exact",
-      "usagePermission": {
-        "status": "confirmed_by_user",
-        "confirmedAt": "2026-11-17",
-        "scope": "Supplier catalogue photographs on the Demetra RB public website."
-      }
+      "checkedAt": "2026-12-20T23:50:40Z",
+      "matchLevel": "exact"
     },
     "plant-2f56803cd672d6": {
       "provider": "other_catalogue_nursery",
@@ -10804,163 +10801,137 @@
       }
     },
     "plant-35a27a7abd3f9f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/14265/Fraxinus-angustifolia-Raywood-12-14-16-2-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/674/fraxinus-angustifolia-raywood",
       "matchedName": "Fraxinus angustifolia 'Raywood'",
       "identityEvidence": {
-        "method": "scoped_evidenced_identity_reuse",
-        "canonicalName": "Fraxinus angustifolia 'Reywood'",
-        "aliasEvidenceUrls": [
-          "https://www.rhs.org.uk/plants/32945/fraxinus-angustifolia-raywood-ash-raywood-claret-ash/details",
-          "https://www.lorberg.com/en-gb/article/674/fraxinus-angustifolia-raywood"
-        ],
-        "review": "Scoped archive spelling Reywood to accepted Raywood; genus and species unchanged. Original Marina Dorcol rows29/86 contain Reywood; RHS and supplier Lorberg establish Raywood. Does not authorize reuse for the separate misclassified Fraxinus americana Raywood record."
+        "method": "product_jsonld",
+        "canonicalName": "Fraxinus angustifolia 'Reywood'"
       },
-      "taxonKey": "fraxinus angustifolia raywood",
       "imageHosts": [
         "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "fraxinus angustifolia raywood",
       "latinName": "Fraxinus angustifolia 'Reywood'",
       "image": "assets/biljke/reference-37dc3264d4d5cc80fdb39582.jpg",
       "sha256": "37dc3264d4d5cc80fdb395829218d16fbfed7bbd05feccc3ca76b73482018c40",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "checkedAt": "2026-12-20T23:50:34Z",
       "matchLevel": "exact"
     },
     "plant-33ea6223ae519a": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642763649.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/11/1662124754-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/tilia-x-europaea-pallida/",
       "matchedName": "Tilia x europaea 'Pallida'",
       "identityEvidence": {
-        "method": "scoped_evidenced_identity_reuse",
-        "canonicalName": "Tilia europea Palida",
-        "aliasEvidenceUrls": [
-          "https://innocentiemangonipiante.it/en/tilia-x-europaea-pallida/"
-        ],
-        "review": "Scoped orthographic normalization europea Palida to x europaea Pallida, preserving the complete named selection. Original Combinatie source 1. Offer for trees row20 and Offer request3 row17 identify europea Palida. Nursery primary catalogue gives exact hybrid and cultivar. No conversion to generic Tilia or other cultivar."
+        "method": "product_jsonld",
+        "canonicalName": "Tilia europea Palida"
       },
-      "taxonKey": "tilia europea palida",
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "tilia europea palida",
       "latinName": "Tilia europea Palida",
-      "image": "assets/biljke/reference-b7d6987ec5d2383c55b97887.jpg",
-      "sha256": "b7d6987ec5d2383c55b978870a9ce6bf85c1ce742216306115d880c56849142c",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "image": "assets/biljke/reference-62fff6758063962d6dc575be.jpg",
+      "sha256": "62fff6758063962d6dc575be9b46986f13b3512dca679aac6fd252d936099dc6",
+      "checkedAt": "2026-12-20T23:50:41Z",
       "matchLevel": "exact"
     },
     "plant-d8dfb013fd1c3f": {
       "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642161556-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/photinia-x-fraseri-red-robin-6.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/photinia-x-fraseri-red-robin/",
       "matchedName": "Photinia x fraseri 'Red Robin'",
       "identityEvidence": {
-        "method": "scoped_evidenced_identity_reuse",
-        "canonicalName": "Photinia fasserii 'Red Robin' P",
-        "aliasEvidenceUrls": [
-          "https://innocentiemangonipiante.it/en/photinia-x-fraseri-red-robin/"
-        ],
-        "review": "Original source B18 is Photinia fasserii Red Robin P 15 20/30, with stored potSize P15. Thus trailing P is a pot-size fragment, not a cultivar word. Scoped correction fasserii to x fraseri retains Red Robin unchanged. Image remains plant-level catalogue reference, not proof of exact P15 size."
+        "method": "product_jsonld",
+        "canonicalName": "Photinia fasserii 'Red Robin' P"
       },
-      "taxonKey": "photinia fasserii red robin p",
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "photinia fasserii red robin p",
       "latinName": "Photinia fasserii 'Red Robin' P",
-      "image": "assets/biljke/reference-c632ff202971177619bc41d4.jpg",
-      "sha256": "c632ff202971177619bc41d4b61d68d94d45cbb790f6cdbf837ad67cd1ea795e",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "image": "assets/biljke/reference-c2de1494b49f357541a206d8.jpg",
+      "sha256": "c2de1494b49f357541a206d81cc8bc138d822016cac8df49951ab8b6d76a759a",
+      "checkedAt": "2026-12-20T23:50:37Z",
       "matchLevel": "exact"
     },
     "plant-7e01e6cb52d3de": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/4407/Catalpa-bignonioides-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/503/catalpa-bignonioides-nana",
       "matchedName": "Catalpa bignonioides 'Nana'",
       "identityEvidence": {
-        "method": "scoped_evidenced_identity_reuse",
-        "canonicalName": "Catalpa bignonioides 'Globosa'",
-        "aliasEvidenceUrls": [
-          "https://www.esveld.nl/catalnl/heesters.htm",
-          "https://www.lorberg.com/en-gb/article/503/catalpa-bignonioides-nana"
-        ],
-        "review": "Primary Esveld nursery catalogue explicitly equates Catalpa bignonioides Globosa = Catalpa bignonioides Nana. Own archived Tender1 row41 also carries supplier note br; nana. This is an evidenced full cultivar synonym, not generic spherical-form inference."
+        "method": "product_jsonld",
+        "canonicalName": "Catalpa bignonioides 'Globosa'"
       },
-      "taxonKey": "catalpa bignonioides globosa",
       "imageHosts": [
         "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "catalpa bignonioides globosa",
       "latinName": "Catalpa bignonioides 'Globosa'",
       "image": "assets/biljke/reference-da4d988f552f15565dfd0ade.jpg",
       "sha256": "da4d988f552f15565dfd0adedf3394d225a035611725ef2b95550e42e37d1e7a",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "checkedAt": "2026-12-20T23:50:28Z",
       "matchLevel": "exact"
     },
     "plant-ade2ce47351665": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/72/f1/71/1646917702/7072682.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/sorbus-intermedia/6355496",
       "matchedName": "Sorbus intermedia",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Sorbus scandica",
-        "aliasEvidenceUrls": [
-          "https://www.ebben.nl/en/treeebb/sointerm-sorbus-intermedia/"
-        ],
-        "review": "Ebben primary nursery explicitly lists Sorbus scandica as synonym of Sorbus intermedia. Photo itself is from allowed LVE (not Ebben). LVE heading and product JSON-LD associate this exact photograph with Sorbus intermedia; viewed whole multi-stem fruiting tree with nursery watermark."
+        "canonicalName": "Sorbus scandica"
       },
-      "taxonKey": "sorbus intermedia",
       "imageHosts": [
         "www.lve-baumschule.de",
         "www.lve.de"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "sorbus intermedia",
       "latinName": "Sorbus scandica",
-      "image": "assets/biljke/reference-ebc35f3c4fdeef93cfb3b0db.jpg",
-      "sha256": "ebc35f3c4fdeef93cfb3b0db1ad085f403e09c8cba75e86118de71b49af2bce4",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "image": "assets/biljke/reference-29706bee87e6d2335e06fbcd.jpg",
+      "sha256": "29706bee87e6d2335e06fbcd9926ce9c222229a1b257503f98008026ee7219fb",
+      "checkedAt": "2026-12-20T23:50:40Z",
       "matchLevel": "exact"
     },
     "plant-2b63609672e071": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/13/b4/db/1646917330/6901681.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/rhododendron-japanische-azalee-maruschka/6354883",
       "matchedName": "Rhododendron Japanische Azalee 'Maruschka'",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Rhododendron japonica 'Maruschka'",
-        "aliasEvidenceUrls": [
-          "https://www.rhs.org.uk/plants/135542/rhododendron-maruschka-ea/details"
-        ],
-        "review": "RHS accepts Rhododendron Maruschka (evergreen azalea) and lists Rhododendron japonica Maruska as synonym. LVE titles the same full cultivar as Rhododendron Japanische Azalee Maruschka (German Japanese azalea group). Cultivar Maruschka retained verbatim. Viewed red azalea flowers and dark leaves, genuine LVE photo with watermark."
+        "canonicalName": "Rhododendron japonica 'Maruschka'"
       },
-      "taxonKey": "rhododendron japanische azalee maruschka",
       "imageHosts": [
         "www.lve-baumschule.de",
         "www.lve.de"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "rhododendron japanische azalee maruschka",
       "latinName": "Rhododendron japonica 'Maruschka'",
-      "image": "assets/biljke/reference-423f16a80f82cb44deece402.jpg",
-      "sha256": "423f16a80f82cb44deece4027af7c26168f75566eb6ffa5c9788d73a67328ec1",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "image": "assets/biljke/reference-58c69ce9fcad8944228131a4.jpg",
+      "sha256": "58c69ce9fcad8944228131a48e48aa3a8107e17256129282f9ed8eeeb01d7733",
+      "checkedAt": "2026-12-20T23:50:39Z",
       "matchLevel": "exact"
     },
     "plant-b3d791a8261438": {
@@ -10991,147 +10962,44 @@
       "matchLevel": "exact"
     },
     "plant-2d6ea78c9fc019": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/10310/Ulmus-New-Horizon-50-60-11-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2477/ulmus-new-horizon-s-resista-r",
       "matchedName": "Ulmus 'New Horizon' (S) Resista (R)",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Ulmus 'New Horizon'",
-        "aliasEvidenceUrls": [
-          "https://www.arbor.be/ulmus-resista",
-          "https://www.lorberg.com/en-gb/article/2477/ulmus-new-horizon-s-resista-r"
-        ],
-        "review": "Arbor primary RESISTA page explicitly lists New Horizon as one of its separate RESISTA cultivars. Lorberg product heading is Ulmus New Horizon -S- RESISTA -R-; S/R are trademark/protection markers, not cultivar words. Complete New Horizon preserved. Viewed full nursery row of labelled product trees; image file includes New-Horizon. No pairing with the separate Rebona/Rebella/Fiorente cultivars."
+        "canonicalName": "Ulmus 'New Horizon'"
       },
-      "taxonKey": "ulmus new horizon",
       "imageHosts": [
         "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "ulmus new horizon",
       "latinName": "Ulmus 'New Horizon'",
-      "image": "assets/biljke/reference-66edb842f95bad39019e0bab.jpg",
-      "sha256": "66edb842f95bad39019e0babb4689858535ff9df3662ef26289b23ae0c615c89",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "image": "assets/biljke/reference-9f85e6c1051dc447c3d15ca6.jpg",
+      "sha256": "9f85e6c1051dc447c3d15ca6f4d22b8849b3a827d8ba4c83358f37072ec4af61",
+      "checkedAt": "2026-12-20T23:50:41Z",
       "matchLevel": "exact"
     },
     "plant-1d63d032975002": {
       "nurseryId": "vannucci-piante",
-      "imageUrl": "https://catalogue.vannuccipiante.it/images/cupressocyparis%20leylandii_AVX2312588.jpg",
-      "sourceUrl": "https://catalogue.vannuccipiante.it/en/conifere/x-cupressocyparis/-/leylandii/4005840",
+      "provider": "other_catalogue_nursery",
       "matchedName": "x Cupressocyparis leylandii",
+      "sourceUrl": "https://catalogue.vannuccipiante.it/data/species/4005840.json",
+      "imageUrl": "https://catalogue.vannuccipiante.it/images/cupressocyparis%20leylandii_AVX2312588.jpg",
+      "resolver": "vannucci_public_catalogue",
       "identityEvidence": {
-        "kind": "official_catalogue_json",
-        "pageUrl": "https://catalogue.vannuccipiante.it/en/conifere/x-cupressocyparis/-/leylandii/4005840",
+        "kind": "exact_public_catalogue_record",
+        "name": "x Cupressocyparis leylandii",
+        "catalogueId": 4005840,
         "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
         "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4005840.json",
-        "catalogueId": 4005840,
-        "name": "x Cupressocyparis leylandii ",
-        "imageFilename": "cupressocyparis leylandii_AVX2312588.jpg",
-        "descriptions": [
-          {
-            "k": "EN",
-            "v": "Origin: England. A hybrid between a Monterey Cypress and Alaska Cedar (Cupressus macrocarpa and Chamaecyparis nootkaensis). Conifer with compact, conical habit with dense, regular branches from the ground, even in adult plants. Leaves: evergreen, dense, soft green, scaly, pointed. Flowers and fruit: monoecious conifer which rarely flowers and bears little fruit. Suitable for all types of soil, even calcareous soil common in the South of Italy and South of France but on the condition that the plant is propagated not by stem cutting, but by grafting onto Cupressus sempervirens which will also ensure an improved anchorage to the ground, an important factor in areas where strong winds blow. Withstands any kind of pruning, even on old trees and re-grows rapidly. Among the most suitable conifers for boundary hedges (2m tall at least) and barriers, as it is the fastest and easiest to grow."
-          }
-        ],
-        "variants": [
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "(nessuna forma)"
-          },
-          {
-            "name": "Mini standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Spiral"
-          },
-          {
-            "name": "Slim"
-          },
-          {
-            "name": "Bonsais"
-          },
-          {
-            "name": "Bonsais"
-          },
-          {
-            "name": "Bonsais"
-          },
-          {
-            "name": "Bonsais"
-          },
-          {
-            "name": "Bonsais"
-          },
-          {
-            "name": "Bonsais"
-          },
-          {
-            "name": "Bonsais"
-          },
-          {
-            "name": "Bonsais"
-          }
-        ],
+        "imageUrl": "https://catalogue.vannuccipiante.it/images/cupressocyparis%20leylandii_AVX2312588.jpg",
         "canonicalName": "Cupressocyparis (x) leylandii"
       },
-      "provider": "other_catalogue_nursery",
-      "taxonKey": "cupressocyparis x leylandii",
+      "canonicalName": "Cupressocyparis (x) leylandii",
       "imageHosts": [
         "catalogue.vannuccipiante.it",
         "webshop.vannuccipiante.it",
@@ -11143,146 +11011,68 @@
         ]
       },
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cupressocyparis x leylandii",
       "latinName": "Cupressocyparis (x) leylandii",
       "image": "assets/biljke/reference-f2eaecf7afad4a0ab37ba308.jpg",
       "sha256": "f2eaecf7afad4a0ab37ba3089fc59173189e7dd89b2863d28df7bf93ac3f0767",
-      "checkedAt": "2026-11-17T13:04:43Z",
-      "matchLevel": "exact",
-      "usagePermission": {
-        "status": "confirmed_by_user",
-        "confirmedAt": "2026-11-17",
-        "scope": "Supplier catalogue photographs on the Demetra RB public website."
-      }
+      "checkedAt": "2026-12-20T23:50:50Z",
+      "matchLevel": "exact"
     },
     "plant-bde223e31460f3": {
-      "nurseryId": "vannucci-piante",
-      "imageUrl": "https://catalogue.vannuccipiante.it/images/ceanothus%20tyrsiflorus%20clt%203_AVX191C870.jpg",
-      "sourceUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/ceanothus/-/thyrsiflorus-repens/4016928",
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Ceanothus thyrsiflorus 'Repens'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/ceanothus-thyrsiflorus-repens/cetrepen/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CETREPEN_4_0108201616549.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "kind": "official_catalogue_json",
-        "pageUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/ceanothus/-/thyrsiflorus-repens/4016928",
-        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
-        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4016928.json",
-        "catalogueId": 4016928,
+        "kind": "exact_named_catalog_card",
         "name": "Ceanothus thyrsiflorus 'Repens'",
-        "imageFilename": "ceanothus tyrsiflorus clt 3_AVX191C870.jpg",
-        "descriptions": [
-          {
-            "k": "EN",
-            "v": "Semi-hardy shrub providing ground cover. Popular choice for landscaping, undemanding in terms of soil, but less fertile ground encourages copious flowering It is covered in countless sky-blue flowers in May-June, grouped in spikes."
-          }
-        ],
-        "variants": [
-          {
-            "name": "Bush"
-          }
-        ],
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Ceanothus+thyrsiflorus+%27Repens%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/ceanothus-thyrsiflorus-repens/cetrepen/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CETREPEN_4_0108201616549.jpg",
         "canonicalName": "Ceanothus thyrsiflorus var. repens"
       },
-      "provider": "other_catalogue_nursery",
-      "taxonKey": "ceanothus thyrsiflorus repens",
+      "canonicalName": "Ceanothus thyrsiflorus var. repens",
       "imageHosts": [
-        "catalogue.vannuccipiante.it",
-        "webshop.vannuccipiante.it",
-        "www.vannuccipiante.it"
+        "www.willaert.be"
       ],
-      "imagePathPrefixes": {
-        "catalogue.vannuccipiante.it": [
-          "/images/"
-        ]
-      },
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "ceanothus thyrsiflorus repens",
       "latinName": "Ceanothus thyrsiflorus var. repens",
-      "image": "assets/biljke/reference-f38ad59bd1cd7e3bb2f32000.jpg",
-      "sha256": "f38ad59bd1cd7e3bb2f32000d3a16fbebfc019deb3a9402123c046213e3bee5a",
-      "checkedAt": "2026-11-17T13:04:43Z",
-      "matchLevel": "exact",
-      "usagePermission": {
-        "status": "confirmed_by_user",
-        "confirmedAt": "2026-11-17",
-        "scope": "Supplier catalogue photographs on the Demetra RB public website."
-      }
+      "image": "assets/biljke/reference-5f68f7e8484b58aeddfcc8eb.jpg",
+      "sha256": "5f68f7e8484b58aeddfcc8eb22cf427e1fadaec3a7db8f2df2d7ce66e815c1ac",
+      "checkedAt": "2026-12-20T23:50:51Z",
+      "matchLevel": "exact"
     },
     "plant-aaebb1c1960940": {
-      "nurseryId": "vannucci-piante",
-      "imageUrl": "https://catalogue.vannuccipiante.it/images/cornus%20florida%20rubra%20(2)_AVX2000208.jpg",
-      "sourceUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/cornus/2003634/florida-rubra/4005310",
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Cornus florida ‘Rubra’",
+      "sourceUrl": "https://www.willaert.be/nl/plant/cornus-florida-rubra/cofrubra/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CORNUS_FLORIDA_RUBRA.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "kind": "official_catalogue_json",
-        "pageUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/cornus/2003634/florida-rubra/4005310",
-        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
-        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4005310.json",
-        "catalogueId": 4005310,
-        "name": "Cornus florida ‘Rubra’",
-        "imageFilename": "cornus florida rubra (2)_AVX2000208.jpg",
-        "descriptions": [
-          {
-            "k": "EN",
-            "v": "Red bracts, green leaves, orangey-yellow in autumn."
-          }
-        ],
-        "variants": [
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          }
-        ],
+        "kind": "exact_named_catalog_card",
+        "name": "Cornus florida 'Rubra'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Cornus+florida+%27Rubra%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/cornus-florida-rubra/cofrubra/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CORNUS_FLORIDA_RUBRA.jpg",
         "canonicalName": "Cornus florida f. rubra"
       },
-      "provider": "other_catalogue_nursery",
-      "taxonKey": "cornus florida f rubra",
+      "canonicalName": "Cornus florida f. rubra",
       "imageHosts": [
-        "catalogue.vannuccipiante.it",
-        "webshop.vannuccipiante.it",
-        "www.vannuccipiante.it"
+        "www.willaert.be"
       ],
-      "imagePathPrefixes": {
-        "catalogue.vannuccipiante.it": [
-          "/images/"
-        ]
-      },
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cornus florida f rubra",
       "latinName": "Cornus florida f. rubra",
-      "image": "assets/biljke/reference-1330896a0b86210f7cbff298.jpg",
-      "sha256": "1330896a0b86210f7cbff298b9c989505ce711dc25963c1cb03254b7c9b7c3e7",
-      "checkedAt": "2026-11-17T13:04:43Z",
-      "matchLevel": "exact",
-      "usagePermission": {
-        "status": "confirmed_by_user",
-        "confirmedAt": "2026-11-17",
-        "scope": "Supplier catalogue photographs on the Demetra RB public website."
-      }
+      "image": "assets/biljke/reference-0994c7ed69923bdca22e9fdb.jpg",
+      "sha256": "0994c7ed69923bdca22e9fdb372024dba644559b9589efe3434d7bdb6b5b7853",
+      "checkedAt": "2026-12-20T23:50:53Z",
+      "matchLevel": "exact"
     },
     "plant-1f509f3c339c01": {
       "nurseryId": "vannucci-piante",

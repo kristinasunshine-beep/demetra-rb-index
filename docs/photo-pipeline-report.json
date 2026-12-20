@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1154,
+  "requests": 1113,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 326,
-      "succeeded": 325,
+      "requests": 306,
+      "succeeded": 305,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,16 +21,16 @@
       }
     },
     "www.willaert.be": {
-      "requests": 361,
-      "succeeded": 361,
+      "requests": 312,
+      "succeeded": 312,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
       "requestIntervalSeconds": 1.0
     },
     "catalogue.vannuccipiante.it": {
-      "requests": 17,
-      "succeeded": 17,
+      "requests": 26,
+      "succeeded": 26,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -50,8 +50,8 @@
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 25,
-      "succeeded": 25,
+      "requests": 26,
+      "succeeded": 26,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -71,22 +71,22 @@
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 35,
-      "succeeded": 35,
+      "requests": 49,
+      "succeeded": 49,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 42,
-      "succeeded": 42,
+      "requests": 46,
+      "succeeded": 46,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
-    "www.vannuccipiante.it": {
-      "requests": 4,
-      "succeeded": 4,
+    "www.lve-baumschule.de": {
+      "requests": 6,
+      "succeeded": 6,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -97,18 +97,11 @@
       "retries": 0,
       "httpErrors": {},
       "stopped": false
-    },
-    "www.lve-baumschule.de": {
-      "requests": 2,
-      "succeeded": 2,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
     }
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-20T20:22:49Z",
+    "checkedAt": "2026-12-20T23:51:01Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,

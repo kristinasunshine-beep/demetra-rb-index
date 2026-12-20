@@ -1960,8 +1960,8 @@
       ],
       "demo": false,
       "photo": {
-        "image": "assets/biljke/reference-f38ad59bd1cd7e3bb2f32000.jpg",
-        "sourceUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/ceanothus/-/thyrsiflorus-repens/4016928"
+        "image": "assets/biljke/reference-5f68f7e8484b58aeddfcc8eb.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/ceanothus-thyrsiflorus-repens/cetrepen/"
       }
     },
     {
@@ -2293,8 +2293,8 @@
       ],
       "demo": false,
       "photo": {
-        "image": "assets/biljke/reference-1330896a0b86210f7cbff298.jpg",
-        "sourceUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/cornus/2003634/florida-rubra/4005310"
+        "image": "assets/biljke/reference-0994c7ed69923bdca22e9fdb.jpg",
+        "sourceUrl": "https://www.willaert.be/nl/plant/cornus-florida-rubra/cofrubra/"
       }
     },
     {
@@ -2746,7 +2746,7 @@
       "demo": false,
       "photo": {
         "image": "assets/biljke/reference-f2eaecf7afad4a0ab37ba308.jpg",
-        "sourceUrl": "https://catalogue.vannuccipiante.it/en/conifere/x-cupressocyparis/-/leylandii/4005840"
+        "sourceUrl": "https://catalogue.vannuccipiante.it/data/species/4005840.json"
       }
     },
     {
@@ -5936,7 +5936,7 @@
       "searchAliases": [],
       "demo": false,
       "photo": {
-        "image": "assets/biljke/reference-c632ff202971177619bc41d4.jpg",
+        "image": "assets/biljke/reference-c2de1494b49f357541a206d8.jpg",
         "sourceUrl": "https://innocentiemangonipiante.it/en/photinia-x-fraseri-red-robin/"
       }
     },
@@ -7395,7 +7395,7 @@
       "searchAliases": [],
       "demo": false,
       "photo": {
-        "image": "assets/biljke/reference-423f16a80f82cb44deece402.jpg",
+        "image": "assets/biljke/reference-58c69ce9fcad8944228131a4.jpg",
         "sourceUrl": "https://www.lve-baumschule.de/rhododendron-japanische-azalee-maruschka/6354883"
       }
     },
@@ -7937,7 +7937,7 @@
       "searchAliases": [],
       "demo": false,
       "photo": {
-        "image": "assets/biljke/reference-ebc35f3c4fdeef93cfb3b0db.jpg",
+        "image": "assets/biljke/reference-29706bee87e6d2335e06fbcd.jpg",
         "sourceUrl": "https://www.lve-baumschule.de/sorbus-intermedia/6355496"
       }
     },
@@ -8479,7 +8479,7 @@
       ],
       "demo": false,
       "photo": {
-        "image": "assets/biljke/reference-b7d6987ec5d2383c55b97887.jpg",
+        "image": "assets/biljke/reference-62fff6758063962d6dc575be.jpg",
         "sourceUrl": "https://innocentiemangonipiante.it/en/tilia-x-europaea-pallida/"
       }
     },
@@ -8660,7 +8660,7 @@
       ],
       "demo": false,
       "photo": {
-        "image": "assets/biljke/reference-66edb842f95bad39019e0bab.jpg",
+        "image": "assets/biljke/reference-9f85e6c1051dc447c3d15ca6.jpg",
         "sourceUrl": "https://www.lorberg.com/en-gb/article/2477/ulmus-new-horizon-s-resista-r"
       }
     },
