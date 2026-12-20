@@ -10017,20 +10017,25 @@
         "canonicalName": "Prunus cerasifera 'Pissardii'"
       },
       "imageHosts": [
+        "catalogue.vannuccipiante.it",
         "webshop.vannuccipiante.it",
         "www.vannuccipiante.it"
       ],
-      "imagePathPrefixes": {},
+      "imagePathPrefixes": {
+        "catalogue.vannuccipiante.it": [
+          "/images/"
+        ]
+      },
       "license": "existing_catalogue_source_policy",
       "taxonKey": "prunus cerasifera atropurpurea",
       "latinName": "Prunus cerasifera 'Pissardii'",
       "image": "assets/biljke/reference-edd03fce1764ffbd0ddebc3f.jpg",
       "sha256": "edd03fce1764ffbd0ddebc3facad3ab953344cde09168e73316c3e281df23b42",
-      "checkedAt": "2026-11-16T12:03:00Z",
+      "checkedAt": "2026-12-20T20:21:15Z",
       "matchLevel": "exact"
     },
     "plant-274066fb782dbf": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "vannucci-piante",
       "imageUrl": "https://www.vannuccipiante.it/wp-content/uploads/2024/08/acer-freemani-autumn-blaze-clt70.jpg",
       "sourceUrl": "https://www.vannuccipiante.it/healthy_plants/acer-x-freemanii/",
@@ -10040,24 +10045,30 @@
         "canonicalName": "Acer x freemanii"
       },
       "imageHosts": [
+        "catalogue.vannuccipiante.it",
         "webshop.vannuccipiante.it",
         "www.vannuccipiante.it"
       ],
-      "imagePathPrefixes": {},
+      "imagePathPrefixes": {
+        "catalogue.vannuccipiante.it": [
+          "/images/"
+        ]
+      },
       "license": "existing_catalogue_source_policy",
       "taxonKey": "acer freemanii",
       "latinName": "Acer x freemanii",
       "image": "assets/biljke/reference-0636b16b420d32444682a681.jpg",
       "sha256": "0636b16b420d32444682a681b7642369541f42d6f2dc9d847b08481ea5f91f31",
-      "checkedAt": "2026-11-16T12:03:30Z",
+      "checkedAt": "2026-12-20T20:21:13Z",
       "matchLevel": "exact"
     },
     "plant-bcef3f3c122b68": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/ACHILLEA_MILLEFOLIUM_'RED_VELVET'.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/achillea-millefolium-red-velvet/acmrvelv/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Achillea millefolium 'Red Velvet'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/achillea-millefolium-red-velvet/acmrvelv/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/ACHILLEA_MILLEFOLIUM_'RED_VELVET'.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Achillea millefolium 'Red Velvet'",
@@ -10066,25 +10077,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/ACHILLEA_MILLEFOLIUM_'RED_VELVET'.jpg",
         "canonicalName": "Achillea 'Red Velvet'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "achillea millefolium red velvet",
+      "canonicalName": "Achillea 'Red Velvet'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "achillea millefolium red velvet",
       "latinName": "Achillea 'Red Velvet'",
       "image": "assets/biljke/reference-516f252982ae20a24da76eff.jpg",
       "sha256": "516f252982ae20a24da76eff58da84d868a73e68ff6362931d66b7704fdf6d16",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:21:13Z",
       "matchLevel": "exact"
     },
     "plant-028aa17dda3cd5": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/AEPVARIE_369_10102018164945.JPG",
-      "sourceUrl": "https://www.willaert.be/nl/plant/aegopodium-podagraria-variegatum/aepvarie/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Aegopodium podagraria 'Variegatum'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/aegopodium-podagraria-variegatum/aepvarie/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/AEPVARIE_369_10102018164945.JPG",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Aegopodium podagraria 'Variegatum'",
@@ -10093,25 +10105,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/AEPVARIE_369_10102018164945.JPG",
         "canonicalName": "Aegopodium podagraria 'Variegata'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "aegopodium podagraria variegata",
+      "canonicalName": "Aegopodium podagraria 'Variegata'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "aegopodium podagraria variegata",
       "latinName": "Aegopodium podagraria 'Variegata'",
       "image": "assets/biljke/reference-ff11bdd87ce00521c4dcd11b.jpg",
       "sha256": "ff11bdd87ce00521c4dcd11b8d6327c25fdc68a23650b35b75e846b73426a622",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:21:20Z",
       "matchLevel": "exact"
     },
     "plant-3ea6ef46e8dd85": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/DRFMAS_369_21062023145834.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/dryopteris-filix-mas/drfmas/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Dryopteris filix-mas",
+      "sourceUrl": "https://www.willaert.be/nl/plant/dryopteris-filix-mas/drfmas/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/DRFMAS_369_21062023145834.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Dryopteris filix -mas",
@@ -10120,25 +10133,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/DRFMAS_369_21062023145834.jpg",
         "canonicalName": "Dryopteris felix-mas"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "dryopteris felix mas",
+      "canonicalName": "Dryopteris felix-mas",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "dryopteris felix mas",
       "latinName": "Dryopteris felix-mas",
       "image": "assets/biljke/reference-1d5f835357c4c47ffe2e946a.jpg",
       "sha256": "1d5f835357c4c47ffe2e946a75debefe7a70ff0607ae3c0374460491ee5ebea8",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:21:47Z",
       "matchLevel": "exact"
     },
     "plant-9abf6576bdf184": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/EUPHORBIA_CHARACIAS_WULFENII.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/euphorbia-characias-wulfenii/eucwulfe/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Euphorbia characias 'Wulfenii'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/euphorbia-characias-wulfenii/eucwulfe/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/EUPHORBIA_CHARACIAS_WULFENII.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Euphorbia characias 'Wulfenii'",
@@ -10147,25 +10161,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/EUPHORBIA_CHARACIAS_WULFENII.jpg",
         "canonicalName": "Euphorbia characias subsp.wulfenii"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "euphorbia characias subsp wulfenii",
+      "canonicalName": "Euphorbia characias subsp.wulfenii",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "euphorbia characias subsp wulfenii",
       "latinName": "Euphorbia characias subsp.wulfenii",
       "image": "assets/biljke/reference-59716b91b66361e7cd92c369.jpg",
       "sha256": "59716b91b66361e7cd92c369ee86f5961648b3cc2e30855216239ed2f69b0c51",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:21:40Z",
       "matchLevel": "exact"
     },
     "plant-a9d6a182a4e421": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/GAURA_LINDHEIMERI_'WHIRLING_BUTTERFLIES'.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/gaura-lindheimeri-whirling-butterflies/galwbutt/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Gaura lindheimeri 'Whirling Butterflies'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/gaura-lindheimeri-whirling-butterflies/galwbutt/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/GAURA_LINDHEIMERI_'WHIRLING_BUTTERFLIES'.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Gaura lindheimeri 'Whirling Butterflies'",
@@ -10174,25 +10189,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/GAURA_LINDHEIMERI_'WHIRLING_BUTTERFLIES'.jpg",
         "canonicalName": "Gaura lindheimeri 'Whirling Butterfly'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "gaura lindheimeri whirling butterflies",
+      "canonicalName": "Gaura lindheimeri 'Whirling Butterfly'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "gaura lindheimeri whirling butterflies",
       "latinName": "Gaura lindheimeri 'Whirling Butterfly'",
       "image": "assets/biljke/reference-37be15a7a7e601e45c839aeb.jpg",
       "sha256": "37be15a7a7e601e45c839aeb5d7519a720b5a6c50aa69cd84742806d11c3e818",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:22:27Z",
       "matchLevel": "exact"
     },
     "plant-9aa74aa98d72df": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/GEMSPESS_369_180320249650.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/geranium-macrorrhizum-spessart/gemspess/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Geranium macrorrhizum 'Spessart'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/geranium-macrorrhizum-spessart/gemspess/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/GEMSPESS_369_180320249650.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Geranium macrorrhizum 'Spessart'",
@@ -10201,25 +10217,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/GEMSPESS_369_180320249650.jpg",
         "canonicalName": "Geranium macrorrhiuzm 'Spessart'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "geranium macrorrhiuzm spessart",
+      "canonicalName": "Geranium macrorrhiuzm 'Spessart'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "geranium macrorrhiuzm spessart",
       "latinName": "Geranium macrorrhiuzm 'Spessart'",
       "image": "assets/biljke/reference-22113afe5292757181cac2d9.jpg",
       "sha256": "22113afe5292757181cac2d983cbde4fa527d36c709b0b1c8d8cb35e3304cd5f",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:21:45Z",
       "matchLevel": "exact"
     },
     "plant-f5f896a9c85e79": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/GEMIVARI_369_1402202391630.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/geranium-macrorrhizum-ingwersens-variety/gemivari/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Geranium macrorrhizum 'Ingwersen's Variety'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/geranium-macrorrhizum-ingwersens-variety/gemivari/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/GEMIVARI_369_1402202391630.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Geranium macrorrhizum 'Ingwersen's Variety'",
@@ -10228,25 +10245,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/GEMIVARI_369_1402202391630.jpg",
         "canonicalName": "Geranium macrorrhizum 'Ingversens Variety'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "geranium macrorrhizum ingversens variety",
+      "canonicalName": "Geranium macrorrhizum 'Ingversens Variety'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "geranium macrorrhizum ingversens variety",
       "latinName": "Geranium macrorrhizum 'Ingversens Variety'",
       "image": "assets/biljke/reference-1f7bbfecd9e3fda63811041a.jpg",
       "sha256": "1f7bbfecd9e3fda63811041aca4daa2c27a57719bfc44146cf2400219348058a",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:22:07Z",
       "matchLevel": "exact"
     },
     "plant-8a8dfbfe7c71ad": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HEGLITTE_369_02102018113852.JPG",
-      "sourceUrl": "https://www.willaert.be/nl/plant/heuchera-glitter/heglitte/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Heuchera 'Glitter'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/heuchera-glitter/heglitte/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HEGLITTE_369_02102018113852.JPG",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Heuchera 'Glitter'®",
@@ -10255,25 +10273,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HEGLITTE_369_02102018113852.JPG",
         "canonicalName": "Heuchera hybrida 'Glitter'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "heuchera glitter",
+      "canonicalName": "Heuchera hybrida 'Glitter'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "heuchera glitter",
       "latinName": "Heuchera hybrida 'Glitter'",
       "image": "assets/biljke/reference-1297e152e9ef80e6d25e5d64.jpg",
       "sha256": "1297e152e9ef80e6d25e5d64e8d75e775363da060f041c5d98fdf210f453b262",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:21:52Z",
       "matchLevel": "exact"
     },
     "plant-649f2f45b2d9ee": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HEPARIS_369_05102018164324.JPG",
-      "sourceUrl": "https://www.willaert.be/nl/plant/heuchera-paris/heparis/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Heuchera 'Paris'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/heuchera-paris/heparis/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HEPARIS_369_05102018164324.JPG",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Heuchera 'Paris'®",
@@ -10282,25 +10301,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HEPARIS_369_05102018164324.JPG",
         "canonicalName": "Heuchera hybrida 'Paris'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "heuchera hybrida paris",
+      "canonicalName": "Heuchera hybrida 'Paris'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "heuchera hybrida paris",
       "latinName": "Heuchera hybrida 'Paris'",
       "image": "assets/biljke/reference-8f6ad382eea4f0fbb95d3be1.jpg",
       "sha256": "8f6ad382eea4f0fbb95d3be131d293d1d815de31b00450672dacab3b6489844a",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:22:02Z",
       "matchLevel": "exact"
     },
     "plant-5acd0e95239a5f": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HOSTA_'HALCYON'.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/hosta-halcyon/hohalcyo/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Hosta 'Halcyon'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/hosta-halcyon/hohalcyo/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HOSTA_'HALCYON'.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Hosta 'Halcyon'",
@@ -10309,25 +10329,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HOSTA_'HALCYON'.jpg",
         "canonicalName": "Hosta tardiana 'Halcyon'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "hosta halcyon",
+      "canonicalName": "Hosta tardiana 'Halcyon'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hosta halcyon",
       "latinName": "Hosta tardiana 'Halcyon'",
       "image": "assets/biljke/reference-8dbad08a2e882b361d714805.jpg",
       "sha256": "8dbad08a2e882b361d714805f851d435cc136b3d1f8a558ae92d6c0ca3c1c62a",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:21:54Z",
       "matchLevel": "exact"
     },
     "plant-71a1aa38376c8f": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/KNBPOPSI_369_1606202311530.JPG",
-      "sourceUrl": "https://www.willaert.be/nl/plant/kniphofia-hybr-banana-popsicle/knbpopsi/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Kniphofia hybr. 'Banana Popsicle'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/kniphofia-hybr-banana-popsicle/knbpopsi/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/KNBPOPSI_369_1606202311530.JPG",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Kniphofia hybr. 'Banana Popsicle'",
@@ -10336,25 +10357,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/KNBPOPSI_369_1606202311530.JPG",
         "canonicalName": "Kniphofia hybrida 'Banana Popsicle'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "kniphofia hybr banana popsicle",
+      "canonicalName": "Kniphofia hybrida 'Banana Popsicle'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "kniphofia hybr banana popsicle",
       "latinName": "Kniphofia hybrida 'Banana Popsicle'",
       "image": "assets/biljke/reference-822d03398997f6c664761e9e.jpg",
       "sha256": "822d03398997f6c664761e9e438aaa6aafbc09294dd9b86d66668700a513fb8b",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:22:23Z",
       "matchLevel": "exact"
     },
     "plant-dbbd3c036f603a": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/KNMPOPSI_369_16062023115329.JPG",
-      "sourceUrl": "https://www.willaert.be/nl/plant/kniphofia-mango-popsicle/knmpopsi/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Kniphofia 'Mango Popsicle'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/kniphofia-mango-popsicle/knmpopsi/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/KNMPOPSI_369_16062023115329.JPG",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Kniphofia 'Mango Popsicle' ®",
@@ -10363,25 +10385,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/KNMPOPSI_369_16062023115329.JPG",
         "canonicalName": "Kniphofia hybrida 'Mango Popsicle'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "kniphofia hybrida mango popsicle",
+      "canonicalName": "Kniphofia hybrida 'Mango Popsicle'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "kniphofia hybrida mango popsicle",
       "latinName": "Kniphofia hybrida 'Mango Popsicle'",
       "image": "assets/biljke/reference-14149d05d42dddf3cb269fc7.jpg",
       "sha256": "14149d05d42dddf3cb269fc7cb20bfdb14f49f1b79bdec970a63556c6363ec5a",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:22:20Z",
       "matchLevel": "exact"
     },
     "plant-2c7f9070c4620c": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/LEUCANTHEMUM__'SILBERPRINZESSCHEN'.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/leucanthemum-silberprinzesschen/lesilber/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Leucanthemum 'Silberprinzesschen'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/leucanthemum-silberprinzesschen/lesilber/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/LEUCANTHEMUM__'SILBERPRINZESSCHEN'.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Leucanthemum 'Silberprinzesschen'",
@@ -10390,25 +10413,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/LEUCANTHEMUM__'SILBERPRINZESSCHEN'.jpg",
         "canonicalName": "Leucanthemum maximum 'Silberprinzesschen'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "leucanthemum maximum silberprinzesschen",
+      "canonicalName": "Leucanthemum maximum 'Silberprinzesschen'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "leucanthemum maximum silberprinzesschen",
       "latinName": "Leucanthemum maximum 'Silberprinzesschen'",
       "image": "assets/biljke/reference-6f5b42a091c4df0d5a8f8c8a.jpg",
       "sha256": "6f5b42a091c4df0d5a8f8c8a2e61a34a69ec953f5043cd2b57e434d3f1ec540f",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:22:29Z",
       "matchLevel": "exact"
     },
     "plant-7554ad08ac45af": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/NEFSHGIA_369_30122014155129.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/nepeta-faassenii-six-hills-giant/nefshgia/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Nepeta faassenii 'Six Hills Giant'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/nepeta-faassenii-six-hills-giant/nefshgia/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/NEFSHGIA_369_30122014155129.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Nepeta faassenii 'Six Hills Giant'",
@@ -10417,25 +10441,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/NEFSHGIA_369_30122014155129.jpg",
         "canonicalName": "Nepeta 'Six Hill Giant'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "nepeta faassenii six hills giant",
+      "canonicalName": "Nepeta 'Six Hill Giant'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "nepeta faassenii six hills giant",
       "latinName": "Nepeta 'Six Hill Giant'",
       "image": "assets/biljke/reference-a805cd028323e57e07ff4d74.jpg",
       "sha256": "a805cd028323e57e07ff4d74d7cfa3be73aa9385a4b33527978ff7e0dcacff33",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:22:35Z",
       "matchLevel": "exact"
     },
     "plant-6114660f69e4aa": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PEALBUNN_369_3012201416104.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/pennisetum-alopecuroides-little-bunny/pealbunn/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Pennisetum alopecuroides 'Little Bunny'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/pennisetum-alopecuroides-little-bunny/pealbunn/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PEALBUNN_369_3012201416104.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Pennisetum alopecuroides 'Little Bunny'",
@@ -10444,25 +10469,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PEALBUNN_369_3012201416104.jpg",
         "canonicalName": "Pennisetum alopecuroides 'Litttle Bunny'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "pennisetum alopecuroides little bunny",
+      "canonicalName": "Pennisetum alopecuroides 'Litttle Bunny'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pennisetum alopecuroides little bunny",
       "latinName": "Pennisetum alopecuroides 'Litttle Bunny'",
       "image": "assets/biljke/reference-ca632f70791b570423ee7fb6.jpg",
       "sha256": "ca632f70791b570423ee7fb63acaf8df0e42fd2b8865a9a77ac2f70d40f42252",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:22:32Z",
       "matchLevel": "exact"
     },
     "plant-f7f490785ef2e3": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/SANMAINA_369_14062023115830.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/salvia-nemorosa-mainacht/sanmaina/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Salvia nemorosa 'Mainacht'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/salvia-nemorosa-mainacht/sanmaina/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/SANMAINA_369_14062023115830.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Salvia nemorosa 'Mainacht'",
@@ -10471,25 +10497,26 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/SANMAINA_369_14062023115830.jpg",
         "canonicalName": "Salvia x sylvestris 'Mainacht'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "salvia nemorosa mainacht",
+      "canonicalName": "Salvia x sylvestris 'Mainacht'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "salvia nemorosa mainacht",
       "latinName": "Salvia x sylvestris 'Mainacht'",
       "image": "assets/biljke/reference-eb2ca5730726880918b25596.jpg",
       "sha256": "eb2ca5730726880918b25596392f4fc608f7acd450d15abb60f3b1994b71f11d",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:22:38Z",
       "matchLevel": "exact"
     },
     "plant-22701ebacaa7bc": {
-      "provider": "nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/SEPEMPER_369_16062023144743.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/sedum-hybr-purple-emperor/sepemper/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Sedum hybr. 'Purple Emperor'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/sedum-hybr-purple-emperor/sepemper/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/SEPEMPER_369_16062023144743.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Sedum hybr. 'Purple Emperor'",
@@ -10498,17 +10525,17 @@
         "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/SEPEMPER_369_16062023144743.jpg",
         "canonicalName": "Sedum 'Purple Emperor'"
       },
-      "resolver": "willaert_catalog_card",
-      "taxonKey": "sedum hybr purple emperor",
+      "canonicalName": "Sedum 'Purple Emperor'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "sedum hybr purple emperor",
       "latinName": "Sedum 'Purple Emperor'",
       "image": "assets/biljke/reference-2194dd123e51ab781250bb44.jpg",
       "sha256": "2194dd123e51ab781250bb446d94b90077ad5e94a5665203c08b788a635669dc",
-      "checkedAt": "2026-11-17T12:52:35Z",
+      "checkedAt": "2026-12-20T20:22:40Z",
       "matchLevel": "exact"
     },
     "plant-73234c6f4f2e5d": {
@@ -10600,26 +10627,25 @@
       "matchLevel": "exact"
     },
     "plant-19779e0433bfdf": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/14040/Achillea-filipendulina-Parker-Bild_Nr-175747-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2701/achillea-filipendulina-parkers-variety",
       "matchedName": "Achillea filipendulina 'Parker´s Variety'",
       "identityEvidence": {
         "method": "product_jsonld",
-        "exactH1": "Achillea filipendulina 'Parker´s Variety'",
         "canonicalName": "Achillea filipendulina 'Parker's Variety'"
       },
-      "taxonKey": "achillea filipendulina parker s variety",
       "imageHosts": [
         "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "achillea filipendulina parker s variety",
       "latinName": "Achillea filipendulina 'Parker's Variety'",
       "image": "assets/biljke/reference-43479a6a79a6c14c159db93b.jpg",
       "sha256": "43479a6a79a6c14c159db93be676b4b1092c1982d9b4036b8235efe36f2adf3b",
-      "checkedAt": "2026-11-17T13:02:33Z",
+      "checkedAt": "2026-12-20T20:22:23Z",
       "matchLevel": "exact"
     },
     "plant-2ab84b946b895e": {
