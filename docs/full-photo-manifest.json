@@ -1990,28 +1990,31 @@
       "matchLevel": "exact"
     },
     "plant-40eb8ef6290b82": {
-      "plantId": "plant-40eb8ef6290b82",
-      "latinName": "Salvia officinalis",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Salvia officinalis",
       "sourceUrl": "https://www.willaert.be/nl/plant/salvia-officinalis/saoffici/",
-      "pageUrl": "https://www.willaert.be/nl/plant/salvia-officinalis/saoffici/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/SALVIA_OFFICINALIS.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Salvia officinalis",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Salvia+officinalis",
+        "detailUrl": "https://www.willaert.be/nl/plant/salvia-officinalis/saoffici/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/SALVIA_OFFICINALIS.jpg",
         "canonicalName": "Salvia officinalis"
       },
-      "taxonKey": "salvia officinalis",
+      "canonicalName": "Salvia officinalis",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "salvia officinalis",
+      "latinName": "Salvia officinalis",
       "image": "assets/biljke/reference-a93c5b063c391892638765b9.jpg",
       "sha256": "a93c5b063c391892638765b93ac9721d66e4e3d97aef44a5cf0fbbe50ae84420",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-20T05:29:47Z",
       "matchLevel": "exact"
     },
     "plant-41ae798227e143": {
@@ -5247,7 +5250,7 @@
       "matchLevel": "exact"
     },
     "plant-b066984e3e4f72": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/dd/e0/b5/1648713694/6896069.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/acer-tataricum/6352873",
@@ -5266,7 +5269,7 @@
       "latinName": "Acer tataricum",
       "image": "assets/biljke/reference-72cf7d94ee05423006c72e2b.jpg",
       "sha256": "72cf7d94ee05423006c72e2b4df028b8d7cfcc12352a366cb234b13a28538caa",
-      "checkedAt": "2026-11-16T11:26:26Z",
+      "checkedAt": "2026-12-20T05:29:57Z",
       "matchLevel": "exact"
     },
     "plant-b0bc71eeccd9fc": {
@@ -7475,28 +7478,31 @@
       "matchLevel": "exact"
     },
     "plant-f5569fc2e224b3": {
-      "plantId": "plant-f5569fc2e224b3",
-      "latinName": "Ophiopogon japonicus",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Ophiopogon japonicus",
       "sourceUrl": "https://www.willaert.be/nl/plant/ophiopogon-japonicus/opjaponi/",
-      "pageUrl": "https://www.willaert.be/nl/plant/ophiopogon-japonicus/opjaponi/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/OPJAPONI_369_3012201415567.JPG",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Ophiopogon japonicus",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Ophiopogon+japonicus",
+        "detailUrl": "https://www.willaert.be/nl/plant/ophiopogon-japonicus/opjaponi/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/OPJAPONI_369_3012201415567.JPG",
         "canonicalName": "Ophiopogon japonicus"
       },
-      "taxonKey": "ophiopogon japonicus",
+      "canonicalName": "Ophiopogon japonicus",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "ophiopogon japonicus",
+      "latinName": "Ophiopogon japonicus",
       "image": "assets/biljke/reference-38a696afa4b6b8f14878de43.jpg",
       "sha256": "38a696afa4b6b8f14878de43b96c865c62fb8fd1ff7aefe2a0410bad19de5c4e",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-20T05:29:44Z",
       "matchLevel": "exact"
     },
     "plant-f6d69bad2051c1": {
@@ -8591,6 +8597,9 @@
       "identityEvidence": {
         "kind": "exact_named_offer_card",
         "name": "Acer PACIFIC SUNSET",
+        "pageUrl": "https://portal.volentis.com/en/offers/1?SearchText=Acer+%27Pacific+Sunset%27",
+        "detailUrl": "https://portal.volentis.com/en/offers/details/acer-pacific-sunset-fullground-avenue",
+        "imageUrl": "https://cdn.volentis.com/d/130B3kevYjYEsA1wCgONhCEugvLStVDa7/acer-pacific-sunset-14-18.jpg?width=600&height=350&mode=max&anchor=top",
         "canonicalName": "Acer 'Pacific Sunset'"
       },
       "resolver": "volentis_offer_card",
@@ -8609,7 +8618,7 @@
       "latinName": "Acer 'Pacific Sunset'",
       "image": "assets/biljke/reference-78de425fb0a7a0b7cab0336f.jpg",
       "sha256": "78de425fb0a7a0b7cab0336f1718e77c8a8919e6c16f395374ac9ad8bd152deb",
-      "checkedAt": "2026-11-16T11:25:51Z",
+      "checkedAt": "2026-12-20T05:29:51Z",
       "matchLevel": "exact"
     },
     "plant-69e36d8474e7d8": {
@@ -8888,7 +8897,7 @@
       "matchLevel": "exact"
     },
     "plant-02376b686cafbb": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/0e/00/82/1648713859/7061053.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/betula-pendula-tristis/6353073",
@@ -8907,7 +8916,7 @@
       "latinName": "Betula pendula 'Tristis'",
       "image": "assets/biljke/reference-fc8d6cbdad3f127ae8a9a7e2.jpg",
       "sha256": "fc8d6cbdad3f127ae8a9a7e216bded747bd28caa82875532a3349b01c96acc02",
-      "checkedAt": "2026-11-16T11:25:54Z",
+      "checkedAt": "2026-12-20T05:29:52Z",
       "matchLevel": "exact"
     },
     "plant-6abc01a65c45b7": {
@@ -8967,7 +8976,7 @@
       "matchLevel": "exact"
     },
     "plant-e5369db57b740e": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/g0/df/9e/1648643250/6898236.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/echinops-bannaticus-blue-glow/6353556",
@@ -8986,7 +8995,7 @@
       "latinName": "Echinops bannaticus 'Blue Glow'",
       "image": "assets/biljke/reference-0997b0f529de21a8544492ed.jpg",
       "sha256": "0997b0f529de21a8544492edff479d2a3f2b4e3f2453eee8b201bf40c096d119",
-      "checkedAt": "2026-11-16T11:26:02Z",
+      "checkedAt": "2026-12-20T05:29:55Z",
       "matchLevel": "exact"
     },
     "plant-262be7be43b526": {
@@ -9013,7 +9022,7 @@
       "matchLevel": "exact"
     },
     "plant-7238b1ae51445f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/8e/8b/5f/1646916598/7081219.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/miscanthus-sinensis-yaku-jima/6354272",
@@ -9032,7 +9041,7 @@
       "latinName": "Miscanthus sinensis 'Yaku Jima'",
       "image": "assets/biljke/reference-0c513bd46c4a93971db761d9.jpg",
       "sha256": "0c513bd46c4a93971db761d9299037b9f0038d4bed52af765a4e8d93ee40d6e1",
-      "checkedAt": "2026-11-16T11:26:28Z",
+      "checkedAt": "2026-12-20T05:29:57Z",
       "matchLevel": "exact"
     },
     "plant-470f7318053ca5": {
@@ -9151,28 +9160,31 @@
       "matchLevel": "exact"
     },
     "plant-4466ccc42f55fb": {
-      "plantId": "plant-4466ccc42f55fb",
-      "latinName": "Vinca minor 'Atropurpurea'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Vinca minor 'Atropurpurea'",
       "sourceUrl": "https://www.willaert.be/nl/plant/vinca-minor-atropurpurea/vimatrop/",
-      "pageUrl": "https://www.willaert.be/nl/plant/vinca-minor-atropurpurea/vimatrop/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/VIMATROP_369_30122014182525.JPG",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Vinca minor 'Atropurpurea'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Vinca+minor+%27Atropurpurea%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/vinca-minor-atropurpurea/vimatrop/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/VIMATROP_369_30122014182525.JPG",
         "canonicalName": "Vinca minor 'Atropurpurea'"
       },
-      "taxonKey": "vinca minor atropurpurea",
+      "canonicalName": "Vinca minor 'Atropurpurea'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "vinca minor atropurpurea",
+      "latinName": "Vinca minor 'Atropurpurea'",
       "image": "assets/biljke/reference-b90f97d51b4c70ed87c2a172.jpg",
       "sha256": "b90f97d51b4c70ed87c2a172349267a1e4e66aa5b91cdd1fd3e8ad140654a75b",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-20T05:29:56Z",
       "matchLevel": "exact"
     },
     "plant-742c2f18d43871": {
@@ -9278,6 +9290,9 @@
       "identityEvidence": {
         "kind": "exact_named_offer_card",
         "name": "Crataegus persimilis 'Splendens'",
+        "pageUrl": "https://portal.volentis.com/en/offers/1?SearchText=Crataegus+persimilis+%27Splendens%27",
+        "detailUrl": "https://portal.volentis.com/en/offers/details/crataegus-persimilis-splendens-fullground-multistemmed",
+        "imageUrl": "https://cdn.volentis.com/d/1wz_wfyuN-ztq95Q9eVsLvc7edaIp8kcR/crataegus-persimilis-splendens-300-350-ms.jpg?width=600&height=350&mode=max&anchor=top",
         "canonicalName": "Crataegus x persimilis 'Splendens'"
       },
       "resolver": "volentis_offer_card",
@@ -9296,36 +9311,35 @@
       "latinName": "Crataegus x persimilis 'Splendens'",
       "image": "assets/biljke/reference-ab1a822b7ca42805104b75b1.jpg",
       "sha256": "ab1a822b7ca42805104b75b14441c5af2addf7ba4c100cebc06905ff01536d65",
-      "checkedAt": "2026-11-16T11:26:29Z",
+      "checkedAt": "2026-12-20T05:29:55Z",
       "matchLevel": "exact"
     },
     "plant-1b32527d81ccd6": {
-      "plantId": "plant-1b32527d81ccd6",
-      "latinName": "Photinia x fraseri 'Little Red Robin'",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Photinia fraseri 'Little Red Robin'",
       "sourceUrl": "https://www.willaert.be/nl/plant/photinia-fraseri-little-red-robin/phflrrob/",
-      "pageUrl": "https://www.willaert.be/nl/plant/photinia-fraseri-little-red-robin/phflrrob/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PHOTINIA_FRASERI__'LITTLE_RED_ROBIN'_2.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Photinia fraseri 'Little Red Robin'",
-        "aliasEvidenceUrls": [
-          "https://api.gbif.org/v1/species/match?name=Photinia+x+fraseri&kingdom=Plantae&strict=true",
-          "https://www.gbif.org/species/5363854"
-        ],
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Photinia+fraseri++%27Little+Red+Robin%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/photinia-fraseri-little-red-robin/phflrrob/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PHOTINIA_FRASERI__'LITTLE_RED_ROBIN'_2.jpg",
         "canonicalName": "Photinia x fraseri 'Little Red Robin'"
       },
-      "taxonKey": "photinia fraseri little red robin",
+      "canonicalName": "Photinia x fraseri 'Little Red Robin'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "photinia fraseri little red robin",
+      "latinName": "Photinia x fraseri 'Little Red Robin'",
       "image": "assets/biljke/reference-bdadcbf75ca4d970e0c3fc13.jpg",
       "sha256": "bdadcbf75ca4d970e0c3fc1328d032fae466d4fca65e1fb7a7c02d791757d1b6",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-20T05:29:54Z",
       "matchLevel": "exact"
     },
     "plant-76a27aa2433b7d": {
@@ -9455,7 +9469,7 @@
       "matchLevel": "exact"
     },
     "plant-02e2d7be8908da": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/18006/Cotoneaster-dammeri-Skogholm-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1166/cotoneaster-dammeri-skogholm",
@@ -9473,11 +9487,11 @@
       "latinName": "Cotoneaster dammerii 'Skogholm'",
       "image": "assets/biljke/reference-361cdc2d14422c73a1e469db.jpg",
       "sha256": "361cdc2d14422c73a1e469dbbe2f0f01618f2c7d0652fecdce71a45385c937f3",
-      "checkedAt": "2026-11-16T11:25:49Z",
+      "checkedAt": "2026-12-20T05:29:50Z",
       "matchLevel": "exact"
     },
     "plant-986e7dcb29f3b7": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/a2/a6/4b/1648713588/7075347.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/acer-freemanii-celzam/6352825",
@@ -9496,11 +9510,11 @@
       "latinName": "Acer freemanii 'Celzam'",
       "image": "assets/biljke/reference-292767052fc397ac947d11d9.jpg",
       "sha256": "292767052fc397ac947d11d9e95c457b35f3f6855eec3e540e4804dd8754fc7a",
-      "checkedAt": "2026-11-16T11:25:49Z",
+      "checkedAt": "2026-12-20T05:29:48Z",
       "matchLevel": "exact"
     },
     "plant-631cbe20406538": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/61/ce/b1/1648713754/6896289.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/anemone-hupehensis-praecox/6355783",
@@ -9519,11 +9533,11 @@
       "latinName": "Anemone hupehensis 'Praecox'",
       "image": "assets/biljke/reference-4ff09336f99512e7dc281356.jpg",
       "sha256": "4ff09336f99512e7dc28135653596de9f3af8dbfae0b5f31f96fe16bc383f38a",
-      "checkedAt": "2026-11-16T11:25:49Z",
+      "checkedAt": "2026-12-20T05:29:49Z",
       "matchLevel": "exact"
     },
     "plant-a2a94fa0e6b6b7": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/83/04/38/1648713780/7079677.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/aster-amellus-rudolf-goethe/6352977",
@@ -9542,7 +9556,7 @@
       "latinName": "Aster amellus 'Rudolf Goethe'",
       "image": "assets/biljke/reference-4b3915de602ff1f725e3c8c8.jpg",
       "sha256": "4b3915de602ff1f725e3c8c83b9ce8163ac4d111c7f48de98a4c7b47f20a1f61",
-      "checkedAt": "2026-11-16T11:25:51Z",
+      "checkedAt": "2026-12-20T05:29:51Z",
       "matchLevel": "exact"
     },
     "plant-ead1d895a5ec98": {
@@ -9554,6 +9568,9 @@
       "identityEvidence": {
         "kind": "exact_named_offer_card",
         "name": "Carpinus betulus 'Beekman'",
+        "pageUrl": "https://portal.volentis.com/en/offers/1?SearchText=Carpinus+betulus+%27Beekman%27",
+        "detailUrl": "https://portal.volentis.com/en/offers/details/carpinus-betulus-beekman-fullground-avenue",
+        "imageUrl": "https://cdn.volentis.com/d/1IFbum_sHcr43HnCZGCYNYurh0QM0SwRz/carpinus-betulus-beekman-20-30.jpg?width=600&height=350&mode=max&anchor=top",
         "canonicalName": "Carpinus betulus 'Beekman'"
       },
       "resolver": "volentis_offer_card",
@@ -9572,7 +9589,7 @@
       "latinName": "Carpinus betulus 'Beekman'",
       "image": "assets/biljke/reference-b9a5384e52659bf101a25a72.jpg",
       "sha256": "b9a5384e52659bf101a25a72b0cee83a6d984a1ef49e71d6ad2b46efe016966b",
-      "checkedAt": "2026-11-16T11:25:54Z",
+      "checkedAt": "2026-12-20T05:29:51Z",
       "matchLevel": "exact"
     },
     "plant-b1f0477fdfe037": {
@@ -9584,6 +9601,9 @@
       "identityEvidence": {
         "kind": "exact_named_offer_card",
         "name": "Fraxinus excelsior 'Nana'",
+        "pageUrl": "https://portal.volentis.com/en/offers/1?SearchText=Fraxinus+excelsior+%27Nana%27",
+        "detailUrl": "https://portal.volentis.com/en/offers/details/fraxinus-excelsior-nana-fullground-avenue",
+        "imageUrl": "https://cdn.volentis.com/d/1EBih4DRVUt4hQptUX3aEAsdfyT2FjciS/fraxinus-excelsior-nana-12-16.jpg?width=600&height=350&mode=max&anchor=top",
         "canonicalName": "Fraxinus excelsior 'Nana'"
       },
       "resolver": "volentis_offer_card",
@@ -9602,11 +9622,11 @@
       "latinName": "Fraxinus excelsior 'Nana'",
       "image": "assets/biljke/reference-574fe9bfe27927607aa0bfd6.jpg",
       "sha256": "574fe9bfe27927607aa0bfd603aab7e79bd96fb3207fbdc0857358cb7c9b8a70",
-      "checkedAt": "2026-11-16T11:26:05Z",
+      "checkedAt": "2026-12-20T05:29:53Z",
       "matchLevel": "exact"
     },
     "plant-df76b734eb608c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/cc/11/e7/1646916191/7061581.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/juniperus-communis-repanda/6354004",
@@ -9625,7 +9645,7 @@
       "latinName": "Juniperus communis 'Repanda'",
       "image": "assets/biljke/reference-264f385c97ef3e91222fc8c1.jpg",
       "sha256": "264f385c97ef3e91222fc8c1a82a20367672ae1f05fff1a4027f889e5d5e896a",
-      "checkedAt": "2026-11-16T11:26:10Z",
+      "checkedAt": "2026-12-20T05:29:56Z",
       "matchLevel": "exact"
     },
     "plant-ecb0149026ff84": {
@@ -9637,6 +9657,9 @@
       "identityEvidence": {
         "kind": "exact_named_offer_card",
         "name": "Prunus cerasus 'May Duke'",
+        "pageUrl": "https://portal.volentis.com/en/offers/1?SearchText=Prunus+cerasus+%27May+Duke%27",
+        "detailUrl": "https://portal.volentis.com/en/offers/details/prunus-cerasus-may-duke-container-avenue",
+        "imageUrl": "https://cdn.volentis.com/d/1hNnw02pSJ9meFvkQgCrIdX9YyX1jLKLU/prunus-cerasus-dubbele-meikers-cont-10-14-225st.jpg?width=600&height=350&mode=max&anchor=top",
         "canonicalName": "Prunus cerasus 'May Duke'"
       },
       "resolver": "volentis_offer_card",
@@ -9655,11 +9678,11 @@
       "latinName": "Prunus cerasus 'May Duke'",
       "image": "assets/biljke/reference-e74d36b878c2cdf91178b938.jpg",
       "sha256": "e74d36b878c2cdf91178b938bef772587d6bb9e32dc689a4668943a066944ef2",
-      "checkedAt": "2026-11-16T11:26:16Z",
+      "checkedAt": "2026-12-20T05:29:53Z",
       "matchLevel": "exact"
     },
     "plant-bef4074eaff0f2": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/e8/53/ce/1648642845/6896711.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/carex-morrowii-irish-green/6353170",
@@ -9678,7 +9701,7 @@
       "latinName": "Carex morrowii 'Irish Green'",
       "image": "assets/biljke/reference-bf923a8eb2f92c8f861d3114.jpg",
       "sha256": "bf923a8eb2f92c8f861d311492c6192cc0088b065d7e2a2fcd139f908a56f50e",
-      "checkedAt": "2026-11-16T11:26:29Z",
+      "checkedAt": "2026-12-20T05:29:58Z",
       "matchLevel": "exact"
     },
     "plant-8ff82317ab73d4": {
@@ -9947,28 +9970,31 @@
       "matchLevel": "exact"
     },
     "plant-a673ae8c07c8a4": {
-      "plantId": "plant-a673ae8c07c8a4",
-      "latinName": "Persicaria bistorta",
       "nurseryId": "willaert",
-      "provider": "nursery",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Persicaria bistorta",
       "sourceUrl": "https://www.willaert.be/nl/plant/persicaria-bistorta/pebistor/",
-      "pageUrl": "https://www.willaert.be/nl/plant/persicaria-bistorta/pebistor/",
       "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PEBISTOR_369_3003202310115.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
         "kind": "exact_named_catalog_card",
         "name": "Persicaria bistorta",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Persicaria+bistorta",
+        "detailUrl": "https://www.willaert.be/nl/plant/persicaria-bistorta/pebistor/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PEBISTOR_369_3003202310115.jpg",
         "canonicalName": "Persicaria bistorta"
       },
-      "taxonKey": "persicaria bistorta",
+      "canonicalName": "Persicaria bistorta",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "persicaria bistorta",
+      "latinName": "Persicaria bistorta",
       "image": "assets/biljke/reference-899d3f0388e8e952838bde9e.jpg",
       "sha256": "899d3f0388e8e952838bde9e0d5f0f2022d025633d7337f47f382a129fa2fdd3",
-      "checkedAt": "2026-11-16T10:51:41Z",
+      "checkedAt": "2026-12-20T05:29:52Z",
       "matchLevel": "exact"
     },
     "plant-ce3fc8d22cadc1": {
