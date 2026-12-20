@@ -794,7 +794,7 @@
       "matchLevel": "exact"
     },
     "plant-15283a66fb7d3e": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/bc/83/22/1646917632/6902725.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/sasa-veitchii/6355441",
@@ -813,7 +813,7 @@
       "latinName": "Sasa veitchii",
       "image": "assets/biljke/reference-80954b54f5a594722bcd4ca0.jpg",
       "sha256": "80954b54f5a594722bcd4ca04bf045cac2f4637eafbc6edb5b36ce2b22e64d1a",
-      "checkedAt": "2026-11-16T11:26:46Z",
+      "checkedAt": "2026-12-20T14:49:06Z",
       "matchLevel": "exact"
     },
     "plant-166ddeecd217ea": {
@@ -1483,7 +1483,7 @@
       "matchLevel": "exact"
     },
     "plant-344c699f8d0e4c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/5a/4a/76/1646916928/7062028.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/populus-nigra/6354538",
@@ -1502,7 +1502,7 @@
       "latinName": "Populus nigra",
       "image": "assets/biljke/reference-6cda63a50c2dbbad199210a0.jpg",
       "sha256": "6cda63a50c2dbbad199210a029f92d30d541454190761791a00b0cfc66a1c12a",
-      "checkedAt": "2026-11-16T11:26:53Z",
+      "checkedAt": "2026-12-20T14:49:07Z",
       "matchLevel": "exact"
     },
     "plant-34d5c3899b3339": {
@@ -2970,7 +2970,7 @@
       "matchLevel": "exact"
     },
     "plant-66b798eaf0e1c0": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/12363/Liriope-muscari-Big-Blue-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2801/liriope-muscari-big-blue",
@@ -2988,7 +2988,7 @@
       "latinName": "Liriope muscari 'Big Blue'",
       "image": "assets/biljke/reference-454abe2d8a4ef51e27ac0893.jpg",
       "sha256": "454abe2d8a4ef51e27ac0893d47851ebbcc847e68e0156def1407f5b42be91d5",
-      "checkedAt": "2026-11-16T11:26:38Z",
+      "checkedAt": "2026-12-20T14:48:57Z",
       "matchLevel": "exact"
     },
     "plant-6775e8dd246cf2": {
@@ -6453,6 +6453,9 @@
       "identityEvidence": {
         "kind": "exact_named_offer_card",
         "name": "Pyrus nivalis",
+        "pageUrl": "https://portal.volentis.com/en/offers/1?SearchText=Pyrus+nivalis",
+        "detailUrl": "https://portal.volentis.com/en/offers/details/pyrus-nivalis-fullground-avenue",
+        "imageUrl": "https://cdn.volentis.com/d/1OBHkUXaESZ6khUWrVMBRg0nSMFFcqHv4/pyrus-nivalis-12-16.jpg?width=600&height=350&mode=max&anchor=top",
         "canonicalName": "Pyrus nivalis"
       },
       "resolver": "volentis_offer_card",
@@ -6471,7 +6474,7 @@
       "latinName": "Pyrus nivalis",
       "image": "assets/biljke/reference-82546f7134debf9ec8815e16.jpg",
       "sha256": "82546f7134debf9ec8815e161a7bd18ca0635390d3fef0735136e41a5626cba8",
-      "checkedAt": "2026-11-16T11:26:29Z",
+      "checkedAt": "2026-12-20T14:48:50Z",
       "matchLevel": "exact"
     },
     "plant-d7147c29cd9c07": {
@@ -7346,7 +7349,7 @@
       "matchLevel": "exact"
     },
     "plant-f15e3e2208445c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/12314/Liriope-muscari-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2790/liriope-muscari",
@@ -7364,7 +7367,7 @@
       "latinName": "Liriope muscari",
       "image": "assets/biljke/reference-f526d17fdc8a09e8cea058d5.jpg",
       "sha256": "f526d17fdc8a09e8cea058d5faef3ec9e5b27c37b1b85efcf7d497a65538dcf4",
-      "checkedAt": "2026-11-16T11:27:21Z",
+      "checkedAt": "2026-12-20T14:49:05Z",
       "matchLevel": "exact"
     },
     "plant-f174b6f4ab417f": {
@@ -8622,7 +8625,7 @@
       "matchLevel": "exact"
     },
     "plant-69e36d8474e7d8": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/13/2e/f0/1648713896/6896627.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/calamagrostis-brachytricha/6353115",
@@ -8641,7 +8644,7 @@
       "latinName": "Calamagrostis brachytricha",
       "image": "assets/biljke/reference-a2e8bf30ce7c8d74d54deeb6.jpg",
       "sha256": "a2e8bf30ce7c8d74d54deeb6f033d48272f79c34f52e02daaad461b43bb70f3d",
-      "checkedAt": "2026-11-16T11:26:39Z",
+      "checkedAt": "2026-12-20T14:49:03Z",
       "matchLevel": "exact"
     },
     "plant-0a77808e3edf13": {
@@ -8748,7 +8751,7 @@
       "latinName": "Fagus sylvatica 'Riversii'",
       "image": "assets/biljke/reference-48294aaa85fda8d9f2f7229c.jpg",
       "sha256": "48294aaa85fda8d9f2f7229c807a488d7413320c5fa64acc7b0f3f5c0c0151ea",
-      "checkedAt": "2026-11-16T11:26:42Z",
+      "checkedAt": "2026-12-20T14:49:02Z",
       "matchLevel": "exact"
     },
     "plant-1b51cad9a929f8": {
@@ -8846,7 +8849,7 @@
       "matchLevel": "exact"
     },
     "plant-7fbdfd9e2dcc12": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/77/5e/ba/1646917834/6903160.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/thuja-occidentalis/6355623",
@@ -8865,7 +8868,7 @@
       "latinName": "Thuja occidentalis",
       "image": "assets/biljke/reference-9ca650c73f1524cee510d7b3.jpg",
       "sha256": "9ca650c73f1524cee510d7b38130bfd90681781c15ec8f5de78a1d4eaa349da1",
-      "checkedAt": "2026-11-16T11:26:56Z",
+      "checkedAt": "2026-12-20T14:49:08Z",
       "matchLevel": "exact"
     },
     "plant-43a8171726fcdd": {
@@ -8999,7 +9002,7 @@
       "matchLevel": "exact"
     },
     "plant-262be7be43b526": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/fc/b6/6a/1648643227/7062606.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/deschampsia-cespitosa-palava/6982498",
@@ -9018,7 +9021,7 @@
       "latinName": "Deschampsia cespitosa 'Palava'",
       "image": "assets/biljke/reference-d40ed3422e64bbf7645cbb71.jpg",
       "sha256": "d40ed3422e64bbf7645cbb717b5b9d343e61678a5d5055c9a6c7ef4d46980712",
-      "checkedAt": "2026-11-16T11:26:44Z",
+      "checkedAt": "2026-12-20T14:49:04Z",
       "matchLevel": "exact"
     },
     "plant-7238b1ae51445f": {
@@ -9045,7 +9048,7 @@
       "matchLevel": "exact"
     },
     "plant-470f7318053ca5": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/e6/bf/9b/1646917406/7062735.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/robinia-pseudoacacia-pyramidalis/6355014",
@@ -9064,11 +9067,11 @@
       "latinName": "Robinia pseudoacacia 'Pyramidalis'",
       "image": "assets/biljke/reference-e3f5d48600bd495dbc54e58d.jpg",
       "sha256": "e3f5d48600bd495dbc54e58dba64aad37a3d79da61568d52c23b4891519fd015",
-      "checkedAt": "2026-11-16T11:26:35Z",
+      "checkedAt": "2026-12-20T14:48:57Z",
       "matchLevel": "exact"
     },
     "plant-2f78aaf28d94d4": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/a6/e1/20/1646917566/6902607.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/rudbeckia-fulgida-goldsturm/6355382",
@@ -9087,11 +9090,11 @@
       "latinName": "Rudbeckia fulgida 'Goldsturm'",
       "image": "assets/biljke/reference-07b85c8c49e54ae865120766.jpg",
       "sha256": "07b85c8c49e54ae865120766b13d77a8c550c2f12ce62d4f4158e54f55748102",
-      "checkedAt": "2026-11-16T11:26:33Z",
+      "checkedAt": "2026-12-20T14:48:53Z",
       "matchLevel": "exact"
     },
     "plant-6946aeac61fe92": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/1e/c3/d7/1646917645/6902760.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/sedum-herbstfreude/6355458",
@@ -9110,11 +9113,11 @@
       "latinName": "Sedum 'Herbstfreude'",
       "image": "assets/biljke/reference-6ebdc671272770830e85c8b1.jpg",
       "sha256": "6ebdc671272770830e85c8b195f80435a9432ffef2a4e4529100dd87651c4c57",
-      "checkedAt": "2026-11-16T11:26:31Z",
+      "checkedAt": "2026-12-20T14:48:51Z",
       "matchLevel": "exact"
     },
     "plant-70f7966491cea4": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/e9/c9/82/1646917646/7081258.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/sedum-matrona/6355459",
@@ -9133,11 +9136,11 @@
       "latinName": "Sedum 'Matrona'",
       "image": "assets/biljke/reference-4ebc7aa0ddb41c99bb653df7.jpg",
       "sha256": "4ebc7aa0ddb41c99bb653df755879725dab8a1ea8b08b30675895d9eb8eacec4",
-      "checkedAt": "2026-11-16T11:26:32Z",
+      "checkedAt": "2026-12-20T14:48:53Z",
       "matchLevel": "exact"
     },
     "plant-eb55a52bc85a2b": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/2a/ba/82/1646917654/7072573.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/sequoiadendron-giganteum-glaucum/6355464",
@@ -9156,7 +9159,7 @@
       "latinName": "Sequoiadendron giganteum 'Glaucum'",
       "image": "assets/biljke/reference-889169fc3a1f555d347b8086.jpg",
       "sha256": "889169fc3a1f555d347b8086ef8ba19fe8239d640571f9ef5b393375bbb63f02",
-      "checkedAt": "2026-11-16T11:26:33Z",
+      "checkedAt": "2026-12-20T14:48:56Z",
       "matchLevel": "exact"
     },
     "plant-4466ccc42f55fb": {
@@ -9351,6 +9354,9 @@
       "identityEvidence": {
         "kind": "exact_named_offer_card",
         "name": "Prunus eminens 'Umbraculifera'",
+        "pageUrl": "https://portal.volentis.com/en/offers/1?SearchText=Prunus+eminens+%27Umbraculifera%27",
+        "detailUrl": "https://portal.volentis.com/en/offers/details/prunus-eminens-umbraculifera-fullground-avenue",
+        "imageUrl": "https://cdn.volentis.com/d/1NiRmNPTW2vVYhsa1HNsfshBk-vxVlWdj/prunus-eminens-umbraculifera-10-14-225st.jpg?width=600&height=350&mode=max&anchor=top",
         "canonicalName": "Prunus x eminens 'Umbraculifera'"
       },
       "resolver": "volentis_offer_card",
@@ -9369,7 +9375,7 @@
       "latinName": "Prunus x eminens 'Umbraculifera'",
       "image": "assets/biljke/reference-bea10140e9cad9d105fe8f18.jpg",
       "sha256": "bea10140e9cad9d105fe8f186d522743e6fd1f76d41752b42e26e61342c82ae8",
-      "checkedAt": "2026-11-16T11:26:29Z",
+      "checkedAt": "2026-12-20T14:48:48Z",
       "matchLevel": "exact"
     },
     "plant-49e30437b17525": {
@@ -9403,6 +9409,9 @@
       "identityEvidence": {
         "kind": "exact_named_offer_card",
         "name": "Tilia europaea 'Euchlora'",
+        "pageUrl": "https://portal.volentis.com/en/offers/1?SearchText=Tilia+europaea+%27Euchlora%27",
+        "detailUrl": "https://portal.volentis.com/en/offers/details/tilia-europaea-euchlora-fullground-avenue",
+        "imageUrl": "https://cdn.volentis.com/d/1i0c-rq6BIlcAhndHjjhjD1fiFYJQxvz4/tilia-europaea-euchlora-10-12.jpg?width=600&height=350&mode=max&anchor=top",
         "canonicalName": "Tilia x europaea 'Euchlora'"
       },
       "resolver": "volentis_offer_card",
@@ -9421,7 +9430,7 @@
       "latinName": "Tilia x europaea 'Euchlora'",
       "image": "assets/biljke/reference-454296eabc569df85d89b49a.jpg",
       "sha256": "454296eabc569df85d89b49a1d933a3309fbfc452e9b41df1cc98369fb341412",
-      "checkedAt": "2026-11-16T11:26:45Z",
+      "checkedAt": "2026-12-20T14:49:00Z",
       "matchLevel": "exact"
     },
     "plant-a14f511a15098e": {
@@ -9447,7 +9456,7 @@
       "matchLevel": "exact"
     },
     "plant-43201d5e8991bc": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643986750-scaled.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/stachys-byzantina/",
@@ -9465,7 +9474,7 @@
       "latinName": "Stachys byzanthina",
       "image": "assets/biljke/reference-37bfdf019591fc9a97935399.jpg",
       "sha256": "37bfdf019591fc9a97935399e55875bcf6eb7677fe2b9e51d965c3c6bbbd3d1f",
-      "checkedAt": "2026-11-16T11:26:49Z",
+      "checkedAt": "2026-12-20T14:49:02Z",
       "matchLevel": "exact"
     },
     "plant-02e2d7be8908da": {
@@ -9705,7 +9714,7 @@
       "matchLevel": "exact"
     },
     "plant-8ff82317ab73d4": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/68/4e/3a/1646916093/7067572.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/hydrangea-paniculata-little-lime/6996342",
@@ -9724,11 +9733,11 @@
       "latinName": "Hydrangea paniculata 'Little Lime'",
       "image": "assets/biljke/reference-64b637e7434275e3d0cda4b2.jpg",
       "sha256": "64b637e7434275e3d0cda4b2ba32357851131a31ead7e2a9bd19dc5f57e1003b",
-      "checkedAt": "2026-11-16T11:26:34Z",
+      "checkedAt": "2026-12-20T14:48:56Z",
       "matchLevel": "exact"
     },
     "plant-b4ef8b5da580a2": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/d9/b3/a4/1646916703/7060719.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/pennisetum-orientale/6983720",
@@ -9747,11 +9756,11 @@
       "latinName": "Pennisetum orientale",
       "image": "assets/biljke/reference-4ca66d46cdc2908868d8268d.jpg",
       "sha256": "4ca66d46cdc2908868d8268d1d1982fabde793d9fe03f8d7ffcbc7d82d0fddb2",
-      "checkedAt": "2026-11-16T11:26:39Z",
+      "checkedAt": "2026-12-20T14:49:02Z",
       "matchLevel": "exact"
     },
     "plant-75ad0c865be022": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/05/f2/2e/1646917239/6901413.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/rhamnus-frangula/6354736",
@@ -9770,7 +9779,7 @@
       "latinName": "Rhamnus frangula",
       "image": "assets/biljke/reference-3051ed134a2b36bb2242b4ce.jpg",
       "sha256": "3051ed134a2b36bb2242b4ce91cd7afe46e4d3f54fb5eb93010a5cfd18d514ff",
-      "checkedAt": "2026-11-16T11:26:54Z",
+      "checkedAt": "2026-12-20T14:49:07Z",
       "matchLevel": "exact"
     },
     "plant-cc21d9ee76f153": {

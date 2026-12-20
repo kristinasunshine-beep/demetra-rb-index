@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1100,
+  "requests": 1085,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 307,
-      "succeeded": 306,
+      "requests": 298,
+      "succeeded": 297,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,8 +21,8 @@
       }
     },
     "www.willaert.be": {
-      "requests": 306,
-      "succeeded": 306,
+      "requests": 289,
+      "succeeded": 289,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
@@ -71,15 +71,29 @@
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 36,
-      "succeeded": 36,
+      "requests": 37,
+      "succeeded": 37,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 42,
-      "succeeded": 42,
+      "requests": 44,
+      "succeeded": 44,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
+    },
+    "cdn.volentis.com": {
+      "requests": 3,
+      "succeeded": 3,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
+    },
+    "www.lve-baumschule.de": {
+      "requests": 30,
+      "succeeded": 30,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -90,25 +104,11 @@
       "retries": 0,
       "httpErrors": {},
       "stopped": false
-    },
-    "www.lve-baumschule.de": {
-      "requests": 20,
-      "succeeded": 20,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "cdn.volentis.com": {
-      "requests": 5,
-      "succeeded": 5,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
     }
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-20T05:30:05Z",
+    "checkedAt": "2026-12-20T14:49:15Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
