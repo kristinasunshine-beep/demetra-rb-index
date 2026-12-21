@@ -4237,26 +4237,25 @@
       "matchLevel": "exact"
     },
     "plant-955c2408fc889c": {
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/themes/yootheme/cache/df/1610699208-df7080e4.jpeg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1621506750.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/gleditsia-triacanthos-spectrum/",
       "matchedName": "Gleditsia triacanthos 'Spectrum'",
       "identityEvidence": {
-        "kind": "exact_named_product_gallery",
-        "detail": "Exact H1 and gallery photo alt GLEDITSIA triacanthos Spectrum 1, observed via web open.",
+        "method": "product_jsonld",
         "canonicalName": "Gleditsia triacanthos 'Spectrum'"
       },
-      "provider": "other_catalogue_nursery",
-      "taxonKey": "gleditsia triacanthos spectrum",
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "gleditsia triacanthos spectrum",
       "latinName": "Gleditsia triacanthos 'Spectrum'",
-      "image": "assets/biljke/reference-8549cae5dd3317c5c7eaaff7.jpg",
-      "sha256": "8549cae5dd3317c5c7eaaff74d4ab8aa6df09139d20d4c3795d3e7877a4dfb55",
-      "checkedAt": "2026-11-17T13:15:58Z",
+      "image": "assets/biljke/reference-bd7ac30bb58715b64eeb200a.jpg",
+      "sha256": "bd7ac30bb58715b64eeb200ae5f5daf7a53154fa032dbf4a3717a086b9f2b2ef",
+      "checkedAt": "2026-12-21T06:05:15Z",
       "matchLevel": "exact"
     },
     "plant-95fc3ec4ba0ae9": {
@@ -11075,158 +11074,60 @@
       "matchLevel": "exact"
     },
     "plant-1f509f3c339c01": {
-      "nurseryId": "vannucci-piante",
-      "imageUrl": "https://catalogue.vannuccipiante.it/images/prunus%20domestica%20stanley-2%20copia.jpg",
-      "sourceUrl": "https://catalogue.vannuccipiante.it/en/piante-da-frutto/prunus-domestica/-/stanley/4016482",
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Prunus domestica 'Stanley'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/prunus-domestica-stanley/prdstanl/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PRDSTANL_274_02082016144956.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "kind": "official_catalogue_json",
-        "pageUrl": "https://catalogue.vannuccipiante.it/en/piante-da-frutto/prunus-domestica/-/stanley/4016482",
-        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
-        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4016482.json",
-        "catalogueId": 4016482,
-        "name": "Prunus domestica  'Stanley'",
-        "imageFilename": "prunus domestica stanley-2 copia.jpg",
-        "descriptions": [
-          {
-            "k": "EN",
-            "v": "Oval, bluish-red, pruinose. Yellowish-green pulp, freestone. Early September. (Clt.6, Clt.10, Clt.15, Clt.35, Clt.70, Clt.130)"
-          }
-        ],
-        "variants": [
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Trellis"
-          }
-        ],
+        "kind": "exact_named_catalog_card",
+        "name": "Prunus domestica 'Stanley'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Prunus+domestica+%27Stanley%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/prunus-domestica-stanley/prdstanl/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PRDSTANL_274_02082016144956.jpg",
         "canonicalName": "Prunus domestica (Stanley) szilva"
       },
-      "provider": "other_catalogue_nursery",
-      "taxonKey": "prunus domestica stanley",
+      "canonicalName": "Prunus domestica (Stanley) szilva",
       "imageHosts": [
-        "catalogue.vannuccipiante.it",
-        "webshop.vannuccipiante.it",
-        "www.vannuccipiante.it"
+        "www.willaert.be"
       ],
-      "imagePathPrefixes": {
-        "catalogue.vannuccipiante.it": [
-          "/images/"
-        ]
-      },
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus domestica stanley",
       "latinName": "Prunus domestica (Stanley) szilva",
-      "image": "assets/biljke/reference-33c6f4fd0666661636f32288.jpg",
-      "sha256": "33c6f4fd0666661636f3228859fdcd343dd66b5fcbed2cdabaf251b51d15ae33",
-      "checkedAt": "2026-11-17T13:04:43Z",
-      "matchLevel": "exact",
-      "usagePermission": {
-        "status": "confirmed_by_user",
-        "confirmedAt": "2026-11-17",
-        "scope": "Supplier catalogue photographs on the Demetra RB public website."
-      }
+      "image": "assets/biljke/reference-704f4d613e0c338829b3906a.jpg",
+      "sha256": "704f4d613e0c338829b3906a46b38037702d698481cbb4b581ed6ed72c1cb965",
+      "checkedAt": "2026-12-21T06:04:59Z",
+      "matchLevel": "exact"
     },
     "plant-fbd63e50cb51f6": {
-      "nurseryId": "vannucci-piante",
-      "imageUrl": "https://catalogue.vannuccipiante.it/images/populusnigraitalica_AVX20004C1.jpg",
-      "sourceUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/populus/-/nigra-italica--p-nigra-pyramidalis-/4012760",
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Populus nigra ‘Italica’ (P. nigra ‘Pyramidalis’)",
+      "sourceUrl": "https://www.willaert.be/nl/plant/populus-nigra-italica/ponitali/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PONITALI_369_05072023102732.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "kind": "official_catalogue_json",
-        "pageUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/populus/-/nigra-italica--p-nigra-pyramidalis-/4012760",
-        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
-        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4012760.json",
-        "catalogueId": 4012760,
-        "name": "Populus nigra ‘Italica’ (P. nigra ‘Pyramidalis’)",
-        "imageFilename": "populusnigraitalica_AVX20004C1.jpg",
-        "descriptions": [
-          {
-            "k": "EN",
-            "v": "Origin: Italy. Very popular deciduous tree, grown all over Europe. Pyramidal habit, slender. The branches are close to the trunk starting from the base. Rhomboid leaves, wider (8- 10cm) than they are long (6-8cm), borne on long stalks. The leaves are pale, shiny green and often, but not always, they turn yellow in autumn. Flowers: crimson catkins in March- April, male only, so do not produce fluffy seeds and do not make lawns and pavements dirty. Prefers cool, moist, alkaline soil. Short-lived plant."
-          }
-        ],
-        "variants": [
-          {
-            "name": "Feathered"
-          },
-          {
-            "name": "Feathered"
-          },
-          {
-            "name": "Feathered"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          }
-        ],
+        "kind": "exact_named_catalog_card",
+        "name": "Populus nigra 'Italica'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Populus+nigra+%27Italica%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/populus-nigra-italica/ponitali/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PONITALI_369_05072023102732.jpg",
         "canonicalName": "Populus nigra 'Pyramidalis'"
       },
-      "provider": "other_catalogue_nursery",
-      "taxonKey": "populus nigra italica",
+      "canonicalName": "Populus nigra 'Pyramidalis'",
       "imageHosts": [
-        "catalogue.vannuccipiante.it",
-        "webshop.vannuccipiante.it",
-        "www.vannuccipiante.it"
+        "www.willaert.be"
       ],
-      "imagePathPrefixes": {
-        "catalogue.vannuccipiante.it": [
-          "/images/"
-        ]
-      },
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "populus nigra italica",
       "latinName": "Populus nigra 'Pyramidalis'",
-      "image": "assets/biljke/reference-27c66b233e26847ce3a3caab.jpg",
-      "sha256": "27c66b233e26847ce3a3caab54308c75430f8dff1f4c7cfdf0f2cfebd742f2d8",
-      "checkedAt": "2026-11-17T13:04:43Z",
-      "matchLevel": "exact",
-      "usagePermission": {
-        "status": "confirmed_by_user",
-        "confirmedAt": "2026-11-17",
-        "scope": "Supplier catalogue photographs on the Demetra RB public website."
-      }
+      "image": "assets/biljke/reference-2a74bca28f0840f9ff2b169c.jpg",
+      "sha256": "2a74bca28f0840f9ff2b169c91a7e84098e693990a1022a618b5019b6a1d6774",
+      "checkedAt": "2026-12-21T06:04:56Z",
+      "matchLevel": "exact"
     },
     "plant-8761ba73111180": {
       "nurseryId": "vannucci-piante",
@@ -11372,38 +11273,21 @@
     },
     "plant-1a416ae9d7ca7a": {
       "nurseryId": "vannucci-piante",
-      "imageUrl": "https://catalogue.vannuccipiante.it/images/quercus_bimondorum_crimson_spire-2.jpg",
-      "sourceUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/quercus/-/robur-crimson-spire--q-x-bimundorum-crimson-spire-/4017449",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Quercus robur ‘Crimson Spire’® (Q. x bimundorum ‘Crimson Spire’)",
+      "sourceUrl": "https://catalogue.vannuccipiante.it/data/species/4017449.json",
+      "imageUrl": "https://catalogue.vannuccipiante.it/images/quercus_robur_crimson_spire-2_AVX2201546.jpg",
+      "resolver": "vannucci_public_catalogue",
       "identityEvidence": {
-        "kind": "official_catalogue_json",
-        "pageUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/quercus/-/robur-crimson-spire--q-x-bimundorum-crimson-spire-/4017449",
+        "kind": "exact_public_catalogue_record",
+        "name": "Quercus robur ‘Crimson Spire’® (Q. x bimundorum ‘Crimson Spire’)",
+        "catalogueId": 4017449,
         "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
         "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4017449.json",
-        "catalogueId": 4017449,
-        "name": "Quercus robur ‘Crimson Spire’® (Q. x bimundorum ‘Crimson Spire’)",
-        "imageFilename": "quercus_bimondorum_crimson_spire-2.jpg",
-        "descriptions": [
-          {
-            "k": "EN",
-            "v": "Deciduous oak, a cross between Q. robur ‘Fastigiata’ and Q. alba. It has inherited its columnar habit, even shape and tolerance to pruning from the former, and its foliage, lovely autumn colours and resistance to powdery mildew from the latter. Adapts to all soil types except moist soil."
-          }
-        ],
-        "variants": [
-          {
-            "name": "Feathered"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          }
-        ],
+        "imageUrl": "https://catalogue.vannuccipiante.it/images/quercus_robur_crimson_spire-2_AVX2201546.jpg",
         "canonicalName": "Quercus x bimundorum 'Crimson Spire'"
       },
-      "provider": "other_catalogue_nursery",
-      "taxonKey": "quercus bimundorum crimson spire",
+      "canonicalName": "Quercus x bimundorum 'Crimson Spire'",
       "imageHosts": [
         "catalogue.vannuccipiante.it",
         "webshop.vannuccipiante.it",
@@ -11415,114 +11299,23 @@
         ]
       },
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "quercus bimundorum crimson spire",
       "latinName": "Quercus x bimundorum 'Crimson Spire'",
-      "image": "assets/biljke/reference-1231d49dfd32894ca425f2a3.jpg",
-      "sha256": "1231d49dfd32894ca425f2a3b108dda0e11e1d55d13822edaa68a15ce501e7d4",
-      "checkedAt": "2026-11-17T13:04:43Z",
-      "matchLevel": "exact",
-      "usagePermission": {
-        "status": "confirmed_by_user",
-        "confirmedAt": "2026-11-17",
-        "scope": "Supplier catalogue photographs on the Demetra RB public website."
-      }
+      "image": "assets/biljke/reference-c2185427ae6d4a98fb0ae622.jpg",
+      "sha256": "c2185427ae6d4a98fb0ae622acfd5f5b18f9f59e73218af7032642e722ab91bc",
+      "checkedAt": "2026-12-21T06:05:13Z",
+      "matchLevel": "exact"
     },
     "plant-512dcc509b276f": {
+      "provider": "other_catalogue_nursery",
       "nurseryId": "vannucci-piante",
-      "imageUrl": "https://catalogue.vannuccipiante.it/images/prunus%20cerasifera%20pissardi_AVX20004C9.jpg",
-      "sourceUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/prunus/-/cerasifera-pissardii--p-cerasifera-atropurpurea-/4012910",
+      "imageUrl": "https://www.vannuccipiante.it/wp-content/uploads/2024/08/PRUNUS-CERASIFERA-PISSARDI-CLT.230-25-30-ALTO-FUSTO_AVX190B48C.jpg",
+      "sourceUrl": "https://www.vannuccipiante.it/healthy_plants/prunus-cerasifera-pissardii/",
       "matchedName": "Prunus cerasifera ‘Pissardii’ (P. cerasifera ‘Atropurpurea’)",
       "identityEvidence": {
-        "kind": "official_catalogue_json",
-        "pageUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/prunus/-/cerasifera-pissardii--p-cerasifera-atropurpurea-/4012910",
-        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
-        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4012910.json",
-        "catalogueId": 4012910,
-        "name": "Prunus cerasifera ‘Pissardii’ (P. cerasifera ‘Atropurpurea’)",
-        "imageFilename": "prunus cerasifera pissardi_AVX20004C9.jpg",
-        "descriptions": [
-          {
-            "k": "EN",
-            "v": "Origin: the United States. Large shrub or small deciduous tree with round, compact crown. The bark of the young branches is purplish-blue. Oval leaves, 5-7cm long, ruby when they appear, later they become reddish-purple and do not fade in summer. Simple flowers, bright pink, 2.5cm wide on the previous year’s branches. The flowers are numerous and begin to open on the bare branches and with the new leaves they literally cover the entire crown which becomes a breathtaking pink cloud. Fruit: small, red, edible plums in August- September, decorative but sporadic. Grows well in all normal garden soil, even dry and stony, but it gives best results in cool, alluvial and permeable soil. Tolerates pollution and is used a lot as a street tree where the streets are not too wide. Any pruning to keep the growth under control or to shape the tree must be carried out immediately after flowering."
-          }
-        ],
-        "variants": [
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "3/4 standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          }
-        ],
+        "method": "page_primary_image",
         "canonicalName": "Prunus cerasifera Atropurpurea"
       },
-      "provider": "other_catalogue_nursery",
-      "taxonKey": "prunus cerasifera atropurpurea",
       "imageHosts": [
         "catalogue.vannuccipiante.it",
         "webshop.vannuccipiante.it",
@@ -11534,114 +11327,23 @@
         ]
       },
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus cerasifera atropurpurea",
       "latinName": "Prunus cerasifera Atropurpurea",
-      "image": "assets/biljke/reference-a867e2aa05cd0ed2c8c3b87f.jpg",
-      "sha256": "a867e2aa05cd0ed2c8c3b87f8dc3643dd66ae69f9ae41bcfdcd3d1f1709a4caf",
-      "checkedAt": "2026-11-17T13:04:43Z",
-      "matchLevel": "exact",
-      "usagePermission": {
-        "status": "confirmed_by_user",
-        "confirmedAt": "2026-11-17",
-        "scope": "Supplier catalogue photographs on the Demetra RB public website."
-      }
+      "image": "assets/biljke/reference-edd03fce1764ffbd0ddebc3f.jpg",
+      "sha256": "edd03fce1764ffbd0ddebc3facad3ab953344cde09168e73316c3e281df23b42",
+      "checkedAt": "2026-12-21T06:05:03Z",
+      "matchLevel": "exact"
     },
     "plant-2c93a3023c8235": {
+      "provider": "other_catalogue_nursery",
       "nurseryId": "vannucci-piante",
-      "imageUrl": "https://catalogue.vannuccipiante.it/images/prunus%20cerasifera%20pissardi_AVX20004C9.jpg",
-      "sourceUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/prunus/-/cerasifera-pissardii--p-cerasifera-atropurpurea-/4012910",
+      "imageUrl": "https://www.vannuccipiante.it/wp-content/uploads/2024/08/PRUNUS-CERASIFERA-PISSARDI-CLT.230-25-30-ALTO-FUSTO_AVX190B48C.jpg",
+      "sourceUrl": "https://www.vannuccipiante.it/healthy_plants/prunus-cerasifera-pissardii/",
       "matchedName": "Prunus cerasifera ‘Pissardii’ (P. cerasifera ‘Atropurpurea’)",
       "identityEvidence": {
-        "kind": "official_catalogue_json",
-        "pageUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/prunus/-/cerasifera-pissardii--p-cerasifera-atropurpurea-/4012910",
-        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
-        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4012910.json",
-        "catalogueId": 4012910,
-        "name": "Prunus cerasifera ‘Pissardii’ (P. cerasifera ‘Atropurpurea’)",
-        "imageFilename": "prunus cerasifera pissardi_AVX20004C9.jpg",
-        "descriptions": [
-          {
-            "k": "EN",
-            "v": "Origin: the United States. Large shrub or small deciduous tree with round, compact crown. The bark of the young branches is purplish-blue. Oval leaves, 5-7cm long, ruby when they appear, later they become reddish-purple and do not fade in summer. Simple flowers, bright pink, 2.5cm wide on the previous year’s branches. The flowers are numerous and begin to open on the bare branches and with the new leaves they literally cover the entire crown which becomes a breathtaking pink cloud. Fruit: small, red, edible plums in August- September, decorative but sporadic. Grows well in all normal garden soil, even dry and stony, but it gives best results in cool, alluvial and permeable soil. Tolerates pollution and is used a lot as a street tree where the streets are not too wide. Any pruning to keep the growth under control or to shape the tree must be carried out immediately after flowering."
-          }
-        ],
-        "variants": [
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "3/4 standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          }
-        ],
+        "method": "page_primary_image",
         "canonicalName": "Prunus pissardii 'Atropurpurea'"
       },
-      "provider": "other_catalogue_nursery",
-      "taxonKey": "prunus cerasifera atropurpurea",
       "imageHosts": [
         "catalogue.vannuccipiante.it",
         "webshop.vannuccipiante.it",
@@ -11653,99 +11355,40 @@
         ]
       },
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus cerasifera atropurpurea",
       "latinName": "Prunus pissardii 'Atropurpurea'",
-      "image": "assets/biljke/reference-a867e2aa05cd0ed2c8c3b87f.jpg",
-      "sha256": "a867e2aa05cd0ed2c8c3b87f8dc3643dd66ae69f9ae41bcfdcd3d1f1709a4caf",
-      "checkedAt": "2026-11-17T13:04:43Z",
-      "matchLevel": "exact",
-      "usagePermission": {
-        "status": "confirmed_by_user",
-        "confirmedAt": "2026-11-17",
-        "scope": "Supplier catalogue photographs on the Demetra RB public website."
-      }
+      "image": "assets/biljke/reference-edd03fce1764ffbd0ddebc3f.jpg",
+      "sha256": "edd03fce1764ffbd0ddebc3facad3ab953344cde09168e73316c3e281df23b42",
+      "checkedAt": "2026-12-21T06:05:04Z",
+      "matchLevel": "exact"
     },
     "plant-b6576634224b1c": {
-      "nurseryId": "vannucci-piante",
-      "imageUrl": "https://catalogue.vannuccipiante.it/images/506s%20Prunus%20serrulata%20Kikushidarez._AVX191816A.jpg",
-      "sourceUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/prunus/-/serrulata-kiku-shidare-zakura/4013110",
+      "nurseryId": "willaert",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Prunus serrulata ‘Kiku-shidare-zakura’",
+      "sourceUrl": "https://www.willaert.be/nl/plant/prunus-serrulata-kiku-shidare-zakura/prskszak/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PRUNUS_SERRULATA_'KIKU-SHIDARE-ZAKURA'.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "kind": "official_catalogue_json",
-        "pageUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/prunus/-/serrulata-kiku-shidare-zakura/4013110",
-        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
-        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4013110.json",
-        "catalogueId": 4013110,
-        "name": "Prunus serrulata ‘Kiku-shidare-zakura’",
-        "imageFilename": "506s Prunus serrulata Kikushidarez._AVX191816A.jpg",
-        "descriptions": [
-          {
-            "k": "EN",
-            "v": "Small deciduous tree with weeping branches which form large arches and are completely covered in flowers. Elliptic leaves, 8-10cm long, bronze when they appear, later bright green. The spectacular flowering occurs in April on bare branches and with the first leaves. The flowers are double, 3cm wide, grouped in 4-6, pure pink. Grows in many types of soil, provided it is well-drained without stagnant water."
-          }
-        ],
-        "variants": [
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Feathered"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          },
-          {
-            "name": "Standard"
-          }
-        ],
+        "kind": "exact_named_catalog_card",
+        "name": "Prunus serrulata 'Kiku Shidare Zakura'",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Prunus+serrulata+%27Kiku+Shidare+Zakura%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/prunus-serrulata-kiku-shidare-zakura/prskszak/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PRUNUS_SERRULATA_'KIKU-SHIDARE-ZAKURA'.jpg",
         "canonicalName": "Prunus 'Kiku-shidare-zakura'"
       },
-      "provider": "other_catalogue_nursery",
-      "taxonKey": "prunus kiku shidare zakura",
+      "canonicalName": "Prunus 'Kiku-shidare-zakura'",
       "imageHosts": [
-        "catalogue.vannuccipiante.it",
-        "webshop.vannuccipiante.it",
-        "www.vannuccipiante.it"
+        "www.willaert.be"
       ],
-      "imagePathPrefixes": {
-        "catalogue.vannuccipiante.it": [
-          "/images/"
-        ]
-      },
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "prunus kiku shidare zakura",
       "latinName": "Prunus 'Kiku-shidare-zakura'",
-      "image": "assets/biljke/reference-059daece2c7eb94ee1fac0d8.jpg",
-      "sha256": "059daece2c7eb94ee1fac0d8f9489e6f49639e498792df3f6b79930de095ab08",
-      "checkedAt": "2026-11-17T13:04:44Z",
-      "matchLevel": "exact",
-      "usagePermission": {
-        "status": "confirmed_by_user",
-        "confirmedAt": "2026-11-17",
-        "scope": "Supplier catalogue photographs on the Demetra RB public website."
-      }
+      "image": "assets/biljke/reference-af60a0df012113404ca18439.jpg",
+      "sha256": "af60a0df012113404ca184390d2d31f9cf6def70bfc13dc660864de5ac65b98d",
+      "checkedAt": "2026-12-21T06:05:20Z",
+      "matchLevel": "exact"
     },
     "plant-ee364e988134ba": {
       "nurseryId": "vannucci-piante",
@@ -11805,80 +11448,82 @@
       "matchLevel": "exact"
     },
     "plant-c8e469c1c612b4": {
-      "provider": "other_catalogue_nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/QUIMBRIC_369_05072023101637.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/quercus-imbricaria/QUIMBRIC/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Quercus imbricaria",
+      "sourceUrl": "https://www.willaert.be/nl/plant/quercus-imbricaria/quimbric/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/QUIMBRIC_369_05072023101637.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "method": "product_heading_and_bounded_gallery",
-        "canonicalName": "Quercus lmbricaria",
-        "aliasEvidenceUrls": [
-          "https://www.willaert.be/nl/plant/quercus-imbricaria/QUIMBRIC/"
-        ],
-        "review": "Scoped typo correction: lowercase l in lmbricaria is corrected to botanical imbricaria, without changing genus or any cultivar. Live official Willaert plant page h1 Quercus imbricaria and bounded gallery img alt prove exact source. Viewed real green leaf closeup."
+        "kind": "exact_named_catalog_card",
+        "name": "Quercus imbricaria",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Quercus+imbricaria",
+        "detailUrl": "https://www.willaert.be/nl/plant/quercus-imbricaria/quimbric/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/QUIMBRIC_369_05072023101637.jpg",
+        "canonicalName": "Quercus lmbricaria"
       },
-      "taxonKey": "quercus imbricaria",
+      "canonicalName": "Quercus lmbricaria",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "quercus imbricaria",
       "latinName": "Quercus lmbricaria",
-      "image": "assets/biljke/reference-1d04ecc56c15bdb7a49d9421.jpg",
-      "sha256": "1d04ecc56c15bdb7a49d94210986fb5de254ef06c4d205e22d0943cfe6770b6a",
-      "checkedAt": "2026-11-17T13:14:23Z",
+      "image": "assets/biljke/reference-be5d242bf3ad34c911996595.jpg",
+      "sha256": "be5d242bf3ad34c911996595f9e5c62124c41053922aaeb006dce0326894a5d7",
+      "checkedAt": "2026-12-21T06:05:27Z",
       "matchLevel": "exact"
     },
     "plant-9354d6bf7371b0": {
-      "provider": "other_catalogue_nursery",
       "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/QUWRPRIN_369_17102018161744.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/quercus-warei-regal-prince-long/QUWRPRIN/",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Quercus x warei 'Regal Prince' (long)",
+      "sourceUrl": "https://www.willaert.be/nl/plant/quercus-x-warei-regal-prince-long/quwrprin/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/QUWRPRIN_369_17102018161744.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "method": "product_heading_and_bounded_gallery",
-        "canonicalName": "Quercus x warei 'Regal Prince'",
-        "aliasEvidenceUrls": [
-          "https://www.rhs.org.uk/plants/273159/quercus-%C3%97-warei-regal-prince/details",
-          "https://innocentiemangonipiante.it/en/quercus-robur-regal-prince/"
-        ],
-        "review": "Willaert live h1 retains Quercus x warei Regal Prince and adds its cultivar denomination Long. RHS explicitly identifies Ware oak Long under Regal Prince. Gallery alt and image code QUWRPRIN match the product. Viewed true oak leaves and branches."
+        "kind": "exact_named_catalog_card",
+        "name": "Quercus x warei 'Regal Prince' (long)",
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Quercus+x+warei+%27Regal+Prince%27+%28long%29",
+        "detailUrl": "https://www.willaert.be/nl/plant/quercus-x-warei-regal-prince-long/quwrprin/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/QUWRPRIN_369_17102018161744.jpg",
+        "canonicalName": "Quercus x warei 'Regal Prince'"
       },
-      "taxonKey": "quercus warei regal prince",
+      "canonicalName": "Quercus x warei 'Regal Prince'",
       "imageHosts": [
         "www.willaert.be"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "quercus warei regal prince",
       "latinName": "Quercus x warei 'Regal Prince'",
-      "image": "assets/biljke/reference-ed1b57b91f79611abbf4a1b4.jpg",
-      "sha256": "ed1b57b91f79611abbf4a1b43e4f5a5badde3521bce106f5893362d46b4745ef",
-      "checkedAt": "2026-11-17T13:14:23Z",
+      "image": "assets/biljke/reference-45bf9c894ed150eb7867c339.jpg",
+      "sha256": "45bf9c894ed150eb7867c339d8e4bdedf4d446c8e3e2fac0b52124921b34ad13",
+      "checkedAt": "2026-12-21T06:05:29Z",
       "matchLevel": "exact"
     },
     "plant-2ebeb0e8ff455f": {
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/0a/6e/d6/1648642948/6896915.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/chamaecyparis-lawsonia-alumii/6353240",
       "matchedName": "Chamaecyparis lawsonia 'Alumii'",
       "identityEvidence": {
-        "kind": "exact_named_product_gallery",
-        "detail": "Exact cultivar Alumii; product detail itself says Siehe C. lawsoniana, correcting heading lawsonia.",
+        "method": "product_jsonld",
         "canonicalName": "Chamaecyparis lawsoniana 'Alumii'"
       },
-      "provider": "other_catalogue_nursery",
-      "taxonKey": "chamaecyparis lawsonia alumii",
       "imageHosts": [
         "www.lve-baumschule.de",
         "www.lve.de"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "chamaecyparis lawsonia alumii",
       "latinName": "Chamaecyparis lawsoniana 'Alumii'",
       "image": "assets/biljke/reference-8ed19ac16f6df565ac4289ca.jpg",
       "sha256": "8ed19ac16f6df565ac4289cab213165dee0d082185219003c66754e1f5849173",
-      "checkedAt": "2026-11-17T13:15:58Z",
+      "checkedAt": "2026-12-21T06:05:11Z",
       "matchLevel": "exact"
     },
     "plant-ab8a023e09f885": {
@@ -11923,25 +11568,25 @@
       "matchLevel": "exact"
     },
     "plant-3f2ccbb8f11141": {
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1645093621.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/berberis-thumbergii-erecta/",
       "matchedName": "Berberis thumbergii 'Erecta'",
       "identityEvidence": {
-        "kind": "exact_named_product_image",
+        "method": "product_jsonld",
         "canonicalName": "Berberis thunbergii 'Erecta'"
       },
-      "provider": "other_catalogue_nursery",
-      "taxonKey": "berberis thumbergii erecta",
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "berberis thumbergii erecta",
       "latinName": "Berberis thunbergii 'Erecta'",
       "image": "assets/biljke/reference-c8d892b9f46fdd3474622d94.jpg",
       "sha256": "c8d892b9f46fdd3474622d941d583e05750395a076d857f229adc5fe4a031ff0",
-      "checkedAt": "2026-11-17T13:22:33Z",
+      "checkedAt": "2026-12-21T06:05:16Z",
       "matchLevel": "exact"
     },
     "plant-de609ad6a8d046": {
@@ -12064,26 +11709,25 @@
       "matchLevel": "exact"
     },
     "plant-f45db48e72b497": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639584860-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/bambusa-fargesia-nitida-black-pearl/",
       "matchedName": "BAMBUSA fargesia nitida ‘Black Pearl’",
       "identityEvidence": {
-        "kind": "product_jsonld",
-        "h1": "BAMBUSA fargesia nitida ‘Black Pearl’",
+        "method": "product_jsonld",
         "canonicalName": "Fargesia nitida 'Black Pearl'"
       },
-      "taxonKey": "bambusa fargesia nitida black pearl",
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "bambusa fargesia nitida black pearl",
       "latinName": "Fargesia nitida 'Black Pearl'",
       "image": "assets/biljke/reference-7a2c6c01b7f9aa572ac612ca.jpg",
       "sha256": "7a2c6c01b7f9aa572ac612cad53483a55e062fdefa61cb90742e2a142081829d",
-      "checkedAt": "2026-11-17T13:27:17Z",
+      "checkedAt": "2026-12-21T06:05:20Z",
       "matchLevel": "exact"
     },
     "plant-a3569ab7034ab7": {
@@ -12115,30 +11759,25 @@
       "matchLevel": "exact"
     },
     "plant-ea9d1ba6a468c5": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639416486.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-platanoides-globosum.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-platanoides-globosum/",
       "matchedName": "Acer platanoides 'Globosum'",
       "identityEvidence": {
-        "method": "scoped_evidenced_identity_reuse",
-        "canonicalName": "Acer platanoides 'Globosa'",
-        "aliasEvidenceUrls": [
-          "https://epa.oszk.hu/02400/02451/00098/pdf/EPA02451_Erdeszettorteneti_Kozlemenyek_85_2012_062-084.pdf",
-          "https://innocentiemangonipiante.it/en/acer-platanoides-globosum/"
-        ],
-        "review": "Primary forestry-history publication Erdeszettorteneti Kozlemenyek 85 (2012), printed p74, explicitly maps historical Acer platanoides globosa hort. to Acer platanoides L. Globosum. Original printed page rendered and visually checked, including surrounding Keresd park nomenclature list. Scoped full cultivar synonym; own Marina Dorcol rows9/66 preserve Globosa. Does not map any other species Globosa to this cultivar."
+        "method": "product_jsonld",
+        "canonicalName": "Acer platanoides 'Globosa'"
       },
-      "taxonKey": "acer platanoides globosa",
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "acer platanoides globosa",
       "latinName": "Acer platanoides 'Globosa'",
-      "image": "assets/biljke/reference-ea6e5db75a1f0f08317522ac.jpg",
-      "sha256": "ea6e5db75a1f0f08317522ac778c861bc8ce712918dd5e5f30fecbce5abd8e4a",
-      "checkedAt": "2026-11-17T13:27:19Z",
+      "image": "assets/biljke/reference-52ef06b32ea5720f7d917024.jpg",
+      "sha256": "52ef06b32ea5720f7d917024a8212d8984d8685d4126544ef9a39c915eea852d",
+      "checkedAt": "2026-12-21T06:05:23Z",
       "matchLevel": "exact"
     },
     "plant-7e0b0ea97d6cd5": {
@@ -13349,86 +12988,26 @@
       "matchLevel": "exact"
     },
     "plant-e0efe42305cfc1": {
-      "nurseryId": "vannucci-piante",
-      "imageUrl": "https://catalogue.vannuccipiante.it/images/cornus%20florida%20rubra%20(2)_AVX2000208.jpg",
-      "sourceUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/cornus/2003634/florida-rubra/4005310",
-      "matchedName": "Cornus florida ‘Rubra’",
+      "provider": "supplying_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/4960/Cornus-kousa-Satomi-1200x630-proportionalbiggest.webp",
+      "sourceUrl": "https://www.lorberg.com/en-gb/article/643/cornus-florida-rubra",
+      "matchedName": "Cornus florida 'Rubra'",
       "identityEvidence": {
-        "kind": "official_catalogue_json",
-        "pageUrl": "https://catalogue.vannuccipiante.it/en/collezione-generale/cornus/2003634/florida-rubra/4005310",
-        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
-        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4005310.json",
-        "catalogueId": 4005310,
-        "name": "Cornus florida ‘Rubra’",
-        "imageFilename": "cornus florida rubra (2)_AVX2000208.jpg",
-        "descriptions": [
-          {
-            "k": "EN",
-            "v": "Red bracts, green leaves, orangey-yellow in autumn."
-          }
-        ],
-        "variants": [
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Bush"
-          },
-          {
-            "name": "Half standard"
-          },
-          {
-            "name": "Half standard"
-          }
-        ],
-        "canonicalName": "Cornus florida f. rubra"
+        "method": "product_jsonld",
+        "canonicalName": "Cornus florida 'Rubra'"
       },
-      "provider": "other_catalogue_nursery",
-      "taxonKey": "cornus florida f rubra",
       "imageHosts": [
-        "catalogue.vannuccipiante.it",
-        "webshop.vannuccipiante.it",
-        "www.vannuccipiante.it"
+        "www.lorberg.com"
       ],
-      "imagePathPrefixes": {
-        "catalogue.vannuccipiante.it": [
-          "/images/"
-        ]
-      },
+      "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "cornus florida f rubra",
       "latinName": "Cornus florida 'Rubra'",
-      "image": "assets/biljke/reference-1330896a0b86210f7cbff298.jpg",
-      "sha256": "1330896a0b86210f7cbff298b9c989505ce711dc25963c1cb03254b7c9b7c3e7",
-      "checkedAt": "2026-11-17T13:04:43Z",
-      "matchLevel": "exact",
-      "usagePermission": {
-        "status": "confirmed_by_user",
-        "confirmedAt": "2026-11-17",
-        "scope": "Supplier catalogue photographs on the Demetra RB public website."
-      },
-      "sharedFromPlantId": "plant-aaebb1c1960940",
-      "synonymEvidence": []
+      "image": "assets/biljke/reference-40918d3029814a7e0f8feeb9.jpg",
+      "sha256": "40918d3029814a7e0f8feeb9222c1f60a83802b55b09579ddfc948790726ae7d",
+      "checkedAt": "2026-12-21T06:05:01Z",
+      "matchLevel": "exact"
     },
     "plant-dadea911925e52": {
       "nurseryId": "willaert",
@@ -19111,32 +18690,26 @@
       "matchLevel": "exact"
     },
     "plant-reviewed-1c1c76799cc64e09b840": {
-      "provider": "other_catalogue_nursery",
-      "nurseryId": "willaert",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/QUIMBRIC_369_05072023101637.jpg",
-      "sourceUrl": "https://www.willaert.be/nl/plant/quercus-imbricaria/QUIMBRIC/",
+      "provider": "supplying_nursery",
+      "nurseryId": "smits-boomkwekerij",
+      "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/85343.jpg",
+      "sourceUrl": "https://smitsbv.nl/en/products/quercus-imbricaria/",
       "matchedName": "Quercus imbricaria",
       "identityEvidence": {
-        "method": "product_heading_and_bounded_gallery",
-        "canonicalName": "Quercus lmbricaria",
-        "aliasEvidenceUrls": [
-          "https://www.willaert.be/nl/plant/quercus-imbricaria/QUIMBRIC/"
-        ],
-        "review": "Scoped typo correction: lowercase l in lmbricaria is corrected to botanical imbricaria, without changing genus or any cultivar. Live official Willaert plant page h1 Quercus imbricaria and bounded gallery img alt prove exact source. Viewed real green leaf closeup."
+        "method": "page_primary_image",
+        "canonicalName": "Quercus imbricaria"
       },
-      "taxonKey": "quercus imbricaria",
       "imageHosts": [
-        "www.willaert.be"
+        "smitsbv.nl"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "quercus imbricaria",
       "latinName": "Quercus imbricaria",
-      "image": "assets/biljke/reference-1d04ecc56c15bdb7a49d9421.jpg",
-      "sha256": "1d04ecc56c15bdb7a49d94210986fb5de254ef06c4d205e22d0943cfe6770b6a",
-      "checkedAt": "2026-11-17T13:14:23Z",
-      "matchLevel": "exact",
-      "sharedFromPlantId": "plant-c8e469c1c612b4",
-      "synonymEvidence": []
+      "image": "assets/biljke/reference-988327a15a5e5299d3762111.jpg",
+      "sha256": "988327a15a5e5299d37621115d60c0b0860884add4da1326a2a2f6a4b6af23c6",
+      "checkedAt": "2026-12-21T06:05:17Z",
+      "matchLevel": "exact"
     },
     "plant-reviewed-3f836d8314db4a6078f3": {
       "provider": "supplying_nursery",
