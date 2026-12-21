@@ -11731,31 +11731,25 @@
       "matchLevel": "exact"
     },
     "plant-a3569ab7034ab7": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/12110/Hosta-gruen-weiss-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/2710/hosta-x-fortunei-fire-and-ice",
       "matchedName": "Hosta x fortunei 'Fire and Ice'",
       "identityEvidence": {
-        "kind": "product_jsonld",
-        "h1": "Hosta x fortunei 'Fire and Ice'",
-        "registeredCultivar": "H. 'Fire and Ice'",
-        "registrationYear": 1999,
-        "registrar": "American Hosta Society",
-        "sportParent": "H. 'Patriot'",
-        "originalSpeciesMisapplied": true,
+        "method": "product_jsonld",
         "canonicalName": "Hosta plantaginea 'Fire and Ice'"
       },
-      "taxonKey": "hosta plantaginea fire and ice",
       "imageHosts": [
         "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "hosta plantaginea fire and ice",
       "latinName": "Hosta plantaginea 'Fire and Ice'",
       "image": "assets/biljke/reference-9e3967b849b5ed737c1c7809.jpg",
       "sha256": "9e3967b849b5ed737c1c780993a23833454c822dadff9bed2bf5323357771bbd",
-      "checkedAt": "2026-11-17T13:27:19Z",
+      "checkedAt": "2026-12-21T07:59:58Z",
       "matchLevel": "exact"
     },
     "plant-ea9d1ba6a468c5": {
@@ -11781,31 +11775,25 @@
       "matchLevel": "exact"
     },
     "plant-7e0b0ea97d6cd5": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642172117.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/pinus-mugo-mughus-1.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/pinus-mugo-mughus/",
       "matchedName": "Pinus mugo 'Mughus'",
       "identityEvidence": {
-        "method": "scoped_evidenced_identity_reuse",
-        "canonicalName": "Pinus mugo 'Mugus'",
-        "aliasEvidenceUrls": [
-          "https://plodovyi.ru/products/sosna-gornaya-mugus-sajenec-c3-100750",
-          "https://www.rhs.org.uk/plants/331802/pinus-mughus/details",
-          "https://innocentiemangonipiante.it/en/pinus-mugo-mughus/"
-        ],
-        "review": "Scoped spelling normalization Mugus to Mughus. Primary nursery Plodovyi same single product explicitly uses Pinus mugo Mughus in description and Pinus mugo var. mugus in its Latin-name field; RHS confirms accepted spelling Mughus. Original Tender1 row73 says Pinus mugo Mugus. Complete selection retained; no use of Pumilio or generic mountain-pine photos. External nursery is identity evidence only; photo remains existing I&M exact Mughus catalogue asset."
+        "method": "product_jsonld",
+        "canonicalName": "Pinus mugo 'Mugus'"
       },
-      "taxonKey": "pinus mugo mughus",
       "imageHosts": [
         "innocentiemangonipiante.it"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "pinus mugo mughus",
       "latinName": "Pinus mugo 'Mugus'",
-      "image": "assets/biljke/reference-476cd07611f8650c03521ead.jpg",
-      "sha256": "476cd07611f8650c03521ead767f46699d46459bb050510021021ce7b039698f",
-      "checkedAt": "2026-11-17T13:27:19Z",
+      "image": "assets/biljke/reference-6e08b0968141cae74fc8f3c2.jpg",
+      "sha256": "6e08b0968141cae74fc8f3c2312338b05779d989dae2e993a68e6be16e2cce9a",
+      "checkedAt": "2026-12-21T08:00:01Z",
       "matchLevel": "exact"
     },
     "plant-ea2791c468e4c5": {
@@ -11966,30 +11954,26 @@
       "matchLevel": "exact"
     },
     "plant-9ccb151e993cb3": {
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/69/d7/ee/1648643426/7067260.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/fraxinus-excelsior-nana/6353718",
       "matchedName": "Fraxinus excelsior 'Nana'",
       "identityEvidence": {
-        "kind": "official_nursery_explicit_synonym",
-        "name": "Fraxinus excelsior 'Nana'",
-        "synonym": "F. excelsior globosa",
-        "synonymSection": "Synonyme",
-        "galleryAlt": "Fraxinus excelsior 'Nana'",
+        "method": "product_jsonld",
         "canonicalName": "Fraxinus excelsior 'Globosa'"
       },
-      "provider": "other_catalogue_nursery",
-      "taxonKey": "fraxinus excelsior globosa",
       "imageHosts": [
         "www.lve-baumschule.de",
         "www.lve.de"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
+      "taxonKey": "fraxinus excelsior globosa",
       "latinName": "Fraxinus excelsior 'Globosa'",
       "image": "assets/biljke/reference-837b997b0b1db4905df47d3b.jpg",
       "sha256": "837b997b0b1db4905df47d3b772110a7c738267a8595afae028266743b69624f",
-      "checkedAt": "2026-11-17T13:49:59Z",
+      "checkedAt": "2026-12-21T08:00:12Z",
       "matchLevel": "exact"
     },
     "plant-0d4b1c3e4d42ba": {

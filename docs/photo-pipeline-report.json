@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1131,
+  "requests": 1045,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 315,
-      "succeeded": 314,
+      "requests": 298,
+      "succeeded": 297,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,16 +21,16 @@
       }
     },
     "www.willaert.be": {
-      "requests": 323,
-      "succeeded": 323,
+      "requests": 298,
+      "succeeded": 298,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
       "requestIntervalSeconds": 1.0
     },
     "catalogue.vannuccipiante.it": {
-      "requests": 30,
-      "succeeded": 30,
+      "requests": 20,
+      "succeeded": 20,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -50,11 +50,16 @@
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 27,
-      "succeeded": 27,
+      "requests": 1,
+      "succeeded": 0,
       "retries": 0,
       "httpErrors": {},
-      "stopped": false
+      "stopped": true,
+      "lastFailure": {
+        "source": "https://webshop.vannuccipiante.it/product/bignoniaceae-capensis-tecoma-capensis/",
+        "reason": "download_failed",
+        "detail": "Remote end closed connection without response"
+      }
     },
     "www.vdberk.com": {
       "requests": 2,
@@ -64,29 +69,29 @@
       "stopped": false
     },
     "smitsbv.nl": {
-      "requests": 8,
-      "succeeded": 8,
+      "requests": 6,
+      "succeeded": 6,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 36,
-      "succeeded": 36,
+      "requests": 37,
+      "succeeded": 37,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 50,
-      "succeeded": 50,
+      "requests": 44,
+      "succeeded": 44,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
-    "www.lve-baumschule.de": {
-      "requests": 4,
-      "succeeded": 4,
+    "www.vannuccipiante.it": {
+      "requests": 1,
+      "succeeded": 1,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -98,9 +103,9 @@
       "httpErrors": {},
       "stopped": false
     },
-    "www.vannuccipiante.it": {
-      "requests": 2,
-      "succeeded": 2,
+    "www.lve-baumschule.de": {
+      "requests": 4,
+      "succeeded": 4,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -108,7 +113,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-21T06:05:36Z",
+    "checkedAt": "2026-12-21T08:00:26Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
@@ -1204,10 +1209,10 @@
       }
     ],
     "coveragePercent": 74.81,
-    "activeOffers": 5971,
-    "remainingOffers": 573
+    "activeOffers": 6036,
+    "remainingOffers": 574
   },
   "nonPhotoDataUnchanged": true,
   "newlyVerified": 0,
-  "refreshCandidates": 20
+  "refreshCandidates": 9
 }
