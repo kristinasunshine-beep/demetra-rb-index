@@ -2,6 +2,7 @@ import http from 'node:http';
 import { createHash, timingSafeEqual } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import {createCentral} from './central.mjs';
+import {localOrigin,serveLocal} from './local-ui.mjs';
 
 const GRAPH = 'https://graph.microsoft.com/v1.0';
 const MAX_BODY = 4 * 1024 * 1024;
@@ -26,7 +27,10 @@ export function configFromEnv(env = process.env) {
   const recipients = (env.GRAPH_ALLOWED_RECIPIENTS || '').split(',').map(v => v.trim().toLowerCase()).filter(Boolean);
   if (apiToken && apiToken.length < 32) throw Error('DEMETRA_API_TOKEN must contain at least 32 characters');
   if (recipients.some(v => !email(v))) throw Error('Invalid allowed recipient');
-  if (live && (!uuid(tenant) || !uuid(client) || !secret || !email(mailbox) || apiToken.length < 32 || !origins.length || !recipients.length)) throw Error('Live mode requires tenant, client, secret, mailbox, API token, origins and allowed recipients');
+  const localUi=env.DEMETRA_LOCAL_UI==='true';
+  const host=env.HOST||'127.0.0.1';
+  if(localUi&&host!=='127.0.0.1')throw Error('Local INDEX must bind to 127.0.0.1');
+  if (live && (!uuid(tenant) || !uuid(client) || !secret || !email(mailbox) || apiToken.length < 32 || (!origins.length&&!localUi) || !recipients.length)) throw Error('Live mode requires tenant, client, secret, mailbox, API token, origins and allowed recipients');
   const port = Number(env.PORT || 8787);
   if (!Number.isInteger(port) || port < 0 || port > 65535) throw Error('Invalid PORT');
   const centralDir=env.DEMETRA_PRIVATE_DIR||'';
@@ -35,7 +39,7 @@ export function configFromEnv(env = process.env) {
   if(!Number.isInteger(pollSeconds)||pollSeconds<0||(pollSeconds>0&&pollSeconds<60))throw Error('Invalid poll interval');
   if((centralSend||pollSeconds)&&(!centralDir||!live))throw Error('Central live functions require private storage and Graph authorization');
   if(centralSend&&mailbox.toLowerCase()!=='office@demetrarb.com')throw Error('Central send requires the approved DEMETRA mailbox');
-  return { live, apiToken, tenant, client, secret, mailbox, recipients, origins, centralDir, centralSend, pollSeconds, host: env.HOST || '127.0.0.1', port };
+  return { live, apiToken, tenant, client, secret, mailbox, recipients, origins, centralDir, centralSend, pollSeconds, host, localUi, port };
 }
 
 function textField(value, name, limit) {
@@ -137,7 +141,9 @@ export function createService(config, { fetchImpl = globalThis.fetch } = {}) {
     const send = (status, data, extra = {}) => { res.writeHead(status, { ...headers, ...extra }); res.end(JSON.stringify(data)); };
     try {
       const origin = req.headers.origin;
-      if (origin && !config.origins.includes(origin)) throw failure(403, 'origin_denied');
+      const ownOrigin=config.localUi?localOrigin(req):null;
+      if(config.localUi&&!ownOrigin)throw failure(403,'local_host_required');
+      if (origin && (config.localUi?origin!==ownOrigin:!config.origins.includes(origin))) throw failure(403, 'origin_denied');
       if (origin) headers['Access-Control-Allow-Origin'] = origin;
       if (req.method === 'OPTIONS') {
         if (!origin) throw failure(403, 'origin_required');
@@ -145,7 +151,8 @@ export function createService(config, { fetchImpl = globalThis.fetch } = {}) {
         res.end(); return;
       }
       const url = new URL(req.url, 'http://localhost');
-      if (req.method === 'GET' && url.pathname === '/health') return send(200, { service: 'demetra-graph', status: 'ok', sendEnabled: false });
+      if (req.method === 'GET' && url.pathname === '/health') return send(200, { service: 'demetra-graph', status: 'ok', sendEnabled: false, ...(config.localUi?{localUi:true}:{}) });
+      if(config.localUi&&!url.pathname.startsWith('/api/')&&serveLocal(req,res,url))return;
       if (config.apiToken.length < 32) throw failure(503, 'operator_token_not_configured');
       const authorization = req.headers.authorization || '';
       if (!equal(authorization, 'Bearer ' + config.apiToken)) throw failure(401, 'unauthorized');

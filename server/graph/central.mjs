@@ -3,6 +3,7 @@ import path from 'node:path';
 import {randomUUID,createHash} from 'node:crypto';
 import {createRequire} from 'node:module';
 import {fileURLToPath} from 'node:url';
+import {previewNativePdf} from './pdf-native.mjs';
 const require=createRequire(import.meta.url);
 const Core=require('../../assets/nabavka-import-core.js');
 const Quote=require('../../assets/moja-ponuda-core.js');
@@ -30,7 +31,7 @@ export function createCentral(config,{graph,getCatalog=baseCatalog,buildWorkbook
  const statePath=path.join(real,'registry.json'),files=path.join(real,'documents');fs.mkdirSync(files,{mode:0o700,recursive:true});
  let state=fs.existsSync(statePath)?read(statePath):blank();
  if(state.version!==1||!Array.isArray(state.requests)||!Array.isArray(state.attachments)||!Array.isArray(state.confirmed?.offers)||!Array.isArray(state.confirmed?.plants))throw Error('Invalid private registry');
- let tail=Promise.resolve(),timer,stopping=false;
+ let tail=Promise.resolve(),timer,stopping=false,lastPoll=null;
  const serialize=fn=>{const next=tail.then(fn);tail=next.catch(()=>{});return next;};
  function persist(next){
   const tmp=path.join(real,'.registry-'+randomUUID());
@@ -55,21 +56,29 @@ export function createCentral(config,{graph,getCatalog=baseCatalog,buildWorkbook
   const book=X.read(bytes,{type:'buffer',cellFormula:true,cellDates:false});
   if(book.SheetNames.length>50)throw error(413,'too_many_sheets');
   const rows=[],warnings=[];
+  // A damaged/mismatched RFQ cannot be silently downgraded to a free-format offer.
+  let rfqDetected=false, genericDetected=false;
   for(const [sheetIndex,name] of book.SheetNames.entries()){
    const sheet=book.Sheets[name];if(!sheet['!ref'])continue;
    const range=X.utils.decode_range(sheet['!ref']);if(range.e.r>15000||range.e.c>100)throw error(413,'workbook_too_large');
    const raw=X.utils.sheet_to_json(sheet,{header:1,raw:true,defval:'',blankrows:true,range:0});
-   let parsed;try{parsed=Core.readRfq(raw,r,Quote.rfqParameters);}catch(e){warnings.push(name+': '+e.message);continue;}
+   const rfqShape=raw.slice(0,18).some(line=>line.some(v=>/^RFQ\s*\//i.test(String(v).trim()))) || (String(raw[17]?.[1]).trim().toLowerCase()==='plant'&&String(raw[17]?.[7]).trim().toLowerCase()==='unit price (eur)');
+   let parsed;
+   try{
+    if(rfqShape){rfqDetected=true;parsed=Core.readRfq(raw,r,Quote.rfqParameters);}
+    else {parsed=Core.generic(raw);genericDetected=true;}
+   }catch(e){warnings.push(name+': '+e.message);continue;}
    for(const row of parsed){
     for(let line=row.row-1;line<(row.endRow||row.row);line++)for(let col=0;col<=range.e.c;col++){
-     if(col===8)continue;const cell=sheet[X.utils.encode_cell({r:line,c:col})];
+     if(rfqShape&&col===8)continue;const cell=sheet[X.utils.encode_cell({r:line,c:col})];
      if(cell?.f||cell?.t==='e'){row.eligible=false;row.reason='Formula or spreadsheet error';}
     }
     rows.push({...row,sheet:name,sheetIndex});
    }
   }
   if(rows.length>10000)throw error(413,'too_many_rows');
-  return {mode:'rfq-excel',rows,warnings};
+  if(rfqDetected&&genericDetected){return {mode:'rfq-excel',rows:[],warnings:['Mixed RFQ and standalone workbook; inspect original.']};}
+  return {mode:rfqDetected?'rfq-excel':rows.length?'generic-excel':'operator-review',rows,warnings};
  }
  async function poll(){
   if(!config.live)throw error(409,'graph_not_activated');
@@ -82,8 +91,16 @@ export function createCentral(config,{graph,getCatalog=baseCatalog,buildWorkbook
     const ids=String(m.subject||'').match(/\bRFQ-[A-Za-z0-9-]+\b/g)||[];
     const sender=address(m.from?.emailAddress?.address);
     const matches=state.requests.filter(r=>ids.includes(r.id)&&r.recipients.some(n=>n.email===sender&&['accepted','uncertain','sending'].includes(n.status)));
-    if(matches.length!==1)continue;
-    const r=matches[0],recipient=r.recipients.find(n=>n.email===sender);
+    // A standalone quote from a uniquely verified sender is also eligible for review.
+    // Unknown/non-matching RFQ IDs or ambiguous senders must never be guessed.
+    let r=null,recipient=null;
+    if(matches.length===1){r=matches[0];recipient=r.recipients.find(n=>n.email===sender);}
+    else if(!ids.length&&config.recipients.includes(sender)){
+     const known=new Set(getCatalog().nurseries.filter(n=>address(n.contact)===sender&&n.contactVerification?.status==='verified_public_source').map(n=>n.id));
+     for(const request of state.requests)for(const n of request.recipients)if(n.email===sender&&['accepted','uncertain','sending'].includes(n.status))known.add(n.nurseryId);
+     if(known.size===1)recipient={nurseryId:[...known][0],email:sender};
+    }
+    if(!recipient)continue;
     const list=await graph('/messages/'+encodeURIComponent(m.id)+'/attachments?$select=id,name,contentType,size,isInline');
     if(list['@odata.nextLink'])partial=true;
     for(const item of list.value||[]){
@@ -94,9 +111,9 @@ export function createCentral(config,{graph,getCatalog=baseCatalog,buildWorkbook
      const name=fileName(a.name),bytes=Buffer.from(a.contentBytes,'base64');
      if(!/\.(xlsx|xls|ods|pdf)$/i.test(name)||!bytes.length||bytes.length>10*1024*1024)continue;
      const sha256=saveBytes(bytes);
-     if(state.attachments.some(v=>v.requestId===r.id&&v.nurseryId===recipient.nurseryId&&v.sha256===sha256))continue;
-     const rec={id:randomUUID(),requestId:r.id,nurseryId:recipient.nurseryId,messageId:m.id,graphId:item.id,name,sha256,sender,receivedAt:m.receivedDateTime||null,archivedAt:now(),status:'review-required'};
-     try{rec.preview=parseExcel(rec,r);}catch{rec.preview={mode:'operator-review',rows:[],warnings:['Automatic parsing failed; inspect archived original.']};}
+     if(state.attachments.some(v=>v.nurseryId===recipient.nurseryId&&v.sha256===sha256))continue;
+     const rec={id:randomUUID(),requestId:r?.id||'',nurseryId:recipient.nurseryId,messageId:m.id,graphId:item.id,name,sha256,sender,receivedAt:m.receivedDateTime||null,archivedAt:now(),status:'review-required'};
+     try{rec.preview=/\.pdf$/i.test(name)?await previewNativePdf(path.join(files,sha256),rec,merged()):parseExcel(rec,r);}catch{rec.preview={mode:'operator-review',rows:[],warnings:['Automatic parsing failed; inspect archived original.']};}
      mutate(s=>s.attachments.push(rec));added++;
     }
    }
@@ -105,12 +122,18 @@ export function createCentral(config,{graph,getCatalog=baseCatalog,buildWorkbook
   }
   return {added,partial,pages:Math.min(pages+1,40)};
  }
+ async function trackedPoll(){
+  try{const result=await poll();lastPoll={at:now(),...result,error:null};return result;}
+  catch(e){lastPoll={at:now(),error:e.code||'poll_failed'};throw e;}
+ }
  async function route(method,url,input){
   const p=url.pathname;
-  if(method==='GET'&&p==='/api/central/status')return {configured:true,live:config.live,sendEnabled:config.centralSend===true,pollSeconds:config.pollSeconds||0,requests:state.requests.length,attachments:state.attachments.length,confirmed:state.confirmed.offers.length};
+  if(method==='GET'&&p==='/api/central/status')return {configured:true,live:config.live,sendEnabled:config.centralSend===true,pollSeconds:config.pollSeconds||0,requests:state.requests.length,attachments:state.attachments.length,confirmed:state.confirmed.offers.length,lastPoll};
   if(method==='GET'&&p==='/api/central/requests')return {requests:state.requests};
   if(method==='GET'&&p==='/api/central/inbox')return {attachments:state.attachments};
   if(method==='GET'&&p==='/api/central/catalog')return {batch:state.confirmed};
+  const exportWorkbook=/^\/api\/central\/requests\/(RFQ-[A-Za-z0-9-]+)\/workbook$/.exec(p);
+  if(method==='GET'&&exportWorkbook){const r=request(exportWorkbook[1]);return {name:r.id+'.xlsx',sha256:r.workbookSha256,contentBytes:loadBytes(r.workbookSha256).toString('base64')};}
   const get=/^\/api\/central\/attachments\/([a-f0-9-]+)$/.exec(p);
   if(method==='GET'&&get){const a=attachment(get[1]);return {...a,contentBytes:loadBytes(a.sha256).toString('base64')};}
   if(method==='POST'&&p==='/api/central/requests'){
@@ -152,32 +175,39 @@ export function createCentral(config,{graph,getCatalog=baseCatalog,buildWorkbook
    }
    return request(r.id);
   }
-  if(method==='POST'&&p==='/api/central/poll')return poll();
+  if(method==='POST'&&p==='/api/central/poll')return trackedPoll();
   const confirm=/^\/api\/central\/attachments\/([a-f0-9-]+)\/confirm$/.exec(p);
   if(method==='POST'&&confirm){
    if(input?.approve!==true)throw error(400,'explicit_approval_required');
-   const a=attachment(confirm[1]),r=request(a.requestId),catalog=merged();
+   const a=attachment(confirm[1]),r=a.requestId?request(a.requestId):null,catalog=merged();
    if(a.status==='confirmed')return {alreadyConfirmed:true};
-   let batch;
-   if(a.preview.mode==='rfq-excel'){
+   if(a.confirmedDate&&a.confirmedDate!==input.date)throw error(409,'confirmed_date_conflict');
+   let batch,handled=[];
+   if(['rfq-excel','generic-excel','pdf-native'].includes(a.preview.mode)){
     if(!Array.isArray(input.rows)||!input.rows.length||input.rows.some(v=>typeof v!=='string'))throw error(400,'select_reviewed_rows');
     const chosen=a.preview.rows.filter(v=>v.eligible&&input.rows.includes(v.sheetIndex+':'+v.row));
     if(chosen.length!==new Set(input.rows).size)throw error(400,'invalid_reviewed_rows');
-    batch=Core.makeBatch(chosen,catalog,{hash:a.sha256,fileName:a.name,date:input.date,nurseryId:a.nurseryId,requestId:r.id});
+    handled=chosen.map(v=>v.sheetIndex+':'+v.row);
+    batch=Core.makeBatch(chosen,catalog,{hash:a.sha256,fileName:a.name,date:input.date,nurseryId:a.nurseryId,requestId:r?.id||''});
    }else{
-    // PDF/exception extraction is reviewed by the operator using the archived document.
+    // Only an actual PDF may use the browser/OCR review path. Do not bypass a damaged RFQ.
+    if(a.preview.mode==='pdf-revision')throw error(400,'revision_requires_review');
+    if(!/\.pdf$/i.test(a.name))throw error(400,'unsupported_excel_layout');
     batch=input.batch;
-    if(!Array.isArray(batch?.offers)||!batch.offers.length||batch.offers.some(o=>o.nurseryId!==a.nurseryId||o.sourceFile!==a.name||o.sourceEvidence?.sourceSha256!==a.sha256||o.sourceEvidence?.requestId!==r.id))throw error(400,'source_evidence_mismatch');
+    if(!Array.isArray(batch?.offers)||!batch.offers.length||batch.offers.some(o=>o.nurseryId!==a.nurseryId||o.sourceFile!==a.name||o.sourceEvidence?.sourceSha256!==a.sha256||o.sourceEvidence?.requestId!==(r?.id||'')||o.sourceDate!==input.date))throw error(400,'source_evidence_mismatch');
    }
    const clean=Core.validateBatch(batch,catalog);
-   mutate(s=>{s.confirmed.plants.push(...clean.plants);s.confirmed.offers.push(...clean.offers);const v=s.attachments.find(x=>x.id===a.id);v.status='confirmed';v.confirmedAt=now();v.offerIds=clean.offers.map(o=>o.id);});
-   return {added:{plants:clean.plants.length,offers:clean.offers.length},status:'confirmed-private-catalog'};
+   const allHandled=[...new Set([...(a.confirmedRows||[]),...handled])];
+   const parsed=['rfq-excel','generic-excel','pdf-native'].includes(a.preview.mode);
+   const complete=parsed?a.preview.rows.filter(v=>v.eligible).every(v=>allHandled.includes(v.sheetIndex+':'+v.row))&&a.preview.rows.every(v=>v.eligible):input.complete===true;
+   mutate(s=>{s.confirmed.plants.push(...clean.plants);s.confirmed.offers.push(...clean.offers);const v=s.attachments.find(x=>x.id===a.id);v.status=complete?'confirmed':'partially-confirmed';v.confirmedDate=input.date;v.confirmedRows=allHandled;v.confirmedAt=now();v.offerIds=[...new Set([...(v.offerIds||[]),...clean.offers.map(o=>o.id)])];});
+   return {added:{plants:clean.plants.length,offers:clean.offers.length},status:complete?'confirmed-private-catalog':'partial-private-catalog'};
   }
   throw error(404,'not_found');
  }
  function start(){
   if(config.live&&config.pollSeconds&&!timer&&!stopping){
-   timer=setInterval(()=>{if(!stopping&&!pollPending){pollPending=true;serialize(poll).catch(()=>{}).finally(()=>{pollPending=false;});}},config.pollSeconds*1000);timer.unref();
+   timer=setInterval(()=>{if(!stopping&&!pollPending){pollPending=true;serialize(trackedPoll).catch(()=>{}).finally(()=>{pollPending=false;});}},config.pollSeconds*1000);timer.unref();
   }
  }
  let pollPending=false;

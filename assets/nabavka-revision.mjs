@@ -91,23 +91,29 @@ export function extractLorbergBristol(pages,selectedDate) {
  if(!parsed.length)throw Error('U Lorberg PDF-u nema čitljivih pozicija za poređenje.');
  return {nurseryId:'lorberg',quoteNumber,projectKey:'bristol-park',date:dates[0],rows:parsed};
 }
-export function previewLorbergRevision(incoming,catalog) {
+export function previewLorbergRevision(incoming,catalog,sourceSha256) {
  const matches=catalog.offers.filter(o=>o.nurseryId==='lorberg'&&dateOk(o.sourceDate)&&o.sourceDate<=incoming.date&&str(o.sourceEvidence?.sourceFile).toLowerCase()==='angebot-nr '+incoming.quoteNumber+'.pdf'&&str(o.sourceEvidence?.row));
  const date=matches.map(o=>o.sourceDate).sort().at(-1);
  const newByPosition=new Map(incoming.rows.map(r=>[r.position,r]));
  const previous={...incoming,date:date??incoming.date,rows:matches.filter(o=>o.sourceDate===date).map(o=>{
   const position=str(o.sourceEvidence.row),next=newByPosition.get(position);
   const alternative=position.includes('.')||next?.kind==='alternative';
-  return {position,quantity:Number(String(o.availability??'').match(/Ponuđeno\s+(\d+)/i)?.[1]),unit:'piece',currency:o.currency,price:o.price,kind:alternative?'alternative':'exact',alternativeFor:alternative&&position.includes('.')?position.split('.')[0]:'',name:o.sourceEvidence.offeredName,spec:o.specification,plantId:o.plantId};
+  return {position,quantity:Number(String(o.availability??'').match(/Ponuđeno\s+(\d+)/i)?.[1]),unit:'piece',currency:o.currency,price:o.price,kind:alternative?'alternative':'exact',alternativeFor:alternative&&position.includes('.')?position.split('.')[0]:'',name:o.sourceEvidence.offeredName||o.sourceEvidence.sourceRawName,spec:o.specification,plantId:o.plantId};
  })};
  const plants=new Map();
  for(const p of catalog.plants){const k=lnorm(p.latinName);plants.set(k,plants.has(k)?null:p.id);}
  const toPlan = quote=>({...quote,rows:quote.rows.map(r=>({...r,name:lnorm(r.name),spec:str(r.spec).toLowerCase().replace(/[‐‑–—]/g,'-').replace(/[\s.]/g,'')}))});
  const decisions=planQuoteRevision(toPlan(previous),toPlan(incoming));
+ const exactSource=/^[a-f0-9]{64}$/.test(sourceSha256||'')?matches.filter(o=>o.sourceDate===incoming.date&&o.sourceEvidence?.sourceSha256===sourceSha256):[];
  const orig=new Map(incoming.rows.map(r=>[r.position,r]));
  const prev=new Map(previous.rows.map(r=>[r.position,r]));
  return decisions.map(d=>{
-  const next=orig.get(d.position), prior=prev.get(d.position),link=next?plants.get(lnorm(next.name)):prior?.plantId;
-  return {...d,incoming:next??null,previous:prior??null,existingPlantId:link??null,firstOffer:!date};
+  const next=orig.get(d.position), prior=prev.get(d.position);
+  const published=exactSource.filter(o=>str(o.sourceEvidence.row)===d.position);
+  // If the actual bytes and position match a published reviewed line, missing
+  // quantity metadata in the old projection is not a new same-day conflict.
+  const duplicate=published.length===1&&next&&!next.sourceIssue&&next.availability!=='unavailable'&&published[0].price===next.price&&lnorm(published[0].sourceEvidence.offeredName||published[0].sourceEvidence.sourceRawName)===lnorm(next.name)&&lnorm(published[0].specification)===lnorm(next.spec);
+  const link=duplicate?published[0].plantId:next?plants.get(lnorm(next.name)):prior?.plantId;
+  return {...d,...(duplicate?{classification:'unchanged',reason:''}:{}),incoming:next??null,previous:prior??null,existingPlantId:link??null,firstOffer:!date};
  });
 }

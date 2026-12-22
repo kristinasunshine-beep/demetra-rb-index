@@ -1,5 +1,7 @@
 # Nabavka — uvoz i istorija ponuda
 
+**Aktuelno 22.12.2026:** centralni lokalni panel, sinhronizacija i novi testovi opisani su u završnom odeljku.
+
 Izdanje 17.12.2026. Javni katalog ostaje na postojećem GitHub Pages sajtu, bez migracije i plaćenih servisa. Nova ponuda dodaje zaseban zapis; prethodne cene, fotografije i izvorni dokumenti se ne prepisuju.
 
 ## Rad u aplikaciji
@@ -69,3 +71,25 @@ PDF_PLAYWRIGHT_PATH=/putanja/node_modules/playwright node scripts/tests/test_nab
 PDF/OCR runtime priprema postojeći `deploy.yml`; pre lokalnog browser testa iste biblioteke moraju biti u `assets/vendor/pdf-runtime/`. Browser test čuva lokalni izveštaj i snimke u `work/nabavka-qa/`, bez menjanja javnih podataka. Standardne provere Nabavke i Graph servisa izvršavaju se pri svakoj objavi; puna OCR provera uključena je pri ručnom pokretanju deploy workflow-a.
 
 [Kontakti 28 rasadnika](NABAVKA-CONTACTS.md): 23 adrese potvrđene u službenim javnim izvorima, pet bez potvrđenog kontakta. Isporuka email-a nije testirana. [Graph priprema](NABAVKA-GRAPH.md) opisuje IT autorizaciju i hosting, koji nisu aktivirani. Slanje u aplikaciji ostaje onemogućeno.
+
+## Centralna Nabavka bez dodatnog hostinga (22.12.2026.)
+
+Statički javni INDEX je i dalje na GitHub Pages. U opcionalnom režimu na istom računaru Graph servis prikazuje **isti INDEX**, na `http://127.0.0.1:8787/`, i centralni panel omogućava stvaranje zahteva, zasebnu potvrdu slanja (po primaocu), prijem i pregled priloga, potvrdu redova, sinhronizaciju potvrđenog kataloga u pregledač i preuzimanje Excel/PDF originala. Token je samo u memoriji operaterove kartice; nije u javnom kodu, localStorage ili GitHub-u.
+
+- Uvoz Excel odgovora na registrovani RFQ proverava identitet, naziv, specifikaciju, količinu i valutu. Samostalni dokument preuzima se samo od dozvoljenog i jednoznačno identifikovanog pošiljaoca. Neusklađeni RFQ identifikatori se ne prebacuju tiho u običan uvoz.
+- Ako je besplatni `pdftotext` (Poppler) instaliran na računaru, servis može bez spoljne usluge pročitati tekstualni PDF, ponuditi validne tabele i prepoznati Lorberg Bristol reviziju. Skenovi i nejasni PDF rasporedi idu kroz postojeći PDF.js/OCR modul u INDEX-u. Serverski OCR slika nije implementiran.
+- Za potvrđene dokumente izbor je po redovima. Potvrda pojedinačnog dela ne zaključava preostale ispravne redove. Nejasne pozicije ostaju za proveru; nijedna alternativa nije automatski proglašena ekvivalentnom.
+- Potvrđeni unosi se periodično sinhronizuju u lokalni INDEX dok je operater povezan. Centralni i lokalni panel nude izvoz potvrđenog JSON paketa. Zajednički **javni** katalog i dalje se ažurira pregledanim postupkom objave opisanom iznad. Ni Microsoft tokeni, originalne ponude, ni privatni registar ne kopiraju se na GitHub.
+
+Originalni Lorberg PDF br. 332807, datum 16.12.2026, ispitan je lokalno u Chromiumu i preko serverskog tekstualnog parsera: 69 pozicija, 65 ranije objavljenih redova istog dokumenta, četiri nedostupne, nula lažnih konflikata. U samom testu nije bilo upisa ni ponovne objave. Original nije deo repozitorijuma. Ostali konkretni formati dobavljača i stvarna pošta zahtevaju završnu proveru nakon autorizacije.
+
+Relevantne ponovljive provere:
+
+```sh
+node --test scripts/tests/test_nabavka_import.mjs server/graph/service.test.mjs server/graph/central.test.mjs
+node scripts/tests/test_central_browser.mjs
+```
+
+Opcioni test stvarne ponude koristi isključivo original na uređaju: `DEMETRA_REAL_PDF` postaviti na privatnu putanju pa pokrenuti `node scripts/tests/test_nabavka_real_pdf.mjs`. Ne učitavati original u javne CI artefakte ili repo. Puna provera skena i centralnog interfejsa uključena je u ručni deploy workflow.
+
+[Uputstvo za lokalno pokretanje](NABAVKA-GRAPH.md#lokalni-index-na-racunaru-bez-placenog-hostinga) i [dopuna provere kontakata](NABAVKA-CONTACTS.md#dopuna-22122026).

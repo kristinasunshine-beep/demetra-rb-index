@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T00:00:00Z",
+  "updatedAt": "2026-12-22T00:00:00Z",
   "nurseries": [
     {
       "id": "vannucci-piante",
@@ -293,13 +293,13 @@
       "catalogueAccess": "multiple_public_candidate_catalogues",
       "contactVerification": {
         "status": "unresolved_identity",
-        "checkedAt": "2026-12-17",
+        "checkedAt": "2026-12-22",
         "sourceUrls": [
-          "https://www.topalovic.rs/",
+          "https://www.topalovic.rs/pub/media/blog/katalog-2025/katalog-2025.pdf#page=86",
           "https://bracatopalovic.com/kontakt/"
         ],
         "deliveryTested": false,
-        "note": "Postoje različiti rasadnici Topalović. Bez pravnog naziva ili zaglavlja originalne ponude nijedan kontakt nije dodeljen ovom ID-u."
+        "note": "Dva različita pravna subjekta imaju različite službene prodajne adrese. Potrebno je zaglavlje izvorne ponude kako bi se izabrao pravi subjekt; ne šalje se na osnovu prezimena."
       }
     },
     {
@@ -307,20 +307,19 @@
       "name": "Rasadnik Žića",
       "country": "Srbija",
       "website": "https://www.rasadnikzica.co.rs/",
-      "contact": "",
+      "contact": "975rasadnikzica@gmail.com",
       "demo": false,
       "verificationStatus": "verified",
       "catalogueAccess": "website_suspended",
       "contactVerification": {
-        "status": "unverified_unavailable",
-        "checkedAt": "2026-12-17",
+        "status": "verified_public_source",
+        "checkedAt": "2026-12-22",
         "sourceUrls": [
-          "https://www.rasadnikzica.co.rs/cgi-sys/suspendedpage.cgi",
-          "https://mojafirma.co.rs/firma/23242/",
-          "https://poslovne-strane.rs/rasadnik-zica-veliki-siljegovac/"
+          "https://hortikultura.org.rs/rasadnik-zica-pr/",
+          "https://novi.gradleskovac.org/wp-content/uploads/2023/11/Obavestenje-o-dodeli-ugovora.pdf#page=1"
         ],
         "deliveryTested": false,
-        "note": "Zvanični sajt prikazuje Account Suspended. Adresari navode različite adrese; nijedna nije prihvaćena kao aktuelni službeni kontakt. Webmaster adresa suspendovanog hostinga nije poslovni kontakt."
+        "note": "Udruženje za pejzažnu hortikulturu Srbije navodi istu adresu kao javni poziv Grada Leskovca iz 2023. godine. Sajt rasadnika nije dostupan; pre prvog RFQ-a proveriti aktuelnost telefonom. Isporuka nije testirana."
       }
     },
     {
@@ -334,13 +333,13 @@
       "catalogueAccess": "no_official_catalogue_found",
       "contactVerification": {
         "status": "unresolved_identity",
-        "checkedAt": "2026-12-17",
+        "checkedAt": "2026-12-22",
         "sourceUrls": [
-          "https://www.rasadniktine.com/",
-          "https://www.companywall.rs/firma/doo-rasadnik-tine-veliki-siljegovac/MMedGzlq"
+          "https://www.companywall.rs/firma/rasadnik-tine-doo-veliki-siljegovac-ogranak-solarna-elektrana-nova-bozurna-opstina-prokuplje/MMedGzlq",
+          "https://pravno.rs/kompanija/17533819"
         ],
         "deliveryTested": false,
-        "note": "Nije potvrđena veza arhivskog izdavača sa pravnim licem. Kandidat postoji u poslovnom adresaru, ali zvanični sajt nije dostupan i email nije potvrđen u službenom izvoru."
+        "note": "Adresar navodi kandidata DOO Rasadnik Tine, PIB 103204839, telefon 037 851164 i poslovni email. Potrebno je potvrditi identitet iz ponude i aktivnu adresu pre slanja."
       }
     },
     {
@@ -354,12 +353,12 @@
       "catalogueAccess": "not_found",
       "contactVerification": {
         "status": "unresolved_identity",
-        "checkedAt": "2026-12-17",
+        "checkedAt": "2026-12-22",
         "sourceUrls": [
           "https://rasadnik.ls.rs/rs/"
         ],
         "deliveryTested": false,
-        "note": "Adresarski kandidat SZR Rasadnik Ilić Jugoslav PR Kaonik; ime Jugoslav samo po sebi ne potvrđuje izdavača ponude. Službena email adresa nije potvrđena."
+        "note": "Adresarski kandidat SZR Rasadnik Ilić Jugoslav PR Kaonik, PIB 104124303, telefon 037 866187. Potrebni dokazi identiteta iz ponude i aktuelni email."
       }
     },
     {
@@ -393,12 +392,15 @@
       "catalogueAccess": "no_official_taxon_catalogue_found",
       "contactVerification": {
         "status": "unresolved_identity",
-        "checkedAt": "2026-12-17",
+        "checkedAt": "2026-12-22",
         "sourceUrls": [
-          "https://www.companywall.rs/firma/rasadnik-omorika-samostalna-radnja-za-uzgoj-ukrasnog-bilja-i-odrzavanje-zelenih-povrsina-sremcevic-b/MMhTbhJq"
+          "https://hortikultura.org.rs/rasadnik-omorika-sr/",
+          "https://www.enaplants.eu/society-of-landscape-horticulture-of-serbia/",
+          "https://www.privredni-imenik.com/Imenik/rasadnik-omorika-16158",
+          "https://feruvi.rs/firme/rasadnici?page=2"
         ],
         "deliveryTested": false,
-        "note": "Pronađen adresarski kandidat u Sremčici; bez potvrđenog identiteta izdavača i njegovog službenog kontakt izvora adresa ostaje prazna."
+        "note": "Sremčica: kandidatski poslovni subjekt PIB 103262041, telefon 011 2521632; postoji i rasadnik Omorika u Inđiji. Potrebno zaglavlje originala i potvrda email-a. Ne šalje se na osnovu naziva."
       }
     },
     {

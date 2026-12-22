@@ -102,8 +102,9 @@ test('real catalog publication preview/write/repeat preserves every existing rec
 test('all 28 contact entries have dated evidence and unresolved suppliers have no autofilled email',()=>{
  assert.equal(nurseries.nurseries.length,28);
  let confirmed=0;
- for(const n of nurseries.nurseries){const v=n.contactVerification;assert(v,n.id);assert.equal(v.checkedAt,'2026-12-17');assert(v.sourceUrls.length);assert(v.sourceUrls.every(u=>/^https?:\/\//.test(u)));assert.equal(v.deliveryTested,false);if(v.status==='verified_public_source'){assert.match(n.contact,/^[^\s@]+@[^\s@]+\.[^\s@]+$/);confirmed++;}else assert.equal(n.contact,'');}
- assert.equal(confirmed,23);
+ for(const n of nurseries.nurseries){const v=n.contactVerification;assert(v,n.id);assert(C.validDate(v.checkedAt)&&v.checkedAt>='2026-12-17',n.id);assert(v.sourceUrls.length);assert(v.sourceUrls.every(u=>/^https?:\/\//.test(u)));assert.equal(v.deliveryTested,false);if(v.status==='verified_public_source'){assert.match(n.contact,/^[^\s@]+@[^\s@]+\.[^\s@]+$/);confirmed++;}else assert.equal(n.contact,'');}
+ assert(confirmed>=24);
+ assert.equal(nurseries.nurseries.find(n=>n.id==='rasadnik-zica').contact,'975rasadnikzica@gmail.com');
 });
 
 test('supplier revisions keep alternatives separate and route only ambiguous rows to review',()=>{
@@ -157,4 +158,15 @@ test('first Lorberg offer finds cards without comparing unrelated offer numbers'
   ]);
   assert.equal(JSON.stringify(catalog),before);
  }
+});
+
+test('a published Lorberg row with identical source hash is unchanged even if projected quantity is missing',()=>{
+ const h='a'.repeat(64);
+ const line={position:'1',name:'Acer campestre',spec:'Sol 20-25',quantity:2,price:50,currency:'EUR',kind:'exact',unit:'piece'};
+ const quote={nurseryId:'lorberg',quoteNumber:'332807',projectKey:'bristol-park',date:'2026-12-16',rows:[line]};
+ const offer={nurseryId:'lorberg',plantId:'existing-maple',sourceDate:quote.date,price:50,currency:'EUR',specification:line.spec,availability:'Aktuelni lager nije potvrđen.',sourceEvidence:{row:'1',sourceFile:'Angebot-Nr 332807.pdf',sourceSha256:h,sourceRawName:line.name}};
+ const catalog={plants:[{id:'existing-maple',latinName:'Acer campestre'}],offers:[offer]};
+ assert.equal(previewLorbergRevision(quote,catalog,h)[0].classification,'unchanged');
+ assert.equal(previewLorbergRevision(quote,catalog,'b'.repeat(64))[0].classification,'review');
+ assert.equal(previewLorbergRevision({...quote,rows:[{...line,price:51}]},catalog,h)[0].classification,'review');
 });

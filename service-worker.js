@@ -1,6 +1,6 @@
 /* DEMETRA RB app-shell offline support. Prices, catalog JSON and personal quotes are NOT cached. */
-const CACHE = 'demetra-procurement-r5-autobackup-20261217';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './assets/control-room.css', './assets/control-room-mobile-outline.css', './assets/index-editorial.css', './assets/nabavka.js', './assets/nabavka-import-core.js', './assets/nabavka-import-ui.js', './assets/nabavka-import.css', './assets/moja-ponuda-core.js', './assets/moja-ponuda.js', './assets/icons/icon.svg', './assets/icons/icon-192.png', './assets/icons/icon-512.png', './assets/icons/icon-maskable-512.png'];
+const CACHE = 'demetra-procurement-r8-central-20261222';
+const SHELL = ['./', './index.html', './manifest.webmanifest', './assets/control-room.css', './assets/control-room-mobile-outline.css', './assets/index-editorial.css', './assets/nabavka.js', './assets/nabavka-central.js', './assets/nabavka-import-core.js', './assets/nabavka-import-ui.js', './assets/nabavka-import.css', './assets/moja-ponuda-core.js', './assets/moja-ponuda.js', './assets/icons/icon.svg', './assets/icons/icon-192.png', './assets/icons/icon-512.png', './assets/icons/icon-maskable-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL.map(url => new Request(url, {cache:'reload'})))).then(() => self.skipWaiting()));
 });

@@ -82,6 +82,8 @@ jobs:
         run: |
           node --check assets/nabavka-import-ui.js
           node --check assets/nabavka.js
+          node --check assets/nabavka-central.js
+          node --check server/graph/pdf-native.mjs
           node --test scripts/tests/test_nabavka_import.mjs server/graph/service.test.mjs server/graph/central.test.mjs
 
       # Full Chromium/OCR smoke test is retained for manually requested deep QA,
@@ -96,6 +98,7 @@ jobs:
           "$RUNNER_TEMP/demetra-browser/node_modules/.bin/playwright" install --with-deps chromium
           PDF_PLAYWRIGHT_PATH="$RUNNER_TEMP/demetra-browser/node_modules/playwright" node scripts/tests/test_pdf_browser.mjs
           PDF_PLAYWRIGHT_PATH="$RUNNER_TEMP/demetra-browser/node_modules/playwright" node scripts/tests/test_nabavka_browser.mjs
+          PDF_PLAYWRIGHT_PATH="$RUNNER_TEMP/demetra-browser/node_modules/playwright" node scripts/tests/test_central_browser.mjs
 
       - name: Proveri katalog i povezane fajlove
         run: |

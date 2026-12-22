@@ -11,3 +11,7 @@
 .rfq-import [role=status]{margin:1rem 0;white-space:pre-line}
 .rfq-contact-proof{display:block;grid-column:1/-1;line-height:1.5;color:#43513f;margin:.3rem 0 .7rem}
 @media(max-width:760px){.rfq-import-fields{grid-template-columns:1fr}.rfq-import .rfq-table{min-width:720px}}
+#rfq-central-host input[type=password]{min-height:44px;max-width:100%;padding:.65rem;border:1px solid #899582;background:#fff;color:#18241a;font:inherit}
+#rfq-central-host article ul{margin:.5rem 0;overflow-wrap:anywhere}
+#rfq-central-host .rfq-actions{display:flex;flex-wrap:wrap;gap:.6rem}
+#rfq-central-host .rfq-history{overflow-wrap:anywhere}

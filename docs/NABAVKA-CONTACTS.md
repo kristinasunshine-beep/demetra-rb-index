@@ -1,5 +1,7 @@
 # Provera službenih kontakata za Nabavku
 
+**Aktuelno 22.12.2026: 24 od 28; četiri otvorena identiteta.** Pogledati dopunu na kraju; prvi deo je izveštaj od 17.12.
+
 Datum provere: **17.12.2026.** Obuhvaćeno je svih **28 postojećih rasadnika**. Za **23** je pronađena javno objavljena email adresa na zvaničnom sajtu ili dokumentu. Za **5** adresa ostaje prazna: četiri nerešena identiteta izdavača i jedan nedostupan zvanični sajt.
 
 Oznaka `verified_public_source` potvrđuje da je adresa objavljena u navedenom izvoru; ne potvrđuje isporučivost, aktivnost sandučeta, prihvat ponude ili saglasnost za slanje. Nisu slati mejlovi, podnošeni formulari niti vršene SMTP probe. Namena kontakta je evidentirana; ne pretpostavlja se da svaka adresa prima RFQ.
@@ -45,3 +47,15 @@ Nabavka čita postojeće polje `contact`. Svi ID-jevi, nazivi i raniji dokazi id
 - **Vardar:** indeksirani zvanični kontakt je pronađen, ali neposredno otvaranje nije uspelo i indeks sajta sadrži nepovezane objave; pre slanja proveriti kontakt telefonom. **Willaert:** adresa je iz indeksiranog zvaničnog poddomena. **Reali i Smits:** potvrda uključuje zvanične PDF dokumente.
 
 Izveštaj ne menja cene, dostupnost, mere, kartice biljaka ili arhivske ponude.
+
+## Dopuna 22.12.2026.
+
+Ponovljena je ciljana provera pet otvorenih kontakata. **24/28** sada imaju poslovnu adresu potkrepljenu javnim službenim ili sektorskim izvorom; isporučivost i namena nisu testirane. Pre prvog slanja proveriti i ranije opisane kontakte koji nisu izričito namenjeni nabavci.
+
+- **Žića** — 975rasadnikzica@gmail.com objavljuje [UPHS](https://hortikultura.org.rs/rasadnik-zica-pr/), a ista adresa navodi se u [zvaničnom dokumentu Grada Leskovca](https://novi.gradleskovac.org/wp-content/uploads/2023/11/Obavestenje-o-dodeli-ugovora.pdf#page=1) za poziv za ponudu iz 2023. Sajt rasadnika ostaje suspendovan; pre prvog slanja proveriti aktuelnost telefonom. Adresa je uneta u `data/rasadnici.json`.
+- **Topalović** — službene stranice [Rasadnika Topalović](https://www.topalovic.rs/pub/media/blog/katalog-2025/katalog-2025.pdf#page=86) i [Braće Topalović](https://bracatopalovic.com/kontakt/) navode različite prodajne adrese. Nije dozvoljena pretpostavka koji je raniji izdavač.
+- **Tine** — [poslovni adresar](https://www.companywall.rs/firma/rasadnik-tine-doo-veliki-siljegovac-ogranak-solarna-elektrana-nova-bozurna-opstina-prokuplje/MMedGzlq) navodi PIB 103204839 i telefon 037 851164; potrebno potvrditi identitet i email.
+- **Jugoslav** — [kandidat iz Kaonika](https://rasadnik.ls.rs/rs/) navodi PIB 104124303 i telefon 037 866187. Nije utvrđeno da je to izdavač Demetrine ponude.
+- **Omorika** — [UPHS](https://hortikultura.org.rs/rasadnik-omorika-sr/) i [ENA](https://www.enaplants.eu/society-of-landscape-horticulture-of-serbia/) potvrđuju naziv rasadnika u Sremčici; [poslovni imenik](https://www.privredni-imenik.com/Imenik/rasadnik-omorika-16158) daje PIB 103262041. Postoji i [istoimeni rasadnik u Inđiji](https://feruvi.rs/firme/rasadnici?page=2). Potrebno povezati izvorni dokument sa pravnim subjektom.
+
+Četiri nerazrešena ID-ja ostaju bez automatskog primaoca. Nije bilo realnog slanja niti poziva.

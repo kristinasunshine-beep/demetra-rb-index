@@ -1,4 +1,6 @@
-# Microsoft Graph servis — pripremljen, nije aktiviran
+# Microsoft Graph servis — pripremljen i povezan sa lokalnim INDEX-om, nije aktiviran
+
+**Aktuelno stanje 22.12.2026:** pogledati završni odeljak za lokalni interfejs i nove testove; prethodni odeljci dokumentuju ranije faze.
 
 Stanje 17.12.2026: `server/graph/service.mjs` je samostalan Node 24 HTTP servis bez dodatnih paketa. Podrazumevani režim je pregled zahteva bez Microsoft poziva. Podržava pripremu nacrta, a posle zasebne IT autorizacije i aktivacije kreiranje Outlook nacrta, čitanje inbox-a i preuzimanje Excel/PDF priloga. **Slanje nije implementirano**: ne postoji podešavanje koje ga uključuje; svi send putevi vraćaju zabranu. Javna Nabavka se ne povezuje automatski sa ovim servisom.
 
@@ -62,3 +64,26 @@ Autorizovani API (Bearer token, ne stavljati u javni JS):
 - GET /api/central/catalog — potvrđeni dodatni zapisi za ovlašćene klijente; istorija se ne prepisuje.
 
 Preostaje povezivanje javnog INDEX interfejsa preko privatne autentifikovane instalacije/reverse proxy-ja, test sa stvarnim sandučetom, serverski OCR, udaljeni backup privatnog diska i odobrenje politike objave. Ne stavljati tokene u GitHub Pages. Nije izvršeno stvarno slanje niti preuzimanje pošte.
+
+## Lokalni INDEX na racunaru bez placenog hostinga
+
+Dopuna 22.12.2026. (novije od ranijeg opisa): centralni panel je povezan sa servisom i preko iste web aplikacije **na loopback adresi**. Nema novog hosting naloga, udaljenog rezervnog skladišta ili pretplate. GitHub Pages ostaje postojeći javni interfejs; na internetu nema javnog endpointa za poštu.
+
+1. Instalirati besplatni Node.js 24 na radnu stanicu i preuzeti aktuelni repozitorijum. U korenu repozitorijuma pokrenuti `node scripts/prepare-nabavka-runtime.mjs` za lokalne PDF/OCR biblioteke. Besplatni Poppler (`pdftotext`) je opcioni dodatak za serversko tekstualno čitanje PDF-a. Skenovi koriste PDF/OCR u pregledaču.
+2. Napraviti **privatni** direktorijum na računaru van GitHub foldera i file `demetra.env` van repozitorijuma (na Linuxu direktorijum 0700; na Windowsu ograničiti pristup ACL-om). Kopirati primer `server/graph/.env.example`. Operaterski token generisati lokalno naredbom iz primera; ne slati ga u chat, GitHub ili mejl.
+3. U privatnom environment fajlu postaviti `DEMETRA_LOCAL_UI=true`, `HOST=127.0.0.1`, `PORT=8787`, `DEMETRA_PRIVATE_DIR` na apsolutnu privatnu putanju, `DEMETRA_API_TOKEN` i dozvoljene poslovne primaoce `GRAPH_ALLOWED_RECIPIENTS`. Ostaviti `DEMETRA_GRAPH_LIVE=false`, `DEMETRA_SEND_ENABLED=false`, `DEMETRA_POLL_SECONDS=0` za test bez Microsofta.
+4. Na Windowsu, primer pokretanja iz PowerShell-a (prilagoditi stvarnoj privatnoj putanji):
+
+```powershell
+node --env-file="$env:USERPROFILE\DemetraPrivate\demetra.env" server/graph/service.mjs
+```
+
+5. Otvoriti `http://127.0.0.1:8787/` → Nabavka → Centralna nabavka, uneti lokalni operaterski token. Izabrati biljke i primaoce pa pripremiti centralni Excel zahtev. Slanje nije omogućeno u testnom režimu. Odjava uklanja token iz memorije. Centralni servis i pregledač moraju raditi na računaru; nakon zatvaranja procesa nema automatskog prijema.
+
+### Aktivacija poslovne pošte (IT obaveza)
+
+Tek po potvrdi odgovarajuće postojeće Exchange Online licence i administratorskog ograničenja na `office@demetrarb.com` popuniti privatne Graph vrednosti. Za slanje je potrebna dodatna, namenski ograničena autorizacija Mail.Send; za čitanje i eventualne nacrte odgovarajuće dozvole iz ovog dokumenta. Prvo testirati zaseban odobren probni primalac i inbox, proveriti da pristup drugim sandučićima nije moguć, pa tek onda uključiti `DEMETRA_GRAPH_LIVE=true`, `DEMETRA_SEND_ENABLED=true` i po želji interval skeniranja od najmanje 60 s. Slanje iz UI-a zahteva izričitu potvrdu konkretnih adresa. Razlikovati Graph prihvatanje od isporuke.
+
+Centralni registar se lokalno čuva na istom postojećem računaru, ne na novom hostingu. CSV/Excel/PDF privatni originali ne idu u GitHub. Potvrđeni JSON preuzima se za postojeći pregledani postupak objave u javnom katalogu; javno objavljivanje iz privatne pošte nije automatski dozvoljeno. Lokalni računar mora biti uključen za stalno skeniranje.
+
+Provere 22.12.2026: UI i centralni API testirani su stvarnim HTTP zahtevima, realnim XLSX formatom i simuliranim Graph-om. Testira se eksplicitna potvrda, pojedinačni primalac, preuzimanje, duplikati, upis i vidljivost cene, sinhronizacija i odsustvo tokena u memoriji za trajno čuvanje u pregledaču. Nula stvarnih Microsoft poziva. Za stvarno sanduče autorizacija i test nisu izvršeni.
