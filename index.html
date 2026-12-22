@@ -1284,9 +1284,9 @@ body.control-room #plant-dialog-content:not(:has(.offer-picker-option:hover)) .o
     <script src="./assets/moja-ponuda-core.js?v=rfq-r2-20261215"></script>
     <script src="./assets/moja-ponuda.js?v=procurement-20261215"></script>
     <link rel="stylesheet" href="./assets/nabavka-import.css?v=rfq-r8-central-20261222">
-    <script src="./assets/nabavka-import-core.js?v=rfq-r3-20261217"></script>
+    <script src="./assets/nabavka-import-core.js?v=auto-private-20261222"></script>
     <script src="./assets/nabavka-import-ui.js?v=rfq-r8-central-20261222"></script>
-    <script src="./assets/nabavka-central.js?v=20261222-1"></script>
+    <script src="./assets/nabavka-central.js?v=auto-private-20261222"></script>
     <script src="./assets/nabavka.js?v=rfq-r8-central-20261222"></script>
     <script src="./assets/brza-preporuka-core.js?v=rfq-r3-20261217"></script>
     <script src="./assets/brza-preporuka.js?v=distinct-offers-r11-20261125"></script>
@@ -1803,7 +1803,7 @@ function formattedDate(value) {
 }
 
 function offerDateInfo(offer) {
-  if (offer.sourceDate) return {kind:'day',value:offer.sourceDate,label:formattedDate(offer.sourceDate)};
+  if (offer.sourceDate) return {kind:'day',value:offer.sourceDate,label:formattedDate(offer.sourceDate)+(offer.sourceEvidence?.dateOrigin==='receipt_date'?' (prijem)':'')};
   const period=String(offer.sourcePeriod||'').trim();
   const month=/^((?:19|20)\d{2})-(0[1-9]|1[0-2])$/.exec(period);
   const months=['januar','februar','mart','april','maj','jun','jul','avgust','septembar','oktobar','novembar','decembar'];

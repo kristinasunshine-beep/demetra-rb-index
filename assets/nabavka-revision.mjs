@@ -92,14 +92,16 @@ export function extractLorbergBristol(pages,selectedDate) {
  return {nurseryId:'lorberg',quoteNumber,projectKey:'bristol-park',date:dates[0],rows:parsed};
 }
 export function previewLorbergRevision(incoming,catalog,sourceSha256) {
- const matches=catalog.offers.filter(o=>o.nurseryId==='lorberg'&&dateOk(o.sourceDate)&&o.sourceDate<=incoming.date&&str(o.sourceEvidence?.sourceFile).toLowerCase()==='angebot-nr '+incoming.quoteNumber+'.pdf'&&str(o.sourceEvidence?.row));
+ const matches=catalog.offers.filter(o=>o.nurseryId==='lorberg'&&dateOk(o.sourceDate)&&o.sourceDate<=incoming.date&&(o.sourceEvidence?.quoteIdentity?o.sourceEvidence.quoteIdentity.number===incoming.quoteNumber&&o.sourceEvidence.quoteIdentity.project===incoming.projectKey:str(o.sourceEvidence?.sourceFile).toLowerCase()==='angebot-nr '+incoming.quoteNumber+'.pdf')&&str(o.sourceEvidence?.quotePosition||o.sourceEvidence?.row));
  const date=matches.map(o=>o.sourceDate).sort().at(-1);
  const newByPosition=new Map(incoming.rows.map(r=>[r.position,r]));
- const previous={...incoming,date:date??incoming.date,rows:matches.filter(o=>o.sourceDate===date).map(o=>{
-  const position=str(o.sourceEvidence.row),next=newByPosition.get(position);
+ let previous={...incoming,date:date??incoming.date,rows:matches.filter(o=>o.sourceDate===date).map(o=>{
+  const position=str(o.sourceEvidence.quotePosition||o.sourceEvidence.row),next=newByPosition.get(position);
   const alternative=position.includes('.')||next?.kind==='alternative';
-  return {position,quantity:Number(String(o.availability??'').match(/Ponuđeno\s+(\d+)/i)?.[1]),unit:'piece',currency:o.currency,price:o.price,kind:alternative?'alternative':'exact',alternativeFor:alternative&&position.includes('.')?position.split('.')[0]:'',name:o.sourceEvidence.offeredName||o.sourceEvidence.sourceRawName,spec:o.specification,plantId:o.plantId};
+  return {position,quantity:o.sourceEvidence.quantity??Number(String(o.availability??'').match(/Ponuđeno\s+(\d+)/i)?.[1]),unit:'piece',currency:o.currency,price:o.price,kind:alternative?'alternative':'exact',alternativeFor:alternative&&position.includes('.')?position.split('.')[0]:'',name:o.sourceEvidence.offeredName||o.sourceEvidence.sourceRawName,spec:o.sourceEvidence.rawSpecification||o.specification,plantId:o.plantId};
  })};
+ const priorArchive=(catalog.quoteRevisions||[]).filter(q=>q.nurseryId===incoming.nurseryId&&q.quoteNumber===incoming.quoteNumber&&q.projectKey===incoming.projectKey&&q.date<=incoming.date&&Array.isArray(q.rows)).sort((a,b)=>a.date.localeCompare(b.date)).at(-1);
+ if(priorArchive&&(!date||priorArchive.date>=date))previous=priorArchive;
  const plants=new Map();
  for(const p of catalog.plants){const k=lnorm(p.latinName);plants.set(k,plants.has(k)?null:p.id);}
  const toPlan = quote=>({...quote,rows:quote.rows.map(r=>({...r,name:lnorm(r.name),spec:str(r.spec).toLowerCase().replace(/[‐‑–—]/g,'-').replace(/[\s.]/g,'')}))});
@@ -109,11 +111,11 @@ export function previewLorbergRevision(incoming,catalog,sourceSha256) {
  const prev=new Map(previous.rows.map(r=>[r.position,r]));
  return decisions.map(d=>{
   const next=orig.get(d.position), prior=prev.get(d.position);
-  const published=exactSource.filter(o=>str(o.sourceEvidence.row)===d.position);
+  const published=exactSource.filter(o=>str(o.sourceEvidence.quotePosition||o.sourceEvidence.row)===d.position);
   // If the actual bytes and position match a published reviewed line, missing
   // quantity metadata in the old projection is not a new same-day conflict.
-  const duplicate=published.length===1&&next&&!next.sourceIssue&&next.availability!=='unavailable'&&published[0].price===next.price&&lnorm(published[0].sourceEvidence.offeredName||published[0].sourceEvidence.sourceRawName)===lnorm(next.name)&&lnorm(published[0].specification)===lnorm(next.spec);
+  const duplicate=published.length===1&&next&&!next.sourceIssue&&next.availability!=='unavailable'&&published[0].price===next.price&&lnorm(published[0].sourceEvidence.offeredName||published[0].sourceEvidence.sourceRawName)===lnorm(next.name)&&lnorm(published[0].sourceEvidence.rawSpecification||published[0].specification)===lnorm(next.spec);
   const link=duplicate?published[0].plantId:next?plants.get(lnorm(next.name)):prior?.plantId;
-  return {...d,...(duplicate?{classification:'unchanged',reason:''}:{}),incoming:next??null,previous:prior??null,existingPlantId:link??null,firstOffer:!date};
+  return {...d,...(duplicate?{classification:'unchanged',reason:''}:{}),incoming:next??null,previous:prior??null,existingPlantId:link??null,firstOffer:!date&&!priorArchive};
  });
 }

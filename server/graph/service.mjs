@@ -35,7 +35,7 @@ export function configFromEnv(env = process.env) {
   if (!Number.isInteger(port) || port < 0 || port > 65535) throw Error('Invalid PORT');
   const centralDir=env.DEMETRA_PRIVATE_DIR||'';
   const centralSend=env.DEMETRA_SEND_ENABLED==='true';
-  const pollSeconds=Number(env.DEMETRA_POLL_SECONDS||0);
+  const pollSeconds=Number(env.DEMETRA_POLL_SECONDS??(live&&centralDir?120:0));
   if(!Number.isInteger(pollSeconds)||pollSeconds<0||(pollSeconds>0&&pollSeconds<60))throw Error('Invalid poll interval');
   if((centralSend||pollSeconds)&&(!centralDir||!live))throw Error('Central live functions require private storage and Graph authorization');
   if(centralSend&&mailbox.toLowerCase()!=='office@demetrarb.com')throw Error('Central send requires the approved DEMETRA mailbox');

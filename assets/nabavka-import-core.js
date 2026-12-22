@@ -38,7 +38,7 @@ function parseSpec(value){
  return {...fields,additionalParameters};
 }
 function rowReason(name,spec,p){if(!botanical(name))return 'Proveri botanički naziv';if(p===null)return 'Cena nije validna ili nije navedena';try{parseSpec(spec)}catch(e){return e.message}return '';}
-function readRfq(rows,request,expected){
+function readRfq(rows,request,expected,{automatic=false}={}){
  if(!request||!Array.isArray(request.items)||!request.id)throw Error('Izaberi evidentirani zahtev.');
  if(!rows.slice(0,18).some(r=>r.some(v=>clean(v)==='RFQ / '+request.id)))throw Error('RFQ oznaka u dokumentu se ne poklapa.');
  const hdr=rows[17]||[];if(norm(hdr[1])!=='plant'||norm(hdr[7])!=='unit price (eur)')throw Error('Zaglavlje nije originalni RFQ obrazac.');
@@ -46,9 +46,9 @@ function readRfq(rows,request,expected){
  for(let i=18;i<rows.length;i++){
   const r=rows[i]||[];if(!clean(r[1]))continue;let spec=String(r[3]??'');let j=i+1;
   while(j<rows.length&&!clean(rows[j]?.[1])&&clean(rows[j]?.[3])){spec+=String(rows[j][3]);j++;}
-  const id=clean(r[11]),item=request.items.find(x=>x.offerId===id),p=price(r[7]);let reason='';
-  if(!item)reason='Nepoznata skrivena oznaka stavke';else if(seen.has(id))reason='Duplikat stavke';else if(norm(r[1])!==norm(item.latinName))reason='Izmenjen botanički naziv';else if(clean(spec)!==clean(expected(item)))reason='Izmenjena specifikacija — proveriti alternativu';else if(Number(r[5])!==Number(String(item.quantity).replace(',','.')))reason='Izmenjena količina';else if(!['pcs','kom'].includes(norm(r[6])))reason='Nepotvrđena jedinica';else if(clean(r[10])!=='EUR')reason='Nepotvrđena valuta';else reason=rowReason(clean(r[1]),spec,p);
-  if(id)seen.add(id);results.push({row:i+1,endRow:j,name:clean(r[1]),spec,price:p,offerId:id,plantId:item?.plantId||'',reason,eligible:!reason});i=j-1;
+  const id=clean(r[11]),item=request.items.find(x=>x.offerId===id),p=price(r[7]);let reason='';const alternative=!!(automatic&&item&&(norm(r[1])!==norm(item.latinName)||clean(spec)!==clean(expected(item))));
+  if(!item)reason='Nepoznata skrivena oznaka stavke';else if(seen.has(id))reason='Duplikat stavke';else if(!alternative&&norm(r[1])!==norm(item.latinName))reason='Izmenjen botanički naziv';else if(!alternative&&clean(spec)!==clean(expected(item)))reason='Izmenjena specifikacija — proveriti alternativu';else if(Number(r[5])!==Number(String(item.quantity).replace(',','.')))reason='Izmenjena količina';else if(!['pcs','kom'].includes(norm(r[6])))reason='Nepotvrđena jedinica';else if(clean(r[10])!=='EUR')reason='Nepotvrđena valuta';else reason=rowReason(clean(r[1]),spec,p);
+  if(id)seen.add(id);results.push({row:i+1,endRow:j,name:clean(r[1]),spec,price:p,offerId:id,plantId:alternative?'':item?.plantId||'',...(alternative?{classification:'new-alternative',alternativeForOfferId:id}:{}),reason,eligible:!reason});i=j-1;
  }
  return results;
 }
@@ -85,17 +85,31 @@ function makeBatch(rows,catalog,meta){
  for(const r of rows.filter(r=>r.eligible)){
   const reason=rowReason(r.name,r.spec,price(r.price));if(reason)throw Error(reason+': '+r.name);
   if(!Number.isInteger(r.row)||r.row<1||!Number.isInteger(r.sheetIndex??0)||(r.sheetIndex??0)<0)throw Error('Neispravan izvorni red/list.');
-  const evidence={kind:'confirmed_supplier_document',sourceFile:meta.fileName,sourceSha256:meta.hash,sourceDate:meta.date,sheet:clean(r.sheet||'1'),sheetIndex:r.sheetIndex||0,row:r.row,...(r.page?{page:r.page}:{}),requestId:meta.requestId||'',confirmedAt};
+  const extra=meta.automatic?{processing:'automatic',dateOrigin:meta.dateOrigin||'printed_document',...(r.quoteIdentity?{quoteIdentity:r.quoteIdentity}:{}),...(r.alternativeFor?{alternativeFor:r.alternativeFor}:{}),...(r.alternativeForOfferId?{alternativeForOfferId:r.alternativeForOfferId}:{}),...(r.rawSpecification?{rawSpecification:r.rawSpecification}:{}),...(r.quotePosition?{quotePosition:r.quotePosition}:{}),...(Number.isInteger(r.quantity)?{quantity:r.quantity}:{}),offeredName:r.name}:{};
+  const evidence={...extra,kind:'confirmed_supplier_document',sourceFile:meta.fileName,sourceSha256:meta.hash,sourceDate:meta.date,sheet:clean(r.sheet||'1'),sheetIndex:r.sheetIndex||0,row:r.row,...(r.page?{page:r.page}:{}),requestId:meta.requestId||'',confirmedAt};
   const id=offerId(meta,r);if(!idOk(id))throw Error('Predugačka oznaka rasadnika.');
   if(existing.has(id)||keys.has(sourceKey(evidence,meta.nurseryId)))continue;
   const exact=allPlants.filter(p=>norm(p.latinName)===norm(r.name));if(exact.length>1)throw Error('Više biljaka sa istim nazivom: '+r.name);
   let plant=exact[0];if(r.plantId&&plant?.id!==r.plantId)throw Error('Identitet biljke se promenio: '+r.name);
   if(!plant){const plantId='rfq-plant-'+meta.hash.slice(0,24)+'-'+(r.sheetIndex||0)+'-'+r.row;plant={id:plantId,latinName:r.name,commonName:'',category:'',description:'',synonyms:[],searchAliases:[],demo:false};allPlants.push(plant);plants.push(plant);}
   const fields=parseSpec(r.spec);
-  const offer={id,plantId:plant.id,nurseryId:meta.nurseryId,...fields,price:price(r.price),currency:'EUR',currencyStatus:'confirmed',unit:'kom',source:'Potvrđena ponuda rasadnika / '+(meta.requestId||'lokalni uvoz'),sourceDate:meta.date,sourceFile:meta.fileName,sourcePeriod:meta.date.slice(0,4),priceKind:'quoted',dataOrigin:'rasadnici-rfq-odgovor',dataAccuracyNote:'Ručno potvrđen izvorni dokument; dostupnost i rok isporuke nisu pretpostavljeni.',recordStatus:'active',specification:r.spec,sourceEvidence:evidence,demo:false};
+  const offer={id,plantId:plant.id,nurseryId:meta.nurseryId,...fields,price:price(r.price),currency:'EUR',currencyStatus:'confirmed',unit:'kom',source:'Potvrđena ponuda rasadnika / '+(meta.requestId||'lokalni uvoz'),sourceDate:meta.date,sourceFile:meta.fileName,sourcePeriod:meta.date.slice(0,4),priceKind:'quoted',dataOrigin:'rasadnici-rfq-odgovor',dataAccuracyNote:meta.automatic?automaticNote(evidence):'Ručno potvrđen izvorni dokument; dostupnost i rok isporuke nisu pretpostavljeni.',recordStatus:'active',specification:r.spec,sourceEvidence:evidence,demo:false};
   offers.push(offer);existing.set(id,offer);keys.add(sourceKey(evidence,meta.nurseryId));
  }
  return {schemaVersion:1,kind:'demetra-rfq-import',createdAt:confirmedAt,plants,offers};
+}
+function automaticNote(e){return 'Automatski obrađen privatni izvor.'+(e.dateOrigin==='receipt_date'?' Datum je datum prijema, ne datum izdavanja.':'')+(e.alternativeFor||e.alternativeForOfferId?' Alternativa za '+(e.alternativeFor?'poziciju '+e.alternativeFor:'stavku zahteva')+'; nije zamena tražene stavke.':'')+' Dostupnost i rok isporuke nisu pretpostavljeni.';}
+function automaticEvidence(e){
+ if(e.processing!=='automatic')return {};
+ if(!['printed_document','receipt_date'].includes(e.dateOrigin))throw Error('Neispravno poreklo datuma.');
+ const out={processing:'automatic',dateOrigin:e.dateOrigin,offeredName:clean(e.offeredName).slice(0,240)};
+ if(e.alternativeForOfferId){if(!idOk(e.alternativeForOfferId))throw Error('Neispravan identitet RFQ alternative.');out.alternativeForOfferId=e.alternativeForOfferId;}
+ if(e.quoteIdentity){
+  const q=e.quoteIdentity;if(typeof q.number!=='string'||!/^\d{1,30}$/.test(q.number)||typeof q.project!=='string'||!idOk(q.project)||typeof e.quotePosition!=='string'||!/^\d+(?:\.\d+)?$/.test(e.quotePosition)||!Number.isInteger(e.quantity)||e.quantity<1||typeof e.rawSpecification!=='string'||!e.rawSpecification||e.rawSpecification.length>2000)throw Error('Neispravan identitet revizije.');
+  Object.assign(out,{quoteIdentity:{number:q.number,project:q.project},quotePosition:e.quotePosition,quantity:e.quantity,rawSpecification:e.rawSpecification});
+  if(e.alternativeFor){if(typeof e.alternativeFor!=='string'||!/^\d+(?:\.\d+)?$/.test(e.alternativeFor))throw Error('Neispravna alternativa.');out.alternativeFor=e.alternativeFor;}
+ }
+ return out;
 }
 function validateBatch(batch,catalog){
  if(batch?.schemaVersion!==1||batch.kind!=='demetra-rfq-import'||!Array.isArray(batch.plants)||!Array.isArray(batch.offers)||batch.plants.length>10000||batch.offers.length>10000)throw Error('Neispravan paket uvoza.');
@@ -115,7 +129,8 @@ function validateBatch(batch,catalog){
   for(const [key,value] of Object.entries(fields))if(JSON.stringify(o[key])!==JSON.stringify(value))throw Error('Parametri ne odgovaraju izvornoj specifikaciji: '+o.id);
   const previous=offers.get(o.id)||keys.get(sourceKey(e,o.nurseryId));
   if(previous){if(previous.plantId!==o.plantId||previous.nurseryId!==o.nurseryId||previous.price!==o.price||norm(previous.specification)!==norm(o.specification)||previous.sourceDate!==o.sourceDate||previous.sourceEvidence?.sourceSha256!==e.sourceSha256)throw Error('Postojeći zapis se ne sme prepisati: '+o.id);continue;}
-  const item={id:o.id,plantId:o.plantId,nurseryId:o.nurseryId,...fields,price:o.price,currency:'EUR',currencyStatus:'confirmed',unit:'kom',source:'Potvrđena ponuda rasadnika / '+(clean(e.requestId)||'lokalni uvoz'),sourceDate:e.sourceDate,sourceFile:e.sourceFile,sourcePeriod:e.sourceDate.slice(0,4),priceKind:'quoted',dataOrigin:'rasadnici-rfq-odgovor',dataAccuracyNote:'Ručno potvrđen izvorni dokument; dostupnost i rok isporuke nisu pretpostavljeni.',recordStatus:'active',specification:o.specification,sourceEvidence:{kind:e.kind,sourceFile:e.sourceFile,sourceSha256:e.sourceSha256,sourceDate:e.sourceDate,sheet:e.sheet,sheetIndex:e.sheetIndex,row:e.row,...(e.page?{page:e.page}:{}),requestId:clean(e.requestId).slice(0,100),confirmedAt:e.confirmedAt},demo:false};
+  const auto=automaticEvidence(e);
+  const item={id:o.id,plantId:o.plantId,nurseryId:o.nurseryId,...fields,price:o.price,currency:'EUR',currencyStatus:'confirmed',unit:'kom',source:'Potvrđena ponuda rasadnika / '+(clean(e.requestId)||'lokalni uvoz'),sourceDate:e.sourceDate,sourceFile:e.sourceFile,sourcePeriod:e.sourceDate.slice(0,4),priceKind:'quoted',dataOrigin:'rasadnici-rfq-odgovor',dataAccuracyNote:auto.processing?automaticNote(auto):'Ručno potvrđen izvorni dokument; dostupnost i rok isporuke nisu pretpostavljeni.',recordStatus:'active',specification:o.specification,sourceEvidence:{...auto,kind:e.kind,sourceFile:e.sourceFile,sourceSha256:e.sourceSha256,sourceDate:e.sourceDate,sheet:e.sheet,sheetIndex:e.sheetIndex,row:e.row,...(e.page?{page:e.page}:{}),requestId:clean(e.requestId).slice(0,100),confirmedAt:e.confirmedAt},demo:false};
   newOffers.push(item);offers.set(item.id,item);keys.set(sourceKey(e,item.nurseryId),item);
  }
  const linked=new Set(newOffers.map(o=>o.plantId));

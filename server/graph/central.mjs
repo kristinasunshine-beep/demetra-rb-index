@@ -4,6 +4,7 @@ import {randomUUID,createHash} from 'node:crypto';
 import {createRequire} from 'node:module';
 import {fileURLToPath} from 'node:url';
 import {previewNativePdf} from './pdf-native.mjs';
+import {documentDate} from './date-evidence.mjs';
 const require=createRequire(import.meta.url);
 const Core=require('../../assets/nabavka-import-core.js');
 const Quote=require('../../assets/moja-ponuda-core.js');
@@ -46,7 +47,7 @@ export function createCentral(config,{graph,getCatalog=baseCatalog,buildWorkbook
   return sha;
  }
  function loadBytes(sha){if(!/^[a-f0-9]{64}$/.test(sha))throw error(400,'invalid_hash');const b=fs.readFileSync(path.join(files,sha));if(hash(b)!==sha)throw error(500,'archive_checksum_mismatch');return b;}
- const merged=()=>Core.mergeCatalog(getCatalog(),state.confirmed);
+ const merged=()=>({...Core.mergeCatalog(getCatalog(),state.confirmed),quoteRevisions:state.attachments.map(a=>a.preview?.revision?.quote).filter(Boolean)});
  const request=id=>{const r=state.requests.find(x=>x.id===id);if(!r)throw error(404,'request_not_found');return r;};
  const attachment=id=>{const a=state.attachments.find(x=>x.id===id);if(!a)throw error(404,'attachment_not_found');return a;};
  function parseExcel(a,r){
@@ -55,7 +56,7 @@ export function createCentral(config,{graph,getCatalog=baseCatalog,buildWorkbook
   if(/\.xls$/i.test(a.name)?!magic.startsWith('d0cf11e0a1b11ae1'):!magic.startsWith('504b0304'))throw error(415,'invalid_workbook');
   const book=X.read(bytes,{type:'buffer',cellFormula:true,cellDates:false});
   if(book.SheetNames.length>50)throw error(413,'too_many_sheets');
-  const rows=[],warnings=[];
+  const rows=[],warnings=[],dateText=[];
   // A damaged/mismatched RFQ cannot be silently downgraded to a free-format offer.
   let rfqDetected=false, genericDetected=false;
   for(const [sheetIndex,name] of book.SheetNames.entries()){
@@ -63,9 +64,10 @@ export function createCentral(config,{graph,getCatalog=baseCatalog,buildWorkbook
    const range=X.utils.decode_range(sheet['!ref']);if(range.e.r>15000||range.e.c>100)throw error(413,'workbook_too_large');
    const raw=X.utils.sheet_to_json(sheet,{header:1,raw:true,defval:'',blankrows:true,range:0});
    const rfqShape=raw.slice(0,18).some(line=>line.some(v=>/^RFQ\s*\//i.test(String(v).trim()))) || (String(raw[17]?.[1]).trim().toLowerCase()==='plant'&&String(raw[17]?.[7]).trim().toLowerCase()==='unit price (eur)');
+   dateText.push(...raw.slice(0,18).map(r=>r.map(String).join(' ')));
    let parsed;
    try{
-    if(rfqShape){rfqDetected=true;parsed=Core.readRfq(raw,r,Quote.rfqParameters);}
+    if(rfqShape){rfqDetected=true;parsed=Core.readRfq(raw,r,Quote.rfqParameters,{automatic:true});}
     else {parsed=Core.generic(raw);genericDetected=true;}
    }catch(e){warnings.push(name+': '+e.message);continue;}
    for(const row of parsed){
@@ -78,11 +80,50 @@ export function createCentral(config,{graph,getCatalog=baseCatalog,buildWorkbook
   }
   if(rows.length>10000)throw error(413,'too_many_rows');
   if(rfqDetected&&genericDetected){return {mode:'rfq-excel',rows:[],warnings:['Mixed RFQ and standalone workbook; inspect original.']};}
-  return {mode:rfqDetected?'rfq-excel':rows.length?'generic-excel':'operator-review',rows,warnings};
+  return {mode:rfqDetected?'rfq-excel':rows.length?'generic-excel':'operator-review',rows,warnings,dateInfo:documentDate(rfqDetected?'':dateText.join('\n'),a.receivedAt)};
+ }
+ // Normal ingestion is one atomic private transaction, independent of the UI.
+ async function processDocument(rec,r){
+  const catalog=merged();
+  try{rec.preview=/\.pdf$/i.test(rec.name)?await previewNativePdf(path.join(files,rec.sha256),rec,catalog):parseExcel(rec,r);}
+  catch{rec.preview={mode:'operator-review',rows:[],warnings:['Automatsko čitanje nije uspelo; original je sačuvan.']};}
+  const {rows=[],dateInfo}=rec.preview;
+  const date=dateInfo?.date;
+  const added={plants:[],offers:[]};let view=catalog;
+  const handled=[],exceptions=[];
+  const keys=new Set(catalog.offers.filter(o=>o.sourceEvidence).map(o=>Core.sourceKey(o.sourceEvidence,o.nurseryId)));
+  for(const row of rows){
+   const key=row.sheetIndex+':'+row.row;
+   const exact=view.plants.filter(p=>Core.norm(p.latinName)===Core.norm(row.name));
+   if(exact.length===1)row.existingPlantId=exact[0].id;
+   if(['unchanged','absent','unavailable'].includes(row.classification)){row.processingStatus=row.classification;continue;}
+   if(!row.eligible||!date){row.processingStatus='exception';row.reason=row.reason||dateInfo?.reason||'Podaci nisu jednoznačni';exceptions.push(key);continue;}
+   if(exact.length>1){row.processingStatus='exception';row.reason='Više kartica sa istim botaničkim nazivom';exceptions.push(key);continue;}
+   const sourceKey=Core.sourceKey({sourceSha256:rec.sha256,sheetIndex:row.sheetIndex,row:row.row},rec.nurseryId);
+   if(keys.has(sourceKey)){row.processingStatus='already-recorded';handled.push(key);continue;}
+   try{
+    const draft=Core.makeBatch([row],view,{hash:rec.sha256,fileName:rec.name,date,nurseryId:rec.nurseryId,requestId:r?.id||'',automatic:true,dateOrigin:dateInfo.dateOrigin});
+    const clean=Core.validateBatch(draft,view);
+    added.plants.push(...clean.plants);added.offers.push(...clean.offers);
+    view={...view,plants:[...view.plants,...clean.plants],offers:[...view.offers,...clean.offers]};
+    row.existingPlantId=clean.offers[0]?.plantId||row.existingPlantId;
+    row.processingStatus=clean.offers.length?'recorded-private':'already-recorded';
+    keys.add(sourceKey);handled.push(key);
+   }catch(e){row.processingStatus='exception';row.reason=e.message;exceptions.push(key);}
+  }
+  rec.processedVersion=2;rec.confirmedRows=handled;rec.offerIds=added.offers.map(o=>o.id);rec.confirmedDate=date||null;rec.confirmedAt=now();
+  const hasExceptions=exceptions.length>0||!rows.length||rec.preview.warnings?.length>0;
+  rec.status=hasExceptions?(handled.length?'partially-confirmed':'review-required'):'confirmed';
+  rec.automaticSummary={recorded:added.offers.length,newCards:added.plants.length,exceptions:exceptions.length,handled:handled.length};
+  mutate(s=>{
+   s.confirmed.plants.push(...added.plants);s.confirmed.offers.push(...added.offers);
+   const index=s.attachments.findIndex(a=>a.id===rec.id);if(index>=0)s.attachments[index]=rec;else s.attachments.push(rec);
+  });
  }
  async function poll(){
   if(!config.live)throw error(409,'graph_not_activated');
   let pages=0,added=0,partial=false,skip=0;
+  const pending=[];
   // Re-scan the bounded inbox; persistent attachment hashes make repeated scans idempotent.
   for(;pages<40;pages++){
    const page=await graph('/mailFolders/inbox/messages?$top=25&$skip='+skip+'&$orderby=receivedDateTime%20desc&$select=id,subject,from,receivedDateTime,hasAttachments');
@@ -111,15 +152,17 @@ export function createCentral(config,{graph,getCatalog=baseCatalog,buildWorkbook
      const name=fileName(a.name),bytes=Buffer.from(a.contentBytes,'base64');
      if(!/\.(xlsx|xls|ods|pdf)$/i.test(name)||!bytes.length||bytes.length>10*1024*1024)continue;
      const sha256=saveBytes(bytes);
-     if(state.attachments.some(v=>v.nurseryId===recipient.nurseryId&&v.sha256===sha256))continue;
+     if([...state.attachments,...pending].some(v=>v.nurseryId===recipient.nurseryId&&v.sha256===sha256))continue;
      const rec={id:randomUUID(),requestId:r?.id||'',nurseryId:recipient.nurseryId,messageId:m.id,graphId:item.id,name,sha256,sender,receivedAt:m.receivedDateTime||null,archivedAt:now(),status:'review-required'};
-     try{rec.preview=/\.pdf$/i.test(name)?await previewNativePdf(path.join(files,sha256),rec,merged()):parseExcel(rec,r);}catch{rec.preview={mode:'operator-review',rows:[],warnings:['Automatic parsing failed; inspect archived original.']};}
-     mutate(s=>s.attachments.push(rec));added++;
+     pending.push(rec);
     }
    }
    if(!page['@odata.nextLink'])break;
    skip+=25;if(pages===39)partial=true;
   }
+  const previous=state.attachments.filter(a=>!a.processedVersion&&a.status==='review-required'&&!(a.confirmedRows||[]).length);
+  const work=[...previous.map(a=>structuredClone(a)),...pending].sort((a,b)=>String(a.receivedAt||a.archivedAt).localeCompare(String(b.receivedAt||b.archivedAt)));
+  for(const rec of work){await processDocument(rec,rec.requestId?request(rec.requestId):null);if(pending.includes(rec))added++;}
   return {added,partial,pages:Math.min(pages+1,40)};
  }
  async function trackedPoll(){
@@ -183,22 +226,22 @@ export function createCentral(config,{graph,getCatalog=baseCatalog,buildWorkbook
    if(a.status==='confirmed')return {alreadyConfirmed:true};
    if(a.confirmedDate&&a.confirmedDate!==input.date)throw error(409,'confirmed_date_conflict');
    let batch,handled=[];
-   if(['rfq-excel','generic-excel','pdf-native'].includes(a.preview.mode)){
+   if(['rfq-excel','generic-excel','pdf-native','pdf-revision'].includes(a.preview.mode)){
     if(!Array.isArray(input.rows)||!input.rows.length||input.rows.some(v=>typeof v!=='string'))throw error(400,'select_reviewed_rows');
-    const chosen=a.preview.rows.filter(v=>v.eligible&&input.rows.includes(v.sheetIndex+':'+v.row));
+    const chosen=a.preview.rows.filter(v=>v.eligible&&(!a.processedVersion||v.processingStatus==='exception')&&input.rows.includes(v.sheetIndex+':'+v.row));
     if(chosen.length!==new Set(input.rows).size)throw error(400,'invalid_reviewed_rows');
     handled=chosen.map(v=>v.sheetIndex+':'+v.row);
     batch=Core.makeBatch(chosen,catalog,{hash:a.sha256,fileName:a.name,date:input.date,nurseryId:a.nurseryId,requestId:r?.id||''});
    }else{
     // Only an actual PDF may use the browser/OCR review path. Do not bypass a damaged RFQ.
-    if(a.preview.mode==='pdf-revision')throw error(400,'revision_requires_review');
+
     if(!/\.pdf$/i.test(a.name))throw error(400,'unsupported_excel_layout');
     batch=input.batch;
     if(!Array.isArray(batch?.offers)||!batch.offers.length||batch.offers.some(o=>o.nurseryId!==a.nurseryId||o.sourceFile!==a.name||o.sourceEvidence?.sourceSha256!==a.sha256||o.sourceEvidence?.requestId!==(r?.id||'')||o.sourceDate!==input.date))throw error(400,'source_evidence_mismatch');
    }
    const clean=Core.validateBatch(batch,catalog);
    const allHandled=[...new Set([...(a.confirmedRows||[]),...handled])];
-   const parsed=['rfq-excel','generic-excel','pdf-native'].includes(a.preview.mode);
+   const parsed=['rfq-excel','generic-excel','pdf-native','pdf-revision'].includes(a.preview.mode);
    const complete=parsed?a.preview.rows.filter(v=>v.eligible).every(v=>allHandled.includes(v.sheetIndex+':'+v.row))&&a.preview.rows.every(v=>v.eligible):input.complete===true;
    mutate(s=>{s.confirmed.plants.push(...clean.plants);s.confirmed.offers.push(...clean.offers);const v=s.attachments.find(x=>x.id===a.id);v.status=complete?'confirmed':'partially-confirmed';v.confirmedDate=input.date;v.confirmedRows=allHandled;v.confirmedAt=now();v.offerIds=[...new Set([...(v.offerIds||[]),...clean.offers.map(o=>o.id)])];});
    return {added:{plants:clean.plants.length,offers:clean.offers.length},status:complete?'confirmed-private-catalog':'partial-private-catalog'};
@@ -207,7 +250,7 @@ export function createCentral(config,{graph,getCatalog=baseCatalog,buildWorkbook
  }
  function start(){
   if(config.live&&config.pollSeconds&&!timer&&!stopping){
-   timer=setInterval(()=>{if(!stopping&&!pollPending){pollPending=true;serialize(trackedPoll).catch(()=>{}).finally(()=>{pollPending=false;});}},config.pollSeconds*1000);timer.unref();
+   const tick=()=>{if(!stopping&&!pollPending){pollPending=true;serialize(trackedPoll).catch(()=>{}).finally(()=>{pollPending=false;});}};tick();timer=setInterval(tick,config.pollSeconds*1000);timer.unref();
   }
  }
  let pollPending=false;

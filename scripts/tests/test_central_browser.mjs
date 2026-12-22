@@ -50,10 +50,11 @@ try{
  browser=await chromium.launch({headless:true,...(process.env.DEMETRA_CHROME_PATH?{executablePath:process.env.DEMETRA_CHROME_PATH}:{})});
  const page=await browser.newPage({acceptDownloads:true}),errors=[];
  page.on('pageerror',e=>errors.push(e.message));
- await page.goto(origin+'/index.html');
+ await page.route('**/*',r=>r.request().url().startsWith(origin)||r.request().url().startsWith('data:')?r.continue():r.abort());
+ await page.goto(origin+'/index.html',{waitUntil:'domcontentloaded'});
  await page.waitForFunction(()=>document.getElementById('plant-search').getAttribute('aria-busy')===null);
  await page.evaluate(({item,email})=>localStorage.setItem('demetra-rb-index:nabavka:v1',JSON.stringify({items:[item],selected:['arbor'],contacts:{arbor:email},history:[]})),{item,email});
- await page.reload();await page.waitForFunction(()=>document.getElementById('plant-search').getAttribute('aria-busy')===null);
+ await page.reload({waitUntil:'domcontentloaded'});await page.waitForFunction(()=>document.getElementById('plant-search').getAttribute('aria-busy')===null);
  await page.locator('#open-procurement').click();
  assert(await page.locator('#rfq-send').isDisabled());
  await page.locator('#central-token').fill(token);await page.locator('[data-central="connect"]').click();
@@ -68,15 +69,14 @@ try{
  assert.equal(sendCalls.length,1);assert.equal(sendCalls[0].message.toRecipients[0].emailAddress.address,email);
  await page.locator('[data-central="poll"]').click();await page.locator('[data-central-review]').waitFor();
  assert.equal(await page.locator('[data-central-review]').count(),1);
- await page.locator('[data-central-review]').click();await page.locator('[data-central-row]').waitFor();
- assert(await page.locator('[data-central="confirm"]').isDisabled());
- await page.locator('#central-date').fill('2026-12-16');await page.locator('[data-central-row]').check();await page.locator('#central-confirmed').check();
- await page.locator('[data-central="confirm"]').click();
- await page.waitForFunction(()=>document.getElementById('central-notice').textContent.includes('Centralno sačuvano'));
+ await page.locator('[data-central-review]').click();await page.locator('#central-review a[href^="#plant="]').waitFor();
+ assert.equal(await page.locator('[data-central="confirm"]').count(),0);
+ assert.match(await page.locator('#central-review').innerText(),/Automatski evidentirano/);
+ await page.locator('[data-central="close-review"]').click();
  const ledger=await page.evaluate(()=>JSON.parse(localStorage.getItem('demetra-rb-index:nabavka-imports:v1')));
  assert.equal(ledger.offers.length,1);assert.equal(ledger.offers[0].price,77.25);
  await page.locator('[data-central="poll"]').click();await page.waitForFunction(()=>document.getElementById('central-notice').textContent.includes('Novi dokumenti: 0'));
- assert.equal(await page.locator('[data-central-review]').count(),0);
+ assert.equal(await page.locator('[data-central-review]').count(),1);
  assert.equal(sendCalls.length,1);
  for(const width of [390,1440]){await page.setViewportSize({width,height:900});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));}
  assert(!await page.evaluate(secret=>Object.values(localStorage).some(s=>s.includes(secret))||Object.values(sessionStorage).some(s=>s.includes(secret)),token));
@@ -84,5 +84,5 @@ try{
  await page.evaluate(id=>window.DemetraNavigation.openPlant(id),n.plantId);await page.locator('#plant-dialog[open]').waitFor();
  assert(await page.locator('[data-offer-id="'+n.id+'"]').count()>0);
  assert.deepEqual(errors,[]);
- console.log('PASS: actual UI, empty-price Excel, explicit mock send, inbox, review, durable catalog sync, visible card, duplicate prevention, mobile/desktop, no token storage or live network calls.');
+ console.log('PASS: actual UI, empty-price Excel, explicit mock send, inbox, automatic private processing, durable catalog sync, visible card, duplicate prevention, mobile/desktop, no token storage or live network calls.');
 }finally{if(browser)await browser.close();await new Promise(r=>server.close(r));fs.rmSync(dir,{recursive:true,force:true});}

@@ -84,6 +84,7 @@ jobs:
           node --check assets/nabavka.js
           node --check assets/nabavka-central.js
           node --check server/graph/pdf-native.mjs
+          command -v pdftotext >/dev/null && command -v tesseract >/dev/null || (sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr)
           node --test scripts/tests/test_nabavka_import.mjs server/graph/service.test.mjs server/graph/central.test.mjs
 
       # Full Chromium/OCR smoke test is retained for manually requested deep QA,

@@ -50,7 +50,7 @@ function create(config){
     requests.map(r=>'<article class="rfq-history"><strong>'+esc(r.id)+'</strong><p>'+r.items.length+' stavki</p><ul>'+r.recipients.map(n=>'<li>'+esc(n.email)+' · '+esc(statusText(n.status))+'</li>').join('')+'</ul><div class="rfq-actions"><button type="button" data-central-workbook="'+esc(r.id)+'">Preuzmi Excel ↓</button></div>'+
      (server?.sendEnabled&&r.recipients.some(n=>n.status==='prepared')?'<label class="rfq-import-confirm"><input type="checkbox" data-central-approve="'+esc(r.id)+'"> Potvrđujem navedene primaoce i slanje pojedinačnih zahteva sa office@demetrarb.com.</label><button type="button" data-central-send="'+esc(r.id)+'" disabled>Pošalji potvrđeni zahtev</button>':'')+'</article>').join('')+
     '<h3>Primljeni dokumenti</h3>'+(!inbox.length?'<p>Nema evidentiranih odgovora.</p>':'')+
-    inbox.map(a=>'<article class="rfq-history"><strong>'+esc(a.name)+'</strong><p>'+esc(a.requestId||'Samostalna ponuda')+' · '+esc(config.nurseryName(a.nurseryId))+' · '+esc(statusText(a.status))+'</p><div class="rfq-actions"><button type="button" data-central-original="'+esc(a.id)+'">Preuzmi original ↓</button>'+(a.status==='confirmed'?'':'<button type="button" data-central-review="'+esc(a.id)+'">Pregledaj i potvrdi</button>')+'</div></article>').join('')+
+    inbox.map(a=>'<article class="rfq-history"><strong>'+esc(a.name)+'</strong><p>'+esc(a.requestId||'Samostalna ponuda')+' · '+esc(config.nurseryName(a.nurseryId))+' · '+esc(statusText(a.status))+'</p><div class="rfq-actions"><button type="button" data-central-original="'+esc(a.id)+'">Preuzmi original ↓</button>'+'<button type="button" data-central-review="'+esc(a.id)+'">Pregledaj obradu</button>'+'</div></article>').join('')+
     '<div id="central-review"></div>'
    :'<p>Otvori servis na ovom računaru. Operaterski token se ne čuva u pregledaču i ne šalje GitHub-u.</p><label>Operaterski token <input type="password" id="central-token" autocomplete="off" spellcheck="false"></label> <button type="button" data-central="connect">Poveži servis</button>')+
    '<p id="central-notice" role="status" aria-live="polite">'+esc(notice)+'</p>';
@@ -62,12 +62,16 @@ function create(config){
  function renderReview(){
   const target=element('central-review');if(!target||!review)return;
   const a=review.attachment, rows=review.rows;
+  const auto=a.processedVersion>0;const canConfirm=rows.some(r=>r.eligible);
+  const status={'recorded-private':'Automatski evidentirano (privatno)','already-recorded':'Već evidentirano',unchanged:'Nepromenjeno / bez novog zapisa',absent:'Nije navedeno u novoj verziji',unavailable:'Označeno kao nedostupno',exception:'Izuzetak za proveru'};
+  const card=r=>r.existingPlantId?'<br><a href="#plant='+encodeURIComponent(r.existingPlantId)+'">Otvori karticu</a>':'';
   target.innerHTML='<h3>Pregled: '+esc(a.name)+'</h3><p>'+esc(a.preview?.warnings?.join(' ')||'')+'</p>'+
-   '<label>Datum na originalu <input type="date" id="central-date" min="2025-01-01" max="'+esc(window.DemetraQuoteCore.localDate())+'" value="'+esc(review.date||a.confirmedDate||'')+'" '+(a.confirmedDate?'readonly':'')+'></label>'+
+   '<p>'+(auto?'Automatska obrada privatnog registra. '+esc(a.preview?.dateInfo?.dateOrigin==='receipt_date'?'Datum prijema (datum izdavanja nije naveden).':''):'')+'</p>'+
+   '<label>Datum izvora <input type="date" id="central-date" min="2025-01-01" max="'+esc(window.DemetraQuoteCore.localDate())+'" value="'+esc(review.date||a.confirmedDate||'')+'" '+(a.confirmedDate?'readonly':'')+'></label>'+
    (rows.length?'<div class="rfq-table-wrap"><table class="rfq-table"><thead><tr><th>Unesi</th><th>Izvor</th><th>Biljka / specifikacija</th><th>EUR / kom</th><th>Provera</th></tr></thead><tbody>'+
-    rows.map((r,i)=>'<tr><td><input type="checkbox" data-central-row="'+i+'" aria-label="Potvrdi red '+esc(r.row)+'" '+(r.selected?'checked ':'')+(r.eligible?'':'disabled')+'></td><td>'+esc(r.sheet)+' · '+esc(r.row)+'</td><td><strong>'+esc(r.name)+'</strong><small>'+esc(r.spec)+'</small></td><td>'+esc(r.price??'—')+'</td><td>'+esc(r.reason||'Uporedi sa originalom')+'</td></tr>').join('')+'</tbody></table></div>'+
-    '<label class="rfq-import-confirm"><input type="checkbox" id="central-confirmed"> Potvrđujem izdavača, datum, parametre, jedinične cene i označene redove prema originalu.</label><button type="button" data-central="confirm" disabled>Sačuvaj potvrđeno</button>'
-   :'<p>Dokument nije moguće nedvosmisleno obraditi ovim putem. Preuzmi original i proveri ga u lokalnom uvozu. Nema automatskog upisa.</p>')+
+    rows.map((r,i)=>'<tr><td>'+(auto&&!r.eligible?'—':'<input type="checkbox" data-central-row="'+i+'" aria-label="Potvrdi red '+esc(r.row)+'" '+(r.selected?'checked ':'')+(r.eligible?'':'disabled')+'>')+'</td><td>'+esc(r.sheet)+' · '+esc(r.row)+'</td><td><strong>'+esc(r.name)+'</strong><small>'+esc(r.spec)+'</small></td><td>'+esc(r.price??'—')+'</td><td>'+esc(status[r.processingStatus]||'Za proveru')+(r.classification==='new-alternative'?' · Nova alternativa':r.alternativeFor?' · Alternativa '+esc(r.alternativeFor):'')+(r.reason?'<br>'+esc(r.reason):'')+card(r)+'</td></tr>').join('')+'</tbody></table></div>'+
+    (canConfirm?'<label class="rfq-import-confirm"><input type="checkbox" id="central-confirmed"> Potvrđujem samo izabrane izuzetke prema originalu.</label><button type="button" data-central="confirm" disabled>Sačuvaj izuzetke</button>':'')
+   :'<p>Dokument nije dovoljno čitljiv ili jednoznačan. Izvor je arhiviran; izuzetak je za proveru, bez ponovnog učitavanja.</p>')+
    '<div class="rfq-actions"><button type="button" data-central="close-review">Zatvori pregled</button></div>';
  }
  function onChange(e){
@@ -114,7 +118,7 @@ function create(config){
  async function openReview(id){
   const a=await get('attachments/'+encodeURIComponent(id)),data=await verifiedBytes(a);
   let rows=a.preview?.rows||[],pdf=false;
-  if(/\.pdf$/i.test(a.name)&&!['pdf-native','pdf-revision'].includes(a.preview?.mode)){
+  if(!a.processedVersion&&/\.pdf$/i.test(a.name)&&!['pdf-native','pdf-revision'].includes(a.preview?.mode)){
    pdf=true;
    try{const result=await window.DemetraRfqDocuments.readDocument(new File([data],a.name,{type:'application/pdf'}),null,display);if(result.hash!==a.sha256)throw Error('Različit otisak PDF-a.');rows=result.rows;}
    catch(e){a.preview={...a.preview,warnings:[errorText(e)]};rows=[];}
@@ -122,8 +126,8 @@ function create(config){
   const catalog=config.getCatalog(),known=new Set(catalog.offers.filter(o=>o.sourceEvidence).map(o=>window.DemetraRfqImport.sourceKey(o.sourceEvidence,o.nurseryId)));
   review={attachment:a,pdf,date:a.confirmedDate||'',rows:rows.map(r=>{
    const key=window.DemetraRfqImport.sourceKey({sourceSha256:a.sha256,sheetIndex:r.sheetIndex,row:r.row},a.nurseryId),already=known.has(key)||a.confirmedRows?.includes(r.sheetIndex+':'+r.row);
-   return {...r,eligible:r.eligible&&!already,reason:already?'Već potvrđeno':r.reason,selected:false};
-  })};display('Pregled dokumenta je spreman; ništa nije upisano.');
+   return {...r,eligible:r.eligible&&!already&&(!a.processedVersion||r.processingStatus==='exception'),reason:already?'Već potvrđeno':r.reason,selected:false};
+  })};display(a.processedVersion?'Pregled automatski obrađenog dokumenta.':'Pregled dokumenta je spreman; ništa nije upisano.');
  }
  async function onClick(e){
   const b=e.target.closest('button');if(!b||busy)return;
