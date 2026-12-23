@@ -1,23 +1,22 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1055,
+  "requests": 893,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 292,
-      "succeeded": 291,
+      "requests": 165,
+      "succeeded": 163,
       "retries": 0,
       "httpErrors": {
         "404": 1
       },
-      "stopped": false,
+      "stopped": true,
       "lastFailure": {
-        "source": "https://portal.volentis.com/robots.txt",
-        "reason": "http_error",
-        "detail": "Source returned HTTP 404.",
-        "httpStatus": 404
+        "source": "https://portal.volentis.com/en/offers/1?SearchText=Ceanothus+%C3%97+delileanus+%27Gloire+De+Versailles%27",
+        "reason": "download_failed",
+        "detail": "<urlopen error [Errno 101] Network is unreachable>"
       }
     },
     "www.willaert.be": {
@@ -50,20 +49,20 @@
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 11,
-      "succeeded": 9,
+      "requests": 1,
+      "succeeded": 0,
       "retries": 0,
       "httpErrors": {},
       "stopped": true,
       "lastFailure": {
-        "source": "https://webshop.vannuccipiante.it/product/rhamnus-frangula-fine-line-frangula-alnus-fine-line/",
+        "source": "https://webshop.vannuccipiante.it/product/bignoniaceae-capensis-tecoma-capensis/",
         "reason": "download_failed",
-        "detail": "The read operation timed out"
+        "detail": "Remote end closed connection without response"
       }
     },
     "www.vdberk.com": {
-      "requests": 26,
-      "succeeded": 26,
+      "requests": 2,
+      "succeeded": 2,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -76,22 +75,15 @@
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 35,
-      "succeeded": 35,
+      "requests": 33,
+      "succeeded": 33,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 42,
-      "succeeded": 42,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "cdn.volentis.com": {
-      "requests": 1,
-      "succeeded": 1,
+      "requests": 44,
+      "succeeded": 44,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -113,7 +105,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-23T11:50:04Z",
+    "checkedAt": "2026-12-23T19:19:43Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
@@ -1214,5 +1206,5 @@
   },
   "nonPhotoDataUnchanged": true,
   "newlyVerified": 0,
-  "refreshCandidates": 15
+  "refreshCandidates": 1
 }

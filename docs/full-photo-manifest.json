@@ -12340,9 +12340,9 @@
       "matchLevel": "exact"
     },
     "plant-259dea89900283": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641223465.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/hydrangea-macrophylla.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/hydrangea-macrophylla/",
       "matchedName": "Hydrangea macrophylla",
       "identityEvidence": {
@@ -12356,9 +12356,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "hydrangea macrophylla",
       "latinName": "Hydrangea macrophylla",
-      "image": "assets/biljke/reference-adca02fd637c49df8e1cd284.jpg",
-      "sha256": "adca02fd637c49df8e1cd284a2d6886442bcab997489e1c756bfec4df252aaac",
-      "checkedAt": "2026-11-23T15:01:32Z",
+      "image": "assets/biljke/reference-6dfa6c22ab383b9700cb7ce7.jpg",
+      "sha256": "6dfa6c22ab383b9700cb7ce75fe5d64fbf41a4aac7d94899f1cb091774cc3d1c",
+      "checkedAt": "2026-12-23T19:19:17Z",
       "matchLevel": "exact"
     },
     "plant-b771e8a1fe62ed": {
