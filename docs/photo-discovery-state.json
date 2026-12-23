@@ -77045,7 +77045,22 @@
         "https://www.ebben.nl/ru/pitomnik-ebben/krovelnoe-i-kontejnernoe-ozelenenie/",
         "https://www.ebben.nl/ru/pitomnik-ebben/dizajn-ulic-i-bulvarov/",
         "https://www.ebben.nl/en/treeebb/pinigra-pinus-nigra/",
-        "https://www.ebben.nl/en/treeebb/pruserru-prunus-serrulata/"
+        "https://www.ebben.nl/en/treeebb/pruserru-prunus-serrulata/",
+        "https://www.ebben.nl/nl/vacatures/ebben-vacature-specialist-grondbewerking-1/",
+        "https://www.ebben.nl/nl/vacatures/vacature-toekomstige-boomkwekersbbl-studenten/",
+        "https://www.ebben.nl/de/sortiment/baume/alleebaume/",
+        "https://www.ebben.nl/fr/arbres-pour-projets-de-verdure/arbres-pour-parcs/parc-randenbroek-amersfoort/",
+        "https://www.ebben.nl/fr/arbres-pour-projets-de-verdure/arbres-pour-parcs/fifa-zurich/",
+        "https://www.ebben.nl/fr/arbres-pour-projets-de-verdure/arbres-pour-cimetieres/cimetiere-militaire-dorrylaville/",
+        "https://www.ebben.nl/fr/arbres-pour-projets-de-verdure/arbres-pour-parcs/parc-animalier-du-domaine-provincial-de-huizingen/",
+        "https://www.ebben.nl/fr/arbres-pour-projets-de-verdure/arbres-pour-rues-et-avenues/gelderstraat-hilvarenbeek/",
+        "https://www.ebben.nl/fr/arbres-pour-projets-de-verdure/arbres-pour-rues-et-avenues/bois-darbres-de-rues-appeltern/",
+        "https://www.ebben.nl/fr/arbres-pour-projets-de-verdure/arbres-pour-jardins-de-toit-et-vegetation-de-facade/jardin-sur-toit-ebben-inspyrium/",
+        "https://www.ebben.nl/fr/arbres-pour-projets-de-verdure/arbres-dans-les-jardins/fraterstuin-goirle/",
+        "https://www.ebben.nl/fr/arbres-pour-projets-de-verdure/arbres-pour-cimetieres/cimetiere-rhijnhof-leyde/",
+        "https://www.ebben.nl/fr/arbres-pour-projets-de-verdure/arbres-pour-cimetieres/cimetiere-naturel-ijsselhof-gouda/",
+        "https://www.ebben.nl/fr/arbres-pour-projets-de-verdure/arbres-dans-les-jardins/jardin-prive-raeren-belgique/",
+        "https://www.ebben.nl/fr/arbres-pour-projets-de-verdure/arbres-dans-les-jardins/jardin-prive-roksem-belgique/"
       ],
       "robots": {
         "www.ebben.nl": [
@@ -77055,9 +77070,9 @@
       },
       "failedResources": {},
       "blockedHosts": {},
-      "indexedAt": "2026-11-23T07:51:56Z",
+      "indexedAt": "2026-12-23T11:41:01Z",
       "indexVersion": 2,
-      "lastCheckedAt": "2026-11-23T07:51:56Z"
+      "lastCheckedAt": "2026-12-23T11:41:01Z"
     },
     "van-den-berk": {
       "frontier": [],
@@ -78971,9 +78986,9 @@
       },
       "failedResources": {},
       "blockedHosts": {},
-      "indexedAt": "2026-11-23T10:48:23Z",
+      "indexedAt": "2026-12-23T11:41:01Z",
       "indexVersion": 2,
-      "lastCheckedAt": "2026-11-23T10:48:23Z"
+      "lastCheckedAt": "2026-12-23T11:41:01Z"
     },
     "vivai-nord": {
       "frontier": [],
@@ -79203,22 +79218,8 @@
     },
     "biojela": {
       "frontier": [
-        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=date&product_count=24&product_view=list&paged=1",
-        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=date&product_count=36&product_view=list&paged=1",
-        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=default&product_count=12&product_view=list",
-        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=popularity&product_count=12&product_view=list",
-        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=price&product_count=12&product_view=list",
-        "https://biojela.rs/product-category/cetinari/?product_order=desc&product_orderby=name&product_count=12&product_view=grid",
-        "https://biojela.rs/product-category/cetinari/?product_order=desc&product_orderby=name&product_count=24&product_view=list",
-        "https://biojela.rs/product-category/cetinari/?product_order=desc&product_orderby=name&product_count=36&product_view=list",
-        "https://biojela.rs/product-category/cetinari/?product_order=desc&product_orderby=popularity&product_count=12&product_view=list",
-        "https://biojela.rs/product-category/cetinari/?product_order=desc&product_orderby=price&product_count=12&product_view=list",
-        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=name&product_count=12&product_view=list",
-        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=name&product_count=12&product_view=list",
-        "https://biojela.rs/product-category/cetinari/?product_order=asc&product_orderby=popularity&product_count=12&product_view=list",
-        "https://biojela.rs/product-category/cetinari/?product_order=asc&product_orderby=price&product_count=12&product_view=list",
-        "https://biojela.rs/product-category/cetinari/?product_order=desc&product_orderby=default&product_count=12&product_view=list",
-        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=default&product_count=12&product_view=list",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=default&product_count=24&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=default&product_count=36&product_view=list&paged=1",
         "https://biojela.rs/product-category/cetinari/?product_order=asc&product_orderby=default&product_count=36&product_view=grid",
         "https://biojela.rs/product-category/cetinari/?product_order=desc&product_orderby=default&product_count=36&product_view=list",
         "https://biojela.rs/product-category/cetinari/?product_order=asc&product_orderby=name&product_count=36&product_view=list",
@@ -81078,7 +81079,39 @@
         "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=date&product_count=12&product_view=grid&paged=1",
         "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=date&product_count=24&product_view=grid&paged=1",
         "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=date&product_count=36&product_view=grid&paged=1",
-        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=date&product_count=12&product_view=list&paged=1"
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=date&product_count=12&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=date&product_count=24&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=date&product_count=36&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=default&product_count=12&product_view=list",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=default&product_count=12&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=default&product_count=24&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=default&product_count=36&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=popularity&product_count=12&product_view=list",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=popularity&product_count=12&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=popularity&product_count=24&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=popularity&product_count=36&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=price&product_count=12&product_view=list",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=price&product_count=12&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=price&product_count=24&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=price&product_count=36&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/?product_order=desc&product_orderby=name&product_count=12&product_view=grid",
+        "https://biojela.rs/product-category/cetinari/?product_order=desc&product_orderby=name&product_count=24&product_view=list",
+        "https://biojela.rs/product-category/cetinari/?product_order=desc&product_orderby=name&product_count=36&product_view=list",
+        "https://biojela.rs/product-category/cetinari/?product_order=desc&product_orderby=popularity&product_count=12&product_view=list",
+        "https://biojela.rs/product-category/cetinari/?product_order=desc&product_orderby=price&product_count=12&product_view=list",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=name&product_count=12&product_view=list",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=name&product_count=12&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=name&product_count=24&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=name&product_count=36&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=name&product_count=12&product_view=list",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=name&product_count=12&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=name&product_count=24&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=name&product_count=36&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/?product_order=asc&product_orderby=popularity&product_count=12&product_view=list",
+        "https://biojela.rs/product-category/cetinari/?product_order=asc&product_orderby=price&product_count=12&product_view=list",
+        "https://biojela.rs/product-category/cetinari/?product_order=desc&product_orderby=default&product_count=12&product_view=list",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=default&product_count=12&product_view=list",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=default&product_count=12&product_view=list&paged=1"
       ],
       "pages": [
         "https://biojela.rs/product/juniperus-horizontalis-wiltonii/",
@@ -86051,7 +86084,25 @@
         "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=price&product_count=36&product_view=list&paged=1",
         "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=date&product_count=12&product_view=grid&paged=1",
         "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=date&product_count=24&product_view=grid&paged=1",
-        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=date&product_count=36&product_view=grid&paged=1"
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=date&product_count=36&product_view=grid&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=default&product_count=12&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=default&product_count=24&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=default&product_count=36&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=popularity&product_count=12&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=popularity&product_count=24&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=popularity&product_count=36&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=price&product_count=12&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=price&product_count=24&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=price&product_count=36&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=name&product_count=12&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=name&product_count=24&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=desc&product_orderby=name&product_count=36&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=name&product_count=12&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=name&product_count=24&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=name&product_count=36&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=default&product_count=12&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=default&product_count=24&product_view=list&paged=1",
+        "https://biojela.rs/product-category/cetinari/page/2/?product_order=asc&product_orderby=default&product_count=36&product_view=list&paged=1"
       ],
       "robots": {
         "biojela.rs": [
@@ -86075,7 +86126,7 @@
       "blockedHosts": {},
       "indexedAt": "2026-11-30T14:17:46Z",
       "indexVersion": 2,
-      "lastCheckedAt": "2026-12-23T00:36:08Z",
+      "lastCheckedAt": "2026-12-23T11:41:01Z",
       "lastError": {
         "url": "https://biojela.rs/product-category/cetinari/page/2/?product_count=36&product_view=grid&product_order=asc&product_orderby=date&paged=1",
         "reason": "budget_exhausted",
@@ -88013,5 +88064,5 @@
       "candidateFingerprint": "9ff5e9adf44fb2d599a90c73c3c0114210c6157a99da9f683f545037ad45ce50"
     }
   },
-  "updatedAt": "2026-12-23T00:36:08Z"
+  "updatedAt": "2026-12-23T11:41:01Z"
 }
