@@ -2,11 +2,11 @@
    Editorial desktop palette and unified mobile control room.
    Only presentation: existing catalog, offer, upload, export and storage logic remain unchanged. */
 :root {
-  --paper:#D1D3B7; --surface:#FFFFFF; --ink:#204D49;
+  --paper:#FFFFFF; --surface:#FFFFFF; --ink:#204D49;
   --green:#204D49; --green-deep:#204D49; --muted:#53675A;
   --soft:#E8EDE5; --softest:#F4F5F0; --line:#D8DDD4;
   --accent:#94348A; --signal:#94348A; --forest:#204D49;
-  --ivory:#D1D3B7; --sage:#C1CFA9; --charcoal:#1D2A22;
+  --ivory:#FFFFFF; --sage:#C1CFA9; --charcoal:#1D2A22;
   --apricot:#94348A; --apricot-hover:#802B72; --accent-text:#802B72;
   --danger:#AA413A; --selection-accent:#94348A;
 }
@@ -58,7 +58,7 @@ body.control-room .record-offer-pickers .offer-picker-option-index{color:#94348A
 /* The selection indicator follows the plum design accent; error states remain separate. */
 body.control-room .offer-picker-option::before{background:var(--selection-accent)}
 body.control-room .offer-picker-quote-add:not(.is-added):not(:disabled){background:var(--sage);border-color:var(--sage);color:var(--forest)}
-body.control-room .offer-picker-quote-add:not(.is-added):not(:disabled):is(:hover,:focus-visible){background:#D1D3B7;border-color:#D1D3B7;color:var(--forest)}
+body.control-room .offer-picker-quote-add:not(.is-added):not(:disabled):is(:hover,:focus-visible){background:#FFFFFF;border-color:#FFFFFF;color:var(--forest)}
 body.control-room .quote-toast{background:var(--forest);color:var(--ivory)}
 body.control-room .quote-toast button{color:var(--apricot)}
 body.control-room .quote-field input:focus,body.control-room .quote-field textarea:focus,body.control-room .quote-number input:focus{outline-color:#802B72}
@@ -109,7 +109,7 @@ body.control-room .app-header :where(button,a):focus-visible{outline-color:var(-
     color:var(--ivory)!important;-webkit-text-fill-color:var(--ivory)!important;-webkit-text-stroke:0!important;
     filter:url("#demetra-mobile-union-outline");font:inherit;line-height:1.07;letter-spacing:-.075em!important;
   }
-  #demetra-mobile-union-outline feFlood{flood-color:#D1D3B7}
+  #demetra-mobile-union-outline feFlood{flood-color:#FFFFFF}
   body.control-room .control-hero-mark{color:var(--sage);opacity:.09;width:420px;height:420px;right:-135px;top:-107px}
   body.control-room .control-principle{border-left:1px solid var(--sage);padding:3px 0 3px 14px;margin:0;max-width:100%}
   body.control-room .control-principle strong{color:var(--sage);font:500 10px/1.5 var(--mono);margin-bottom:9px}
@@ -580,7 +580,7 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room #my-quote-view #quote-download:hover:not(:disabled){background:var(--apricot-hover);border-color:var(--apricot-hover);color:#FFFFFF;}
   body.control-room #my-quote-view #quote-download:disabled{opacity:.55;cursor:default;}
   body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]{background:var(--sage);border:1px solid var(--sage);color:var(--forest);}
-  body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]:hover{background:#D1D3B7;border-color:#D1D3B7;color:var(--forest);}
+  body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]:hover{background:#FFFFFF;border-color:#FFFFFF;color:var(--forest);}
 }
 
 /* 08 — Floating Control / inset mobile navigation zone aligned to architectural grid. */
@@ -828,7 +828,7 @@ body.control-room .record-footer-mark .control-hero-mark{
     color:var(--forest)!important;
   }
   body.control-room .app-header #index-primary-nav #open-quick-recommendation:hover{
-    background:#D1D3B7!important;color:var(--forest)!important;border-color:#D1D3B7!important;
+    background:#FFFFFF!important;color:var(--forest)!important;border-color:#FFFFFF!important;
   }
 }
 
@@ -884,7 +884,7 @@ body.control-room #plant-dialog-content .record-offer-pickers .offer-picker-opti
 }
 
 /* Procurement follows the existing quote workspace and the compact header rail. */
-body.control-room #procurement-view .rfq-notice{padding:14px;border-left:3px solid #94348A;background:#D1D3B7;color:#204D49}
+body.control-room #procurement-view .rfq-notice{padding:14px;border-left:3px solid #94348A;background:#FFFFFF;color:#204D49}
 body.control-room #procurement-view .rfq-actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
 body.control-room #procurement-view .rfq-actions button{padding:12px 16px;border:1px solid #204D49;background:white;color:#204D49;font:600 13px var(--sans);cursor:pointer}
 body.control-room #procurement-view .rfq-actions button[data-rfq="export"]{background:#6D8068;color:white;border-color:#6D8068}
@@ -954,12 +954,12 @@ body.control-room #plant-dialog-content .record-offer-pickers .offer-picker-ledg
 
 /* 18 — Photo-sampled palette / 2026-12-24.
    112340.webp: pistachio #C1CFA9, plum #94348A, deep plum #802B72.
-   112346.webp: petrol #204D49, cream #D1D3B7.
+   112346.webp: petrol #204D49. Cream retired in favor of pure white.
    White mobile canvas retained. Pale plum is reserved for fine marks on petrol. */
 :root {
   --petrol:#204D49;
   --pistachio:#C1CFA9;
-  --cream:#D1D3B7;
+  --cream:#FFFFFF;
   --plum:#94348A;
   --plum-deep:#802B72;
   --plum-on-dark:#E9B5E2;
