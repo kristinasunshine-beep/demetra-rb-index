@@ -1,14 +1,14 @@
-/* DEMETRA RB INDEX / 03 — Forest & Apricot
+/* DEMETRA RB INDEX / 03 — Petrol, Pistachio & Plum
    Editorial desktop palette and unified mobile control room.
    Only presentation: existing catalog, offer, upload, export and storage logic remain unchanged. */
 :root {
-  --paper:#F7F5EE; --surface:#FFFFFF; --ink:#041D10;
-  --green:#041D10; --green-deep:#041D10; --muted:#53675A;
+  --paper:#D1D3B7; --surface:#FFFFFF; --ink:#204D49;
+  --green:#204D49; --green-deep:#204D49; --muted:#53675A;
   --soft:#E8EDE5; --softest:#F4F5F0; --line:#D8DDD4;
-  --accent:#FA9D69; --signal:#FA9D69; --forest:#041D10;
-  --ivory:#F7F5EE; --sage:#A8B7A3; --charcoal:#1D2A22;
-  --apricot:#FA9D69; --apricot-hover:#FFB184; --accent-text:#864321;
-  --danger:#AA413A; --selection-red:#FA593B;
+  --accent:#94348A; --signal:#94348A; --forest:#204D49;
+  --ivory:#D1D3B7; --sage:#C1CFA9; --charcoal:#1D2A22;
+  --apricot:#94348A; --apricot-hover:#802B72; --accent-text:#802B72;
+  --danger:#AA413A; --selection-accent:#94348A;
 }
 body.control-room,body.control-room[data-view="search"]{background:var(--ivory);color:var(--forest)}
 body.control-room .app-header,body.control-room[data-view="search"] .app-header{background:var(--forest);color:var(--ivory)}
@@ -43,27 +43,26 @@ body.control-room .offer-pricing .quote-add:not(.is-added){background:var(--apri
 body.control-room :is(.recommend-action,.quote-download):hover,body.control-room[data-view="search"] #search-go:hover,
 body.control-room .quote-empty button:hover,body.control-room .offer-pricing .quote-add:not(.is-added):hover{background:var(--apricot-hover);color:var(--forest)}
 body.control-room .quote-list-heading h2 span{color:var(--accent-text)}
-body.control-room .quote-empty{background:#FFFFFF;border:1px dashed #A8B7A3}
+body.control-room .quote-empty{background:#FFFFFF;border:1px dashed #C1CFA9}
 body.control-room .quote-empty>span{color:var(--accent-text)}
 body.control-room .recommend-table .recommend-delete{border-color:var(--accent-text);color:var(--accent-text)}
-body.control-room .recommend-table .recommend-delete:hover{background:#FFF0E5}
+body.control-room .recommend-table .recommend-delete:hover{background:#F3E7F1}
 body.control-room .recommend-plant-link:hover{color:var(--accent-text)}
 body.control-room .recommend-table th{background:#EDF1E9;color:var(--charcoal)}
 body.control-room .recommend-navigation button:not(:disabled),body.control-room #recommend-pagination button:not(:disabled){background:var(--forest);border-color:var(--forest);color:var(--ivory)}
 body.control-room .recommend-navigation button:not(:disabled):hover,body.control-room #recommend-pagination button:not(:disabled):hover{background:#294437;border-color:#294437;color:#fff}
-body.control-room .search-popup .suggestion:hover,body.control-room .search-popup .suggestion.selected{background:#FFF0E5}
-body.control-room[data-view="search"] .search-popup .suggestion:hover,body.control-room[data-view="search"] .search-popup .suggestion.selected{background:#FFF0E5}
-body.control-room .record-offer-pickers .offer-picker-chevron{border-right-color:#FA593B;border-bottom-color:#FA593B}
-body.control-room .record-offer-pickers .offer-picker-option-index{color:#FA593B}
-/* Preserve the deliberately requested red selection indicator in offer records;
-   light apricot is a design/action accent, not an error or selection state. */
-body.control-room .offer-picker-option::before{background:var(--selection-red)}
+body.control-room .search-popup .suggestion:hover,body.control-room .search-popup .suggestion.selected{background:#F3E7F1}
+body.control-room[data-view="search"] .search-popup .suggestion:hover,body.control-room[data-view="search"] .search-popup .suggestion.selected{background:#F3E7F1}
+body.control-room .record-offer-pickers .offer-picker-chevron{border-right-color:#94348A;border-bottom-color:#94348A}
+body.control-room .record-offer-pickers .offer-picker-option-index{color:#94348A}
+/* The selection indicator follows the plum design accent; error states remain separate. */
+body.control-room .offer-picker-option::before{background:var(--selection-accent)}
 body.control-room .offer-picker-quote-add:not(.is-added):not(:disabled){background:var(--sage);border-color:var(--sage);color:var(--forest)}
-body.control-room .offer-picker-quote-add:not(.is-added):not(:disabled):is(:hover,:focus-visible){background:#B9C6B5;border-color:#B9C6B5;color:var(--forest)}
+body.control-room .offer-picker-quote-add:not(.is-added):not(:disabled):is(:hover,:focus-visible){background:#D1D3B7;border-color:#D1D3B7;color:var(--forest)}
 body.control-room .quote-toast{background:var(--forest);color:var(--ivory)}
 body.control-room .quote-toast button{color:var(--apricot)}
-body.control-room .quote-field input:focus,body.control-room .quote-field textarea:focus,body.control-room .quote-number input:focus{outline-color:#B66539}
-body.control-room :where(button,a,input,select,textarea):focus-visible{outline-color:#B66539}
+body.control-room .quote-field input:focus,body.control-room .quote-field textarea:focus,body.control-room .quote-number input:focus{outline-color:#802B72}
+body.control-room :where(button,a,input,select,textarea):focus-visible{outline-color:#802B72}
 body.control-room .app-header :where(button,a):focus-visible{outline-color:var(--apricot)}
 /* Tablet: consistent outer edge on all three screens. */
 @media(max-width:1100px){
@@ -110,7 +109,7 @@ body.control-room .app-header :where(button,a):focus-visible{outline-color:var(-
     color:var(--ivory)!important;-webkit-text-fill-color:var(--ivory)!important;-webkit-text-stroke:0!important;
     filter:url("#demetra-mobile-union-outline");font:inherit;line-height:1.07;letter-spacing:-.075em!important;
   }
-  #demetra-mobile-union-outline feFlood{flood-color:#F7F5EE}
+  #demetra-mobile-union-outline feFlood{flood-color:#D1D3B7}
   body.control-room .control-hero-mark{color:var(--sage);opacity:.09;width:420px;height:420px;right:-135px;top:-107px}
   body.control-room .control-principle{border-left:1px solid var(--sage);padding:3px 0 3px 14px;margin:0;max-width:100%}
   body.control-room .control-principle strong{color:var(--sage);font:500 10px/1.5 var(--mono);margin-bottom:9px}
@@ -202,7 +201,7 @@ body.control-room .app-header :where(button,a):focus-visible{outline-color:var(-
    Deliberately scoped to the search home; the other two views stay unchanged. */
 body.control-room .home-mobile-menu-toggle{display:none}
 @media screen and (max-width:760px){
-  body.control-room[data-view="search"]{--home-cover-gutter:clamp(22px,8.1vw,40px);background:#041D10}
+  body.control-room[data-view="search"]{--home-cover-gutter:clamp(22px,8.1vw,40px);background:#204D49}
   body.control-room[data-view="search"] .app-header{border:0;background:transparent;overflow:visible;position:relative;z-index:25}
   body.control-room[data-view="search"] .header-inner{
     position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
@@ -260,7 +259,7 @@ body.control-room .home-mobile-menu-toggle{display:none}
   }
   body.control-room[data-view="search"] .control-hero-mark{
     top:-5px;right:-29%;width:112%;height:auto;aspect-ratio:1;
-    opacity:.11;color:#A8B7A3;
+    opacity:.11;color:#C1CFA9;
   }
   body.control-room[data-view="search"] .control-principle{
     padding:1px 0 2px 13px;border-left:1px solid #849887;max-width:295px;margin:0;
@@ -286,7 +285,7 @@ body.control-room .home-mobile-menu-toggle{display:none}
     grid-column:2;grid-row:1;min-width:0;height:62px;max-height:62px;
     font:500 clamp(16px,4.65vw,25px)/1.2 var(--sans);letter-spacing:-.5px;padding:0;
   }
-  body.control-room[data-view="search"] #plant-search::placeholder{color:#A8B7A3;letter-spacing:-.5px}
+  body.control-room[data-view="search"] #plant-search::placeholder{color:#C1CFA9;letter-spacing:-.5px}
   body.control-room[data-view="search"] #search-go{
     grid-column:3;grid-row:1;width:44px;min-width:44px;height:44px;margin:9px 0;
     background:var(--apricot);color:var(--forest);
@@ -328,12 +327,12 @@ body.control-room[data-view="search"] #search-popup .suggestions-list{
   background:#FFFFFF;
 }
 @media screen and (max-width:760px){
-  html{min-height:100%;background:#041D10;overscroll-behavior-y:none}
+  html{min-height:100%;background:#204D49;overscroll-behavior-y:none}
   body.control-room[data-view="search"]{
-    min-height:100vh;min-height:100dvh;background:#041D10;
+    min-height:100vh;min-height:100dvh;background:#204D49;
   }
   body.control-room[data-view="search"] .workspace{
-    background:#041D10;
+    background:#204D49;
   }
   body.control-room[data-view="search"] .control-search-shell{
     background:#0B291B;
@@ -348,7 +347,7 @@ body.control-room[data-view="search"] #search-popup .suggestions-list{
 /* Original botanical record watermark: retain its pre-redesign coral colour.
    The home hero mark and the editorial palette are intentionally unaffected. */
 body.control-room .record-footer-mark .control-hero-mark{
-  color:#FA593B;
+  color:#94348A;
   opacity:.075;
 }
 
@@ -360,9 +359,9 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room,body.control-room[data-view="search"]{
     --index-gutter:clamp(22px,8.1vw,40px);
     --home-cover-gutter:var(--index-gutter);--home-gutter:var(--index-gutter);
-    --paper:#fff;--surface:#fff;--ink:#041D10;--muted:#53675A;
-    --accent:#FA593B;--signal:#FA593B;--apricot:#FA593B;
-    --apricot-hover:#FF805F;--accent-text:#A83724;
+    --paper:#fff;--surface:#fff;--ink:#204D49;--muted:#53675A;
+    --accent:#94348A;--signal:#94348A;--apricot:#94348A;
+    --apricot-hover:#802B72;--accent-text:#802B72;
     --mobile-title-size:clamp(29px,9.3vw,64px);
     min-height:100vh;min-height:100dvh;background:#fff;color:var(--forest);
   }
@@ -380,7 +379,7 @@ body.control-room .record-footer-mark .control-hero-mark{
     width:30px;height:30px;border-color:#52695A;
   }
   body.control-room .brand-mark-control svg,body.control-room[data-view="search"] .brand-mark-control svg{
-    width:22px;height:22px;stroke:#FA593B;
+    width:22px;height:22px;stroke:#94348A;
   }
   body.control-room .brand-wordmark,body.control-room[data-view="search"] .brand-wordmark{
     font:750 13px/1.1 var(--sans);letter-spacing:-.25px;white-space:nowrap;
@@ -415,13 +414,13 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room[data-view="search"] .header-actions .control-nav-search,
   body.control-room[data-view="recommendation"] #open-quick-recommendation,
   body.control-room[data-view="quote"] #open-my-quote{
-    background:#FA593B!important;color:var(--forest)!important;border-color:#FA593B!important;
+    background:#94348A!important;color:var(--forest)!important;border-color:#94348A!important;
   }
-  body.control-room .header-actions :is(a,button)>.nav-num{color:#A83724}
+  body.control-room .header-actions :is(a,button)>.nav-num{color:#802B72}
   body.control-room[data-view="search"] .control-nav-search>.nav-num,
   body.control-room[data-view="recommendation"] #open-quick-recommendation>.nav-num,
   body.control-room[data-view="quote"] #open-my-quote>.nav-num{color:var(--forest)}
-  body.control-room .app-header :where(button,a):focus-visible{outline-color:#A83724}
+  body.control-room .app-header :where(button,a):focus-visible{outline-color:#802B72}
   body.control-room .workspace,body.control-room[data-view="search"] .workspace,
   body.control-room .recommend-view,body.control-room .my-quote-view{
     background:#fff;color:var(--forest);
@@ -435,7 +434,7 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room .index-eyebrow,body.control-room[data-view="search"] .index-eyebrow,
   body.control-room .recommend-eyebrow{color:#53675A;font:500 10px/1.5 var(--mono);letter-spacing:.6px;margin:0 0 23px}
   body.control-room .index-edition{color:#53675A}
-  body.control-room[data-view="search"] .index-dot{background:#FA593B}
+  body.control-room[data-view="search"] .index-dot{background:#94348A}
   /* Identical sizing and identical second-line contour algorithm on all screens. */
   body.control-room[data-view="search"] #search-heading,
   body.control-room .recommend-titlebar h1,
@@ -458,24 +457,24 @@ body.control-room .record-footer-mark .control-hero-mark{
     -webkit-text-stroke:0!important;filter:url("#demetra-mobile-union-outline")!important;
     font-kerning:none;font-variant-ligatures:none;text-shadow:none;
   }
-  #demetra-mobile-union-outline feFlood{flood-color:#041D10}
+  #demetra-mobile-union-outline feFlood{flood-color:#204D49}
   body.control-room[data-view="search"] #search-intro .control-hero-mark,
   body.control-room .record-footer-mark .control-hero-mark{
-    color:#FA593B;opacity:.075;
+    color:#94348A;opacity:.075;
   }
   body.control-room[data-view="search"] .control-principle{border-color:#52695A}
   body.control-room[data-view="search"] .control-principle p,
   body.control-room .recommend-lead{color:var(--forest)}
   body.control-room[data-view="search"] .control-principle b{color:var(--forest)}
   body.control-room[data-view="search"] .control-search-shell{
-    background:#fff;color:var(--forest);border:1px solid #041D10;
+    background:#fff;color:var(--forest);border:1px solid #204D49;
   }
   body.control-room[data-view="search"] .search-field,
   body.control-room[data-view="search"] .search-field:focus-within{background:#fff;border-bottom-color:#D8DDD4}
-  body.control-room[data-view="search"] .search-field:before{color:#A83724}
-  body.control-room[data-view="search"] #plant-search{color:var(--forest);caret-color:#A83724}
+  body.control-room[data-view="search"] .search-field:before{color:#802B72}
+  body.control-room[data-view="search"] #plant-search{color:var(--forest);caret-color:#802B72}
   body.control-room[data-view="search"] #plant-search::placeholder{color:#53675A}
-  body.control-room[data-view="search"] #search-go{background:#FA593B;color:var(--forest)}
+  body.control-room[data-view="search"] #search-go{background:#94348A;color:var(--forest)}
   body.control-room[data-view="search"] .clear-search{background:#fff;color:var(--forest)}
   body.control-room[data-view="search"] #search-help{color:#53675A}
   body.control-room[data-view="search"] #search-popup{background:#fff}
@@ -487,11 +486,11 @@ body.control-room .record-footer-mark .control-hero-mark{
   }
   body.control-room .recommend-upload h2{color:var(--forest)}
   body.control-room .recommend-upload p,body.control-room .recommend-upload small{color:#53675A}
-  body.control-room .recommend-upload-icon{color:#FA593B}
+  body.control-room .recommend-upload-icon{color:#94348A}
   body.control-room .recommend-upload .recommend-action{
     background:#fff;color:var(--forest);border:1px solid #52695A;
   }
-  body.control-room .recommend-upload .recommend-action:hover{background:#FFF0E5}
+  body.control-room .recommend-upload .recommend-action:hover{background:#F3E7F1}
   body.control-room .recommend-status{color:#53675A}
   body.control-room .recommend-status.is-error,body.control-room .recommend-cancel{color:#AA413A}
   body.control-room .recommend-panel,body.control-room .quote-letterhead,
@@ -500,7 +499,7 @@ body.control-room .record-footer-mark .control-hero-mark{
   }
   body.control-room .quote-list-heading h2,body.control-room .quote-total>strong,
   body.control-room .quote-empty h3{color:var(--forest)}
-  body.control-room .quote-list-heading h2 span,body.control-room .quote-clear{color:#A83724}
+  body.control-room .quote-list-heading h2 span,body.control-room .quote-clear{color:#802B72}
   body.control-room .quote-list-heading>p,body.control-room .quote-empty p,
   body.control-room .quote-summary-status,body.control-room .quote-summary p,
   body.control-room .quote-summary .quote-storage,body.control-room .quote-total>span,
@@ -511,11 +510,11 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room :is(.quote-download,.quote-empty button):hover,
   body.control-room #recommend-download:hover{background:#294437;color:#fff}
   body.control-room .quote-download:disabled,body.control-room #recommend-download:disabled{opacity:.55;cursor:default}
-  body.control-room .quote-empty>span{color:#FA593B}
+  body.control-room .quote-empty>span{color:#94348A}
   body.control-room .quote-undo{background:#F1F4EF;color:var(--forest)}
   body.control-room .my-quote-view:not([hidden])::after{
     content:"";display:block;margin:22px auto 0;width:min(190px,70%);aspect-ratio:1;pointer-events:none;
-    background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23FA593B' stroke-width='1.6'%3E%3Ccircle cx='16' cy='12' r='8.5'/%3E%3Cpath d='M16 8v17m0-9c6-8 10-4 5 0-3 3-5 3-5 3m0-2c-5-8-10-4-5 0 3 3 5 3 5 3M8 26h16'/%3E%3C/svg%3E");
+    background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%2394348A' stroke-width='1.6'%3E%3Ccircle cx='16' cy='12' r='8.5'/%3E%3Cpath d='M16 8v17m0-9c6-8 10-4 5 0-3 3-5 3-5 3m0-2c-5-8-10-4-5 0 3 3 5 3 5 3M8 26h16'/%3E%3C/svg%3E");
     opacity:.075;
   }
   body.control-room .detail-dialog{background:#fff;color:var(--forest)}
@@ -533,9 +532,9 @@ body.control-room .record-footer-mark .control-hero-mark{
     --grid-inset:12px;
     --grid-weight:5px;
     --grid-cross-size:21px;
-    --grid-rule:rgba(250,89,59,.075);
-    --grid-axis:rgba(250,89,59,.12);
-    --grid-cross:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21'%3E%3Cpath d='M2 10.5h17M10.5 2v17' fill='none' stroke='%23FA593B' stroke-opacity='.55' stroke-width='4'/%3E%3C/svg%3E");
+    --grid-rule:rgba(148,52,138,.075);
+    --grid-axis:rgba(148,52,138,.12);
+    --grid-cross:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21'%3E%3Cpath d='M2 10.5h17M10.5 2v17' fill='none' stroke='%2394348A' stroke-opacity='.55' stroke-width='4'/%3E%3C/svg%3E");
   }
   body.control-room[data-view="search"] #main.workspace,
   body.control-room[data-view="recommendation"] #quick-recommendation-view,
@@ -572,7 +571,7 @@ body.control-room .record-footer-mark .control-hero-mark{
 
 /* 06 — Bold search frame, mobile only. */
 @media screen and (max-width:760px){
-  body.control-room[data-view="search"] #main .control-search-shell{box-sizing:border-box;border:6px solid #041D10;}
+  body.control-room[data-view="search"] #main .control-search-shell{box-sizing:border-box;border:6px solid #204D49;}
 }
 
 /* 07 — Quote action colours: existing coral and sage identity tokens. */
@@ -581,24 +580,24 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room #my-quote-view #quote-download:hover:not(:disabled){background:var(--apricot-hover);border-color:var(--apricot-hover);color:#FFFFFF;}
   body.control-room #my-quote-view #quote-download:disabled{opacity:.55;cursor:default;}
   body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]{background:var(--sage);border:1px solid var(--sage);color:var(--forest);}
-  body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]:hover{background:#B9C6B5;border-color:#B9C6B5;color:var(--forest);}
+  body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]:hover{background:#D1D3B7;border-color:#D1D3B7;color:var(--forest);}
 }
 
 /* 08 — Floating Control / inset mobile navigation zone aligned to architectural grid. */
 @media screen and (max-width:760px){
   body.control-room .app-header,body.control-room[data-view="search"] .app-header{
-    box-sizing:border-box;width:auto;margin:max(12px,env(safe-area-inset-top)) 12px 0;background:#041D10;color:#fff;border:0;border-radius:0;box-shadow:none;
+    box-sizing:border-box;width:auto;margin:max(12px,env(safe-area-inset-top)) 12px 0;background:#204D49;color:#fff;border:0;border-radius:0;box-shadow:none;
   }
   body.control-room .header-inner,body.control-room[data-view="search"] .header-inner{
     padding:14px max(10px,calc(var(--index-gutter) - 12px));column-gap:8px;
   }
   body.control-room .brand,body.control-room[data-view="search"] .brand{color:#fff}
-  body.control-room .brand-wordmark small,body.control-room[data-view="search"] .brand-wordmark small{color:#A8B7A3}
+  body.control-room .brand-wordmark small,body.control-room[data-view="search"] .brand-wordmark small{color:#C1CFA9}
   body.control-room .brand-mark-control,body.control-room[data-view="search"] .brand-mark-control{border-color:#52695A}
   body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"],[data-view="procurement"]) .home-mobile-menu-toggle{
     display:flex;align-items:center;justify-content:center;gap:6px;
     width:auto;min-width:76px;height:44px;padding:0 9px;margin:0;
-    background:#A8B7A3;color:#041D10;border:0;border-radius:0;
+    background:#C1CFA9;color:#204D49;border:0;border-radius:0;
   }
   body.control-room .home-mobile-menu-toggle::after{content:"MENI";font:750 10px/1 var(--mono);letter-spacing:.3px}
   body.control-room .home-mobile-menu-toggle svg,body.control-room[data-view="search"] .home-mobile-menu-toggle svg{width:19px;height:19px;flex:none}
@@ -609,16 +608,16 @@ body.control-room .record-footer-mark .control-hero-mark{
     background:#0B291B!important;color:#fff!important;border:1px solid #52695A!important;
   }
   body.control-room .app-header #index-primary-nav :is(a,button):hover{background:#294437!important;color:#fff!important}
-  body.control-room .app-header #index-primary-nav :is(a,button)>.nav-num{color:#FA593B}
+  body.control-room .app-header #index-primary-nav :is(a,button)>.nav-num{color:#94348A}
   body.control-room[data-view="search"] .app-header #index-primary-nav .control-nav-search,
   body.control-room[data-view="recommendation"] .app-header #index-primary-nav #open-quick-recommendation,
   body.control-room[data-view="quote"] .app-header #index-primary-nav #open-my-quote{
-    background:#FA593B!important;color:#041D10!important;border-color:#FA593B!important;
+    background:#94348A!important;color:#204D49!important;border-color:#94348A!important;
   }
   body.control-room[data-view="search"] .app-header #index-primary-nav .control-nav-search>.nav-num,
   body.control-room[data-view="recommendation"] .app-header #index-primary-nav #open-quick-recommendation>.nav-num,
-  body.control-room[data-view="quote"] .app-header #index-primary-nav #open-my-quote>.nav-num{color:#041D10}
-  body.control-room .app-header :where(button,a):focus-visible{outline:2px solid #A8B7A3;outline-offset:3px}
+  body.control-room[data-view="quote"] .app-header #index-primary-nav #open-my-quote>.nav-num{color:#204D49}
+  body.control-room .app-header :where(button,a):focus-visible{outline:2px solid #C1CFA9;outline-offset:3px}
 }
 @media screen and (max-width:359px){
   body.control-room .header-inner,body.control-room[data-view="search"] .header-inner{padding-inline:8px;column-gap:5px}
@@ -629,8 +628,8 @@ body.control-room .record-footer-mark .control-hero-mark{
 /* 09 — Desktop coral / stronger accent from the original Index identity. */
 @media screen and (min-width:761px){
   :root{
-    --accent:#FA593B;--signal:#FA593B;
-    --apricot:#FA593B;--apricot-hover:#FF795D;--accent-text:#A83724;
+    --accent:#94348A;--signal:#94348A;
+    --apricot:#94348A;--apricot-hover:#802B72;--accent-text:#802B72;
   }
 }
 
@@ -659,7 +658,7 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room[data-view="search"] #search-intro .control-hero-mark{
     left:0;right:auto;top:0;bottom:0;
     width:min(100%,340px);height:100%;max-width:100%;aspect-ratio:auto;
-    color:#FA593B;opacity:.075;
+    color:#94348A;opacity:.075;
   }
   body.control-room[data-view="search"] #search-intro .control-hero-mark svg{
     display:block;width:100%;height:100%;
@@ -714,7 +713,7 @@ body.control-room .record-footer-mark .control-hero-mark{
     display:grid!important;position:fixed;inset:auto var(--dock-inset) var(--dock-bottom) var(--dock-inset);
     width:auto;min-width:0;max-width:none;grid-template-columns:repeat(3,minmax(0,1fr));
     grid-auto-flow:row;grid-auto-rows:var(--dock-height);gap:0;margin:0;padding:0;
-    background:#041D10;border:0;border-radius:0;box-shadow:none;z-index:40;
+    background:#204D49;border:0;border-radius:0;box-shadow:none;z-index:40;
     align-items:stretch;justify-items:stretch;box-sizing:border-box;
   }
   body.control-room.has-home-menu .app-header #index-primary-nav > :is(a,button){
@@ -723,7 +722,7 @@ body.control-room .record-footer-mark .control-hero-mark{
     height:var(--dock-height)!important;min-height:var(--dock-height)!important;max-height:var(--dock-height)!important;
     gap:5px;margin:0!important;padding:6px 2px!important;
     font:600 clamp(10px,2.9vw,12px)/1.2 var(--sans)!important;text-align:center;white-space:nowrap!important;
-    background:#041D10!important;color:#fff!important;border:0!important;
+    background:#204D49!important;color:#fff!important;border:0!important;
   }
   body.control-room.has-home-menu .app-header #index-primary-nav > :is(a,button)>.nav-num{
     display:none!important;
@@ -743,14 +742,14 @@ body.control-room .record-footer-mark .control-hero-mark{
     --dock-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7'%3E%3Cpath d='M8 5H4v17h16V5h-4M8 3h8v4H8zM8 12h8M8 16h8'/%3E%3C/svg%3E");
   }
   body.control-room.has-home-menu .app-header #index-primary-nav #open-quick-recommendation{
-    background:#A8B7A3!important;color:#041D10!important;
+    background:#C1CFA9!important;color:#204D49!important;
   }
   body.control-room.has-home-menu[data-view="search"] .app-header #index-primary-nav .control-nav-search,
   body.control-room.has-home-menu[data-view="quote"] .app-header #index-primary-nav #open-my-quote{
-    background:#FA593B!important;color:#041D10!important;
+    background:#94348A!important;color:#204D49!important;
   }
   body.control-room.has-home-menu[data-view="recommendation"] .app-header #index-primary-nav #open-quick-recommendation{
-    box-shadow:inset 0 4px 0 #FA593B;
+    box-shadow:inset 0 4px 0 #94348A;
   }
   body.control-room.has-home-menu .app-header #index-primary-nav #my-quote-count{
     position:absolute;top:5px;right:6px;max-width:none;margin:0;padding:0;
@@ -764,7 +763,7 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room[data-view="search"] #search-intro .control-hero-mark{
     left:auto;right:0;top:0;bottom:0;
     width:min(82%,340px);height:100%;max-width:100%;
-    color:#FA593B;opacity:.075;
+    color:#94348A;opacity:.075;
   }
 }
 
@@ -807,7 +806,7 @@ body.control-room .record-footer-mark .control-hero-mark{
   body.control-room .app-header .brand,body.control-room[data-view="search"] .app-header .brand{
     box-sizing:border-box;width:100%;max-width:none;min-width:0;
     padding:14px max(10px,calc(var(--index-gutter) - 12px));
-    min-height:72px;background:#041D10;color:#fff;justify-self:stretch;
+    min-height:72px;background:#204D49;color:#fff;justify-self:stretch;
   }
   body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"],[data-view="procurement"]) .app-header #index-primary-nav{
     display:grid!important;position:static;inset:auto;
@@ -829,7 +828,7 @@ body.control-room .record-footer-mark .control-hero-mark{
     color:var(--forest)!important;
   }
   body.control-room .app-header #index-primary-nav #open-quick-recommendation:hover{
-    background:#B9C6B5!important;color:var(--forest)!important;border-color:#B9C6B5!important;
+    background:#D1D3B7!important;color:var(--forest)!important;border-color:#D1D3B7!important;
   }
 }
 
@@ -847,7 +846,7 @@ body.control-room .record-footer-mark .control-hero-mark{
 
 /* 17 — Restore original coral and strengthen supplier dropdown chevrons. */
 body.control-room .record-offer-pickers .offer-picker-chevron{
-  border-right:5px solid #FA593B;border-bottom:5px solid #FA593B;
+  border-right:5px solid #94348A;border-bottom:5px solid #94348A;
 }
 @media screen and (max-width:760px){
   body.control-room .record-offer-pickers .offer-picker-chevron{
@@ -869,7 +868,7 @@ body.control-room #plant-dialog-content .record-offer-pickers button.offer-picke
 
 /* Offer ordinal — a clear editorial marker, not an additional badge. */
 body.control-room #plant-dialog-content .record-offer-pickers .offer-picker-option-index{
-  color:#FA593B;
+  color:#94348A;
   font:750 16px/1 var(--mono);
   font-variant-numeric:tabular-nums;
   letter-spacing:-.5px;
@@ -885,23 +884,23 @@ body.control-room #plant-dialog-content .record-offer-pickers .offer-picker-opti
 }
 
 /* Procurement follows the existing quote workspace and the compact header rail. */
-body.control-room #procurement-view .rfq-notice{padding:14px;border-left:3px solid #FA593B;background:#F7F5EE;color:#041D10}
+body.control-room #procurement-view .rfq-notice{padding:14px;border-left:3px solid #94348A;background:#D1D3B7;color:#204D49}
 body.control-room #procurement-view .rfq-actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
-body.control-room #procurement-view .rfq-actions button{padding:12px 16px;border:1px solid #041D10;background:white;color:#041D10;font:600 13px var(--sans);cursor:pointer}
+body.control-room #procurement-view .rfq-actions button{padding:12px 16px;border:1px solid #204D49;background:white;color:#204D49;font:600 13px var(--sans);cursor:pointer}
 body.control-room #procurement-view .rfq-actions button[data-rfq="export"]{background:#6D8068;color:white;border-color:#6D8068}
 body.control-room #procurement-view .rfq-table-wrap{overflow-x:auto}
-body.control-room #procurement-view .rfq-table{border-collapse:collapse;width:100%;background:white;color:#041D10}
+body.control-room #procurement-view .rfq-table{border-collapse:collapse;width:100%;background:white;color:#204D49}
 body.control-room #procurement-view .rfq-table :is(th,td){padding:10px;border-bottom:1px solid #D8DDD4;text-align:left}
 body.control-room #procurement-view .rfq-table small{display:block;margin-top:5px}
 body.control-room #procurement-view .rfq-table input{width:70px}
-body.control-room #procurement-view .rfq-suppliers{margin:24px 0;border:1px solid #041D10;padding:14px;background:white;color:#041D10}
+body.control-room #procurement-view .rfq-suppliers{margin:24px 0;border:1px solid #204D49;padding:14px;background:white;color:#204D49}
 body.control-room #procurement-view .rfq-suppliers summary{cursor:pointer;font-weight:700}
 body.control-room #procurement-view .rfq-supplier{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid #D8DDD4}
-body.control-room #procurement-view .rfq-supplier input[type=email]{max-width:100%;padding:8px;border:1px solid #A8B7A3}
-body.control-room #procurement-view .rfq-history{padding:14px;border-bottom:1px solid #A8B7A3}
+body.control-room #procurement-view .rfq-supplier input[type=email]{max-width:100%;padding:8px;border:1px solid #C1CFA9}
+body.control-room #procurement-view .rfq-history{padding:14px;border-bottom:1px solid #C1CFA9}
 body.control-room #procurement-view #rfq-send:disabled{opacity:.55;cursor:not-allowed}
-body.control-room #index-primary-nav #open-procurement[aria-expanded="true"]{background:#FA593B!important;color:#041D10!important}
-body.control-room #plant-dialog-content .offer-picker-procurement-add{background:#fff;border:1px solid #6D8068;color:#041D10;padding:7px 10px;font:650 12px var(--sans);cursor:pointer}
+body.control-room #index-primary-nav #open-procurement[aria-expanded="true"]{background:#94348A!important;color:#204D49!important}
+body.control-room #plant-dialog-content .offer-picker-procurement-add{background:#fff;border:1px solid #6D8068;color:#204D49;padding:7px 10px;font:650 12px var(--sans);cursor:pointer}
 @media(max-width:760px){
  body.control-room.has-home-menu:is([data-view="search"],[data-view="recommendation"],[data-view="quote"],[data-view="procurement"]) .app-header #index-primary-nav{grid-template-columns:repeat(4,minmax(0,1fr))}
  body.control-room.has-home-menu .app-header #index-primary-nav > :is(a,button){white-space:normal!important;font-size:10px!important;text-align:center}
@@ -950,4 +949,83 @@ body.control-room #plant-dialog-content .record-offer-pickers .offer-picker-ledg
     max-height:44px;
     justify-self:stretch;
   }
+}
+
+
+/* 18 — Photo-sampled palette / 2026-12-24.
+   112340.webp: pistachio #C1CFA9, plum #94348A, deep plum #802B72.
+   112346.webp: petrol #204D49, cream #D1D3B7.
+   White mobile canvas retained. Pale plum is reserved for fine marks on petrol. */
+:root {
+  --petrol:#204D49;
+  --pistachio:#C1CFA9;
+  --cream:#D1D3B7;
+  --plum:#94348A;
+  --plum-deep:#802B72;
+  --plum-on-dark:#E9B5E2;
+}
+/* Plum fills need white foregrounds, not the previous dark coral foreground. */
+body.control-room .header-actions :is(a,button).is-current,
+body.control-room .header-actions :is(a,button)[aria-expanded="true"],
+body.control-room .control-nav-search.is-current,
+body.control-room #index-primary-nav #open-procurement[aria-expanded="true"]{color:#fff!important}
+body.control-room .header-actions :is(a,button).is-current>.nav-num,
+body.control-room .header-actions :is(a,button)[aria-expanded="true"]>.nav-num{color:#fff}
+body.control-room .header-actions :is(a,button):not(.is-current):not([aria-expanded="true"])>.nav-num{color:var(--plum-on-dark)}
+body.control-room .brand-mark-control svg{stroke:var(--plum-on-dark)}
+body.control-room .app-header :where(button,a):focus-visible{outline-color:var(--plum-on-dark)}
+body.control-room :is(.recommend-action,.quote-download),
+body.control-room[data-view="search"] #search-go,
+body.control-room .quote-empty button,
+body.control-room .offer-pricing .quote-add:not(.is-added){color:#fff}
+body.control-room :is(.recommend-action,.quote-download):hover,
+body.control-room[data-view="search"] #search-go:hover,
+body.control-room .quote-empty button:hover,
+body.control-room .offer-pricing .quote-add:not(.is-added):hover{color:#fff}
+body.control-room .search-popup .suggestion:hover,
+body.control-room .search-popup .suggestion.selected{background:#F3E7F1}
+body.control-room .rail-divider{background:var(--pistachio)}
+body.control-room .rail-explain,body.control-room .rail-bottom{border-color:var(--pistachio)}
+body.control-room .brand-mark-control{border-color:var(--pistachio)}
+body.control-room .header-actions :is(a,button):hover{background:#2F615B!important}
+body.control-room .header-actions :is(a,button).is-current:hover,
+body.control-room .header-actions :is(a,button)[aria-expanded="true"]:hover{background:var(--plum-deep)!important}
+@media screen and (min-width:761px){
+  body.control-room[data-view="search"] .search-brow,
+  body.control-room[data-view="search"] .search-field{border-bottom-color:var(--pistachio)}
+  body.control-room[data-view="search"] .search-brow .search-field-caption b,
+  body.control-room[data-view="search"] .search-field:before,
+  body.control-room[data-view="search"] #plant-search{caret-color:var(--plum-on-dark)}
+  body.control-room[data-view="search"] .search-brow .search-field-caption b,
+  body.control-room[data-view="search"] .search-field:before{color:var(--plum-on-dark)}
+  body.control-room[data-view="search"] #search-help:before,
+  body.control-room .rail-bottom .online:before{background:var(--plum-on-dark)}
+  body.control-room[data-view="search"] #plant-search::placeholder,
+  body.control-room[data-view="search"] .search-brow>span:last-child,
+  body.control-room[data-view="search"] #search-help,
+  body.control-room[data-view="search"] .keyboard-tip{color:var(--pistachio)}
+  body.control-room .control-hero-mark{color:var(--plum);opacity:.075}
+  body.control-room .app-header #index-primary-nav #open-quick-recommendation,
+  body.control-room .app-header #index-primary-nav #open-quick-recommendation:hover{color:var(--petrol)!important}
+}
+@media screen and (max-width:760px){
+  body.control-room[data-view="search"] .brand-mark-control svg,
+  body.control-room .brand-mark-control svg{stroke:var(--plum-on-dark)}
+  body.control-room.has-home-menu[data-view="search"] .app-header #index-primary-nav .control-nav-search,
+  body.control-room.has-home-menu[data-view="quote"] .app-header #index-primary-nav #open-my-quote,
+  body.control-room #index-primary-nav #open-procurement[aria-expanded="true"]{color:#fff!important}
+  body.control-room[data-view="search"] #search-go,
+  body.control-room[data-view="search"] #search-go:hover{color:#fff}
+  body.control-room[data-view="search"] #search-intro .control-hero-mark,
+  body.control-room .record-footer-mark .control-hero-mark{color:var(--plum);opacity:.075}
+  body.control-room .recommend-upload .recommend-action{color:var(--petrol)}
+  body.control-room .recommend-upload .recommend-action:hover{color:var(--petrol)}
+  body.control-room #my-quote-view .quote-empty button[data-quote-action="find-plant"]{color:var(--petrol)}
+}
+
+@media screen and (min-width:761px){
+  body.control-room[data-view="search"] .index-eyebrow,
+  body.control-room[data-view="search"] .index-edition,
+  body.control-room[data-view="search"] .control-principle strong,
+  body.control-room[data-view="search"] .control-home-footer{color:var(--petrol)}
 }
