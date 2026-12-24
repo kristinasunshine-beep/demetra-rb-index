@@ -1,22 +1,23 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 893,
+  "requests": 1040,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 165,
-      "succeeded": 163,
+      "requests": 290,
+      "succeeded": 289,
       "retries": 0,
       "httpErrors": {
         "404": 1
       },
-      "stopped": true,
+      "stopped": false,
       "lastFailure": {
-        "source": "https://portal.volentis.com/en/offers/1?SearchText=Ceanothus+%C3%97+delileanus+%27Gloire+De+Versailles%27",
-        "reason": "download_failed",
-        "detail": "<urlopen error [Errno 101] Network is unreachable>"
+        "source": "https://portal.volentis.com/robots.txt",
+        "reason": "http_error",
+        "detail": "Source returned HTTP 404.",
+        "httpStatus": 404
       }
     },
     "www.willaert.be": {
@@ -49,16 +50,11 @@
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 1,
-      "succeeded": 0,
+      "requests": 25,
+      "succeeded": 25,
       "retries": 0,
       "httpErrors": {},
-      "stopped": true,
-      "lastFailure": {
-        "source": "https://webshop.vannuccipiante.it/product/bignoniaceae-capensis-tecoma-capensis/",
-        "reason": "download_failed",
-        "detail": "Remote end closed connection without response"
-      }
+      "stopped": false
     },
     "www.vdberk.com": {
       "requests": 2,
@@ -82,8 +78,8 @@
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 44,
-      "succeeded": 44,
+      "requests": 42,
+      "succeeded": 42,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -105,7 +101,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-23T19:19:43Z",
+    "checkedAt": "2026-12-24T00:40:33Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
@@ -1206,5 +1202,5 @@
   },
   "nonPhotoDataUnchanged": true,
   "newlyVerified": 0,
-  "refreshCandidates": 1
+  "refreshCandidates": 0
 }
