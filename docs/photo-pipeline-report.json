@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1011,
+  "requests": 1040,
   "workers": 8,
   "events": [],
   "sourceHealth": {
@@ -21,17 +21,12 @@
       }
     },
     "www.willaert.be": {
-      "requests": 284,
-      "succeeded": 283,
+      "requests": 289,
+      "succeeded": 289,
       "retries": 0,
       "httpErrors": {},
-      "stopped": true,
-      "requestIntervalSeconds": 1.0,
-      "lastFailure": {
-        "source": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Carex+albula+%27Amazon+Mist%27",
-        "reason": "download_failed",
-        "detail": "<urlopen error timed out>"
-      }
+      "stopped": false,
+      "requestIntervalSeconds": 1.0
     },
     "catalogue.vannuccipiante.it": {
       "requests": 17,
@@ -55,15 +50,15 @@
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 1,
-      "succeeded": 0,
+      "requests": 25,
+      "succeeded": 24,
       "retries": 0,
       "httpErrors": {},
-      "stopped": true,
+      "stopped": false,
       "lastFailure": {
-        "source": "https://webshop.vannuccipiante.it/product/bignoniaceae-capensis-tecoma-capensis/",
-        "reason": "download_failed",
-        "detail": "Remote end closed connection without response"
+        "source": "https://webshop.vannuccipiante.it/product/schinus-terebinthifolius/",
+        "reason": "timeout",
+        "detail": "Source exceeded its time limit."
       }
     },
     "www.vdberk.com": {
@@ -111,7 +106,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-25T00:33:04Z",
+    "checkedAt": "2026-12-25T11:49:04Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
