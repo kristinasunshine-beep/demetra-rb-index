@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1040,
+  "requests": 1017,
   "workers": 8,
   "events": [],
   "sourceHealth": {
@@ -50,27 +50,20 @@
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 25,
-      "succeeded": 24,
+      "requests": 2,
+      "succeeded": 0,
       "retries": 0,
       "httpErrors": {},
-      "stopped": false,
+      "stopped": true,
       "lastFailure": {
-        "source": "https://webshop.vannuccipiante.it/product/schinus-terebinthifolius/",
-        "reason": "timeout",
-        "detail": "Source exceeded its time limit."
+        "source": "https://webshop.vannuccipiante.it/product/callistemon-captain-cook-c-viminalis-captain-cook/",
+        "reason": "download_failed",
+        "detail": "The read operation timed out"
       }
     },
     "www.vdberk.com": {
       "requests": 2,
       "succeeded": 2,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "smitsbv.nl": {
-      "requests": 6,
-      "succeeded": 6,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -82,16 +75,16 @@
       "httpErrors": {},
       "stopped": false
     },
-    "innocentiemangonipiante.it": {
-      "requests": 42,
-      "succeeded": 42,
+    "smitsbv.nl": {
+      "requests": 6,
+      "succeeded": 6,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
-    "www.lve-baumschule.de": {
-      "requests": 2,
-      "succeeded": 2,
+    "innocentiemangonipiante.it": {
+      "requests": 42,
+      "succeeded": 42,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -102,11 +95,18 @@
       "retries": 0,
       "httpErrors": {},
       "stopped": false
+    },
+    "www.lve-baumschule.de": {
+      "requests": 2,
+      "succeeded": 2,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
     }
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-25T11:49:04Z",
+    "checkedAt": "2026-12-25T19:00:44Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
