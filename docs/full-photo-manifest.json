@@ -13470,7 +13470,7 @@
       "latinName": "Elaeagnus × ebbingei 'Compacta'",
       "image": "assets/biljke/reference-15f60aaf2b78931ae7011f0f.jpg",
       "sha256": "15f60aaf2b78931ae7011f0f022f3ceb461bd3f2fba81d2befd5766cc2fbe1a9",
-      "checkedAt": "2026-11-26T11:53:57Z",
+      "checkedAt": "2026-12-26T23:55:53Z",
       "matchLevel": "exact"
     },
     "plant-693268f379d0a2": {
@@ -13498,7 +13498,7 @@
       "latinName": "Melia azedarach",
       "image": "assets/biljke/reference-e172595a460d1b15f4dc1253.jpg",
       "sha256": "e172595a460d1b15f4dc1253586f77a465b6c6fa823469365b335a91b3a50ebe",
-      "checkedAt": "2026-11-26T11:54:05Z",
+      "checkedAt": "2026-12-26T23:55:50Z",
       "matchLevel": "exact"
     },
     "plant-de8dcd10d93c7c": {
@@ -13533,7 +13533,7 @@
       "latinName": "Musa basjoo",
       "image": "assets/biljke/reference-884602ab4f03633b061da3af.jpg",
       "sha256": "884602ab4f03633b061da3af8fd3319e0bc091c6aedf649529b1c229218f6c5a",
-      "checkedAt": "2026-11-26T11:54:09Z",
+      "checkedAt": "2026-12-26T23:55:49Z",
       "matchLevel": "exact"
     },
     "plant-794ad992482e36": {
@@ -13568,7 +13568,7 @@
       "latinName": "Myrsine africana",
       "image": "assets/biljke/reference-5932be447d6a2128e2edd7aa.jpg",
       "sha256": "5932be447d6a2128e2edd7aa6d1420e23fd8503c08d6701098aafce104128f78",
-      "checkedAt": "2026-11-26T11:54:09Z",
+      "checkedAt": "2026-12-26T23:55:54Z",
       "matchLevel": "exact"
     },
     "plant-85416cc49339d6": {
@@ -13596,13 +13596,13 @@
       "latinName": "Lonicera caprifolium",
       "image": "assets/biljke/reference-b3ece01f0a8421033cc499b0.jpg",
       "sha256": "b3ece01f0a8421033cc499b00ce77d0431896b5a0cfc893638561a54b102f571",
-      "checkedAt": "2026-11-26T11:54:11Z",
+      "checkedAt": "2026-12-26T23:56:08Z",
       "matchLevel": "exact"
     },
     "plant-25c0e4a32dea73": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642087686.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/myrtus-communis-tarentina.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/myrtus-communis-tarentina/",
       "matchedName": "Myrtus communis 'Tarentina'",
       "identityEvidence": {
@@ -13616,9 +13616,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "myrtus communis tarentina",
       "latinName": "Myrtus communis 'Tarentina'",
-      "image": "assets/biljke/reference-1a75b81bd3131e31a8021780.jpg",
-      "sha256": "1a75b81bd3131e31a802178071cdd0d7b1b1e9dec1194e66e0eca0620581a08d",
-      "checkedAt": "2026-11-26T11:54:13Z",
+      "image": "assets/biljke/reference-3e52856aca734f1df67d9bd7.jpg",
+      "sha256": "3e52856aca734f1df67d9bd7d3fdc83f03ba73461067171c734d6edb6b99c1db",
+      "checkedAt": "2026-12-26T23:55:55Z",
       "matchLevel": "exact"
     },
     "plant-df83d29e4f6903": {
@@ -13646,7 +13646,7 @@
       "latinName": "Nerium oleander",
       "image": "assets/biljke/reference-d1176b8e46664c19f2d71116.jpg",
       "sha256": "d1176b8e46664c19f2d711163a17404aa3d5d2789fa74b94c5eb12fbdd600345",
-      "checkedAt": "2026-11-26T11:54:13Z",
+      "checkedAt": "2026-12-26T23:56:04Z",
       "matchLevel": "exact"
     },
     "plant-77fe2392896f02": {
@@ -13674,7 +13674,7 @@
       "latinName": "Phillyrea angustifolia",
       "image": "assets/biljke/reference-6004b8ac68582311d02a0e60.jpg",
       "sha256": "6004b8ac68582311d02a0e6089df5b3cfd0dbe6eadbae084fc5356f13fe35e52",
-      "checkedAt": "2026-11-26T11:54:17Z",
+      "checkedAt": "2026-12-26T23:56:06Z",
       "matchLevel": "exact"
     },
     "plant-7e0e101b1c60b5": {
@@ -13700,9 +13700,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "olea europaea",
       "latinName": "Olea europaea",
-      "image": "assets/biljke/reference-123dbb1a99cc601065169920.jpg",
-      "sha256": "123dbb1a99cc601065169920297b3f6fd09b253283c89b9093d63b0a21872b32",
-      "checkedAt": "2026-11-26T11:54:21Z",
+      "image": "assets/biljke/reference-285242849a6c36b9fb2ed790.jpg",
+      "sha256": "285242849a6c36b9fb2ed79050209b39a6eb847797672121f4df9b53e4c1adc6",
+      "checkedAt": "2026-12-26T23:56:14Z",
       "matchLevel": "exact"
     },
     "plant-26ecdce6d09310": {
@@ -13737,7 +13737,7 @@
       "latinName": "Pistacia lentiscus",
       "image": "assets/biljke/reference-b131ff69fc2f44159da35fbf.jpg",
       "sha256": "b131ff69fc2f44159da35fbf8748ec11c94e868d0ea57686f935a59ba371c389",
-      "checkedAt": "2026-11-26T11:54:25Z",
+      "checkedAt": "2026-12-26T23:56:02Z",
       "matchLevel": "exact"
     },
     "plant-d6e2fefc2d2b78": {
@@ -13765,7 +13765,7 @@
       "latinName": "Phoenix canariensis",
       "image": "assets/biljke/reference-f86705ee896769d0f48ce26f.jpg",
       "sha256": "f86705ee896769d0f48ce26f69009aad02567128ed75341243a8dd4f344262b3",
-      "checkedAt": "2026-11-26T11:54:28Z",
+      "checkedAt": "2026-12-26T23:56:19Z",
       "matchLevel": "exact"
     },
     "plant-6450a16e18fa4b": {
@@ -13800,7 +13800,7 @@
       "latinName": "Schinus molle",
       "image": "assets/biljke/reference-fb8403c918f36bf65ede6b44.jpg",
       "sha256": "fb8403c918f36bf65ede6b4410eb1d29a31f3271e254aa2fe3c5a767badc2d86",
-      "checkedAt": "2026-11-26T11:54:31Z",
+      "checkedAt": "2026-12-26T23:56:15Z",
       "matchLevel": "exact"
     },
     "plant-0b0b33e219f29e": {
@@ -13835,7 +13835,7 @@
       "latinName": "Solanum jasminoides",
       "image": "assets/biljke/reference-6990c598069ea602b3ad4927.jpg",
       "sha256": "6990c598069ea602b3ad492745112a8ad6361c8669929ebf6c11ca0f01b1c84a",
-      "checkedAt": "2026-11-26T11:54:33Z",
+      "checkedAt": "2026-12-26T23:56:11Z",
       "matchLevel": "exact"
     },
     "plant-2d6c89dd61f41c": {
@@ -13870,7 +13870,7 @@
       "latinName": "Viburnum lucidum",
       "image": "assets/biljke/reference-253f218d25c953811f9c5177.jpg",
       "sha256": "253f218d25c953811f9c5177865376e183fc164491bd0399b43232f6495aa6ea",
-      "checkedAt": "2026-11-26T11:54:37Z",
+      "checkedAt": "2026-12-26T23:56:12Z",
       "matchLevel": "exact"
     },
     "plant-137bd26ed77013": {
@@ -13905,7 +13905,7 @@
       "latinName": "Washingtonia robusta",
       "image": "assets/biljke/reference-67e246239b498f7300567a21.jpg",
       "sha256": "67e246239b498f7300567a213c405d65230c7a128a5015be9e2d7d1dd8b36cf1",
-      "checkedAt": "2026-11-26T11:54:38Z",
+      "checkedAt": "2026-12-26T23:56:21Z",
       "matchLevel": "exact"
     },
     "plant-cee22c42d15c57": {
@@ -13940,7 +13940,7 @@
       "latinName": "Westringia fruticosa",
       "image": "assets/biljke/reference-9886ccb75ea8df579729656e.jpg",
       "sha256": "9886ccb75ea8df579729656e1e5e781e2dc082e71a7f0d6587585349a91596f4",
-      "checkedAt": "2026-11-26T11:54:39Z",
+      "checkedAt": "2026-12-26T23:56:16Z",
       "matchLevel": "exact"
     },
     "plant-d35803a679fa1e": {
@@ -13975,11 +13975,11 @@
       "latinName": "Yucca gloriosa 'Variegata'",
       "image": "assets/biljke/reference-717bd86134c4dc3d98c7d12c.jpg",
       "sha256": "717bd86134c4dc3d98c7d12cc41b9885e1d3a59ed32db8b32c7a942b2c4b61c8",
-      "checkedAt": "2026-11-26T11:54:43Z",
+      "checkedAt": "2026-12-26T23:56:17Z",
       "matchLevel": "exact"
     },
     "plant-429f1796d7f2dc": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1694615058.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/solanum-rantonnetii/",
@@ -13997,7 +13997,7 @@
       "latinName": "Solanum rantonnetii",
       "image": "assets/biljke/reference-1c2337a69cab82ebe3a5d0d4.jpg",
       "sha256": "1c2337a69cab82ebe3a5d0d4c45479c47262349546d55e75085041b8f213cb2c",
-      "checkedAt": "2026-11-26T11:54:43Z",
+      "checkedAt": "2026-12-26T23:56:10Z",
       "matchLevel": "exact"
     },
     "plant-515ce91e013c0a": {
@@ -14032,14 +14032,14 @@
       "latinName": "Yucca rostrata",
       "image": "assets/biljke/reference-7978f2aadc80a5b80279c986.jpg",
       "sha256": "7978f2aadc80a5b80279c9868554e08384695393b783224c5b3645863aabe83e",
-      "checkedAt": "2026-11-26T11:54:45Z",
+      "checkedAt": "2026-12-26T23:56:20Z",
       "matchLevel": "exact"
     },
     "plant-4e286439796223": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1633338691-scaled.jpg",
-      "sourceUrl": "https://innocentiemangonipiante.it/en/phoenix-roebelenii-2/",
+      "sourceUrl": "https://innocentiemangonipiante.it/en/phoenix-roebelenii/",
       "matchedName": "Phoenix roebelenii",
       "identityEvidence": {
         "method": "product_jsonld",
@@ -14054,7 +14054,7 @@
       "latinName": "Phoenix roebelenii",
       "image": "assets/biljke/reference-2064a9bb38f39b9ccd842e8c.jpg",
       "sha256": "2064a9bb38f39b9ccd842e8c0d52d2ec54d14c22a16f7e84174dbce51d71f15d",
-      "checkedAt": "2026-11-26T11:54:45Z",
+      "checkedAt": "2026-12-26T23:56:14Z",
       "matchLevel": "exact"
     },
     "plant-e07d1ab35380c0": {
