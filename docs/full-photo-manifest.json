@@ -12390,7 +12390,7 @@
       "matchLevel": "exact"
     },
     "plant-939a6b2c310688": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642753432.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/spiraea-x-arguta/",
@@ -12408,63 +12408,77 @@
       "latinName": "Spiraea x arguta",
       "image": "assets/biljke/reference-2b2293eec67d94910d9a854a.jpg",
       "sha256": "2b2293eec67d94910d9a854a78bfb927e2cbb533a4d7db9171ee87b213304954",
-      "checkedAt": "2026-11-26T08:35:27Z",
+      "checkedAt": "2026-12-26T15:07:44Z",
       "matchLevel": "exact"
     },
     "plant-50a41b2d933a27": {
-      "nurseryId": "willaert",
+      "nurseryId": "vannucci-piante",
       "provider": "other_catalogue_nursery",
       "matchedName": "Tamarix tetrandra",
-      "sourceUrl": "https://www.willaert.be/nl/plant/tamarix-tetrandra/tatetran/",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/TAMARIX__TETRANDRA.jpg",
-      "resolver": "willaert_catalog_card",
+      "sourceUrl": "https://catalogue.vannuccipiante.it/data/species/4014900.json",
+      "imageUrl": "https://catalogue.vannuccipiante.it/images/Tamarix%20tetrandra%20Clt.110%282%29.jpg",
+      "resolver": "vannucci_public_catalogue",
       "identityEvidence": {
-        "kind": "exact_named_catalog_card",
-        "name": "Tamarix tetrandra",
-        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Tamarix+tetrandra",
-        "detailUrl": "https://www.willaert.be/nl/plant/tamarix-tetrandra/tatetran/",
-        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/TAMARIX__TETRANDRA.jpg",
+        "kind": "exact_public_catalogue_record",
+        "name": "Tamarix tetrandra (T. africana)",
+        "catalogueId": 4014900,
+        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
+        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4014900.json",
+        "imageUrl": "https://catalogue.vannuccipiante.it/images/Tamarix%20tetrandra%20Clt.110%282%29.jpg",
         "canonicalName": "Tamarix tetrandra"
       },
       "canonicalName": "Tamarix tetrandra",
       "imageHosts": [
-        "www.willaert.be"
+        "catalogue.vannuccipiante.it",
+        "webshop.vannuccipiante.it",
+        "www.vannuccipiante.it"
       ],
-      "imagePathPrefixes": {},
+      "imagePathPrefixes": {
+        "catalogue.vannuccipiante.it": [
+          "/images/"
+        ]
+      },
       "license": "existing_catalogue_source_policy",
       "taxonKey": "tamarix tetrandra",
       "latinName": "Tamarix tetrandra",
-      "image": "assets/biljke/reference-c064f66c8d16710e2acbb81e.jpg",
-      "sha256": "c064f66c8d16710e2acbb81ed3995121b2d9dfbe012a8c00066f7ee319fb31b1",
-      "checkedAt": "2026-11-26T08:35:27Z",
+      "image": "assets/biljke/reference-2ce55a7227bc35dd34db62f2.jpg",
+      "sha256": "2ce55a7227bc35dd34db62f2c397b1f593df39465761784cbe5c69c3fcb478c2",
+      "checkedAt": "2026-12-26T15:07:41Z",
       "matchLevel": "exact"
     },
     "plant-cf04fd2bfc9ceb": {
-      "nurseryId": "willaert",
-      "provider": "other_catalogue_nursery",
+      "nurseryId": "vannucci-piante",
+      "provider": "supplying_nursery",
       "matchedName": "Myrtus communis",
-      "sourceUrl": "https://www.willaert.be/nl/plant/myrtus-communis/mycommun/",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/MYCOMMUN_369_15072026102842.jpg",
-      "resolver": "willaert_catalog_card",
+      "sourceUrl": "https://catalogue.vannuccipiante.it/data/species/4011060.json",
+      "imageUrl": "https://catalogue.vannuccipiante.it/images/myrtus%20communis%20clt%2018-2_AVX2310466.jpg",
+      "resolver": "vannucci_public_catalogue",
       "identityEvidence": {
-        "kind": "exact_named_catalog_card",
+        "kind": "exact_public_catalogue_record",
         "name": "Myrtus communis",
-        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Myrtus+communis",
-        "detailUrl": "https://www.willaert.be/nl/plant/myrtus-communis/mycommun/",
-        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/MYCOMMUN_369_15072026102842.jpg",
+        "catalogueId": 4011060,
+        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
+        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4011060.json",
+        "imageUrl": "https://catalogue.vannuccipiante.it/images/myrtus%20communis%20clt%2018-2_AVX2310466.jpg",
         "canonicalName": "Myrtus communis"
       },
       "canonicalName": "Myrtus communis",
       "imageHosts": [
-        "www.willaert.be"
+        "catalogue.vannuccipiante.it",
+        "webshop.vannuccipiante.it",
+        "www.vannuccipiante.it"
       ],
-      "imagePathPrefixes": {},
+      "imagePathPrefixes": {
+        "catalogue.vannuccipiante.it": [
+          "/images/"
+        ]
+      },
       "license": "existing_catalogue_source_policy",
       "taxonKey": "myrtus communis",
       "latinName": "Myrtus communis",
-      "image": "assets/biljke/reference-f4f0e9a70e716bb0e76c3edc.jpg",
-      "sha256": "f4f0e9a70e716bb0e76c3edc739db5a7dd89cf27892ea14fb21cb009dae80f3b",
-      "checkedAt": "2026-11-26T08:35:32Z",
+      "image": "assets/biljke/reference-d742bc2e31aff60e4665b206.jpg",
+      "sha256": "d742bc2e31aff60e4665b206b603fa0031cb5ba2897844c774f50850e461f2b3",
+      "checkedAt": "2026-12-26T15:07:41Z",
       "matchLevel": "exact"
     },
     "plant-e25b089c3455ee": {
@@ -12524,63 +12538,64 @@
       "matchLevel": "exact"
     },
     "plant-97c7c377d17d54": {
-      "nurseryId": "willaert",
+      "nurseryId": "vannucci-piante",
       "provider": "other_catalogue_nursery",
       "matchedName": "Parthenocissus tricuspidata 'Veitchii'",
-      "sourceUrl": "https://www.willaert.be/nl/plant/parthenocissus-tricuspidata-veitchii/patveitc/",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PATVEITC_369_3012201416256.JPG",
-      "resolver": "willaert_catalog_card",
+      "sourceUrl": "https://catalogue.vannuccipiante.it/data/species/4011560.json",
+      "imageUrl": "https://catalogue.vannuccipiante.it/images/parthenocissus%20tricuspidata%20veitchii%20clt%2010-2_AVX2312192.jpg",
+      "resolver": "vannucci_public_catalogue",
       "identityEvidence": {
-        "kind": "exact_named_catalog_card",
-        "name": "Parthenocissus tricuspidata ' Veitchii'",
-        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Parthenocissus+tricuspidata+%27+Veitchii%27",
-        "detailUrl": "https://www.willaert.be/nl/plant/parthenocissus-tricuspidata-veitchii/patveitc/",
-        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PATVEITC_369_3012201416256.JPG",
+        "kind": "exact_public_catalogue_record",
+        "name": "Parthenocissus tricuspidata ‘Veitchii’ (Ampelopsis veitchii)",
+        "catalogueId": 4011560,
+        "indexUrl": "https://catalogue.vannuccipiante.it/data/species/plants-index.json",
+        "detailUrl": "https://catalogue.vannuccipiante.it/data/species/4011560.json",
+        "imageUrl": "https://catalogue.vannuccipiante.it/images/parthenocissus%20tricuspidata%20veitchii%20clt%2010-2_AVX2312192.jpg",
         "canonicalName": "Parthenocissus tricuspidata 'Veitchii'"
       },
       "canonicalName": "Parthenocissus tricuspidata 'Veitchii'",
       "imageHosts": [
-        "www.willaert.be"
+        "catalogue.vannuccipiante.it",
+        "webshop.vannuccipiante.it",
+        "www.vannuccipiante.it"
       ],
-      "imagePathPrefixes": {},
+      "imagePathPrefixes": {
+        "catalogue.vannuccipiante.it": [
+          "/images/"
+        ]
+      },
       "license": "existing_catalogue_source_policy",
       "taxonKey": "parthenocissus tricuspidata veitchii",
       "latinName": "Parthenocissus tricuspidata 'Veitchii'",
-      "image": "assets/biljke/reference-b8d78801ddc21b439dc76909.jpg",
-      "sha256": "b8d78801ddc21b439dc76909c7b3d8a26570bcd9408aa65be1c72f829e1f1dc9",
-      "checkedAt": "2026-11-26T08:35:39Z",
+      "image": "assets/biljke/reference-b2242827dbdd1a05e3decd0c.jpg",
+      "sha256": "b2242827dbdd1a05e3decd0cee72de22bf83495a670838c756f258adea3dbf1c",
+      "checkedAt": "2026-12-26T15:07:43Z",
       "matchLevel": "exact"
     },
     "plant-d31cb8dac4cd2b": {
-      "nurseryId": "willaert",
       "provider": "other_catalogue_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/3659/Tagpfauenauge-1200x630-proportionalbiggest.webp",
+      "sourceUrl": "https://www.lorberg.com/en-gb/article/225/aster-novae-angliae-purple-dome",
       "matchedName": "Aster novae-angliae 'Purple Dome'",
-      "sourceUrl": "https://www.willaert.be/nl/plant/aster-novae-angliae-purple-dome/asnapdom/",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/ASNAPDOM_369_1410202414482.jpg",
-      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "kind": "exact_named_catalog_card",
-        "name": "Aster novae angliae 'Purple Dome'",
-        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Aster+novae+angliae+%27Purple+Dome%27",
-        "detailUrl": "https://www.willaert.be/nl/plant/aster-novae-angliae-purple-dome/asnapdom/",
-        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/ASNAPDOM_369_1410202414482.jpg",
+        "method": "product_jsonld",
         "canonicalName": "Aster novae-angliae 'Purple Dome'"
       },
-      "canonicalName": "Aster novae-angliae 'Purple Dome'",
       "imageHosts": [
-        "www.willaert.be"
+        "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "aster novae angliae purple dome",
       "latinName": "Aster novae-angliae 'Purple Dome'",
-      "image": "assets/biljke/reference-af3293c6c30651e5cf919dbc.jpg",
-      "sha256": "af3293c6c30651e5cf919dbcf01aa320dd24252b6228e7307794637c0a08a1e0",
-      "checkedAt": "2026-11-26T08:35:43Z",
+      "image": "assets/biljke/reference-f43b97c70792950061f25f12.jpg",
+      "sha256": "f43b97c70792950061f25f1279d3ec359eb37856e3d7e0d1e83d8b3f24046fe2",
+      "checkedAt": "2026-12-26T15:07:45Z",
       "matchLevel": "exact"
     },
     "plant-83184ab6f038c1": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643645146.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/artemisia-arborescens-powis-castle/",
@@ -12598,13 +12613,13 @@
       "latinName": "Artemisia arborescens 'Powis Castle'",
       "image": "assets/biljke/reference-1fff63c429c1c597c23e8d21.jpg",
       "sha256": "1fff63c429c1c597c23e8d217ce819fa542ae2ac52ba809294ef762927a7345f",
-      "checkedAt": "2026-11-26T08:35:44Z",
+      "checkedAt": "2026-12-26T15:07:46Z",
       "matchLevel": "exact"
     },
     "plant-fab2d55f36e7bd": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642157323.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/perovskia-atriplicifolia.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/perovskia-atriplicifolia/",
       "matchedName": "Perovskia atriplicifolia",
       "identityEvidence": {
@@ -12618,69 +12633,58 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "perovskia atriplicifolia",
       "latinName": "Perovskia atriplicifolia",
-      "image": "assets/biljke/reference-5ff51916e8516c7a1e3e3659.jpg",
-      "sha256": "5ff51916e8516c7a1e3e365924185bbcdf36fe549ee66012ec7ff3841fd3dadb",
-      "checkedAt": "2026-11-26T08:35:47Z",
+      "image": "assets/biljke/reference-ccc3debdb3302711573930cb.jpg",
+      "sha256": "ccc3debdb3302711573930cb45364e8c9b72fdb1f9d2354f3add83bf07662445",
+      "checkedAt": "2026-12-26T15:07:47Z",
       "matchLevel": "exact"
     },
     "plant-b8cb9c58ff4e5a": {
-      "nurseryId": "willaert",
       "provider": "other_catalogue_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/10020/Viburnum-opulus-1200x630-proportionalbiggest.webp",
+      "sourceUrl": "https://www.lorberg.com/en-gb/article/2576/viburnum-opulus",
       "matchedName": "Viburnum opulus",
-      "sourceUrl": "https://www.willaert.be/nl/plant/viburnum-opulus/viopulus/",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/VIBURNUM__OPULUS_3.jpg",
-      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "kind": "exact_named_catalog_card",
-        "name": "Viburnum opulus",
-        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Viburnum++opulus",
-        "detailUrl": "https://www.willaert.be/nl/plant/viburnum-opulus/viopulus/",
-        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/VIBURNUM__OPULUS_3.jpg",
+        "method": "product_jsonld",
         "canonicalName": "Viburnum opulus"
       },
-      "canonicalName": "Viburnum opulus",
       "imageHosts": [
-        "www.willaert.be"
+        "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "viburnum opulus",
       "latinName": "Viburnum opulus",
-      "image": "assets/biljke/reference-65145708d00918baad9e418f.jpg",
-      "sha256": "65145708d00918baad9e418f0150eda533c698a3b4fbec6c1651af2005d3c796",
-      "checkedAt": "2026-11-26T08:35:48Z",
+      "image": "assets/biljke/reference-33bc9014a6654fe1ee9e6274.jpg",
+      "sha256": "33bc9014a6654fe1ee9e6274ae05a4fc4fd97d0824000a51f1a354c46cbc4ad1",
+      "checkedAt": "2026-12-26T15:07:47Z",
       "matchLevel": "exact"
     },
     "plant-43fb6659e5332b": {
-      "nurseryId": "willaert",
       "provider": "other_catalogue_nursery",
+      "nurseryId": "lorenz-von-ehren",
+      "imageUrl": "https://www.lve-baumschule.de/media/da/5f/3a/1646916698/7081213.JPG",
+      "sourceUrl": "https://www.lve-baumschule.de/pennisetum-alopecuroides/6983533",
       "matchedName": "Pennisetum alopecuroides",
-      "sourceUrl": "https://www.willaert.be/nl/plant/pennisetum-alopecuroides/pealopec/",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PENNISETUM_ALOPECUROIDES.jpg",
-      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "kind": "exact_named_catalog_card",
-        "name": "Pennisetum alopecuroides",
-        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Pennisetum+alopecuroides",
-        "detailUrl": "https://www.willaert.be/nl/plant/pennisetum-alopecuroides/pealopec/",
-        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/PENNISETUM_ALOPECUROIDES.jpg",
+        "method": "product_jsonld",
         "canonicalName": "Pennisetum alopecuroides"
       },
-      "canonicalName": "Pennisetum alopecuroides",
       "imageHosts": [
-        "www.willaert.be"
+        "www.lve-baumschule.de",
+        "www.lve.de"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "pennisetum alopecuroides",
       "latinName": "Pennisetum alopecuroides",
-      "image": "assets/biljke/reference-c8a22d1e511bfcb4be9f1dcc.jpg",
-      "sha256": "c8a22d1e511bfcb4be9f1dcc0859e7130a180fecad179bcbaec6fc5be526d7a5",
-      "checkedAt": "2026-11-26T08:35:50Z",
+      "image": "assets/biljke/reference-a0e6dcf445e161005ab160fb.jpg",
+      "sha256": "a0e6dcf445e161005ab160fb2d7f21f49528d82afb64bdb40c61663fb5e6577e",
+      "checkedAt": "2026-12-26T15:07:48Z",
       "matchLevel": "exact"
     },
     "plant-a9874496b684ce": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1643618423.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/pinus-mugo/",
@@ -12698,11 +12702,11 @@
       "latinName": "Pinus mugo",
       "image": "assets/biljke/reference-567b6c12b9d210749fb36daa.jpg",
       "sha256": "567b6c12b9d210749fb36daad40a57ab3cd78d548addb35f2be970161392b9a0",
-      "checkedAt": "2026-11-26T08:35:59Z",
+      "checkedAt": "2026-12-26T15:07:49Z",
       "matchLevel": "exact"
     },
     "plant-73e835a5884bea": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "van-den-berk",
       "imageUrl": "https://www.vdberk.com/media/12710/betula-utilis.jpg",
       "sourceUrl": "https://www.vdberk.com/trees/betula-utilis/",
@@ -12720,7 +12724,7 @@
       "latinName": "Betula utilis",
       "image": "assets/biljke/reference-92d0c6045f5e39f1aac21251.jpg",
       "sha256": "92d0c6045f5e39f1aac21251e4f1ab983bedda490b948ce2b79827928407cc96",
-      "checkedAt": "2026-11-26T09:25:17Z",
+      "checkedAt": "2026-12-26T15:07:49Z",
       "matchLevel": "exact"
     },
     "plant-pinus-nigra": {
@@ -12770,21 +12774,14 @@
       "matchLevel": "exact"
     },
     "plant-8d20ec29466565": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "van-den-berk",
       "imageUrl": "https://www.vdberk.com/media/41190/fagus-sylvatica-albomarginata.jpg",
       "sourceUrl": "https://www.vdberk.com/trees/fagus-sylvatica-albomarginata/",
       "matchedName": "Fagus sylvatica 'Albomarginata'",
       "identityEvidence": {
         "method": "product_og_image",
-        "canonicalName": "Fagus sylvatica 'Albovariegata'",
-        "reviewedAlias": {
-          "evidenceUrls": [
-            "https://www.rhs.org.uk/plants/91625/fagus-sylvatica-albovariegata-%28v%29/details",
-            "https://www.vdberk.com/trees/fagus-sylvatica-albomarginata/"
-          ],
-          "reason": "RHS lists Albomarginata as synonym of accepted Albovariegata; complete species and selection retained."
-        }
+        "canonicalName": "Fagus sylvatica 'Albovariegata'"
       },
       "imageHosts": [
         "www.vdberk.com"
@@ -12795,25 +12792,18 @@
       "latinName": "Fagus sylvatica 'Albovariegata'",
       "image": "assets/biljke/reference-8bcd052652285f1e90edbc61.jpg",
       "sha256": "8bcd052652285f1e90edbc61a73ecb8055e4c8d851d042ef043a4e6a019d02e6",
-      "checkedAt": "2026-11-26T09:25:20Z",
+      "checkedAt": "2026-12-26T15:07:50Z",
       "matchLevel": "exact"
     },
     "plant-4ae8a353cc72d2": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1646909101.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/ilex-crenata-caroline-upright/",
       "matchedName": "Ilex crenata 'Caroline Upright'",
       "identityEvidence": {
         "method": "product_jsonld",
-        "canonicalName": "Ilex crenata Dark Star",
-        "reviewedAlias": {
-          "evidenceUrls": [
-            "https://arboretumwojslawice.pl/index-plantarum/index-plantarum-drzewa-lisciaste/",
-            "https://innocentiemangonipiante.it/en/ilex-crenata-caroline-upright/"
-          ],
-          "reason": "Official Arboretum Wojslawice botanical index explicitly pairs DARK STAR with Caroline Upright, supplier van der Sande 2001; distinct from Dark Green."
-        }
+        "canonicalName": "Ilex crenata Dark Star"
       },
       "imageHosts": [
         "innocentiemangonipiante.it"
@@ -12824,7 +12814,7 @@
       "latinName": "Ilex crenata Dark Star",
       "image": "assets/biljke/reference-acd7ee29c72bfffd2a7e25fe.jpg",
       "sha256": "acd7ee29c72bfffd2a7e25fe78c3fc20d194b4ce26f2b09f0b8084c92b2d26c4",
-      "checkedAt": "2026-11-26T09:25:21Z",
+      "checkedAt": "2026-12-26T15:07:50Z",
       "matchLevel": "exact"
     },
     "plant-0745a6109ba8ea": {
@@ -12857,20 +12847,14 @@
       "matchLevel": "exact"
     },
     "plant-dca581b8d717dc": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "van-den-berk",
       "imageUrl": "https://www.vdberk.com/media/406970/ginkgo-biloba-globus-barabits-sztrada.jpg",
       "sourceUrl": "https://www.vdberk.com/trees/ginkgo-biloba-globus-barabits-sztrada/",
       "matchedName": "Ginkgo biloba GLOBUS ('Barabits Sztráda')",
       "identityEvidence": {
         "method": "product_og_image",
-        "canonicalName": "Ginkgo biloba 'Globus'",
-        "reviewedAlias": {
-          "evidenceUrls": [
-            "https://www.vdberk.com/trees/ginkgo-biloba-globus-barabits-sztrada/"
-          ],
-          "reason": "Supplier explicitly identifies GLOBUS as trade name of the same Hungarian Barabits Sztrada selection."
-        }
+        "canonicalName": "Ginkgo biloba 'Globus'"
       },
       "imageHosts": [
         "www.vdberk.com"
@@ -12881,7 +12865,7 @@
       "latinName": "Ginkgo biloba 'Globus'",
       "image": "assets/biljke/reference-127b68ce0c78192e85ab5609.jpg",
       "sha256": "127b68ce0c78192e85ab560919cbc0837d51e9d17401fc465ae27a60a35941f4",
-      "checkedAt": "2026-11-26T09:27:06Z",
+      "checkedAt": "2026-12-26T15:07:51Z",
       "matchLevel": "exact"
     },
     "plant-6b45ada40f7f76": {
