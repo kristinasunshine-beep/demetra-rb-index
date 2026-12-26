@@ -12904,23 +12904,21 @@
       "matchLevel": "exact"
     },
     "plant-3b46eb63597a36": {
-      "provider": "other_catalogue_nursery",
       "nurseryId": "willaert",
-      "sourceUrl": "https://www.willaert.be/nl/plant/hedera-helix-goldchild/hehgoldc",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HEHGOLDC_369_20032026113942.jpg",
+      "provider": "other_catalogue_nursery",
       "matchedName": "Hedera helix 'Goldchild'",
+      "sourceUrl": "https://www.willaert.be/nl/plant/hedera-helix-goldchild/hehgoldc/",
+      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HEHGOLDC_369_20032026113942.jpg",
+      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "method": "reviewed_exact_product_heading_and_gallery",
-        "canonicalName": "Hedera helix 'Gold Child'",
+        "kind": "exact_named_catalog_card",
         "name": "Hedera helix 'Goldchild'",
-        "reviewedAlias": {
-          "evidenceUrls": [
-            "https://www.ducrettet.com/uploads/catalogues/schneider-catalogue-2018-bedding-plants.pdf",
-            "https://www.willaert.be/nl/plant/hedera-helix-goldchild/hehgoldc/"
-          ],
-          "reason": "Primary Schneider catalogue printed p16 lists Goldchild in heading and Gold Child for same Hedera helix product87801. Scoped spacing equivalent only; Willaert photo not borrowed from another ivy cultivar."
-        }
+        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Hedera++helix++%27Goldchild%27",
+        "detailUrl": "https://www.willaert.be/nl/plant/hedera-helix-goldchild/hehgoldc/",
+        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/HEHGOLDC_369_20032026113942.jpg",
+        "canonicalName": "Hedera helix 'Gold Child'"
       },
+      "canonicalName": "Hedera helix 'Gold Child'",
       "imageHosts": [
         "www.willaert.be"
       ],
@@ -12928,13 +12926,13 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "hedera helix gold child",
       "latinName": "Hedera helix 'Gold Child'",
-      "image": "assets/biljke/reference-a6dfe6253c84743cc26e7e4c.jpg",
-      "sha256": "a6dfe6253c84743cc26e7e4cdd8bf883a9cca3df4695d77cb3ad585165676638",
-      "checkedAt": "2026-11-26T09:27:11Z",
+      "image": "assets/biljke/reference-faa0e72357a6ffbeeafad2d0.jpg",
+      "sha256": "faa0e72357a6ffbeeafad2d06f33f5ba2d342932aa3584325a23940a8dbdfe2b",
+      "checkedAt": "2026-12-26T20:22:13Z",
       "matchLevel": "exact"
     },
     "plant-12d4512c15f964": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "van-den-berk",
       "imageUrl": "https://www.vdberk.com/media/12150/betula-ermanii-holland.jpg",
       "sourceUrl": "https://www.vdberk.com/trees/betula-ermanii-holland/",
@@ -12952,7 +12950,7 @@
       "latinName": "Betula ermanii 'Holland'",
       "image": "assets/biljke/reference-ee8975c246b497ffa571f31a.jpg",
       "sha256": "ee8975c246b497ffa571f31ad332b00bff05f1780472f9461f981e5f114dcb7c",
-      "checkedAt": "2026-11-26T09:43:21Z",
+      "checkedAt": "2026-12-26T20:22:05Z",
       "matchLevel": "exact"
     },
     "plant-e0efe42305cfc1": {
@@ -13002,7 +13000,7 @@
       "latinName": "Agapanthus africanus",
       "image": "assets/biljke/reference-94451e5b9e66c9422bec13aa.jpg",
       "sha256": "94451e5b9e66c9422bec13aa8bef14b257d1094859dc8afcf241096103e893b7",
-      "checkedAt": "2026-11-26T11:52:59Z",
+      "checkedAt": "2026-12-26T20:22:09Z",
       "matchLevel": "exact"
     },
     "plant-61a0e92fe6b0de": {
@@ -13024,7 +13022,7 @@
       "latinName": "Juniperus chinensis",
       "image": "assets/biljke/reference-acc151211d214a851b5dc297.jpg",
       "sha256": "acc151211d214a851b5dc297555709d0e966c5ea28f6d97c9061c8b8fd045d05",
-      "checkedAt": "2026-11-26T11:53:01Z",
+      "checkedAt": "2026-12-26T20:22:09Z",
       "matchLevel": "exact"
     },
     "plant-b30841027ef2a9": {
@@ -13052,13 +13050,13 @@
       "latinName": "Alyogyne huegelii",
       "image": "assets/biljke/reference-6697e39e37968a89c81b7dbb.jpg",
       "sha256": "6697e39e37968a89c81b7dbbe4fd4b0e7878a2f292a73faeddb806128c9f3185",
-      "checkedAt": "2026-11-26T11:53:04Z",
+      "checkedAt": "2026-12-26T20:22:15Z",
       "matchLevel": "exact"
     },
     "plant-7437c10c9338ee": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639481740.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/agave-filifera.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/agave-filifera/",
       "matchedName": "Agave filifera",
       "identityEvidence": {
@@ -13072,13 +13070,13 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "agave filifera",
       "latinName": "Agave filifera",
-      "image": "assets/biljke/reference-cc8a9b4e03e3c2c361893246.jpg",
-      "sha256": "cc8a9b4e03e3c2c361893246dcb55c0f5ad5cedf806107c5fb4c71e7e4d8fecc",
-      "checkedAt": "2026-11-26T11:53:06Z",
+      "image": "assets/biljke/reference-12c6b5377ca9fa5eafdb5a62.jpg",
+      "sha256": "12c6b5377ca9fa5eafdb5a62cc47034ebfcda9b59ed1b82c6ea04c38f62b4a07",
+      "checkedAt": "2026-12-26T20:22:14Z",
       "matchLevel": "exact"
     },
     "plant-ba054fe6a596de": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1654323079-scaled.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/agave-geminiflora/",
@@ -13096,7 +13094,7 @@
       "latinName": "Agave geminiflora",
       "image": "assets/biljke/reference-d5764bebb14d934d7443fe14.jpg",
       "sha256": "d5764bebb14d934d7443fe147ff82f9f0c68b0a4ecc457a5bbc2502291650b41",
-      "checkedAt": "2026-11-26T11:53:09Z",
+      "checkedAt": "2026-12-26T20:22:14Z",
       "matchLevel": "exact"
     },
     "plant-072e4298ab774c": {
@@ -13124,7 +13122,7 @@
       "latinName": "Campsis radicans",
       "image": "assets/biljke/reference-e6c701f61650acfe170b4298.jpg",
       "sha256": "e6c701f61650acfe170b42989fad72d419b7c5fd76dc8e0ce0b54924420d4e9f",
-      "checkedAt": "2026-11-26T11:53:11Z",
+      "checkedAt": "2026-12-26T20:22:23Z",
       "matchLevel": "exact"
     },
     "plant-df6fad023d7d10": {
@@ -13159,13 +13157,13 @@
       "latinName": "Campsis grandiflora",
       "image": "assets/biljke/reference-410ab26fc1d2ce628130cc5e.jpg",
       "sha256": "410ab26fc1d2ce628130cc5ea19513a6cfd700adf70b06d3fab7278a7baeb606",
-      "checkedAt": "2026-11-26T11:53:14Z",
+      "checkedAt": "2026-12-26T20:22:19Z",
       "matchLevel": "exact"
     },
     "plant-02566b1e0ed45b": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642154967-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/pandorea-jasminoides.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/pandorea-jasminoides/",
       "matchedName": "Pandorea jasminoides",
       "identityEvidence": {
@@ -13179,13 +13177,13 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "pandorea jasminoides",
       "latinName": "Pandorea jasminoides",
-      "image": "assets/biljke/reference-472d76e4006a961d1a21f7d7.jpg",
-      "sha256": "472d76e4006a961d1a21f7d7a209b58afe6f5b40e2f99dab7fe331a16a17b503",
-      "checkedAt": "2026-11-26T11:53:18Z",
+      "image": "assets/biljke/reference-b63c1021f36ec8e074efcd78.jpg",
+      "sha256": "b63c1021f36ec8e074efcd786b9b1a82756a51f1b683079b885a8d08ec1c838b",
+      "checkedAt": "2026-12-26T20:22:17Z",
       "matchLevel": "exact"
     },
     "plant-5b78e1d2761542": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1639667694.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/carex-buchananii/",
@@ -13203,7 +13201,7 @@
       "latinName": "Carex buchananii",
       "image": "assets/biljke/reference-dfae2c3a87e5e229a2599530.jpg",
       "sha256": "dfae2c3a87e5e229a2599530c9d32bb1c5f4386de79d89e455033d1e6f2a31c3",
-      "checkedAt": "2026-11-26T11:53:29Z",
+      "checkedAt": "2026-12-26T20:22:18Z",
       "matchLevel": "exact"
     },
     "plant-2dbc168175e3df": {
@@ -13238,11 +13236,11 @@
       "latinName": "Cinnamomum camphora",
       "image": "assets/biljke/reference-1460e579847021bff486a7db.jpg",
       "sha256": "1460e579847021bff486a7dbac9eeeaa089ffd6b3a9f43262257551848669acf",
-      "checkedAt": "2026-11-26T11:53:29Z",
+      "checkedAt": "2026-12-26T20:22:20Z",
       "matchLevel": "exact"
     },
     "plant-bdf67a99693427": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1643296187.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cordyline-australis-peko/",
@@ -13260,11 +13258,11 @@
       "latinName": "Cordyline australis 'Peko'",
       "image": "assets/biljke/reference-986cc2b8106e8b9c507bb7a1.jpg",
       "sha256": "986cc2b8106e8b9c507bb7a125f92e12e10f380806d832218d19d01f150f3d3f",
-      "checkedAt": "2026-11-26T11:53:39Z",
+      "checkedAt": "2026-12-26T20:22:19Z",
       "matchLevel": "exact"
     },
     "plant-ae3de470352e31": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1643296616.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cordyline-australis-red-star/",
@@ -13282,7 +13280,7 @@
       "latinName": "Cordyline australis 'Red Star'",
       "image": "assets/biljke/reference-b819974be14ee9d5c9ef4d81.jpg",
       "sha256": "b819974be14ee9d5c9ef4d819140b70361da783951b47212762575dc81165626",
-      "checkedAt": "2026-11-26T11:53:41Z",
+      "checkedAt": "2026-12-26T20:22:19Z",
       "matchLevel": "exact"
     },
     "plant-97798d8c1df311": {
@@ -13310,7 +13308,7 @@
       "latinName": "Cupressus macrocarpa 'Goldcrest'",
       "image": "assets/biljke/reference-6797e2a0d88896f5fb14901c.jpg",
       "sha256": "6797e2a0d88896f5fb14901cc4f0df799ef38c6b8193558353efdd048e9a8fd5",
-      "checkedAt": "2026-11-26T11:53:41Z",
+      "checkedAt": "2026-12-26T20:22:27Z",
       "matchLevel": "exact"
     },
     "plant-7a1475cc84bdb2": {
@@ -13345,7 +13343,7 @@
       "latinName": "Dasylirion serratifolium",
       "image": "assets/biljke/reference-372767d48bd11726ec055f94.jpg",
       "sha256": "372767d48bd11726ec055f945eda2885eb91e3b474e64370a174cf1b9739890c",
-      "checkedAt": "2026-11-26T11:53:45Z",
+      "checkedAt": "2026-12-26T20:22:29Z",
       "matchLevel": "exact"
     },
     "plant-e9c17fe2793775": {
@@ -13380,7 +13378,7 @@
       "latinName": "Dracaena draco",
       "image": "assets/biljke/reference-e0a94fb6f353c0077021a7e7.jpg",
       "sha256": "e0a94fb6f353c0077021a7e71e2b4fc7df64773a446018b75274870d4c5828af",
-      "checkedAt": "2026-11-26T11:53:47Z",
+      "checkedAt": "2026-12-26T20:22:25Z",
       "matchLevel": "exact"
     },
     "plant-6b03f04d11d3aa": {
@@ -13415,11 +13413,11 @@
       "latinName": "Cycas revoluta",
       "image": "assets/biljke/reference-7f8f63252f9ea803eb1eb909.jpg",
       "sha256": "7f8f63252f9ea803eb1eb909f3c422a417480dea99e81c8f24355948db7ac71d",
-      "checkedAt": "2026-11-26T11:53:48Z",
+      "checkedAt": "2026-12-26T20:22:26Z",
       "matchLevel": "exact"
     },
     "plant-63c35c63a5c000": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640619554.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/eugenia-myrtifolia/",
@@ -13437,7 +13435,7 @@
       "latinName": "Eugenia myrtifolia",
       "image": "assets/biljke/reference-03024ad0ae81855a53abb077.jpg",
       "sha256": "03024ad0ae81855a53abb077b29258fc5d6c423d04af8967ad9967549351efd2",
-      "checkedAt": "2026-11-26T11:53:56Z",
+      "checkedAt": "2026-12-26T20:22:21Z",
       "matchLevel": "exact"
     },
     "plant-dec65c146f75be": {
