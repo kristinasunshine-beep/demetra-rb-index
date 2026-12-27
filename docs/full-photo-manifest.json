@@ -14620,7 +14620,7 @@
       "latinName": "Cornus kousa 'Milky Way'",
       "image": "assets/biljke/reference-d32b2087de04845015c91edf.jpg",
       "sha256": "d32b2087de04845015c91edf8776737dc1a686c00b44173313259c0bef09a742",
-      "checkedAt": "2026-11-26T11:55:22Z",
+      "checkedAt": "2026-12-27T15:36:56Z",
       "matchLevel": "exact"
     },
     "plant-2dd895b0ee726b": {
@@ -14648,11 +14648,11 @@
       "latinName": "Chionanthus retusus",
       "image": "assets/biljke/reference-4173372c9767825d0963012e.jpg",
       "sha256": "4173372c9767825d0963012eb0b4b6d90bb3a08fff590dedcf496719dace796f",
-      "checkedAt": "2026-11-26T11:55:25Z",
+      "checkedAt": "2026-12-27T15:36:59Z",
       "matchLevel": "exact"
     },
     "plant-13ab7af4c1f9f0": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1645611329.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cornus-kousa-big-apple/",
@@ -14670,7 +14670,7 @@
       "latinName": "Cornus kousa 'Big Apple'",
       "image": "assets/biljke/reference-8fa7342e3552c27a31857114.jpg",
       "sha256": "8fa7342e3552c27a31857114c39d451a9261db65f3914b12e9ecc7f772c3b6ff",
-      "checkedAt": "2026-11-26T11:55:29Z",
+      "checkedAt": "2026-12-27T15:37:01Z",
       "matchLevel": "exact"
     },
     "plant-b4b256828c860d": {
@@ -14705,7 +14705,7 @@
       "latinName": "Cornus florida 'Cherokee Daybreak'",
       "image": "assets/biljke/reference-5941df6b47a335ba9e782844.jpg",
       "sha256": "5941df6b47a335ba9e782844958bc8c502cc082b1b352ea8a1342941f445af9e",
-      "checkedAt": "2026-11-26T11:55:29Z",
+      "checkedAt": "2026-12-27T15:37:01Z",
       "matchLevel": "exact"
     },
     "plant-69843c1e97d46e": {
@@ -14731,9 +14731,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "cornus kousa satomi",
       "latinName": "Cornus kousa 'Satomi'",
-      "image": "assets/biljke/reference-1f45820d7effca67196361f7.jpg",
-      "sha256": "1f45820d7effca67196361f73c89fcd1b2647906cc84c1255ecdd1e4ba1fcb17",
-      "checkedAt": "2026-11-26T11:55:33Z",
+      "image": "assets/biljke/reference-00621556c4980af3b62a5e03.jpg",
+      "sha256": "00621556c4980af3b62a5e03b7c967ca740430ae9e9f28d4e5b86be2709fc540",
+      "checkedAt": "2026-12-27T15:37:07Z",
       "matchLevel": "exact"
     },
     "plant-6405bc4d836629": {
@@ -14768,12 +14768,12 @@
       "latinName": "Cornus 'Venus'",
       "image": "assets/biljke/reference-14626f2c60da0a51305893a6.jpg",
       "sha256": "14626f2c60da0a51305893a69ad01704ba6393cf569c8bbff0b68906812100e0",
-      "checkedAt": "2026-11-26T11:55:36Z",
+      "checkedAt": "2026-12-27T15:37:04Z",
       "matchLevel": "exact"
     },
     "plant-b58f0a76abb5dd": {
       "nurseryId": "vannucci-piante",
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "matchedName": "Cupressus sempervirens 'Pyramidalis'",
       "sourceUrl": "https://catalogue.vannuccipiante.it/data/species/4006000.json",
       "imageUrl": "https://catalogue.vannuccipiante.it/images/cupressus_sempervirens_pyramidalis_clt_10_-3.jpg",
@@ -14803,11 +14803,11 @@
       "latinName": "Cupressus sempervirens 'Pyramidalis'",
       "image": "assets/biljke/reference-31baf7ed6b0d9e8f08d74122.jpg",
       "sha256": "31baf7ed6b0d9e8f08d74122a0f2c7008767c0b6211416fc12b6381b61c82d6e",
-      "checkedAt": "2026-11-26T11:55:46Z",
+      "checkedAt": "2026-12-27T15:37:01Z",
       "matchLevel": "exact"
     },
     "plant-121644d6d96d5d": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1676563104-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cupressocyparis-leylandii-vito/",
@@ -14825,7 +14825,7 @@
       "latinName": "Cupressocyparis leylandii 'Vito'",
       "image": "assets/biljke/reference-8cc7080b0f9fb12077fd228d.jpg",
       "sha256": "8cc7080b0f9fb12077fd228dbf659c7384ba2e699e746f1322ac1b306ccdfb07",
-      "checkedAt": "2026-11-26T11:55:47Z",
+      "checkedAt": "2026-12-27T15:37:07Z",
       "matchLevel": "exact"
     },
     "plant-306be1fbbb0152": {
@@ -14853,7 +14853,7 @@
       "latinName": "Cupressus sempervirens 'Totem'",
       "image": "assets/biljke/reference-0433091381d1187288431707.jpg",
       "sha256": "0433091381d11872884317078b31ca5c1267a8133c53166a8a34ef77927de784",
-      "checkedAt": "2026-11-26T11:55:47Z",
+      "checkedAt": "2026-12-27T15:37:09Z",
       "matchLevel": "exact"
     },
     "plant-be83d7b48870ac": {
@@ -14881,7 +14881,7 @@
       "latinName": "Edgeworthia chrysantha",
       "image": "assets/biljke/reference-b1c04ca55627c650f0e2aa5c.jpg",
       "sha256": "b1c04ca55627c650f0e2aa5c80119fa914c0a552e68c6c037357d45fff652ccd",
-      "checkedAt": "2026-11-26T11:55:50Z",
+      "checkedAt": "2026-12-27T15:37:15Z",
       "matchLevel": "exact"
     },
     "plant-1f3e191b74361d": {
@@ -14914,13 +14914,13 @@
       "latinName": "Fagus sylvatica 'Dawyck'",
       "image": "assets/biljke/reference-1080aeabdc980e2433784117.jpg",
       "sha256": "1080aeabdc980e24337841175af6744cc6b88054a55fb902845232de4e751799",
-      "checkedAt": "2026-11-26T11:55:51Z",
+      "checkedAt": "2026-12-27T15:37:09Z",
       "matchLevel": "exact"
     },
     "plant-ed3966c4e6e752": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640606472.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/elaeagnus-x-ebbingei-eleador.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/elaeagnus-x-ebbingei-eleador/",
       "matchedName": "Elaeagnus × ebbingei 'Eleador'",
       "identityEvidence": {
@@ -14934,13 +14934,13 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "elaeagnus x ebbingei eleador",
       "latinName": "Elaeagnus × ebbingei 'Eleador'",
-      "image": "assets/biljke/reference-a034bdacdcd7da9c7ca76316.jpg",
-      "sha256": "a034bdacdcd7da9c7ca7631663fcf7dd0310c442928ddbd67590478f0f881905",
-      "checkedAt": "2026-11-26T11:55:55Z",
+      "image": "assets/biljke/reference-2a9c6867ddf821778fcbc992.jpg",
+      "sha256": "2a9c6867ddf821778fcbc9925172bb3c9df7b8db6bd4234fdf2540e6383ef363",
+      "checkedAt": "2026-12-27T15:37:13Z",
       "matchLevel": "exact"
     },
     "plant-a2405731ae40a0": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1641203210.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/fraxinus-excelsior-crispa/",
@@ -14958,7 +14958,7 @@
       "latinName": "Fraxinus excelsior 'Crispa'",
       "image": "assets/biljke/reference-731cf67d30782cb0af4a2597.jpg",
       "sha256": "731cf67d30782cb0af4a25970db93faa061498c42dc8dd7b08cf7ac80b93ad1a",
-      "checkedAt": "2026-11-26T11:55:59Z",
+      "checkedAt": "2026-12-27T15:37:12Z",
       "matchLevel": "exact"
     },
     "plant-19bb1cd0786a81": {
@@ -14993,11 +14993,11 @@
       "latinName": "Ginkgo biloba 'Tubifolia'",
       "image": "assets/biljke/reference-df13da9c068f0fe6454c002b.jpg",
       "sha256": "df13da9c068f0fe6454c002b847e34b3852c9cfa6ee6f7c69e0de19936ef70b8",
-      "checkedAt": "2026-11-26T11:56:02Z",
+      "checkedAt": "2026-12-27T15:37:12Z",
       "matchLevel": "exact"
     },
     "plant-f35b28b680f257": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/11238/Hamamelis-x-intermedia-Feuerzauber-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/436/hamamelis-x-intermedia-feuerzauber",
@@ -15015,11 +15015,11 @@
       "latinName": "Hamamelis × intermedia 'Feuerzauber'",
       "image": "assets/biljke/reference-98856291743cd665121d61f0.jpg",
       "sha256": "98856291743cd665121d61f02e5f1fb5c5aabbf1c67cd01b623356fbf0e0e2f7",
-      "checkedAt": "2026-11-26T11:56:07Z",
+      "checkedAt": "2026-12-27T15:37:11Z",
       "matchLevel": "exact"
     },
     "plant-4ba213b505262b": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/4771/Hedera-helix-ssp-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/de-de/hedera-helix-hibernica",
@@ -15037,7 +15037,7 @@
       "latinName": "Hedera helix 'Hibernica'",
       "image": "assets/biljke/reference-fefa13b6f1ce5a9c217cec39.jpg",
       "sha256": "fefa13b6f1ce5a9c217cec394f039044d20a30e8558e33f64b9d5504d8c969a1",
-      "checkedAt": "2026-11-26T11:56:07Z",
+      "checkedAt": "2026-12-27T15:37:12Z",
       "matchLevel": "exact"
     },
     "plant-5203408aec0b0b": {
@@ -15065,11 +15065,11 @@
       "latinName": "Hibiscus syriacus 'Woodbridge'",
       "image": "assets/biljke/reference-0caf07489726da620992f0b6.jpg",
       "sha256": "0caf07489726da620992f0b69995e51ef4d8d8385def524e97aae5f6654d30d4",
-      "checkedAt": "2026-11-26T11:56:10Z",
+      "checkedAt": "2026-12-27T15:37:17Z",
       "matchLevel": "exact"
     },
     "plant-ab84546c895692": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/13619/GS643644-r1-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/106/hibiscus-syriacus-william-r-smith",
@@ -15087,11 +15087,11 @@
       "latinName": "Hibiscus syriacus 'William R. Smith'",
       "image": "assets/biljke/reference-c36c2391e6ace6f6cc6dd877.jpg",
       "sha256": "c36c2391e6ace6f6cc6dd877d4f7e4babbc2d93f344f9f5aeafae976ef3b9ebd",
-      "checkedAt": "2026-11-26T11:56:10Z",
+      "checkedAt": "2026-12-27T15:37:14Z",
       "matchLevel": "exact"
     },
     "plant-1f44508b04a7aa": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "van-den-berk",
       "imageUrl": "https://www.vdberk.com/media/HODULXIS/Hovenia%20dulcis-s%2014-16-18-20-25%20GPET3%2001-2-2.jpg",
       "sourceUrl": "https://www.vdberk.com/trees/hovenia-dulcis/",
@@ -15109,11 +15109,11 @@
       "latinName": "Hovenia dulcis",
       "image": "assets/biljke/reference-651ae58da4c298c9b86d7a9b.jpg",
       "sha256": "651ae58da4c298c9b86d7a9b6cc309bea6a8f33a0f063079ce1e190792e0c948",
-      "checkedAt": "2026-11-26T11:56:13Z",
+      "checkedAt": "2026-12-27T15:37:15Z",
       "matchLevel": "exact"
     },
     "plant-9cdcc2a459cd62": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "van-den-berk",
       "imageUrl": "https://www.vdberk.com/media/Bomen/407015/Ginkgo%20biloba%20Obelisk%20-%20bladdetail.jpg",
       "sourceUrl": "https://www.vdberk.com/trees/ginkgo-biloba-obelisk/",
@@ -15131,7 +15131,7 @@
       "latinName": "Ginkgo biloba 'Obelisk'",
       "image": "assets/biljke/reference-e1de97e9043ab40b5b29f0d6.jpg",
       "sha256": "e1de97e9043ab40b5b29f0d637cc331136af01309d66d4c901ab37df43698b33",
-      "checkedAt": "2026-11-26T11:56:15Z",
+      "checkedAt": "2026-12-27T15:37:15Z",
       "matchLevel": "exact"
     },
     "plant-e080d44be1a927": {
