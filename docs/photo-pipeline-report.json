@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1116,
+  "requests": 1109,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 307,
-      "succeeded": 306,
+      "requests": 304,
+      "succeeded": 303,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,16 +21,16 @@
       }
     },
     "www.willaert.be": {
-      "requests": 320,
-      "succeeded": 320,
+      "requests": 324,
+      "succeeded": 324,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
       "requestIntervalSeconds": 1.0
     },
     "catalogue.vannuccipiante.it": {
-      "requests": 39,
-      "succeeded": 39,
+      "requests": 21,
+      "succeeded": 21,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -71,22 +71,22 @@
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 33,
-      "succeeded": 33,
+      "requests": 37,
+      "succeeded": 37,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 48,
-      "succeeded": 48,
+      "requests": 50,
+      "succeeded": 50,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "www.lve-baumschule.de": {
-      "requests": 2,
-      "succeeded": 2,
+      "requests": 4,
+      "succeeded": 4,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -97,11 +97,26 @@
       "retries": 0,
       "httpErrors": {},
       "stopped": false
+    },
+    "cdn.volentis.com": {
+      "requests": 2,
+      "succeeded": 1,
+      "retries": 0,
+      "httpErrors": {
+        "406": 1
+      },
+      "stopped": false,
+      "lastFailure": {
+        "source": "https://cdn.volentis.com/d/1WC3DIvJzl1_Lq7YNpsB_ZgD2O-Hj9VHb/acer-japonicum-aconitifolium-cont-ms-250-400?width=600&height=350&mode=max&anchor=top",
+        "reason": "http_error",
+        "detail": "Source returned HTTP 406.",
+        "httpStatus": 406
+      }
     }
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-26T23:56:27Z",
+    "checkedAt": "2026-12-27T06:14:14Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,

@@ -14089,7 +14089,7 @@
       "latinName": "Abies nordmanniana 'Pendula'",
       "image": "assets/biljke/reference-0ca83e576f92644eccc668cb.jpg",
       "sha256": "0ca83e576f92644eccc668cbda8964faef14dc0563182df8630fdc3dacc82c5f",
-      "checkedAt": "2026-11-26T11:54:46Z",
+      "checkedAt": "2026-12-27T06:13:23Z",
       "matchLevel": "exact"
     },
     "plant-2b2b6e65c84762": {
@@ -14115,9 +14115,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "acer conspicuum red flamingo",
       "latinName": "Acer conspicuum 'Red Flamingo'",
-      "image": "assets/biljke/reference-e815a96121a4890b8e5b33c8.jpg",
-      "sha256": "e815a96121a4890b8e5b33c862a3deefa58329fe9b838657745d9c1bb29d35b2",
-      "checkedAt": "2026-11-26T11:54:47Z",
+      "image": "assets/biljke/reference-8cd27a89934c112edb2f932d.jpg",
+      "sha256": "8cd27a89934c112edb2f932d6833e28d15c787e358ecf0705e06e4b9924809af",
+      "checkedAt": "2026-12-27T06:13:26Z",
       "matchLevel": "exact"
     },
     "plant-425894698c6cc3": {
@@ -14152,13 +14152,13 @@
       "latinName": "Acer palmatum 'Dissectum Ornatum'",
       "image": "assets/biljke/reference-75bf5f1997e3dd29d9754a8a.jpg",
       "sha256": "75bf5f1997e3dd29d9754a8a704c19b57b2ae5720386265976c3d20ea9ed2c4e",
-      "checkedAt": "2026-11-26T11:54:49Z",
+      "checkedAt": "2026-12-27T06:13:28Z",
       "matchLevel": "exact"
     },
     "plant-693bc53c7ef40d": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642778562.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/11/1692949122-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/yucca-elephantipes/",
       "matchedName": "Yucca elephantipes",
       "identityEvidence": {
@@ -14172,9 +14172,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "yucca elephantipes",
       "latinName": "Yucca elephantipes",
-      "image": "assets/biljke/reference-d4348017e89139c3dbfdc099.jpg",
-      "sha256": "d4348017e89139c3dbfdc099aa088d8e4c0574eb064e0d2c8c0528fd3fc88bfb",
-      "checkedAt": "2026-11-26T11:54:50Z",
+      "image": "assets/biljke/reference-f1e0a0ebef919fe714efbec9.jpg",
+      "sha256": "f1e0a0ebef919fe714efbec9cdf123efa6b74f7b58dffcb3c3a06c27ed4dea44",
+      "checkedAt": "2026-12-27T06:13:27Z",
       "matchLevel": "exact"
     },
     "plant-148f8d6bff49f3": {
@@ -14202,7 +14202,7 @@
       "latinName": "Acer japonicum 'Aconitifolium'",
       "image": "assets/biljke/reference-65af779bd526a1b85568c2c8.jpg",
       "sha256": "65af779bd526a1b85568c2c84c40e65884125e2906954932d430ad23e6e8d62e",
-      "checkedAt": "2026-11-26T11:54:50Z",
+      "checkedAt": "2026-12-27T06:13:35Z",
       "matchLevel": "exact"
     },
     "plant-5f2c0df62e15bb": {
@@ -14235,7 +14235,7 @@
       "latinName": "Acer rubrum 'Brandywine'",
       "image": "assets/biljke/reference-e1b661c481cfffbe6ebadbb6.jpg",
       "sha256": "e1b661c481cfffbe6ebadbb6d6b0f0a33b71858817f789cf1ffd5d0e71b312ec",
-      "checkedAt": "2026-11-26T11:54:51Z",
+      "checkedAt": "2026-12-27T06:13:31Z",
       "matchLevel": "exact"
     },
     "plant-b05a6fdf14f63e": {
@@ -14263,7 +14263,7 @@
       "latinName": "Acer palmatum 'Fireglow'",
       "image": "assets/biljke/reference-1f0875512a2b72c9f6cce88d.jpg",
       "sha256": "1f0875512a2b72c9f6cce88dad9600135bf3d900d4fee091c670672fc991ef45",
-      "checkedAt": "2026-11-26T11:54:52Z",
+      "checkedAt": "2026-12-27T06:13:36Z",
       "matchLevel": "exact"
     },
     "plant-385e18d647885f": {
@@ -14291,7 +14291,7 @@
       "latinName": "Acer palmatum 'Osakazuki'",
       "image": "assets/biljke/reference-63ce4d72b211e02a9330354d.jpg",
       "sha256": "63ce4d72b211e02a9330354d8166ff391bac51dda2e9a720be5f503dacf60656",
-      "checkedAt": "2026-11-26T11:54:54Z",
+      "checkedAt": "2026-12-27T06:13:42Z",
       "matchLevel": "exact"
     },
     "plant-441ae63f1012d0": {
@@ -14319,13 +14319,13 @@
       "latinName": "Acer palmatum 'Skeeter'S Broom'",
       "image": "assets/biljke/reference-da5354e9ddf7aa781f516039.jpg",
       "sha256": "da5354e9ddf7aa781f516039e0a1b5aacf0baef1491beb837ca3323d63e1c3b9",
-      "checkedAt": "2026-11-26T11:54:57Z",
+      "checkedAt": "2026-12-27T06:13:46Z",
       "matchLevel": "exact"
     },
     "plant-b858d04241aa8d": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639156289.jpeg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/acer-palmatum-dissectum-viridis.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-palmatum-dissectum-viridis/",
       "matchedName": "Acer palmatum 'Dissectum Viridis'",
       "identityEvidence": {
@@ -14339,9 +14339,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "acer palmatum dissectum viridis",
       "latinName": "Acer palmatum 'Dissectum Viridis'",
-      "image": "assets/biljke/reference-e0e2e9a304010fa2eff90b6c.jpg",
-      "sha256": "e0e2e9a304010fa2eff90b6ce74d37222d4a309e29568a6c47263042d2cb4ee0",
-      "checkedAt": "2026-11-26T11:54:58Z",
+      "image": "assets/biljke/reference-b061a26dbdf7e22da589a3aa.jpg",
+      "sha256": "b061a26dbdf7e22da589a3aa5884df710ce17cd843d0041bb8cd92d82a6b21d6",
+      "checkedAt": "2026-12-27T06:13:34Z",
       "matchLevel": "exact"
     },
     "plant-f84b096a246db1": {
@@ -14369,11 +14369,11 @@
       "latinName": "Acer palmatum 'Butterfly'",
       "image": "assets/biljke/reference-2e59a311266bed42b18a31f2.jpg",
       "sha256": "2e59a311266bed42b18a31f236f9245dfcbe9b3184da4b4b0414c36a712e0091",
-      "checkedAt": "2026-11-26T11:54:59Z",
+      "checkedAt": "2026-12-27T06:13:48Z",
       "matchLevel": "exact"
     },
     "plant-8a6d689efec1fd": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1643285045.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/camellia-sasanqua-plantation-pink/",
@@ -14391,7 +14391,7 @@
       "latinName": "Camellia sasanqua 'Plantation Pink'",
       "image": "assets/biljke/reference-b4212d07908d85ff5252910c.jpg",
       "sha256": "b4212d07908d85ff5252910cd739aa9c4c7c5946e7077dc9e452cfa1f250b961",
-      "checkedAt": "2026-11-26T11:55:03Z",
+      "checkedAt": "2026-12-27T06:13:37Z",
       "matchLevel": "exact"
     },
     "plant-c952b460076ae5": {
@@ -14419,7 +14419,7 @@
       "latinName": "Aucuba japonica 'Crotonifolia'",
       "image": "assets/biljke/reference-6b5d64585c5d71acb3e61910.jpg",
       "sha256": "6b5d64585c5d71acb3e619108433f3bc46cb3475b4df01dca5784f040b84b2ac",
-      "checkedAt": "2026-11-26T11:55:04Z",
+      "checkedAt": "2026-12-27T06:14:04Z",
       "matchLevel": "exact"
     },
     "plant-5b75d8d01d357b": {
@@ -14447,11 +14447,11 @@
       "latinName": "Cercis chinensis 'Shirobana'",
       "image": "assets/biljke/reference-0d1e3e77f0f481f9b0495853.jpg",
       "sha256": "0d1e3e77f0f481f9b0495853c28d6f18eef39d2eb53e1a56450eff09df24cb41",
-      "checkedAt": "2026-11-26T11:55:08Z",
+      "checkedAt": "2026-12-27T06:13:56Z",
       "matchLevel": "exact"
     },
     "plant-006a12aff015e9": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1645183931.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cercis-canadensis-red-force/",
@@ -14469,11 +14469,11 @@
       "latinName": "Cercis canadensis 'Red Force'",
       "image": "assets/biljke/reference-85bd841a589f696f4749f7da.jpg",
       "sha256": "85bd841a589f696f4749f7dae513e0413348fd0ed876d3d89cc9780fcd1fa0be",
-      "checkedAt": "2026-11-26T11:55:09Z",
+      "checkedAt": "2026-12-27T06:13:39Z",
       "matchLevel": "exact"
     },
     "plant-9071f7a075ecca": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/dc/9f/53/1648642882/7059932.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/carpinus-betulus-pendula/68177040",
@@ -14492,7 +14492,7 @@
       "latinName": "Carpinus betulus 'Pendula'",
       "image": "assets/biljke/reference-e3ab3a3de40a4005fae46dad.jpg",
       "sha256": "e3ab3a3de40a4005fae46dad9a0e74afe7f0ce63f938b3d0e190345696fc9001",
-      "checkedAt": "2026-11-26T11:55:13Z",
+      "checkedAt": "2026-12-27T06:13:42Z",
       "matchLevel": "exact"
     },
     "plant-2c043edd5a8467": {
@@ -14520,35 +14520,29 @@
       "latinName": "Cornus controversa 'Variegata'",
       "image": "assets/biljke/reference-a39d94e710d87320f75cf71a.jpg",
       "sha256": "a39d94e710d87320f75cf71a579e5d4010a22b7dc5f1056c3c166ba9b6197fd3",
-      "checkedAt": "2026-11-26T11:55:14Z",
+      "checkedAt": "2026-12-27T06:14:06Z",
       "matchLevel": "exact"
     },
     "plant-c2798157457406": {
-      "nurseryId": "willaert",
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/4868/Cornus-controversa-1200x630-proportionalbiggest.webp",
+      "sourceUrl": "https://www.lorberg.com/en-gb/article/606/cornus-controversa",
       "matchedName": "Cornus controversa",
-      "sourceUrl": "https://www.willaert.be/nl/plant/cornus-controversa/cocontro/",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/COCONTRO_2447_31274_0911201813324.JPG",
-      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "kind": "exact_named_catalog_card",
-        "name": "Cornus controversa",
-        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Cornus+controversa",
-        "detailUrl": "https://www.willaert.be/nl/plant/cornus-controversa/cocontro/",
-        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/COCONTRO_2447_31274_0911201813324.JPG",
+        "method": "product_jsonld",
         "canonicalName": "Cornus controversa"
       },
-      "canonicalName": "Cornus controversa",
       "imageHosts": [
-        "www.willaert.be"
+        "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "cornus controversa",
       "latinName": "Cornus controversa",
-      "image": "assets/biljke/reference-aafd5c2ef0744f994c72c903.jpg",
-      "sha256": "aafd5c2ef0744f994c72c90341cd3fd2b2f025e1521418d5b0f7ff8cc63fe6e0",
-      "checkedAt": "2026-11-26T11:55:16Z",
+      "image": "assets/biljke/reference-7f66eb928546acf2dba6bf0b.jpg",
+      "sha256": "7f66eb928546acf2dba6bf0b3be76f06fefb0adbe7fa6c98718f4816f50ca3a6",
+      "checkedAt": "2026-12-27T06:13:52Z",
       "matchLevel": "exact"
     },
     "plant-d1bf426a985ac2": {
@@ -14574,37 +14568,31 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "clerodendrum trichotomum",
       "latinName": "Clerodendrum trichotomum",
-      "image": "assets/biljke/reference-5bfa12b4ce8c2662a61d30aa.jpg",
-      "sha256": "5bfa12b4ce8c2662a61d30aa6f7b1e430ee410426312d25ce97b04d69b7d2b64",
-      "checkedAt": "2026-11-26T11:55:18Z",
+      "image": "assets/biljke/reference-b261d6c773419401259fd59d.jpg",
+      "sha256": "b261d6c773419401259fd59db5f61db9bad507630e1e81cc317753d37f910f2c",
+      "checkedAt": "2026-12-27T06:14:08Z",
       "matchLevel": "exact"
     },
     "plant-a87874f107fdcd": {
-      "nurseryId": "willaert",
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/4936/Cornus-kousa-chinensis-1200x630-proportionalbiggest.webp",
+      "sourceUrl": "https://www.lorberg.com/en-gb/article/631/cornus-florida",
       "matchedName": "Cornus florida",
-      "sourceUrl": "https://www.willaert.be/nl/plant/cornus-florida/coflorid/",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CORNUS_FLORIDA.jpg",
-      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "kind": "exact_named_catalog_card",
-        "name": "Cornus florida",
-        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Cornus+florida",
-        "detailUrl": "https://www.willaert.be/nl/plant/cornus-florida/coflorid/",
-        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/CORNUS_FLORIDA.jpg",
+        "method": "product_jsonld",
         "canonicalName": "Cornus florida"
       },
-      "canonicalName": "Cornus florida",
       "imageHosts": [
-        "www.willaert.be"
+        "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "cornus florida",
       "latinName": "Cornus florida",
-      "image": "assets/biljke/reference-0068a5cc0c98a3300f87ae2a.jpg",
-      "sha256": "0068a5cc0c98a3300f87ae2a7227e0ab9e2a16527e8257b90edb5d75732cecc1",
-      "checkedAt": "2026-11-26T11:55:20Z",
+      "image": "assets/biljke/reference-533ca4ffa2c59afbf2da7627.jpg",
+      "sha256": "533ca4ffa2c59afbf2da7627d28c9bc85c67d700f251270ccf146ca60e229562",
+      "checkedAt": "2026-12-27T06:13:57Z",
       "matchLevel": "exact"
     },
     "plant-50ecae64fcae1d": {
