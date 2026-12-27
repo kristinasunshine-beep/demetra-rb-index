@@ -15157,9 +15157,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "hamamelis x intermedia jelena",
       "latinName": "Hamamelis × intermedia 'Jelena'",
-      "image": "assets/biljke/reference-125eb6534bff1ca0a5915a01.jpg",
-      "sha256": "125eb6534bff1ca0a5915a01fdbc47fc211e961d220c384134c181d2b2d961cb",
-      "checkedAt": "2026-11-26T11:56:15Z",
+      "image": "assets/biljke/reference-df90927bac39d9877b3dadff.jpg",
+      "sha256": "df90927bac39d9877b3dadffb905277e1aa1f8f09e418e207e983338db96436d",
+      "checkedAt": "2026-12-27T20:56:56Z",
       "matchLevel": "exact"
     },
     "plant-ac5b338e8498f5": {
@@ -15187,7 +15187,7 @@
       "latinName": "Ilex crenata 'Fastigiata'",
       "image": "assets/biljke/reference-9f2ad215d1861ee1323b6fb8.jpg",
       "sha256": "9f2ad215d1861ee1323b6fb8d655e32689230d2e85d92309e20567d1bed126b1",
-      "checkedAt": "2026-11-26T11:56:18Z",
+      "checkedAt": "2026-12-27T20:57:05Z",
       "matchLevel": "exact"
     },
     "plant-4a536f368a0b9f": {
@@ -15215,7 +15215,7 @@
       "latinName": "Hydrangea quercifolia",
       "image": "assets/biljke/reference-677ed874a3895b3c76b53e99.jpg",
       "sha256": "677ed874a3895b3c76b53e9974fe74670994924fa583aa70f5bbecc2f4079f04",
-      "checkedAt": "2026-11-26T11:56:25Z",
+      "checkedAt": "2026-12-27T20:57:27Z",
       "matchLevel": "exact"
     },
     "plant-43f7aa5829bec4": {
@@ -15243,11 +15243,11 @@
       "latinName": "Ilex 'Nellie R. Stevens'",
       "image": "assets/biljke/reference-8acd581c637469f9c6ccffa1.jpg",
       "sha256": "8acd581c637469f9c6ccffa17c71b663c6960a0cc4d76b913761e50007933c83",
-      "checkedAt": "2026-11-26T11:56:27Z",
+      "checkedAt": "2026-12-27T20:57:09Z",
       "matchLevel": "exact"
     },
     "plant-55e77c55ee8d5b": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/87371.jpg",
       "sourceUrl": "https://smitsbv.nl/en/products/ilex-maximowicziana-kanehirae/",
@@ -15265,7 +15265,7 @@
       "latinName": "Ilex maximowicziana 'Kanehirae'",
       "image": "assets/biljke/reference-5f606ced0d456adf5f670680.jpg",
       "sha256": "5f606ced0d456adf5f6706809f4ae7a9f78a01d3c34276ee96979d0710b6acd4",
-      "checkedAt": "2026-11-26T11:56:29Z",
+      "checkedAt": "2026-12-27T20:57:04Z",
       "matchLevel": "exact"
     },
     "plant-e6d9cfeb08c680": {
@@ -15293,7 +15293,7 @@
       "latinName": "Hydrangea macrophylla 'Zorro'",
       "image": "assets/biljke/reference-d77e89877d91b7c58b5fc493.jpg",
       "sha256": "d77e89877d91b7c58b5fc493900511562c7dc34bcabc3eefdda7e7b892ca8605",
-      "checkedAt": "2026-11-26T11:56:32Z",
+      "checkedAt": "2026-12-27T20:57:40Z",
       "matchLevel": "exact"
     },
     "plant-5d9352f01844ef": {
@@ -15319,9 +15319,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "lagerstroemia natchez",
       "latinName": "Lagerstroemia 'Natchez'",
-      "image": "assets/biljke/reference-2b19e0d9c6c29e42f645854b.jpg",
-      "sha256": "2b19e0d9c6c29e42f645854b1ee0f5aeb33dc030b2e6c0fe7631db3378bbe6e1",
-      "checkedAt": "2026-11-26T11:56:39Z",
+      "image": "assets/biljke/reference-109ee662ee545238721a6606.jpg",
+      "sha256": "109ee662ee545238721a6606c970d8a8f6e9e09089155c363cdb4d9d012aef5a",
+      "checkedAt": "2026-12-27T20:57:21Z",
       "matchLevel": "exact"
     },
     "plant-e83a2fc91e0dfe": {
@@ -15354,7 +15354,7 @@
       "latinName": "Liquidambar styraciflua 'Slender Silhouette'",
       "image": "assets/biljke/reference-d03484adf1ed5215108dc5ca.jpg",
       "sha256": "d03484adf1ed5215108dc5ca621e4af32cbde9201388d343725a094b8a88a38e",
-      "checkedAt": "2026-11-26T11:56:55Z",
+      "checkedAt": "2026-12-27T20:57:08Z",
       "matchLevel": "exact"
     },
     "plant-975e432187733e": {
@@ -15382,7 +15382,7 @@
       "latinName": "Ligustrum japonicum 'Rotundifolium'",
       "image": "assets/biljke/reference-8cbc59b482362f111f86eeee.jpg",
       "sha256": "8cbc59b482362f111f86eeee4ef1a57c85b18f6f719e550f29fe38c1cb946d02",
-      "checkedAt": "2026-11-26T11:57:01Z",
+      "checkedAt": "2026-12-27T20:57:29Z",
       "matchLevel": "exact"
     },
     "plant-224d040c865ba7": {
@@ -15410,7 +15410,7 @@
       "latinName": "Magnolia grandiflora 'Alta'",
       "image": "assets/biljke/reference-2003fddee9aec30435ab4b50.jpg",
       "sha256": "2003fddee9aec30435ab4b509892358afe8571a222e580b569f117c29262bcbe",
-      "checkedAt": "2026-11-26T11:57:09Z",
+      "checkedAt": "2026-12-27T20:57:25Z",
       "matchLevel": "exact"
     },
     "plant-3c2a2f44d562b8": {
@@ -15445,13 +15445,13 @@
       "latinName": "Osmanthus fragrans",
       "image": "assets/biljke/reference-e72415981116734d86454f9a.jpg",
       "sha256": "e72415981116734d86454f9ac00e086804401fc2c035735e9cb11ae1a293504d",
-      "checkedAt": "2026-11-26T11:57:13Z",
+      "checkedAt": "2026-12-27T20:57:18Z",
       "matchLevel": "exact"
     },
     "plant-cd67accef282dd": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642152348.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/osmanthus-armatus.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/osmanthus-armatus/",
       "matchedName": "Osmanthus armatus",
       "identityEvidence": {
@@ -15465,9 +15465,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "osmanthus armatus",
       "latinName": "Osmanthus armatus",
-      "image": "assets/biljke/reference-54ad262207cb2ced965f64f3.jpg",
-      "sha256": "54ad262207cb2ced965f64f3b41c2e0f18da78060da63676969c33149057513b",
-      "checkedAt": "2026-11-26T11:57:15Z",
+      "image": "assets/biljke/reference-57150d200c92dbf3b3fda757.jpg",
+      "sha256": "57150d200c92dbf3b3fda7579feef1f6dd783e59090bde92ef14d2f4beda8c60",
+      "checkedAt": "2026-12-27T20:57:11Z",
       "matchLevel": "exact"
     },
     "plant-37cb9231bc3cd9": {
@@ -15495,7 +15495,7 @@
       "latinName": "Nandina domestica",
       "image": "assets/biljke/reference-62eb3341c06684f6113be5d4.jpg",
       "sha256": "62eb3341c06684f6113be5d4499ba1658c0e1d7d64ec2a1e96df1a540e6c8f2a",
-      "checkedAt": "2026-11-26T11:57:17Z",
+      "checkedAt": "2026-12-27T20:57:36Z",
       "matchLevel": "exact"
     },
     "plant-bc9477b31a0d09": {
@@ -15521,15 +15521,15 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "parrotia persica persian spire",
       "latinName": "Parrotia persica 'Persian Spire'",
-      "image": "assets/biljke/reference-b50786cf546501f2e4a02128.jpg",
-      "sha256": "b50786cf546501f2e4a02128e08c500e309d06918e0af67209665ef2690c5ad3",
-      "checkedAt": "2026-11-26T11:57:20Z",
+      "image": "assets/biljke/reference-a08a6b503add7b9382847f8d.jpg",
+      "sha256": "a08a6b503add7b9382847f8d01673761ccf48d27c31a29fb974a16794be39d2a",
+      "checkedAt": "2026-12-27T20:57:32Z",
       "matchLevel": "exact"
     },
     "plant-cf7903e5af30ff": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1694613921.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/parrotia-persica-pendula.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/parrotia-persica-pendula/",
       "matchedName": "Parrotia persica 'Pendula'",
       "identityEvidence": {
@@ -15543,9 +15543,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "parrotia persica pendula",
       "latinName": "Parrotia persica 'Pendula'",
-      "image": "assets/biljke/reference-65340537c166748ee8bc46c2.jpg",
-      "sha256": "65340537c166748ee8bc46c2cbc4d2d743ec2bbbde5be315af58553b91db0cff",
-      "checkedAt": "2026-11-26T11:57:22Z",
+      "image": "assets/biljke/reference-66ce158ee08d237f9b1fd5e7.jpg",
+      "sha256": "66ce158ee08d237f9b1fd5e7ea06b40485bae3005d563006ccde93d73722468d",
+      "checkedAt": "2026-12-27T20:57:20Z",
       "matchLevel": "exact"
     },
     "plant-8540af3753b93c": {
@@ -15580,7 +15580,7 @@
       "latinName": "Photinia × fraseri 'Pink Marble'",
       "image": "assets/biljke/reference-39d8a51f291f4873bfdbed9f.jpg",
       "sha256": "39d8a51f291f4873bfdbed9f4060d50e5309488f729cd643b1a533d46ee1ec2b",
-      "checkedAt": "2026-11-26T11:57:23Z",
+      "checkedAt": "2026-12-27T20:57:31Z",
       "matchLevel": "exact"
     },
     "plant-ebd4e8ec8cd653": {
@@ -15606,9 +15606,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "photinia x fraseri magical volcano",
       "latinName": "Photinia × fraseri 'Magical Volcano'",
-      "image": "assets/biljke/reference-ed8218bb68170ab18d2c2d37.jpg",
-      "sha256": "ed8218bb68170ab18d2c2d3735631811fdfecbae96ddacf8dffe32bf74be9855",
-      "checkedAt": "2026-11-26T11:57:28Z",
+      "image": "assets/biljke/reference-7e93cf652d78019e12bd5505.jpg",
+      "sha256": "7e93cf652d78019e12bd5505ed1270f39d9de6841ea13b6e8d6baae7e582b6c3",
+      "checkedAt": "2026-12-27T20:57:49Z",
       "matchLevel": "exact"
     },
     "plant-1f5524ededd1cd": {
@@ -15636,13 +15636,13 @@
       "latinName": "Pittosporum tobira",
       "image": "assets/biljke/reference-cd8eb8a33e4b7a9e0ae52bfc.jpg",
       "sha256": "cd8eb8a33e4b7a9e0ae52bfc59d73e5739d81b3c27fbc6849ca55de7035b76bc",
-      "checkedAt": "2026-11-26T11:57:30Z",
+      "checkedAt": "2026-12-27T20:57:47Z",
       "matchLevel": "exact"
     },
     "plant-7f52095386b309": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642169320-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/picea-pungens-edith.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/picea-pungens-edith/",
       "matchedName": "Picea pungens 'Edith'",
       "identityEvidence": {
@@ -15656,9 +15656,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "picea pungens edith",
       "latinName": "Picea pungens 'Edith'",
-      "image": "assets/biljke/reference-57e5ff088577cefd9cc285c0.jpg",
-      "sha256": "57e5ff088577cefd9cc285c03c647312401f15b1139cc26179d1dd15016531eb",
-      "checkedAt": "2026-11-26T11:57:31Z",
+      "image": "assets/biljke/reference-c9c7566d22a39f07a377ade5.jpg",
+      "sha256": "c9c7566d22a39f07a377ade57469349d2b7676fef4ab9563226622cce326d990",
+      "checkedAt": "2026-12-27T20:57:30Z",
       "matchLevel": "exact"
     },
     "plant-c9ed54e89fd7e3": {
@@ -15686,7 +15686,7 @@
       "latinName": "Prunus 'Okame'",
       "image": "assets/biljke/reference-898c2cc7e68e00dc53de23ea.jpg",
       "sha256": "898c2cc7e68e00dc53de23ea6a6b63f49d638dad7a139526ef92252e449e140f",
-      "checkedAt": "2026-11-26T11:57:32Z",
+      "checkedAt": "2026-12-27T20:57:44Z",
       "matchLevel": "exact"
     },
     "plant-a31481848153a9": {
