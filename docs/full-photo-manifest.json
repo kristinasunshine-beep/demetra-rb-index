@@ -15690,7 +15690,7 @@
       "matchLevel": "exact"
     },
     "plant-a31481848153a9": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642674961.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-subhirtella-pendula/",
@@ -15708,7 +15708,7 @@
       "latinName": "Prunus subhirtella 'Pendula'",
       "image": "assets/biljke/reference-83a6eb1953df6a7f55c6c91f.jpg",
       "sha256": "83a6eb1953df6a7f55c6c91f7588598814b9bdd9a36c1f1666710c57945beaff",
-      "checkedAt": "2026-11-26T11:57:39Z",
+      "checkedAt": "2026-12-28T07:08:28Z",
       "matchLevel": "exact"
     },
     "plant-97597abd318c34": {
@@ -15743,11 +15743,11 @@
       "latinName": "Pinus parviflora 'Glauca'",
       "image": "assets/biljke/reference-97f2307b0a7173bbbab78f6a.jpg",
       "sha256": "97f2307b0a7173bbbab78f6a14a32c9e4183eb81a1d89eeaa90490f92624586c",
-      "checkedAt": "2026-11-26T11:57:40Z",
+      "checkedAt": "2026-12-28T07:08:31Z",
       "matchLevel": "exact"
     },
     "plant-525eef040eef5b": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "van-den-berk",
       "imageUrl": "https://www.vdberk.com/media/76690/quercus-phillyreoides.jpg",
       "sourceUrl": "https://www.vdberk.com/trees/quercus-phillyreoides/",
@@ -15765,11 +15765,11 @@
       "latinName": "Quercus phillyreoides",
       "image": "assets/biljke/reference-371794ce71ab530bfe715f70.jpg",
       "sha256": "371794ce71ab530bfe715f70518480464d13e9812e676d0010826ed8ff162fa5",
-      "checkedAt": "2026-11-26T11:57:42Z",
+      "checkedAt": "2026-12-28T07:08:31Z",
       "matchLevel": "exact"
     },
     "plant-561d4aa4d41193": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642179949-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/pyracantha-ventoux-red/",
@@ -15787,7 +15787,7 @@
       "latinName": "Pyracantha 'Ventoux Red'",
       "image": "assets/biljke/reference-784447bf710a174c780d12ee.jpg",
       "sha256": "784447bf710a174c780d12eeb4072f67e1564dcbfc75fdbb52747348bd22ffdf",
-      "checkedAt": "2026-11-26T11:57:43Z",
+      "checkedAt": "2026-12-28T07:08:36Z",
       "matchLevel": "exact"
     },
     "plant-4886d92baf459b": {
@@ -15815,11 +15815,11 @@
       "latinName": "Pyracantha 'Soleil d’Or'",
       "image": "assets/biljke/reference-494e3ecbd062bc1f2dfddc3f.jpg",
       "sha256": "494e3ecbd062bc1f2dfddc3f722f98903f629338721bc11e41f6835a6df9a5b7",
-      "checkedAt": "2026-11-26T11:57:43Z",
+      "checkedAt": "2026-12-28T07:08:37Z",
       "matchLevel": "exact"
     },
     "plant-1930231df25b1f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "van-den-berk",
       "imageUrl": "https://www.vdberk.com/media/77063/quercus-robur-timuki.jpg",
       "sourceUrl": "https://www.vdberk.com/trees/quercus-robur-timuki/",
@@ -15837,7 +15837,7 @@
       "latinName": "Quercus robur 'Timuki'",
       "image": "assets/biljke/reference-b1f2ba82fe5f6b698425c39f.jpg",
       "sha256": "b1f2ba82fe5f6b698425c39fed48083337ca54a5229bb87ddb0471e1e7468351",
-      "checkedAt": "2026-11-26T11:57:43Z",
+      "checkedAt": "2026-12-28T07:08:33Z",
       "matchLevel": "exact"
     },
     "plant-cbaca82187bc10": {
@@ -15865,13 +15865,13 @@
       "latinName": "Sciadopitys verticillata",
       "image": "assets/biljke/reference-a49a6d4b38b848a0bc9ff817.jpg",
       "sha256": "a49a6d4b38b848a0bc9ff817e1181519353ee52dc1b853d3551e02c44ef21f49",
-      "checkedAt": "2026-11-26T11:57:50Z",
+      "checkedAt": "2026-12-28T07:08:45Z",
       "matchLevel": "exact"
     },
     "plant-4cb02c58284bdc": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642680407.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/quercus-rysophylla.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/quercus-rysophylla/",
       "matchedName": "Quercus rysophylla",
       "identityEvidence": {
@@ -15885,13 +15885,13 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "quercus rysophylla",
       "latinName": "Quercus rysophylla",
-      "image": "assets/biljke/reference-4a7c5d2305148e36e1879dd1.jpg",
-      "sha256": "4a7c5d2305148e36e1879dd10b2815239ee5969df84dd80a94457773df628484",
-      "checkedAt": "2026-11-26T11:57:50Z",
+      "image": "assets/biljke/reference-fd6bfce02ae9541137f9615e.jpg",
+      "sha256": "fd6bfce02ae9541137f9615e05cdc9015ce271da52ebf6898fc9e60451dff843",
+      "checkedAt": "2026-12-28T07:08:37Z",
       "matchLevel": "exact"
     },
     "plant-92b7000c6a54c4": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/88/f6/1a/1646917747/6902963.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/styrax-obassia/6355548",
@@ -15910,11 +15910,11 @@
       "latinName": "Styrax obassia",
       "image": "assets/biljke/reference-777f09d494695ecae8f2deb7.jpg",
       "sha256": "777f09d494695ecae8f2deb7b6fd2dfa417f17af5d5f6759e5d465a6f40342fd",
-      "checkedAt": "2026-11-26T11:57:55Z",
+      "checkedAt": "2026-12-28T07:08:40Z",
       "matchLevel": "exact"
     },
     "plant-0a3408a8ef4fd9": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "smits-boomkwekerij",
       "imageUrl": "https://smitsbv.nl/wp-content/uploads/2026/03/89381.jpg",
       "sourceUrl": "https://smitsbv.nl/en/products/sycoparrotia-semidecidua/",
@@ -15932,7 +15932,7 @@
       "latinName": "Sycoparrotia semidecidua",
       "image": "assets/biljke/reference-0bdfcc20132eeccb6a420219.jpg",
       "sha256": "0bdfcc20132eeccb6a42021965b935d6df0e52db8cde12ccf2de2c24c0eee1b7",
-      "checkedAt": "2026-11-26T11:57:55Z",
+      "checkedAt": "2026-12-28T07:08:40Z",
       "matchLevel": "exact"
     },
     "plant-a75fe3e370c80e": {
@@ -15960,11 +15960,11 @@
       "latinName": "Taxus baccata 'David'",
       "image": "assets/biljke/reference-adabd57e8453ee77c50a3a4f.jpg",
       "sha256": "adabd57e8453ee77c50a3a4fe3349aae468c651cd25a7ec2f99ca98eb8af7dff",
-      "checkedAt": "2026-11-26T11:57:55Z",
+      "checkedAt": "2026-12-28T07:08:47Z",
       "matchLevel": "exact"
     },
     "plant-4c384ae7368a20": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/35/g0/0a/1646917745/7072743.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/styrax-japonicus/6355547",
@@ -15983,39 +15983,33 @@
       "latinName": "Styrax japonicus",
       "image": "assets/biljke/reference-a0717dc3458d5d9254e77bbb.jpg",
       "sha256": "a0717dc3458d5d9254e77bbb977938feb325b3926c83268476adcb3847f0212d",
-      "checkedAt": "2026-11-26T11:57:55Z",
+      "checkedAt": "2026-12-28T07:08:39Z",
       "matchLevel": "exact"
     },
     "plant-6002c435c270d0": {
-      "nurseryId": "willaert",
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
+      "nurseryId": "lorberg",
+      "imageUrl": "https://www.lorberg.com/content/files/9982/Taxus-x-media-Hillii-1200x630-proportionalbiggest.webp",
+      "sourceUrl": "https://www.lorberg.com/de-de/taxus-media-hillii",
       "matchedName": "Taxus media 'Hillii'",
-      "sourceUrl": "https://www.willaert.be/nl/plant/taxus-media-hillii/tamhilli/",
-      "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/TAMHILLI_5_25062015161611.JPG",
-      "resolver": "willaert_catalog_card",
       "identityEvidence": {
-        "kind": "exact_named_catalog_card",
-        "name": "Taxus media 'Hillii'",
-        "pageUrl": "https://www.willaert.be/nl/plantengids?ajax=1&action=getMorePlants&pageIndex=0&search=Taxus+media+%27Hillii%27",
-        "detailUrl": "https://www.willaert.be/nl/plant/taxus-media-hillii/tamhilli/",
-        "imageUrl": "https://www.willaert.be/websites/1/uploads/image/PRODUCTIMAGES/TAMHILLI_5_25062015161611.JPG",
+        "method": "product_jsonld",
         "canonicalName": "Taxus media 'Hillii'"
       },
-      "canonicalName": "Taxus media 'Hillii'",
       "imageHosts": [
-        "www.willaert.be"
+        "www.lorberg.com"
       ],
       "imagePathPrefixes": {},
       "license": "existing_catalogue_source_policy",
       "taxonKey": "taxus media hillii",
       "latinName": "Taxus media 'Hillii'",
-      "image": "assets/biljke/reference-c697465028e92ddaca97b808.jpg",
-      "sha256": "c697465028e92ddaca97b8080b1ac9f3bc3c21483b739673bc7eb04af638c983",
-      "checkedAt": "2026-11-26T11:57:57Z",
+      "image": "assets/biljke/reference-ec9aac9e0abfa5c2f1ebe70a.jpg",
+      "sha256": "ec9aac9e0abfa5c2f1ebe70a9b47242478f60b49fcfb637eea99e2e1fedfe6bc",
+      "checkedAt": "2026-12-28T07:08:45Z",
       "matchLevel": "exact"
     },
     "plant-6cb517b2e8d03c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/0b/83/1d/1646917727/7062331.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/spiraea-trilobata/6355526",
@@ -16034,7 +16028,7 @@
       "latinName": "Spiraea trilobata",
       "image": "assets/biljke/reference-5812badf28d3809a6fe4e46c.jpg",
       "sha256": "5812badf28d3809a6fe4e46ce535a46b45f6e1ef92dbd5f8cf8125ed21bc54ee",
-      "checkedAt": "2026-11-26T11:58:01Z",
+      "checkedAt": "2026-12-28T07:08:43Z",
       "matchLevel": "exact"
     },
     "plant-260edab706222b": {
@@ -16060,9 +16054,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "trachelospermum jasminoides",
       "latinName": "Trachelospermum jasminoides",
-      "image": "assets/biljke/reference-2a019ea9e94f6977b3de51ba.jpg",
-      "sha256": "2a019ea9e94f6977b3de51ba076f3b6c9f5f45c6792734f805218a5061fd68c5",
-      "checkedAt": "2026-11-26T11:58:01Z",
+      "image": "assets/biljke/reference-37d61df960bebd046f81572b.jpg",
+      "sha256": "37d61df960bebd046f81572b673a914fab65c447a93290b88e7c172eb3da3d70",
+      "checkedAt": "2026-12-28T07:09:00Z",
       "matchLevel": "exact"
     },
     "plant-9e1d13a6966718": {
@@ -16090,7 +16084,7 @@
       "latinName": "Ulmus minor 'Jacqueline Hillier'",
       "image": "assets/biljke/reference-a6d8a475bf8a15a3abd34f8f.jpg",
       "sha256": "a6d8a475bf8a15a3abd34f8fae8e6ce83587db707d0d353f8da84e60bc984f5a",
-      "checkedAt": "2026-11-26T11:58:09Z",
+      "checkedAt": "2026-12-28T07:08:58Z",
       "matchLevel": "exact"
     },
     "plant-63b7f2d07e3b72": {
@@ -16116,13 +16110,13 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "viburnum farreri",
       "latinName": "Viburnum farreri",
-      "image": "assets/biljke/reference-e55205f5ce5e56688fc48fcc.jpg",
-      "sha256": "e55205f5ce5e56688fc48fcce72ae9b917ef706c683c090afb3c42ae935c2f52",
-      "checkedAt": "2026-11-26T11:58:12Z",
+      "image": "assets/biljke/reference-aceb8fcd9c77e53c6ab8251e.jpg",
+      "sha256": "aceb8fcd9c77e53c6ab8251e247a966a40696df3b0931c022782a8e14957c73d",
+      "checkedAt": "2026-12-28T07:08:56Z",
       "matchLevel": "exact"
     },
     "plant-c5e055f06f3d59": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "van-den-berk",
       "imageUrl": "https://www.vdberk.com/media/93150/zanthoxylum-piperitum.jpg",
       "sourceUrl": "https://www.vdberk.com/trees/zanthoxylum-piperitum/",
@@ -16140,11 +16134,11 @@
       "latinName": "Zanthoxylum piperitum",
       "image": "assets/biljke/reference-2ae1f2244ae0ce4fa359beec.jpg",
       "sha256": "2ae1f2244ae0ce4fa359beec75dde1a6e020aa6b130c47e354389df7234b1aaf",
-      "checkedAt": "2026-11-26T11:58:20Z",
+      "checkedAt": "2026-12-28T07:08:47Z",
       "matchLevel": "exact"
     },
     "plant-7162f1625765ed": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639475522.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-shirasawanum-jordan/",
@@ -16162,7 +16156,7 @@
       "latinName": "Acer shirasawanum 'Jordan'",
       "image": "assets/biljke/reference-9f3575c6cdde9238a8a68fcb.jpg",
       "sha256": "9f3575c6cdde9238a8a68fcb116a266d230bbf962fae47c7a465f471909f49ec",
-      "checkedAt": "2026-11-26T11:58:26Z",
+      "checkedAt": "2026-12-28T07:08:47Z",
       "matchLevel": "exact"
     },
     "plant-fbeb8fb0766bfd": {
@@ -16197,7 +16191,7 @@
       "latinName": "Acer palmatum 'Beni-Otake'",
       "image": "assets/biljke/reference-87617b0932dd50fc000bdfcb.jpg",
       "sha256": "87617b0932dd50fc000bdfcbe6564fb22e2c71f883c828aab7a4334fdc89db40",
-      "checkedAt": "2026-11-26T11:58:26Z",
+      "checkedAt": "2026-12-28T07:08:54Z",
       "matchLevel": "exact"
     },
     "plant-16124210c1f4dc": {
