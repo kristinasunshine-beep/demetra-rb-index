@@ -16219,7 +16219,7 @@
       "latinName": "Acer palmatum 'Garnet'",
       "image": "assets/biljke/reference-b6aef90f6fa38c60dca50d6e.jpg",
       "sha256": "b6aef90f6fa38c60dca50d6ecaa3475814fc67de7272d234241af06b84075e6e",
-      "checkedAt": "2026-11-26T11:58:28Z",
+      "checkedAt": "2026-12-28T19:23:32Z",
       "matchLevel": "exact"
     },
     "plant-1a839e9065b304": {
@@ -16254,11 +16254,11 @@
       "latinName": "Acer palmatum 'Jerre Schwartz'",
       "image": "assets/biljke/reference-3b7f688b8427e4085c80452a.jpg",
       "sha256": "3b7f688b8427e4085c80452af15bd5c481bfb11d1c821669a7c6c0b9d37c976c",
-      "checkedAt": "2026-11-26T11:58:33Z",
+      "checkedAt": "2026-12-28T19:23:31Z",
       "matchLevel": "exact"
     },
     "plant-41d7570b386f3c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "van-den-berk",
       "imageUrl": "https://www.vdberk.com/media/4110/acer-palmatum-masu-kagami.jpg",
       "sourceUrl": "https://www.vdberk.com/trees/acer-palmatum-masu-kagami/",
@@ -16276,7 +16276,7 @@
       "latinName": "Acer palmatum 'Masu-Kagami'",
       "image": "assets/biljke/reference-2a109a4a678183ee9aa8216a.jpg",
       "sha256": "2a109a4a678183ee9aa8216a631a7511362cd1129156b7fe4eab9510baa115dc",
-      "checkedAt": "2026-11-26T11:58:40Z",
+      "checkedAt": "2026-12-28T19:23:32Z",
       "matchLevel": "exact"
     },
     "plant-1aa1f3ff1c0191": {
@@ -16304,11 +16304,11 @@
       "latinName": "Acer palmatum 'Orange Dream'",
       "image": "assets/biljke/reference-e82b3190b9b7277322e463db.jpg",
       "sha256": "e82b3190b9b7277322e463db1d30d420b54d48c100409dc05109e43985f820c9",
-      "checkedAt": "2026-11-26T11:58:41Z",
+      "checkedAt": "2026-12-28T19:23:40Z",
       "matchLevel": "exact"
     },
     "plant-fb78a57a656536": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639411189.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/acer-palmatum-koto-no-ito/",
@@ -16326,7 +16326,7 @@
       "latinName": "Acer palmatum 'Koto-No-Ito'",
       "image": "assets/biljke/reference-8b039cd1c08587b69fb64cb5.jpg",
       "sha256": "8b039cd1c08587b69fb64cb5fe6054cbd3994f96070948307ed9c44882afa2b2",
-      "checkedAt": "2026-11-26T11:58:41Z",
+      "checkedAt": "2026-12-28T19:23:33Z",
       "matchLevel": "exact"
     },
     "plant-69b7456aa7a42c": {
@@ -16359,7 +16359,7 @@
       "latinName": "Acer rubrum 'October Glory'",
       "image": "assets/biljke/reference-5bef05872cfad1eeeec2f738.jpg",
       "sha256": "5bef05872cfad1eeeec2f738661440b775243f6fc9041b9ea0c6fb947d55f25e",
-      "checkedAt": "2026-11-26T11:58:45Z",
+      "checkedAt": "2026-12-28T19:23:34Z",
       "matchLevel": "exact"
     },
     "plant-9452ca520f6322": {
@@ -16387,7 +16387,7 @@
       "latinName": "Acer palmatum 'Seiun-Kaku'",
       "image": "assets/biljke/reference-6a9da8c352bd277afa03486d.jpg",
       "sha256": "6a9da8c352bd277afa03486d4f7fc5881370e86bc990d85df0174c61543d2b0b",
-      "checkedAt": "2026-11-26T11:58:46Z",
+      "checkedAt": "2026-12-28T19:23:42Z",
       "matchLevel": "exact"
     },
     "plant-c66702b325b260": {
@@ -16422,7 +16422,7 @@
       "latinName": "Acer palmatum 'Phoenix'",
       "image": "assets/biljke/reference-68001300af2d7830fef5f628.jpg",
       "sha256": "68001300af2d7830fef5f628d8a150395c1221a21684bb13476f1e2b9f1c37b3",
-      "checkedAt": "2026-11-26T11:58:51Z",
+      "checkedAt": "2026-12-28T19:23:39Z",
       "matchLevel": "exact"
     },
     "plant-ee6dc0431f6658": {
@@ -16448,13 +16448,13 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "buddleja davidii nanho blue",
       "latinName": "Buddleja davidii 'Nanho Blue'",
-      "image": "assets/biljke/reference-12a32412065adbe4ccb3bb2b.jpg",
-      "sha256": "12a32412065adbe4ccb3bb2bbf58db515e23013b15bba5f68ae4bdbda66034c6",
-      "checkedAt": "2026-11-26T11:58:59Z",
+      "image": "assets/biljke/reference-63f5a81d9ced426c467620d5.jpg",
+      "sha256": "63f5a81d9ced426c467620d5d84825b9d9ec9a7ebc85ade640a5193258749a90",
+      "checkedAt": "2026-12-28T19:23:56Z",
       "matchLevel": "exact"
     },
     "plant-b51b104d145a84": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1639586799.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/berberis-x-ottawensis-superba/",
@@ -16472,13 +16472,13 @@
       "latinName": "Berberis × ottawensis 'Superba'",
       "image": "assets/biljke/reference-111f3a6b62a5504e4dafbfd7.jpg",
       "sha256": "111f3a6b62a5504e4dafbfd71b98c091518cc2703e37d4d6d7a7f839b551c859",
-      "checkedAt": "2026-11-26T11:59:01Z",
+      "checkedAt": "2026-12-28T19:23:39Z",
       "matchLevel": "exact"
     },
     "plant-c581bb8ab47c0f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1694608413.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/betula-nigra-summer-cascade.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/betula-nigra-summer-cascade/",
       "matchedName": "Betula nigra 'Summer Cascade'",
       "identityEvidence": {
@@ -16492,9 +16492,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "betula nigra summer cascade",
       "latinName": "Betula nigra 'Summer Cascade'",
-      "image": "assets/biljke/reference-ab94cf5604cdc3f9b9375d36.jpg",
-      "sha256": "ab94cf5604cdc3f9b9375d36a6655d1d394643fd3f2839a333aca8c24c840277",
-      "checkedAt": "2026-11-26T11:59:02Z",
+      "image": "assets/biljke/reference-cb0d236fa4061c41809eefa9.jpg",
+      "sha256": "cb0d236fa4061c41809eefa9397c34a5d468c4e8a9233356510a4ed45e02b5ba",
+      "checkedAt": "2026-12-28T19:23:41Z",
       "matchLevel": "exact"
     },
     "plant-3e0bf101e55226": {
@@ -16522,11 +16522,11 @@
       "latinName": "Buxus microphylla 'Faulkner'",
       "image": "assets/biljke/reference-07e37bb0afb26ae6a6f779e5.jpg",
       "sha256": "07e37bb0afb26ae6a6f779e5c672827e9f38b1625aa7674b35d151cec2f7d28d",
-      "checkedAt": "2026-11-26T11:59:03Z",
+      "checkedAt": "2026-12-28T19:23:53Z",
       "matchLevel": "exact"
     },
     "plant-c9fd06ab7ca92f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/4092/Buddleja-davidii-mit-Schmetterling-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/372/buddleja-davidii-white-profusion",
@@ -16544,7 +16544,7 @@
       "latinName": "Buddleja davidii 'White Profusion'",
       "image": "assets/biljke/reference-fdaa4e413287c053c0d7612e.jpg",
       "sha256": "fdaa4e413287c053c0d7612e9ec865e9ae5d26e28b5865bddfa61dda0fa44b8a",
-      "checkedAt": "2026-11-26T11:59:03Z",
+      "checkedAt": "2026-12-28T19:23:41Z",
       "matchLevel": "exact"
     },
     "plant-60c7599d6e08b8": {
@@ -16570,13 +16570,13 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "buddleja davidii nanho purple",
       "latinName": "Buddleja davidii 'Nanho Purple'",
-      "image": "assets/biljke/reference-362c7eeae48584946f663f3b.jpg",
-      "sha256": "362c7eeae48584946f663f3b396abe55e4687d5a66a9d3f24bcb3a14e4648f7e",
-      "checkedAt": "2026-11-26T11:59:05Z",
+      "image": "assets/biljke/reference-98d2905f144f28d1a67e4d23.jpg",
+      "sha256": "98d2905f144f28d1a67e4d23ac0ba06995866612daddbdd0c09bee8dd8f6227c",
+      "checkedAt": "2026-12-28T19:24:00Z",
       "matchLevel": "exact"
     },
     "plant-84274df4692927": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/3982/Buddleja-dav-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/336/buddleja-davidii-pink-delight",
@@ -16594,7 +16594,7 @@
       "latinName": "Buddleja davidii 'Pink Delight'",
       "image": "assets/biljke/reference-e9a2eab04e05aafe083e3653.jpg",
       "sha256": "e9a2eab04e05aafe083e3653aece21dcc51b4cd2078c6eba6d537145b0d4927b",
-      "checkedAt": "2026-11-26T11:59:08Z",
+      "checkedAt": "2026-12-28T19:23:43Z",
       "matchLevel": "exact"
     },
     "plant-4f1c2cb1129fc1": {
@@ -16622,11 +16622,11 @@
       "latinName": "Carpinus betulus 'Rockhampton Red'",
       "image": "assets/biljke/reference-f4b65325bab0268bdf975765.jpg",
       "sha256": "f4b65325bab0268bdf975765c5cb8ea85b5a1adf1bd0f1b259efcfa2d7301631",
-      "checkedAt": "2026-11-26T11:59:10Z",
+      "checkedAt": "2026-12-28T19:24:04Z",
       "matchLevel": "exact"
     },
     "plant-8d65dcb0a70bc4": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorenz-von-ehren",
       "imageUrl": "https://www.lve-baumschule.de/media/67/b0/52/1648713887/6896605.JPG",
       "sourceUrl": "https://www.lve-baumschule.de/buxus-sempervirens-handsworthiensis/6353110",
@@ -16645,7 +16645,7 @@
       "latinName": "Buxus sempervirens 'Handsworthiensis'",
       "image": "assets/biljke/reference-2557cf08faf84f6f032888e4.jpg",
       "sha256": "2557cf08faf84f6f032888e46d2619dd4492392eea215ad8244e96ba33174ba1",
-      "checkedAt": "2026-11-26T11:59:10Z",
+      "checkedAt": "2026-12-28T19:23:44Z",
       "matchLevel": "exact"
     },
     "plant-ce7e92bf48f1ff": {
@@ -16673,7 +16673,7 @@
       "latinName": "Cephalotaxus harringtonia 'Fastigiata'",
       "image": "assets/biljke/reference-ba77e7de54c2d2fff7c813e9.jpg",
       "sha256": "ba77e7de54c2d2fff7c813e9b8dbe1194d12b3c14f83349ad31603f73e8a4ffa",
-      "checkedAt": "2026-11-26T11:59:12Z",
+      "checkedAt": "2026-12-28T19:23:58Z",
       "matchLevel": "exact"
     },
     "plant-5c8c66d2322678": {
@@ -16701,7 +16701,7 @@
       "latinName": "Choisya 'Aztec Pearl'",
       "image": "assets/biljke/reference-08756b06ab900b6b442d134b.jpg",
       "sha256": "08756b06ab900b6b442d134b77e6ec5bb2073c402756040cf997af134ca736f1",
-      "checkedAt": "2026-11-26T11:59:16Z",
+      "checkedAt": "2026-12-28T19:24:02Z",
       "matchLevel": "exact"
     },
     "plant-17f0aa128795af": {
@@ -16736,7 +16736,7 @@
       "latinName": "Cornus alba 'Miracle'",
       "image": "assets/biljke/reference-2edf8b378ffe16c8da7f0b13.jpg",
       "sha256": "2edf8b378ffe16c8da7f0b1371ad6d772ee3b14fa7c18c14cc1ca157cbd5d650",
-      "checkedAt": "2026-11-26T11:59:19Z",
+      "checkedAt": "2026-12-28T19:23:55Z",
       "matchLevel": "exact"
     },
     "plant-c5c937c53334f2": {
