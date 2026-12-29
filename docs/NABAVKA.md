@@ -1,14 +1,14 @@
 # Nabavka — uvoz i istorija ponuda
 
-**Aktuelno 22.12.2026:** centralni lokalni panel, sinhronizacija i novi testovi opisani su u završnom odeljku.
+**29.12.2026.** Na vrhu Nabavke dugme **Uvezi ponudu rasadnika** vodi do uvoza. Na javnom sajtu možete pripremiti poruku sa Excel prilogom bez povezivanja sandučeta.
 
 Izdanje 17.12.2026. Javni katalog ostaje na postojećem GitHub Pages sajtu, bez migracije i plaćenih servisa. Nova ponuda dodaje zaseban zapis; prethodne cene, fotografije i izvorni dokumenti se ne prepisuju.
 
 ## Rad u aplikaciji
 
-1. U Nabavci izaberite rasadnik i **datum napisan na ponudi**. Za odgovor na prethodno izvezen zahtev izaberite njegov RFQ broj; skrivena oznaka stavke, naziv, količina, valuta i specifikacija moraju odgovarati originalu.
-2. Izaberite XLSX, XLS, ODS ili PDF do 25 MB. Obrada dokumenta i OCR rade na uređaju, bez slanja dokumenta serveru. Prvi PDF/OCR zahteva da se lokalne biblioteke sajta preuzmu preko interneta. Ne obećava se potpuno offline učitavanje.
-3. Pregledajte sve redove. Automatski nije označen nijedan red. Neispravne cene, valute, jedinice, formule, konfliktne mere i već uvezeni redovi ne mogu se potvrditi.
+1. Izaberite rasadnik i unesite datum napisan na ponudi u obliku **16.12.2026.**, **16122026** ili preko kalendara. Za odgovor na izvezen zahtev izaberite njegov RFQ broj. Skrivena oznaka stavke, naziv, količina, valuta i specifikacija moraju odgovarati originalu.
+2. Prevucite dokument ili pritisnite **Izaberi dokument**. Podržani su XLSX, XLS, ODS i PDF do 25 MB. Možete početi i izborom dokumenta. Posle promene datuma, rasadnika ili vrste dokumenta pregled se obnavlja i treba ponovo proveriti stavke. PDF uvezite kao **Ponuda ili cenovnik**. Obrada i prepoznavanje teksta sa skenova rade na uređaju. Za prvo učitavanje potrebna je internet veza.
+3. Pregledajte sve redove. Automatski nije označen nijedan red. Neispravne cene, valute, jedinice, formule, konfliktne mere i već uvezeni redovi ne mogu se potvrditi. Pregled prikazuje do 60 redova po stranici i pamti izbor pri prelasku između stranica.
 4. Označite proverene redove i potvrdite podatke prema originalu. Dugme dodaje nove cene i, kada naziv ne postoji, nove kartice **u ovom pregledaču**. Ponovno učitavanje stranice zadržava te unose.
 5. Dodatna rezervna kopija potvrđenih unosa automatski se čuva u IndexedDB, bez dugmadi. Pri otvaranju aplikacije validira se i obnavlja nedostajući primarni lokalni zapis; konflikt se ne prepisuje. Originalne ponude čuvajte odvojeno. Brisanje svih podataka sajta, gubitak uređaja ili profila pregledača može obrisati obe lokalne kopije. Ovo nije udaljena rezervna kopija.
 
@@ -48,7 +48,7 @@ Pregledač nema GitHub token i ne objavljuje automatski. Automatska objava i uda
 node scripts/apply-nabavka-import.mjs /putanja/demetra-nabavka-uvozi.json
 node scripts/apply-nabavka-import.mjs /putanja/demetra-nabavka-uvozi.json --write
 node scripts/check-catalog.mjs
-node --test scripts/tests/test_nabavka_import.mjs
+node --test scripts/tests/test_nabavka_import.mjs scripts/tests/test_nabavka_draft.mjs
 ```
 
 Prva komanda daje pregled bez upisa. Druga dodaje nove zapise u postojeće datoteke i proširuje odobreni obuhvat novih biljaka dokazom ponude. Čuva i neaktivne arhivske zapise. Konflikt istog ID-a se odbija; ponavljanje istog paketa ne menja datoteke. Tek pregledani git diff i commit na `main` objavljuju podatke svim korisnicima. Naziv datoteke i drugi metapodaci u paketu postaju javni zajedno sa cenama; originalni Excel/PDF se ne objavljuje ovom skriptom. Istovremeno pokretanje sprečava lokalni lock. Posle prekida procesa proverite git diff i lock pre ponavljanja.
@@ -70,7 +70,11 @@ PDF_PLAYWRIGHT_PATH=/putanja/node_modules/playwright node scripts/tests/test_nab
 
 PDF/OCR runtime priprema postojeći `deploy.yml`; pre lokalnog browser testa iste biblioteke moraju biti u `assets/vendor/pdf-runtime/`. Browser test čuva lokalni izveštaj i snimke u `work/nabavka-qa/`, bez menjanja javnih podataka. Standardne provere Nabavke i Graph servisa izvršavaju se pri svakoj objavi; puna OCR provera uključena je pri ručnom pokretanju deploy workflow-a.
 
-[Kontakti 28 rasadnika](NABAVKA-CONTACTS.md): 23 adrese potvrđene u službenim javnim izvorima, pet bez potvrđenog kontakta. Isporuka email-a nije testirana. [Graph priprema](NABAVKA-GRAPH.md) opisuje IT autorizaciju i hosting, koji nisu aktivirani. Slanje u aplikaciji ostaje onemogućeno.
+## Poruka za Outlook
+
+Posle **Pripremi Excel zahtev**, u evidenciji izaberite **Preuzmi za Outlook sa Excelom** pored primaoca. Za svaki rasadnik nastaje zaseban lokalni `.eml`. Posle ponovnog otvaranja stranice aplikacija pravi prilog iz sačuvanih stavki tog zahteva. Proverite pošiljaoca, primaoca i Excel pre slanja. Ako program prikaže poruku samo za čitanje, koristite **Otvori mejl bez priloga** i priložite Excel ručno. Automatski prijem i slanje preko Microsofta zahtevaju [posebno odobrenje](NABAVKA-GRAPH.md). Aplikacija na javnom sajtu ne traži lozinku za poštu.
+
+[Provera kontakata 28 rasadnika](NABAVKA-CONTACTS.md) dokumentuje 24 adrese iz javnih izvora. Za Topalović, Tine, Jugoslav i Omoriku nedostaje potvrda identiteta izdavača. Isporuka poruka nije testirana.
 
 ## Centralna Nabavka bez dodatnog hostinga (22.12.2026.)
 

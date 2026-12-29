@@ -42,11 +42,12 @@ function readRfq(rows,request,expected,{automatic=false}={}){
  if(!request||!Array.isArray(request.items)||!request.id)throw Error('Izaberi evidentirani zahtev.');
  if(!rows.slice(0,18).some(r=>r.some(v=>clean(v)==='RFQ / '+request.id)))throw Error('RFQ oznaka u dokumentu se ne poklapa.');
  const hdr=rows[17]||[];if(norm(hdr[1])!=='plant'||norm(hdr[7])!=='unit price (eur)')throw Error('Zaglavlje nije originalni RFQ obrazac.');
- const seen=new Set(),results=[];
+ const seen=new Set(),results=[],items=new Map();
+ for(const item of request.items)if(!items.has(item.offerId))items.set(item.offerId,item);
  for(let i=18;i<rows.length;i++){
   const r=rows[i]||[];if(!clean(r[1]))continue;let spec=String(r[3]??'');let j=i+1;
   while(j<rows.length&&!clean(rows[j]?.[1])&&clean(rows[j]?.[3])){spec+=String(rows[j][3]);j++;}
-  const id=clean(r[11]),item=request.items.find(x=>x.offerId===id),p=price(r[7]);let reason='';const alternative=!!(automatic&&item&&(norm(r[1])!==norm(item.latinName)||clean(spec)!==clean(expected(item))));
+  const id=clean(r[11]),item=items.get(id),p=price(r[7]);let reason='';const alternative=!!(automatic&&item&&(norm(r[1])!==norm(item.latinName)||clean(spec)!==clean(expected(item))));
   if(!item)reason='Nepoznata skrivena oznaka stavke';else if(seen.has(id))reason='Duplikat stavke';else if(!alternative&&norm(r[1])!==norm(item.latinName))reason='Izmenjen botanički naziv';else if(!alternative&&clean(spec)!==clean(expected(item)))reason='Izmenjena specifikacija — proveriti alternativu';else if(Number(r[5])!==Number(String(item.quantity).replace(',','.')))reason='Izmenjena količina';else if(!['pcs','kom'].includes(norm(r[6])))reason='Nepotvrđena jedinica';else if(clean(r[10])!=='EUR')reason='Nepotvrđena valuta';else reason=rowReason(clean(r[1]),spec,p);
   if(id)seen.add(id);results.push({row:i+1,endRow:j,name:clean(r[1]),spec,price:p,offerId:id,plantId:alternative?'':item?.plantId||'',...(alternative?{classification:'new-alternative',alternativeForOfferId:id}:{}),reason,eligible:!reason});i=j-1;
  }
@@ -73,28 +74,62 @@ function generic(rows){
 }
 function sourceKey(e,nurseryId){return [nurseryId,e.sourceSha256,e.sheetIndex,e.row].join('|')}
 function offerId(meta,r){return 'rfq-offer-'+meta.nurseryId+'-'+meta.hash.slice(0,24)+'-'+(r.sheetIndex||0)+'-'+r.row}
-function makeBatch(rows,catalog,meta){
+// Build fresh indexes for each preview and again at confirmation, in case the catalog changed.
+function prepareBatch(rows,catalog,meta){
  if(!validDate(meta.date)||meta.date>today()||meta.date<'2025-01-01')throw Error('Potvrdi datum ponude između 01.01.2025. i današnjeg datuma.');
  if(!catalog.nurseries.some(n=>n.id===meta.nurseryId))throw Error('Nepoznat rasadnik.');
  if(!/^[a-f0-9]{64}$/.test(meta.hash))throw Error('Nedostaje kontrolni otisak dokumenta.');
  if(!meta.fileName||meta.fileName.length>300)throw Error('Nedostaje naziv izvornog dokumenta.');
  if(!Array.isArray(rows)||rows.length>10000)throw Error('Najviše 10.000 redova po uvozu.');
- const plants=[],offers=[],allPlants=[...catalog.plants],existing=new Map(catalog.offers.map(o=>[o.id,o]));
- const keys=new Set(catalog.offers.filter(o=>o.sourceEvidence).map(o=>sourceKey(o.sourceEvidence,o.nurseryId)));
+ const byName=new Map(),existing=new Set(),keys=new Set();
+ for(const plant of catalog.plants){
+  const name=norm(plant.latinName);
+  // null means ambiguous, undefined means a new plant.
+  byName.set(name,byName.has(name)?null:plant);
+ }
+ for(const o of catalog.offers){
+  existing.add(o.id);
+  if(o.sourceEvidence)keys.add(sourceKey(o.sourceEvidence,o.nurseryId));
+ }
+ return {byName,existing,keys};
+}
+function checkBatchRow(r,meta,index,plant){
+ const reason=rowReason(r.name,r.spec,price(r.price));if(reason)throw Error(reason+': '+r.name);
+ if(!Number.isInteger(r.row)||r.row<1||!Number.isInteger(r.sheetIndex??0)||(r.sheetIndex??0)<0)throw Error('Neispravan izvorni red/list.');
+ const id=offerId(meta,r);if(!idOk(id))throw Error('Predugačka oznaka rasadnika.');
+ const key=sourceKey({sourceSha256:meta.hash,sheetIndex:r.sheetIndex??0,row:r.row},meta.nurseryId);
+ if(index.existing.has(id)||index.keys.has(key))return null;
+ if(plant===null)throw Error('Više biljaka sa istim nazivom: '+r.name);
+ if(r.plantId&&plant?.id!==r.plantId)throw Error('Identitet biljke se promenio: '+r.name);
+ return {id,key};
+}
+function previewRows(rows,catalog,meta){
+ const index=prepareBatch(rows,catalog,meta);
+ return rows.map(r=>{
+  const plant=index.byName.get(norm(r.name));
+  const row={...r,existingPlantId:plant?.id??null,selected:false};
+  if(row.eligible){
+   try{
+    if(!checkBatchRow(r,meta,index,plant)){row.eligible=false;row.reason='Ovaj izvorni red je već unet.';}
+   }catch(e){row.eligible=false;row.reason=e.message;}
+  }
+  return row;
+ });
+}
+function makeBatch(rows,catalog,meta){
+ const index=prepareBatch(rows,catalog,meta),plants=[],offers=[];
  const confirmedAt=new Date().toISOString();
  for(const r of rows.filter(r=>r.eligible)){
-  const reason=rowReason(r.name,r.spec,price(r.price));if(reason)throw Error(reason+': '+r.name);
-  if(!Number.isInteger(r.row)||r.row<1||!Number.isInteger(r.sheetIndex??0)||(r.sheetIndex??0)<0)throw Error('Neispravan izvorni red/list.');
+  const name=norm(r.name);
+  let plant=index.byName.get(name);
+  const identity=checkBatchRow(r,meta,index,plant);if(!identity)continue;
+  const {id,key}=identity;
   const extra=meta.automatic?{processing:'automatic',dateOrigin:meta.dateOrigin||'printed_document',...(r.quoteIdentity?{quoteIdentity:r.quoteIdentity}:{}),...(r.alternativeFor?{alternativeFor:r.alternativeFor}:{}),...(r.alternativeForOfferId?{alternativeForOfferId:r.alternativeForOfferId}:{}),...(r.rawSpecification?{rawSpecification:r.rawSpecification}:{}),...(r.quotePosition?{quotePosition:r.quotePosition}:{}),...(Number.isInteger(r.quantity)?{quantity:r.quantity}:{}),offeredName:r.name}:{};
   const evidence={...extra,kind:'confirmed_supplier_document',sourceFile:meta.fileName,sourceSha256:meta.hash,sourceDate:meta.date,sheet:clean(r.sheet||'1'),sheetIndex:r.sheetIndex||0,row:r.row,...(r.page?{page:r.page}:{}),requestId:meta.requestId||'',confirmedAt};
-  const id=offerId(meta,r);if(!idOk(id))throw Error('Predugačka oznaka rasadnika.');
-  if(existing.has(id)||keys.has(sourceKey(evidence,meta.nurseryId)))continue;
-  const exact=allPlants.filter(p=>norm(p.latinName)===norm(r.name));if(exact.length>1)throw Error('Više biljaka sa istim nazivom: '+r.name);
-  let plant=exact[0];if(r.plantId&&plant?.id!==r.plantId)throw Error('Identitet biljke se promenio: '+r.name);
-  if(!plant){const plantId='rfq-plant-'+meta.hash.slice(0,24)+'-'+(r.sheetIndex||0)+'-'+r.row;plant={id:plantId,latinName:r.name,commonName:'',category:'',description:'',synonyms:[],searchAliases:[],demo:false};allPlants.push(plant);plants.push(plant);}
+  if(!plant){const plantId='rfq-plant-'+meta.hash.slice(0,24)+'-'+(r.sheetIndex||0)+'-'+r.row;plant={id:plantId,latinName:r.name,commonName:'',category:'',description:'',synonyms:[],searchAliases:[],demo:false};index.byName.set(name,plant);plants.push(plant);}
   const fields=parseSpec(r.spec);
   const offer={id,plantId:plant.id,nurseryId:meta.nurseryId,...fields,price:price(r.price),currency:'EUR',currencyStatus:'confirmed',unit:'kom',source:'Potvrđena ponuda rasadnika / '+(meta.requestId||'lokalni uvoz'),sourceDate:meta.date,sourceFile:meta.fileName,sourcePeriod:meta.date.slice(0,4),priceKind:'quoted',dataOrigin:'rasadnici-rfq-odgovor',dataAccuracyNote:meta.automatic?automaticNote(evidence):'Ručno potvrđen izvorni dokument; dostupnost i rok isporuke nisu pretpostavljeni.',recordStatus:'active',specification:r.spec,sourceEvidence:evidence,demo:false};
-  offers.push(offer);existing.set(id,offer);keys.add(sourceKey(evidence,meta.nurseryId));
+  offers.push(offer);index.existing.add(id);index.keys.add(key);
  }
  return {schemaVersion:1,kind:'demetra-rfq-import',createdAt:confirmedAt,plants,offers};
 }
@@ -137,5 +172,5 @@ function validateBatch(batch,catalog){
  return {schemaVersion:1,kind:'demetra-rfq-import',createdAt:new Date().toISOString(),plants:newPlants.filter(p=>linked.has(p.id)),offers:newOffers};
 }
 function mergeCatalog(catalog,batch){const cleanBatch=validateBatch(batch,catalog);return {...catalog,plants:[...catalog.plants,...cleanBatch.plants],offers:[...catalog.offers,...cleanBatch.offers]};}
-return {readRfq,generic,makeBatch,validateBatch,mergeCatalog,parseSpec,price,validDate,sourceKey,norm};
+return {readRfq,generic,previewRows,makeBatch,validateBatch,mergeCatalog,parseSpec,price,validDate,sourceKey,norm};
 });

@@ -39,7 +39,7 @@ function create(config){
  function render(target){
   host=target||host;if(!host)return;
   if(!local()){
-   host.innerHTML='<h2>Centralna nabavka</h2><p>Automatska poslovna pošta koristi autorizovani lokalni servis. Javni INDEX ne sadrži pristupne podatke i ne može pokrenuti slanje. Lokalni uvoz i Excel zahtev dostupni su iznad.</p>';
+   host.hidden=true;
    return;
   }
   host.innerHTML='<h2>Centralna nabavka</h2>'+

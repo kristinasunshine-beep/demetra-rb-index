@@ -60,6 +60,42 @@ test('structured rows reject ambiguous prices, conflicting currencies and missin
  assert.throws(()=>C.generic([['Plant','Price'],['Acer campestre',40]]));
 });
 
+test('preview isolates invalid rows and confirmation rechecks the latest catalog',()=>{
+ const [known,fresh]=C.generic(rows);
+ const parsed=[{...known,selected:true},fresh,{...known,row:4,plantId:'outdated-id'},
+  {...known,row:5,eligible:false,reason:'Formula'},{...known,row:6,price:0},{...fresh,row:0}];
+ const before=structuredClone(parsed),preview=C.previewRows(parsed,catalog,meta);
+ assert.deepEqual(parsed,before);
+ assert(preview.every(r=>r.selected===false));
+ assert.deepEqual(preview.map(r=>r.eligible),[true,true,false,false,false,false]);
+ assert.equal(preview[0].existingPlantId,p.id);assert.equal(preview[1].existingPlantId,null);
+ assert.match(preview[2].reason,/Identitet biljke/);assert.equal(preview[3].reason,'Formula');
+ assert.match(preview[4].reason,/Cena/);assert.match(preview[5].reason,/izvorni red/);
+ const conflict={...catalog,plants:[...catalog.plants,{id:'other',latinName:'  Acer   campestre  '}]};
+ assert.throws(()=>C.makeBatch(preview,conflict,meta),/Više biljaka/);
+ const [ambiguous,valid]=C.previewRows(parsed,conflict,meta);
+ assert.equal(ambiguous.existingPlantId,null);assert.equal(ambiguous.eligible,false);
+ assert.match(ambiguous.reason,/Više biljaka/);assert.equal(valid.eligible,true);
+ const merged=C.mergeCatalog(catalog,C.makeBatch(preview,catalog,meta));
+ assert(C.previewRows(parsed.slice(0,2),merged,meta).every(r=>!r.eligible&&r.existingPlantId&&/već unet/.test(r.reason)));
+ assert.throws(()=>C.previewRows(parsed,catalog,{...meta,date:'2026-02-30'}),/datum/);
+});
+
+test('10,000 rows scan the catalog once per pass and reuse each new card across variants',()=>{
+ let namesRead=0,offersRead=0;
+ const sample={nurseries:catalog.nurseries,plants:[{id:p.id,get latinName(){namesRead++;return p.latinName;}}],
+  offers:[{get id(){offersRead++;return 'archived';}}]};
+ const parsed=C.generic(rows),many=Array.from({length:10000},(_,i)=>({...parsed[i%2],row:i+2,price:i+1}));
+ const preview=C.previewRows(many,sample,meta);
+ assert.equal(namesRead,1);assert.equal(offersRead,1);
+ assert.equal(preview.length,10000);assert(preview.every(r=>r.eligible&&!r.selected));
+ const batch=C.makeBatch(preview,sample,meta);
+ assert.equal(namesRead,2);assert.equal(offersRead,2);
+ assert.equal(batch.offers.length,10000);assert.equal(batch.plants.length,1);
+ assert.equal(batch.offers[9998].plantId,p.id);assert.equal(batch.offers[9999].plantId,batch.plants[0].id);
+ assert.throws(()=>C.previewRows([...many,parsed[0]],sample,meta),/10.000/);
+});
+
 test('append-only batch retains archive, adds a card and €1 price, and deduplicates document sheets',()=>{
  const before=JSON.stringify(catalog),parsed=C.generic(rows).map(r=>({...r,sheet:'Offer',sheetIndex:0}));
  const batch=C.makeBatch(parsed,catalog,meta),merged=C.mergeCatalog(catalog,batch);

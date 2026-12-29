@@ -4,7 +4,117 @@
 .rfq-import select,.rfq-import input[type=date]{display:block;width:100%;min-height:44px;margin-top:.5rem;padding:.65rem;border:1px solid #899582;background:#fff;color:#18241a;font:inherit}
 .rfq-import button{min-height:44px;padding:.7rem 1rem;border:1px solid #30462c;background:#30462c;color:#fff;cursor:pointer;font:inherit}
 .rfq-import button:disabled{opacity:.45;cursor:not-allowed}
-.rfq-file-label{padding:.6rem 0}.rfq-file-label input{display:block;max-width:100%;margin-top:.5rem}
+.rfq-drafts>div{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid #cbd4c8}
+.rfq-drafts span{margin-right:auto;overflow-wrap:anywhere}
+.rfq-drafts small{display:block;color:#43624c}
+.rfq-drafts button{font:600 14px var(--sans,Arial,sans-serif);min-height:44px;padding:10px 14px;color:#082d1c;background:white;border:1px solid #082d1c;cursor:pointer;border-radius:4px}
+.rfq-drafts [data-eml]{background:#082d1c;color:#fff}
+.rfq-drafts button:enabled:hover{box-shadow:0 0 0 2px #78937d}
+.rfq-drafts p:empty{display:none}
+@media(max-width:620px){.rfq-drafts>div{align-items:stretch;flex-direction:column}.rfq-drafts span{margin-right:0}}
+#procurement-view #rfq-send[hidden]{display:none!important}
+#procurement-view [data-rfq=import]{font:600 14px var(--sans,Arial,sans-serif);cursor:pointer}
+#procurement-view .rfq-table [data-rfq-qty]{font:inherit;min-height:42px;box-sizing:border-box;text-align:center;border:1px solid #98a99a;border-radius:4px}
+#procurement-view .rfq-table [data-rfq-remove]{background:transparent;color:#264632;font:400 23px/1 var(--sans,Arial,sans-serif);cursor:pointer;width:42px;height:42px;border:0}
+#procurement-view .rfq-table [data-rfq-remove]:hover{color:#912c16;background:#fff1e8}
+#procurement-view .rfq-supplier input[type=checkbox]{width:20px;height:20px;vertical-align:middle;accent-color:#082d1c;cursor:pointer}
+#procurement-view .rfq-supplier input[type=email]{box-sizing:border-box;min-height:42px;font:inherit;width:min(100%,340px)}
+#procurement-view .rfq-supplier label{cursor:pointer}
+#procurement-view .rfq-history{overflow-wrap:anywhere}
+#procurement-view .rfq-history:first-child{border-top:1px solid #cbd4c8}
+#procurement-view .rfq-history p{margin:.5em 0}
+#procurement-view .rfq-history .rfq-drafts>div:last-of-type{border-bottom:0}
+@media(max-width:620px){
+ #procurement-view>.rfq-table-wrap .rfq-table :is(th,td){padding:8px 4px}
+ #procurement-view>.rfq-table-wrap .rfq-table tr>:first-child{display:none}
+ #procurement-view>.rfq-table-wrap .rfq-table strong{overflow-wrap:anywhere}
+ #procurement-view>.rfq-actions>button{width:100%}
+}
+/* Local import, separate from the private operator panel. */
+#rfq-import-host {
+ --pine:#082d1c;
+ --line:#cbd4c8;
+ --soft:#f3f6ef;
+ color:var(--pine);
+ background:#fff;
+ margin:32px 0;
+ border:1px solid var(--line);
+ border-top:3px solid var(--pine);
+ padding:clamp(18px,2.2vw,32px);
+ font:400 15px/1.5 var(--sans,Arial,sans-serif);
+}
+#rfq-import-host [hidden],#rfq-import-host p:empty{display:none!important}
+#rfq-import-host :is(button,input,select){box-sizing:border-box;font:inherit;color:inherit;border-radius:4px}
+#rfq-import-host :is(button,input,select):focus-visible,#rfq-import-host .rfq-calendar:focus-within{outline:3px solid #457a59;outline-offset:3px}
+#rfq-import-host :is(h2,h3){margin:0;line-height:1.2;letter-spacing:-.025em;font-weight:650;color:var(--pine);scroll-margin-top:100px}
+#rfq-import-host h2{font-size:clamp(22px,1.7vw,28px)}
+#rfq-import-host h3{font-size:20px}
+#rfq-import-host p{margin:6px 0 0;color:#526253;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+#rfq-import-host .rfq-import-heading,#rfq-import-host .rfq-review,#rfq-import-host .rfq-page{display:flex;justify-content:space-between;align-items:center;gap:16px}
+#rfq-import-host button{font-size:14px;font-weight:600;border:1px solid var(--pine);background:white;color:var(--pine);min-height:44px}
+#rfq-import-host button:enabled:hover{background:var(--soft)}
+#rfq-import-host #rfq-import-export{display:flex;align-items:center;gap:8px;white-space:nowrap;border:0;padding:8px;color:#325b3e}
+#rfq-import-host .rfq-import-fields{grid-template-columns:1.1fr minmax(175px,.62fr) 1.1fr;gap:18px;margin:24px 0 20px}
+#rfq-import-host .rfq-import-fields>*{min-width:0}
+#rfq-import-host label{font:600 14px/1.45 var(--sans,Arial,sans-serif)}
+#rfq-import-host .rfq-date-wrap{position:relative;margin-top:7px}
+#rfq-import-host :is(select,input[type=text]){display:block;width:100%;height:46px;padding:0 40px 0 13px;border:1px solid #98a99a;font:400 15px/1.3 var(--sans,Arial,sans-serif);background-color:white}
+#rfq-import-host select{appearance:none;margin-top:7px;text-overflow:ellipsis;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 20 20'%3E%3Cpath d='M5 8l5 5 5-5' fill='none' stroke='%23082d1c' stroke-width='1.7' stroke-linecap='round'/%3E%3C/svg%3E");background-position:right 14px center;background-repeat:no-repeat}
+#rfq-import-host input::placeholder{color:#5e705f;opacity:1}
+#rfq-import-host input[aria-invalid=true]{border-color:#a33821}
+#rfq-import-host .rfq-calendar{position:absolute;inset:1px 1px 1px auto;width:44px;display:grid;place-items:center;overflow:hidden}
+#rfq-import-host .rfq-calendar input{position:absolute;inset:0;margin:0;padding:0;opacity:0;width:100%;height:100%;min-width:0;cursor:pointer}
+#rfq-import-host .rfq-calendar input::-webkit-calendar-picker-indicator{position:absolute;inset:0;margin:0;padding:0;width:100%;height:100%;cursor:pointer}
+#rfq-import-host .rfq-drop{display:flex;align-items:center;gap:8px;border:1px dashed #77907b;border-radius:6px;background:var(--soft);padding-right:20px}
+#rfq-import-host #rfq-import-choose{background:transparent;display:flex;align-items:center;gap:16px;min-width:0;flex:1 1 auto;border:0;text-align:left;padding:22px 0 22px 22px}
+#rfq-import-host .rfq-drop:has(#rfq-import-choose:enabled:hover),#rfq-import-host .rfq-drop.is-dragging{background:#e7efe2;border-color:#224f2b}
+#rfq-import-host .rfq-drop.is-dragging{outline:2px solid #315d3c}
+#rfq-import-host .rfq-drop-icon{background:#dfeadb;border-radius:50%;width:48px;height:48px;flex:none;display:grid;place-items:center;color:#245036}
+#rfq-import-host .rfq-drop-icon svg{width:24px;height:24px}
+#rfq-import-host .rfq-drop-copy{min-width:0;flex:1;overflow-wrap:anywhere}
+#rfq-import-host .rfq-drop-copy strong{display:block;font-size:17px;letter-spacing:-.015em}
+#rfq-import-host .rfq-drop-copy small{display:block;color:#50634f;font-size:14px;font-weight:400;margin-top:2px}
+#rfq-import-host .rfq-pick-label,#rfq-import-host #rfq-import-apply{flex:none;text-align:center;background:var(--pine);color:white;padding:13px 20px;border-radius:4px}
+#rfq-import-host #rfq-import-choose:enabled:hover .rfq-pick-label,#rfq-import-host #rfq-import-apply:enabled:hover{background:#27573b}
+#rfq-import-host #rfq-import-clear{display:grid;place-items:center;flex:none;padding:8px;width:44px;background:transparent;border-color:transparent}
+#rfq-import-host #rfq-import-clear:hover{background:white}
+#rfq-import-host[aria-busy=true] .rfq-pick-label{display:none}
+#rfq-import-host #rfq-import-status,#rfq-import-host .rfq-import-warning{margin-top:16px;color:#294930;font-weight:500}
+#rfq-import-host #rfq-import-status[data-tone=error],#rfq-import-host .rfq-import-warning{background:#fff1e8;color:#802c19;border-left:3px solid #de5538;padding:10px 14px}
+#rfq-import-preview:not(:empty){border-top:1px solid var(--line);padding-top:20px;margin-top:18px}
+#rfq-import-preview .rfq-table-wrap{margin:16px 0;font-size:14px}
+#rfq-import-preview .rfq-table :is(td,th){overflow-wrap:anywhere;white-space:normal}
+#rfq-import-preview .rfq-table th{background:var(--soft);font-size:13px}
+#rfq-import-preview .rfq-table tr:has(input:checked){background:#f0f7ed}
+#rfq-import-preview .rfq-table a{color:#285a37;text-decoration:underline}
+#rfq-import-preview .rfq-import-spec{font-size:13px;min-width:0}
+#rfq-import-preview input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--pine);cursor:pointer;flex:none}
+#rfq-import-preview .rfq-review{padding-top:16px}
+#rfq-import-preview .rfq-import-confirm{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;margin:8px 0 0}
+@media(max-width:850px){
+ #rfq-import-host .rfq-import-fields{grid-template-columns:1fr 1fr;gap:14px}
+ #rfq-import-host .rfq-import-fields>:last-child{grid-column:1/-1}
+ #rfq-import-preview .rfq-table,#rfq-import-preview tbody,#rfq-import-preview tr{display:block;min-width:0}
+ #rfq-import-preview thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}
+ #rfq-import-preview tr{margin-bottom:12px;border:1px solid var(--line);padding:8px 12px}
+ #rfq-import-preview .rfq-table td{display:grid;grid-template-columns:32% minmax(0,1fr);column-gap:8px;border:0;padding:6px 0}
+ #rfq-import-preview .rfq-table td::before{content:attr(data-label);color:#536453;font-size:13px}
+ #rfq-import-preview td>*{grid-column:2}
+ #rfq-import-host .rfq-review{flex-direction:column;align-items:stretch}
+}
+@media(max-width:620px){
+ #rfq-import-host .rfq-import-heading{align-items:flex-start;flex-direction:column;gap:6px}
+ #rfq-import-host .rfq-import-fields{grid-template-columns:minmax(0,1fr);margin:18px 0}
+ #rfq-import-host :is(select,input[type=text]){font-size:16px}
+ #rfq-import-host #rfq-import-export{padding-left:0}
+ #rfq-import-host .rfq-drop{flex-direction:column;gap:0;padding:0;position:relative}
+ #rfq-import-host #rfq-import-choose{flex-direction:column;text-align:center;width:100%;padding:18px 14px;gap:10px}
+ #rfq-import-host .rfq-pick-label,#rfq-import-host .rfq-drop-copy{width:100%;box-sizing:border-box}
+ #rfq-import-host #rfq-import-clear{position:absolute;top:4px;right:4px}
+ #rfq-import-host #rfq-import-cancel{margin-bottom:12px}
+ #rfq-import-host .rfq-page{gap:5px;font-size:12px;flex-wrap:wrap}
+ #rfq-import-host .rfq-page button{padding:6px 8px;font-size:13px}
+}
 .rfq-import-spec{white-space:pre-wrap;min-width:180px}.rfq-import-confirm{margin:1.2rem 0;max-width:780px}
 .rfq-import input[type=checkbox]{width:20px;height:20px;vertical-align:middle;margin-right:.5rem}
 .rfq-import-warning{padding:1rem;background:#fff0dc}.rfq-import table td{vertical-align:top}
