@@ -16740,9 +16740,9 @@
       "matchLevel": "exact"
     },
     "plant-c5c937c53334f2": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1640082930.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/choisya-ternata-sundance.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/choisya-ternata-sundance/",
       "matchedName": "Choisya ternata 'Sundance'",
       "identityEvidence": {
@@ -16756,9 +16756,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "choisya ternata sundance",
       "latinName": "Choisya ternata 'Sundance'",
-      "image": "assets/biljke/reference-9b5d4e3e1581ca0a43f3f2fd.jpg",
-      "sha256": "9b5d4e3e1581ca0a43f3f2fd8912528700d2b669b6b0349fe399a876ca69175f",
-      "checkedAt": "2026-11-26T11:59:20Z",
+      "image": "assets/biljke/reference-4ed8da81856e020e7f65a4ca.jpg",
+      "sha256": "4ed8da81856e020e7f65a4cad088e0be67aaa3d9b819296a641ac5481bc43cbf",
+      "checkedAt": "2026-12-29T03:11:51Z",
       "matchLevel": "exact"
     },
     "plant-266817f050a0cd": {
@@ -16784,9 +16784,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "cornus alternifolia argentea",
       "latinName": "Cornus alternifolia 'Argentea'",
-      "image": "assets/biljke/reference-f23b3fe0cabfcfa35f5baf92.jpg",
-      "sha256": "f23b3fe0cabfcfa35f5baf923fac7262290ac1f4346fe9296a8a438e4871c18b",
-      "checkedAt": "2026-11-26T11:59:21Z",
+      "image": "assets/biljke/reference-da6b7dae83c4e00c17476f0f.jpg",
+      "sha256": "da6b7dae83c4e00c17476f0f133f158fae5e9f115c668ed98e24896dcb7ec52f",
+      "checkedAt": "2026-12-29T03:11:56Z",
       "matchLevel": "exact"
     },
     "plant-6c07273c405713": {
@@ -16814,17 +16814,17 @@
       "latinName": "Deutzia gracilis",
       "image": "assets/biljke/reference-81847bb52584cf09cba0d4e1.jpg",
       "sha256": "81847bb52584cf09cba0d4e17337dd41794eb625d25c42f2e43284d07cfd6609",
-      "checkedAt": "2026-11-26T11:59:27Z",
+      "checkedAt": "2026-12-29T03:11:58Z",
       "matchLevel": "exact"
     },
     "plant-3ef7bc81e26821": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1609861310.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1676563104-768x1024.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/cupressocyparis-leylandii-oger/",
       "matchedName": "Cupressocyparis leylandii 'Oger'",
       "identityEvidence": {
-        "method": "product_jsonld",
+        "method": "product_og_image",
         "canonicalName": "Cupressocyparis leylandii 'Oger'"
       },
       "imageHosts": [
@@ -16834,9 +16834,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "cupressocyparis leylandii oger",
       "latinName": "Cupressocyparis leylandii 'Oger'",
-      "image": "assets/biljke/reference-9c546a99bbcca54832aa27df.jpg",
-      "sha256": "9c546a99bbcca54832aa27df78b14e0732d8d8b4f4a4dadabf15b190014db982",
-      "checkedAt": "2026-11-26T11:59:28Z",
+      "image": "assets/biljke/reference-56437fcc547e7e2c76c3de1a.jpg",
+      "sha256": "56437fcc547e7e2c76c3de1a3f05f1c443e68cca333b045eddd9f4d41b737166",
+      "checkedAt": "2026-12-29T03:11:57Z",
       "matchLevel": "exact"
     },
     "plant-700d6ec0ca36d2": {
@@ -16864,7 +16864,7 @@
       "latinName": "Hydrangea arborescens 'Annabelle'",
       "image": "assets/biljke/reference-dd3b122e775702b67d4abd22.jpg",
       "sha256": "dd3b122e775702b67d4abd2278b9c3792972b340a1b1e850c75c319a5aea45b1",
-      "checkedAt": "2026-11-26T11:59:44Z",
+      "checkedAt": "2026-12-29T03:12:08Z",
       "matchLevel": "exact"
     },
     "plant-62e16efcd060bd": {
@@ -16892,7 +16892,7 @@
       "latinName": "Hydrangea paniculata 'Baby Lace'",
       "image": "assets/biljke/reference-89b445ffc039dd50d07cd9a0.jpg",
       "sha256": "89b445ffc039dd50d07cd9a0b049eb6f217396eb3fdd65cbe0431e9e5d0d18fc",
-      "checkedAt": "2026-11-26T11:59:47Z",
+      "checkedAt": "2026-12-29T03:12:14Z",
       "matchLevel": "exact"
     },
     "plant-220a729bb0491c": {
@@ -16920,7 +16920,7 @@
       "latinName": "Hydrangea paniculata 'Levana'",
       "image": "assets/biljke/reference-7cd54d24b4d002085558a6a0.jpg",
       "sha256": "7cd54d24b4d002085558a6a0f5e11c917e6742384bb494c470b588f4e490c7b9",
-      "checkedAt": "2026-11-26T11:59:49Z",
+      "checkedAt": "2026-12-29T03:12:11Z",
       "matchLevel": "exact"
     },
     "plant-5b53ad9f87452e": {
@@ -16955,7 +16955,7 @@
       "latinName": "Hydrangea petiolaris",
       "image": "assets/biljke/reference-8d0ae01c026b70c363fcbd22.jpg",
       "sha256": "8d0ae01c026b70c363fcbd22349029cb0f195c899f2e3d71857628f2fba0516d",
-      "checkedAt": "2026-11-26T11:59:51Z",
+      "checkedAt": "2026-12-29T03:12:06Z",
       "matchLevel": "exact"
     },
     "plant-f295ed467a129c": {
@@ -16983,13 +16983,13 @@
       "latinName": "Juniperus conferta 'Blue Pacific'",
       "image": "assets/biljke/reference-259adb37795490cab590dc2d.jpg",
       "sha256": "259adb37795490cab590dc2dffd57409ab2f45bdc540df264530c2853477ea49",
-      "checkedAt": "2026-11-26T11:59:57Z",
+      "checkedAt": "2026-12-29T03:12:16Z",
       "matchLevel": "exact"
     },
     "plant-42250ccc14b157": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641384433-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/juniperus-x-pfitzeriana-old-gold.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/juniperus-x-pfitzeriana-old-gold/",
       "matchedName": "Juniperus × pfitzeriana 'Old Gold'",
       "identityEvidence": {
@@ -17003,9 +17003,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "juniperus x pfitzeriana old gold",
       "latinName": "Juniperus × pfitzeriana 'Old Gold'",
-      "image": "assets/biljke/reference-231269ffa7a6e1af9a4fef89.jpg",
-      "sha256": "231269ffa7a6e1af9a4fef890c833c93a84e545f4aa005ac5d5908657c3afab2",
-      "checkedAt": "2026-11-26T12:00:06Z",
+      "image": "assets/biljke/reference-26ed62cee187a56c4ffc2df8.jpg",
+      "sha256": "26ed62cee187a56c4ffc2df899b764159a1b09afe9c618208e3954b2893ac694",
+      "checkedAt": "2026-12-29T03:12:05Z",
       "matchLevel": "exact"
     },
     "plant-063e85a9aafbca": {
@@ -17033,11 +17033,11 @@
       "latinName": "Kerria japonica 'Pleniflora'",
       "image": "assets/biljke/reference-f02b79b9475fa78e2d3e00a7.jpg",
       "sha256": "f02b79b9475fa78e2d3e00a70184283218dbe0799cffd14a52cfc3a04de956a8",
-      "checkedAt": "2026-11-26T12:00:08Z",
+      "checkedAt": "2026-12-29T03:12:20Z",
       "matchLevel": "exact"
     },
     "plant-c225a25f413c15": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1662450982-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/juniperus-x-pfitzeriana-pfitzeriana-compacta/",
@@ -17055,11 +17055,11 @@
       "latinName": "Juniperus × pfitzeriana 'Pfitzeriana Compacta'",
       "image": "assets/biljke/reference-35fb43fc20752c60ae127dda.jpg",
       "sha256": "35fb43fc20752c60ae127dda0232065d1138b8ff9eafac54c603987864148abc",
-      "checkedAt": "2026-11-26T12:00:08Z",
+      "checkedAt": "2026-12-29T03:12:07Z",
       "matchLevel": "exact"
     },
     "plant-c87ba80b3082a4": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641384712.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/juniperus-x-pfitzeriana-pfitzeriana-glauca/",
@@ -17077,13 +17077,13 @@
       "latinName": "Juniperus × pfitzeriana 'Pfitzeriana Glauca'",
       "image": "assets/biljke/reference-391cac7b51d9ba1902ee84e1.jpg",
       "sha256": "391cac7b51d9ba1902ee84e12ab5ce879a7a2d832861185448dfb1c8f11f8dd3",
-      "checkedAt": "2026-11-26T12:00:09Z",
+      "checkedAt": "2026-12-29T03:12:08Z",
       "matchLevel": "exact"
     },
     "plant-792660d3ecec9d": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641384972.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/juniperus-sabina-tamariscifolia.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/juniperus-sabina-tamariscifolia/",
       "matchedName": "Juniperus sabina 'Tamariscifolia'",
       "identityEvidence": {
@@ -17097,9 +17097,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "juniperus sabina tamariscifolia",
       "latinName": "Juniperus sabina 'Tamariscifolia'",
-      "image": "assets/biljke/reference-e47d2d46f2add62158e69bfc.jpg",
-      "sha256": "e47d2d46f2add62158e69bfc37a5d90ed2a69048d718674e674b8b5ee25b1b5a",
-      "checkedAt": "2026-11-26T12:00:10Z",
+      "image": "assets/biljke/reference-a1f0f34192da1148bbed9485.jpg",
+      "sha256": "a1f0f34192da1148bbed94857cb3c5675bd9ffb0ba176dbf014f49a890662d41",
+      "checkedAt": "2026-12-29T03:12:09Z",
       "matchLevel": "exact"
     },
     "plant-06969865d955b4": {
@@ -17127,13 +17127,13 @@
       "latinName": "Ligustrum japonicum 'Texanum'",
       "image": "assets/biljke/reference-78cabafe4a4e1db59a02631d.jpg",
       "sha256": "78cabafe4a4e1db59a02631dcd168de163d46e3b0a2e291ec8198e38cd4218d1",
-      "checkedAt": "2026-11-26T12:00:11Z",
+      "checkedAt": "2026-12-29T03:12:22Z",
       "matchLevel": "exact"
     },
     "plant-d976f093a791bc": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1641386112.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/juniperus-virginiana-grey-owl.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/juniperus-virginiana-grey-owl/",
       "matchedName": "Juniperus virginiana 'Grey Owl'",
       "identityEvidence": {
@@ -17147,9 +17147,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "juniperus virginiana grey owl",
       "latinName": "Juniperus virginiana 'Grey Owl'",
-      "image": "assets/biljke/reference-f03c2006780b2360e011a265.jpg",
-      "sha256": "f03c2006780b2360e011a2659a6d4ff4060dbda79a6b721bec070dd74e1e1ffb",
-      "checkedAt": "2026-11-26T12:00:11Z",
+      "image": "assets/biljke/reference-f81c5b4bdfdb71ee38aea971.jpg",
+      "sha256": "f81c5b4bdfdb71ee38aea9716488645e8a121f5f0d36c342018e5af8d15dc1f0",
+      "checkedAt": "2026-12-29T03:12:10Z",
       "matchLevel": "exact"
     },
     "plant-9a5e0acda47aa6": {
@@ -17182,13 +17182,13 @@
       "latinName": "Malus 'Adirondack'",
       "image": "assets/biljke/reference-76e06cbfe95064a5c1106771.jpg",
       "sha256": "76e06cbfe95064a5c110677145a05ae4b1df9cb9e6b8874f1985f3925d0df203",
-      "checkedAt": "2026-11-26T12:00:12Z",
+      "checkedAt": "2026-12-29T03:12:14Z",
       "matchLevel": "exact"
     },
     "plant-d40344a9c3275a": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1646925695.jpeg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/juniperus-x-pfitzeriana-gold-coast.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/juniperus-x-pfitzeriana-gold-coast/",
       "matchedName": "Juniperus × pfitzeriana 'Gold Coast'",
       "identityEvidence": {
@@ -17202,9 +17202,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "juniperus x pfitzeriana gold coast",
       "latinName": "Juniperus × pfitzeriana 'Gold Coast'",
-      "image": "assets/biljke/reference-afcb9749079bf703a7c16058.jpg",
-      "sha256": "afcb9749079bf703a7c16058b071256e620b07890863618f0857e8f3b911950c",
-      "checkedAt": "2026-11-26T12:00:12Z",
+      "image": "assets/biljke/reference-b7182221cc1329419780e314.jpg",
+      "sha256": "b7182221cc1329419780e31432a0200e0d04b22987d3d02ba9b1fef57dedd7f0",
+      "checkedAt": "2026-12-29T03:12:11Z",
       "matchLevel": "exact"
     },
     "plant-dc5f9981fd026c": {
@@ -17237,13 +17237,13 @@
       "latinName": "Malus 'Red Sentinel'",
       "image": "assets/biljke/reference-6138c398cfc3f73bfc4d546e.jpg",
       "sha256": "6138c398cfc3f73bfc4d546eb3a72617d4d49d8cf0a3a340d4ae292208a45973",
-      "checkedAt": "2026-11-26T12:00:14Z",
+      "checkedAt": "2026-12-29T03:12:12Z",
       "matchLevel": "exact"
     },
     "plant-a79197d0fb84d0": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1643378340.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/lonicera-henryi-copper-beauty.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/lonicera-henryi-copper-beauty/",
       "matchedName": "Lonicera henryi 'Copper Beauty'",
       "identityEvidence": {
@@ -17257,9 +17257,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "lonicera henryi copper beauty",
       "latinName": "Lonicera henryi 'Copper Beauty'",
-      "image": "assets/biljke/reference-53de2f96c4cc14008ee2b244.jpg",
-      "sha256": "53de2f96c4cc14008ee2b244ed3266422b75ca1bd35e1437cad92ef7c229ada6",
-      "checkedAt": "2026-11-26T12:00:16Z",
+      "image": "assets/biljke/reference-24410a03724dcc6a0551103b.jpg",
+      "sha256": "24410a03724dcc6a0551103b8f9c10de55233b433b6c96b3e86b40433ba4728d",
+      "checkedAt": "2026-12-29T03:12:12Z",
       "matchLevel": "exact"
     },
     "plant-ae273db02c9735": {

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1105,
+  "requests": 1101,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 304,
-      "succeeded": 303,
+      "requests": 303,
+      "succeeded": 302,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,16 +21,16 @@
       }
     },
     "www.willaert.be": {
-      "requests": 319,
-      "succeeded": 319,
+      "requests": 314,
+      "succeeded": 314,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
       "requestIntervalSeconds": 1.0
     },
     "catalogue.vannuccipiante.it": {
-      "requests": 23,
-      "succeeded": 23,
+      "requests": 19,
+      "succeeded": 19,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -50,8 +50,8 @@
       "stopped": false
     },
     "www.vdberk.com": {
-      "requests": 4,
-      "succeeded": 4,
+      "requests": 2,
+      "succeeded": 2,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -71,29 +71,22 @@
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 37,
-      "succeeded": 37,
+      "requests": 33,
+      "succeeded": 33,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 48,
-      "succeeded": 48,
+      "requests": 61,
+      "succeeded": 61,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "www.lve-baumschule.de": {
-      "requests": 4,
-      "succeeded": 4,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "cdn.volentis.com": {
-      "requests": 1,
-      "succeeded": 1,
+      "requests": 2,
+      "succeeded": 2,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -104,11 +97,18 @@
       "retries": 0,
       "httpErrors": {},
       "stopped": false
+    },
+    "cdn.volentis.com": {
+      "requests": 2,
+      "succeeded": 2,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
     }
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-28T19:24:10Z",
+    "checkedAt": "2026-12-29T03:12:30Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
