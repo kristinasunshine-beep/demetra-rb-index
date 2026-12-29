@@ -17263,9 +17263,9 @@
       "matchLevel": "exact"
     },
     "plant-ae273db02c9735": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642073724.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/malus-coccinella.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/malus-coccinella/",
       "matchedName": "Malus 'Coccinella'",
       "identityEvidence": {
@@ -17279,9 +17279,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "malus coccinella",
       "latinName": "Malus 'Coccinella'",
-      "image": "assets/biljke/reference-6a3d65d9e238661de133ebb1.jpg",
-      "sha256": "6a3d65d9e238661de133ebb118f03c30215015aa274f6ba6f8002cdcb865065a",
-      "checkedAt": "2026-11-26T12:00:19Z",
+      "image": "assets/biljke/reference-9079a3e78a3edd6ddeafdf44.jpg",
+      "sha256": "9079a3e78a3edd6ddeafdf44fd961a51754fe86fb78e6c731ca7fdaab620ead6",
+      "checkedAt": "2026-12-29T12:59:36Z",
       "matchLevel": "exact"
     },
     "plant-9ac50a0bbcdbc9": {
@@ -17309,11 +17309,11 @@
       "latinName": "Malus 'John Downie'",
       "image": "assets/biljke/reference-d7b6ede279a5aae51931d944.jpg",
       "sha256": "d7b6ede279a5aae51931d944f1f4a3d6f20a60d17ea512b45371f89c97757f58",
-      "checkedAt": "2026-11-26T12:00:19Z",
+      "checkedAt": "2026-12-29T12:59:22Z",
       "matchLevel": "exact"
     },
     "plant-3a83fbf55e83d5": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "van-den-berk",
       "imageUrl": "https://www.vdberk.com/media/63560/malus-gorgeous.jpg",
       "sourceUrl": "https://www.vdberk.com/trees/malus-gorgeous/",
@@ -17331,11 +17331,11 @@
       "latinName": "Malus 'Gorgeous'",
       "image": "assets/biljke/reference-77adc662d1529ba59271a3b5.jpg",
       "sha256": "77adc662d1529ba59271a3b533d9ea3ffb720fd9276429a9faff7973a26ae9f4",
-      "checkedAt": "2026-11-26T12:00:20Z",
+      "checkedAt": "2026-12-29T12:59:25Z",
       "matchLevel": "exact"
     },
     "plant-e76c51b94197db": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1642152959.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/osmanthus-heterophyllus-purpureus/",
@@ -17353,7 +17353,7 @@
       "latinName": "Osmanthus heterophyllus 'Purpureus'",
       "image": "assets/biljke/reference-d75debec53d75cbe732d8d02.jpg",
       "sha256": "d75debec53d75cbe732d8d02b3b783f6f75ee212b8bb9dd10099b6daaf938b28",
-      "checkedAt": "2026-11-26T12:00:24Z",
+      "checkedAt": "2026-12-29T12:59:40Z",
       "matchLevel": "exact"
     },
     "plant-da4cb347372ad4": {
@@ -17388,7 +17388,7 @@
       "latinName": "Nandina domestica 'Twilight'",
       "image": "assets/biljke/reference-bddfc6dff0638c468636e3a3.jpg",
       "sha256": "bddfc6dff0638c468636e3a33b9352c9e69357ab0662d6d42ce1e2a07e092356",
-      "checkedAt": "2026-11-26T12:00:25Z",
+      "checkedAt": "2026-12-29T12:59:29Z",
       "matchLevel": "exact"
     },
     "plant-b5e56b877c0c66": {
@@ -17423,7 +17423,7 @@
       "latinName": "Pittosporum heterophyllum",
       "image": "assets/biljke/reference-51379e65680f0e89e79bbc5e.jpg",
       "sha256": "51379e65680f0e89e79bbc5e506b80ffa5e54961483c3f2d6e2a315f90c4984c",
-      "checkedAt": "2026-11-26T12:00:28Z",
+      "checkedAt": "2026-12-29T12:59:32Z",
       "matchLevel": "exact"
     },
     "plant-46c122e5d11a7c": {
@@ -17451,7 +17451,7 @@
       "latinName": "Potentilla fruticosa 'Abbotswood'",
       "image": "assets/biljke/reference-f24e7775037950ef792f36a7.jpg",
       "sha256": "f24e7775037950ef792f36a7fdb36b2b72891b4ff8e8cbfc0721fa9a141c1472",
-      "checkedAt": "2026-11-26T12:00:29Z",
+      "checkedAt": "2026-12-29T12:59:37Z",
       "matchLevel": "exact"
     },
     "plant-80f5eb3556da9b": {
@@ -17479,11 +17479,11 @@
       "latinName": "Prunus 'The Bride'",
       "image": "assets/biljke/reference-6904ec9e1863023385d35ff1.jpg",
       "sha256": "6904ec9e1863023385d35ff119ae87ca1e4c8cc3aa10004ac06d06882a43c578",
-      "checkedAt": "2026-11-26T12:00:34Z",
+      "checkedAt": "2026-12-29T12:59:42Z",
       "matchLevel": "exact"
     },
     "plant-d79014b4efc728": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1647513320.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-laurocerasus-sofia/",
@@ -17501,7 +17501,7 @@
       "latinName": "Prunus laurocerasus 'Sofia'",
       "image": "assets/biljke/reference-774f82116e07d3d3cc1bb4f1.jpg",
       "sha256": "774f82116e07d3d3cc1bb4f17f5911faf393af59af0c49206f6a374ccf3070d7",
-      "checkedAt": "2026-11-26T12:00:36Z",
+      "checkedAt": "2026-12-29T12:59:52Z",
       "matchLevel": "exact"
     },
     "plant-f1cd36d3166a5e": {
@@ -17529,11 +17529,11 @@
       "latinName": "Potentilla fruticosa 'Goldfinger'",
       "image": "assets/biljke/reference-24dbe79cf040724ff4e3c07c.jpg",
       "sha256": "24dbe79cf040724ff4e3c07cc3fe20210a36f098f4249cd04ffa5b61c77318ae",
-      "checkedAt": "2026-11-26T12:00:38Z",
+      "checkedAt": "2026-12-29T12:59:45Z",
       "matchLevel": "exact"
     },
     "plant-85578b3a67ac83": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642179329.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/pyracantha-navaho/",
@@ -17551,7 +17551,7 @@
       "latinName": "Pyracantha 'Navaho'",
       "image": "assets/biljke/reference-7888fbaf1f3b445bf206ccba.jpg",
       "sha256": "7888fbaf1f3b445bf206ccbae5a10217016a71d3da0fbf150edcd3f2a62ef906",
-      "checkedAt": "2026-11-26T12:00:40Z",
+      "checkedAt": "2026-12-29T12:59:55Z",
       "matchLevel": "exact"
     },
     "plant-1cc190787016f9": {
@@ -17584,7 +17584,7 @@
       "latinName": "Tetradium daniellii",
       "image": "assets/biljke/reference-5c91fe65707606d85ce8fbeb.jpg",
       "sha256": "5c91fe65707606d85ce8fbeb2fb01bf0c1148796ed9cfbf005b60627432544f5",
-      "checkedAt": "2026-11-26T12:00:41Z",
+      "checkedAt": "2026-12-29T12:59:44Z",
       "matchLevel": "exact"
     },
     "plant-bcacbc32a58643": {
@@ -17612,13 +17612,13 @@
       "latinName": "Rhaphiolepis umbellata",
       "image": "assets/biljke/reference-f3f5ff7153f80150d941fae6.jpg",
       "sha256": "f3f5ff7153f80150d941fae60daf6a3aead3af745db498b1578ec55159cb2fc1",
-      "checkedAt": "2026-11-26T12:00:43Z",
+      "checkedAt": "2026-12-29T12:59:50Z",
       "matchLevel": "exact"
     },
     "plant-02174263b03fb9": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1642678603.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/quercus-myrsinifolia.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/quercus-myrsinifolia/",
       "matchedName": "Quercus myrsinifolia",
       "identityEvidence": {
@@ -17632,13 +17632,13 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "quercus myrsinifolia",
       "latinName": "Quercus myrsinifolia",
-      "image": "assets/biljke/reference-e458b25c02d4c0f5a074a43d.jpg",
-      "sha256": "e458b25c02d4c0f5a074a43d7c5fab0dec2e4a2d0e18fc8e58d165685a68501a",
-      "checkedAt": "2026-11-26T12:00:44Z",
+      "image": "assets/biljke/reference-54f65477da188179516bdef7.jpg",
+      "sha256": "54f65477da188179516bdef7fa23870ada4e24dda6f1ffb70e55bed8e2acc9b8",
+      "checkedAt": "2026-12-29T13:00:00Z",
       "matchLevel": "exact"
     },
     "plant-cd3a15e7768c92": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/10/1642177166-scaled.jpeg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/pseudocydonia-sinensis/",
@@ -17656,11 +17656,11 @@
       "latinName": "Pseudocydonia sinensis",
       "image": "assets/biljke/reference-6a5b1edc0686650bd1745899.jpg",
       "sha256": "6a5b1edc0686650bd1745899738037c834987baa6f3f52935e731bccf1b7ef8c",
-      "checkedAt": "2026-11-26T12:00:45Z",
+      "checkedAt": "2026-12-29T13:00:00Z",
       "matchLevel": "exact"
     },
     "plant-4d050933665d24": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
       "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/11/1662449044-scaled.jpg",
       "sourceUrl": "https://innocentiemangonipiante.it/en/pyrus-calleryana-bradford/",
@@ -17678,11 +17678,11 @@
       "latinName": "Pyrus calleryana 'Bradford'",
       "image": "assets/biljke/reference-5218e311d0d3a3dabdc073fa.jpg",
       "sha256": "5218e311d0d3a3dabdc073faa78ab693d8dfd264f70ab1f72bcdb84bda2c85bb",
-      "checkedAt": "2026-11-26T12:00:47Z",
+      "checkedAt": "2026-12-29T13:00:02Z",
       "matchLevel": "exact"
     },
     "plant-da7dc141c0a57c": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "van-den-berk",
       "imageUrl": "https://www.vdberk.com/media/85760/stewartia-rostrata.jpg",
       "sourceUrl": "https://www.vdberk.com/trees/stewartia-rostrata/",
@@ -17700,7 +17700,7 @@
       "latinName": "Stewartia rostrata",
       "image": "assets/biljke/reference-76dde0c1ba846092e316356f.jpg",
       "sha256": "76dde0c1ba846092e316356f5fefd21746a367542d10c732c575bf6448661c39",
-      "checkedAt": "2026-11-26T12:00:49Z",
+      "checkedAt": "2026-12-29T12:59:54Z",
       "matchLevel": "exact"
     },
     "plant-57cf725464cc3a": {
@@ -17735,7 +17735,7 @@
       "latinName": "Viburnum tinus 'Spirit'",
       "image": "assets/biljke/reference-88ec1cbffa443d93a2583e2b.jpg",
       "sha256": "88ec1cbffa443d93a2583e2bbac02473b01cd536897e1e5d64f8bdc2b3649540",
-      "checkedAt": "2026-11-26T12:00:52Z",
+      "checkedAt": "2026-12-29T12:59:55Z",
       "matchLevel": "exact"
     },
     "plant-fa5a184082243c": {
@@ -17763,7 +17763,7 @@
       "latinName": "Viburnum plicatum 'Lanarth'",
       "image": "assets/biljke/reference-ff9a30d99ad043dd2ca1f0a6.jpg",
       "sha256": "ff9a30d99ad043dd2ca1f0a60204b1b7360ccd8cec92c4a070be39a109230bda",
-      "checkedAt": "2026-11-26T12:01:00Z",
+      "checkedAt": "2026-12-29T13:00:01Z",
       "matchLevel": "exact"
     },
     "plant-03a4ef0da10727": {
@@ -17798,7 +17798,7 @@
       "latinName": "Phlomis fruticosa",
       "image": "assets/biljke/reference-e06ca8054b2928fac3f8b219.jpg",
       "sha256": "e06ca8054b2928fac3f8b219beb6006d77d648b75660d01faec1e93637a9ee7b",
-      "checkedAt": "2026-11-27T10:56:49Z",
+      "checkedAt": "2026-12-29T12:59:55Z",
       "matchLevel": "exact"
     },
     "plant-7d72bb1678118d": {
