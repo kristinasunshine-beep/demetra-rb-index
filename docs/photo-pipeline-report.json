@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1086,
+  "requests": 1026,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 292,
-      "succeeded": 291,
+      "requests": 290,
+      "succeeded": 289,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,16 +21,16 @@
       }
     },
     "www.willaert.be": {
-      "requests": 295,
-      "succeeded": 295,
+      "requests": 289,
+      "succeeded": 289,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
       "requestIntervalSeconds": 1.0
     },
     "catalogue.vannuccipiante.it": {
-      "requests": 30,
-      "succeeded": 30,
+      "requests": 17,
+      "succeeded": 17,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -57,11 +57,16 @@
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 46,
-      "succeeded": 46,
+      "requests": 11,
+      "succeeded": 5,
       "retries": 0,
       "httpErrors": {},
-      "stopped": false
+      "stopped": true,
+      "lastFailure": {
+        "source": "https://webshop.vannuccipiante.it/product/magnolia-grandiflora-gallisoniensis/",
+        "reason": "download_failed",
+        "detail": "The read operation timed out"
+      }
     },
     "smitsbv.nl": {
       "requests": 6,
@@ -71,8 +76,8 @@
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 35,
-      "succeeded": 35,
+      "requests": 33,
+      "succeeded": 33,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -97,18 +102,11 @@
       "retries": 0,
       "httpErrors": {},
       "stopped": false
-    },
-    "www.vannuccipiante.it": {
-      "requests": 2,
-      "succeeded": 2,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
     }
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-29T22:25:35Z",
+    "checkedAt": "2026-12-30T07:01:14Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
@@ -1209,5 +1207,5 @@
   },
   "nonPhotoDataUnchanged": true,
   "newlyVerified": 0,
-  "refreshCandidates": 10
+  "refreshCandidates": 0
 }
