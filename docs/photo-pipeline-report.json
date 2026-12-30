@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1026,
+  "requests": 1058,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 290,
-      "succeeded": 289,
+      "requests": 295,
+      "succeeded": 294,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,8 +21,8 @@
       }
     },
     "www.willaert.be": {
-      "requests": 289,
-      "succeeded": 289,
+      "requests": 305,
+      "succeeded": 305,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
@@ -57,13 +57,13 @@
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 11,
-      "succeeded": 5,
+      "requests": 8,
+      "succeeded": 4,
       "retries": 0,
       "httpErrors": {},
       "stopped": true,
       "lastFailure": {
-        "source": "https://webshop.vannuccipiante.it/product/magnolia-grandiflora-gallisoniensis/",
+        "source": "https://webshop.vannuccipiante.it/product/citrus-limon-meyeri/",
         "reason": "download_failed",
         "detail": "The read operation timed out"
       }
@@ -76,22 +76,15 @@
       "stopped": false
     },
     "www.lorberg.com": {
-      "requests": 33,
-      "succeeded": 33,
+      "requests": 45,
+      "succeeded": 45,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "innocentiemangonipiante.it": {
-      "requests": 42,
-      "succeeded": 42,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "biojela.rs": {
-      "requests": 2,
-      "succeeded": 2,
+      "requests": 44,
+      "succeeded": 44,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -102,11 +95,18 @@
       "retries": 0,
       "httpErrors": {},
       "stopped": false
+    },
+    "biojela.rs": {
+      "requests": 2,
+      "succeeded": 2,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
     }
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-30T07:01:14Z",
+    "checkedAt": "2026-12-30T16:26:43Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
@@ -1207,5 +1207,5 @@
   },
   "nonPhotoDataUnchanged": true,
   "newlyVerified": 0,
-  "refreshCandidates": 0
+  "refreshCandidates": 12
 }

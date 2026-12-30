@@ -18136,7 +18136,7 @@
       "latinName": "Viburnum opulus 'Roseum'",
       "image": "assets/biljke/reference-4c88a8968630bb434bb31766.jpg",
       "sha256": "4c88a8968630bb434bb3176659d4e25031d5d989e3847a59311cb4a601c93710",
-      "checkedAt": "2026-11-30T10:22:23Z",
+      "checkedAt": "2026-12-30T16:26:14Z",
       "matchLevel": "exact"
     },
     "plant-da28136d87ff10": {
@@ -18158,7 +18158,7 @@
       "latinName": "Betula nana",
       "image": "assets/biljke/reference-4eb5ffd8db6fa5496db2266e.jpg",
       "sha256": "4eb5ffd8db6fa5496db2266e1fb5f3ed3b3c79a808d653d065bc07ed70f65f6f",
-      "checkedAt": "2026-11-30T10:22:23Z",
+      "checkedAt": "2026-12-30T16:26:12Z",
       "matchLevel": "exact"
     },
     "plant-aaf9af80825df3": {
@@ -18186,7 +18186,7 @@
       "latinName": "Carex grayi",
       "image": "assets/biljke/reference-8a29574c047e9753d92e3e47.jpg",
       "sha256": "8a29574c047e9753d92e3e477b8062fa2090b83ddb00232d6c60dff6d86c7978",
-      "checkedAt": "2026-11-30T10:22:29Z",
+      "checkedAt": "2026-12-30T16:26:18Z",
       "matchLevel": "exact"
     },
     "plant-3862dfc2746781": {
@@ -18214,11 +18214,11 @@
       "latinName": "Molinia arundinacea 'Transparent'",
       "image": "assets/biljke/reference-5cc3f863638648e822eb19a9.jpg",
       "sha256": "5cc3f863638648e822eb19a91d31f3e0bb935e4794e3ed0fd559c34bd42721ce",
-      "checkedAt": "2026-11-30T10:22:38Z",
+      "checkedAt": "2026-12-30T16:26:20Z",
       "matchLevel": "exact"
     },
     "plant-eb930baa4a4353": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/7156/Sanguisorba-officinalis-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1413/sanguisorba-officinalis-red-thunder",
@@ -18236,7 +18236,7 @@
       "latinName": "Sanguisorba officinalis 'Red Thunder'",
       "image": "assets/biljke/reference-829a37623771ee9ddf292c2e.jpg",
       "sha256": "829a37623771ee9ddf292c2e8c455146f8088ed22b06126ffbeff250097c9d46",
-      "checkedAt": "2026-11-30T10:22:38Z",
+      "checkedAt": "2026-12-30T16:26:15Z",
       "matchLevel": "exact"
     },
     "plant-d1184197ad832c": {
@@ -18258,11 +18258,11 @@
       "latinName": "Magnolia liliiflora 'Nigra'",
       "image": "assets/biljke/reference-efb0681a44747690a94aa366.jpg",
       "sha256": "efb0681a44747690a94aa3661fc3bdfe3e0e5080f7a05cc3293beb07a64a8c2e",
-      "checkedAt": "2026-11-30T10:22:40Z",
+      "checkedAt": "2026-12-30T16:26:19Z",
       "matchLevel": "exact"
     },
     "plant-5bc18d2a2b4d31": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/7612/Sedum-album-Murale-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/1622/sedum-album-murale",
@@ -18280,7 +18280,7 @@
       "latinName": "Sedum album 'Murale'",
       "image": "assets/biljke/reference-097fd35bd254cc40106efe4b.jpg",
       "sha256": "097fd35bd254cc40106efe4b748a294331dadf395505b070c519be7a31aa0258",
-      "checkedAt": "2026-11-30T10:22:43Z",
+      "checkedAt": "2026-12-30T16:26:24Z",
       "matchLevel": "exact"
     },
     "plant-218cf3e2065338": {
@@ -18308,11 +18308,11 @@
       "latinName": "Sedum acre",
       "image": "assets/biljke/reference-f49061995fa58a1c8dd6a216.jpg",
       "sha256": "f49061995fa58a1c8dd6a216ca3bc0a51dde7a727daf9e4606ac26eb72fff046",
-      "checkedAt": "2026-11-30T10:22:43Z",
+      "checkedAt": "2026-12-30T16:26:26Z",
       "matchLevel": "exact"
     },
     "plant-5354576e531d7f": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "lorberg",
       "imageUrl": "https://www.lorberg.com/content/files/5891/Euonymus-japonicus-Microphyllus-1200x630-proportionalbiggest.webp",
       "sourceUrl": "https://www.lorberg.com/en-gb/article/956/euonymus-fortunei-radicans",
@@ -18330,7 +18330,7 @@
       "latinName": "Euonymus fortunei 'Radicans'",
       "image": "assets/biljke/reference-d155e251d5632f4bc9de5fce.jpg",
       "sha256": "d155e251d5632f4bc9de5fcec85f87838c952147da6f76da81cbeb6502519acb",
-      "checkedAt": "2026-11-30T10:22:43Z",
+      "checkedAt": "2026-12-30T16:26:23Z",
       "matchLevel": "exact"
     },
     "plant-a28ca2ad6b39eb": {
@@ -18358,13 +18358,13 @@
       "latinName": "Bergenia cordifolia",
       "image": "assets/biljke/reference-358d2f8b400b57b1acab625e.jpg",
       "sha256": "358d2f8b400b57b1acab625e9b78f720d732b1426bd530843f134ac56ddd1cbe",
-      "checkedAt": "2026-11-30T10:22:45Z",
+      "checkedAt": "2026-12-30T16:26:28Z",
       "matchLevel": "exact"
     },
     "plant-e73edec8944659": {
-      "provider": "other_catalogue_nursery",
+      "provider": "supplying_nursery",
       "nurseryId": "innocenti-mangoni",
-      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2023/06/1642671176-scaled.jpg",
+      "imageUrl": "https://innocentiemangonipiante.it/wp-content/uploads/2026/12/prunus-laurocerasus-genolia.webp",
       "sourceUrl": "https://innocentiemangonipiante.it/en/prunus-laurocerasus-genolia/",
       "matchedName": "Prunus laurocerasus 'Genolia'",
       "identityEvidence": {
@@ -18378,9 +18378,9 @@
       "license": "existing_catalogue_source_policy",
       "taxonKey": "prunus laurocerasus genolia",
       "latinName": "Prunus laurocerasus 'Genolia'",
-      "image": "assets/biljke/reference-272e9d24670ed14e1e8f9258.jpg",
-      "sha256": "272e9d24670ed14e1e8f9258f69e8eb01cc9f16eb55aa29782efcd1e6f317aa0",
-      "checkedAt": "2026-11-30T10:22:50Z",
+      "image": "assets/biljke/reference-b67735033858eb123dfb3977.jpg",
+      "sha256": "b67735033858eb123dfb39773187967198cd34b13d872b730bb948dcf981205e",
+      "checkedAt": "2026-12-30T16:26:27Z",
       "matchLevel": "exact"
     },
     "plant-ff202f4a8d9964": {
@@ -18408,7 +18408,7 @@
       "latinName": "Prunus laurocerasus 'Herbergii'",
       "image": "assets/biljke/reference-30f338cfc4e1c552b0f1733f.jpg",
       "sha256": "30f338cfc4e1c552b0f1733ff562e32b827e42c90c3acd4207f84b8573552f07",
-      "checkedAt": "2026-11-30T10:23:07Z",
+      "checkedAt": "2026-12-30T16:26:34Z",
       "matchLevel": "exact"
     },
     "plant-reviewed-1672f1e3e10e103be790": {
