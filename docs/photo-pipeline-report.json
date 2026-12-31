@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1041,
+  "requests": 1035,
   "workers": 8,
   "events": [],
   "sourceHealth": {
     "portal.volentis.com": {
-      "requests": 290,
-      "succeeded": 289,
+      "requests": 289,
+      "succeeded": 288,
       "retries": 0,
       "httpErrors": {
         "404": 1
@@ -21,8 +21,8 @@
       }
     },
     "www.willaert.be": {
-      "requests": 289,
-      "succeeded": 289,
+      "requests": 288,
+      "succeeded": 288,
       "retries": 0,
       "httpErrors": {},
       "stopped": false,
@@ -36,22 +36,15 @@
       "stopped": false
     },
     "commons.wikimedia.org": {
-      "requests": 288,
-      "succeeded": 288,
+      "requests": 287,
+      "succeeded": 287,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
     "api.inaturalist.org": {
-      "requests": 44,
-      "succeeded": 44,
-      "retries": 0,
-      "httpErrors": {},
-      "stopped": false
-    },
-    "inaturalist-open-data.s3.amazonaws.com": {
-      "requests": 1,
-      "succeeded": 1,
+      "requests": 42,
+      "succeeded": 42,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -70,16 +63,16 @@
       "httpErrors": {},
       "stopped": false
     },
-    "smitsbv.nl": {
-      "requests": 6,
-      "succeeded": 6,
+    "www.lorberg.com": {
+      "requests": 33,
+      "succeeded": 33,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
-    "www.lorberg.com": {
-      "requests": 33,
-      "succeeded": 33,
+    "smitsbv.nl": {
+      "requests": 6,
+      "succeeded": 6,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -108,7 +101,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2026-12-31T07:04:10Z",
+    "checkedAt": "2026-12-31T16:40:56Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
@@ -1204,6 +1197,6 @@
     "remainingOffers": 569
   },
   "nonPhotoDataUnchanged": true,
-  "newlyVerified": 1,
+  "newlyVerified": 0,
   "refreshCandidates": 0
 }
