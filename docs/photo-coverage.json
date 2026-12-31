@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-30T22:24:21Z",
+  "checkedAt": "2026-12-31T07:04:10Z",
   "status": "partial",
   "plants": 1080,
   "plantsInventoried": 1080,
-  "plantsWithPhoto": 808,
+  "plantsWithPhoto": 809,
   "plantsWithoutPhoto": [
     {
       "plantId": "plant-9030e7f16d3409",
@@ -325,10 +325,6 @@
     {
       "plantId": "plant-b49138d93f425c",
       "latinName": "Asparagus densiflorus 'Myersii'"
-    },
-    {
-      "plantId": "plant-8356554b515d2b",
-      "latinName": "Beaucarnea recurvata"
     },
     {
       "plantId": "plant-c5107928639a5c",
@@ -1095,7 +1091,7 @@
       "latinName": "Cornus 'Eddie's White Wonder'"
     }
   ],
-  "coveragePercent": 74.81,
+  "coveragePercent": 74.91,
   "activeOffers": 6036,
-  "remainingOffers": 574
+  "remainingOffers": 569
 }

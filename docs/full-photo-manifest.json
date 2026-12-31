@@ -20222,6 +20222,41 @@
       "sha256": "bc3c44d1bef9b4a0693b5ea86804c60b3b39e23b9f18d0b61d72c710f87bf11a",
       "checkedAt": "2026-12-09T18:13:14Z",
       "matchLevel": "exact"
+    },
+    "plant-8356554b515d2b": {
+      "provider": "open_inaturalist",
+      "nurseryId": "open-inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/206159353",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/364586322/large.jpeg",
+      "imageHosts": [
+        "static.inaturalist.org",
+        "inaturalist-open-data.s3.amazonaws.com"
+      ],
+      "imagePathPrefixes": {
+        "static.inaturalist.org": [
+          "/photos/"
+        ],
+        "inaturalist-open-data.s3.amazonaws.com": [
+          "/photos/"
+        ]
+      },
+      "matchedName": "Beaucarnea recurvata",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "creator": "no rights reserved",
+      "identityEvidence": {
+        "method": "inaturalist_research_exact_species",
+        "name": "Beaucarnea recurvata",
+        "taxonId": 206192,
+        "canonicalName": "Beaucarnea recurvata"
+      },
+      "taxonKey": "beaucarnea recurvata",
+      "latinName": "Beaucarnea recurvata",
+      "image": "assets/biljke/reference-35c89ca9549033d9967ffbda.jpg",
+      "sha256": "35c89ca9549033d9967ffbdaf9dbcea2e8e50aad39555b81d8771477561c1508",
+      "checkedAt": "2026-12-31T06:58:59Z",
+      "matchLevel": "exact"
     }
   },
   "retiredReferences": {

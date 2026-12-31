@@ -9453,7 +9453,11 @@
       "description": "",
       "synonyms": [],
       "searchAliases": [],
-      "demo": false
+      "demo": false,
+      "photo": {
+        "image": "assets/biljke/reference-35c89ca9549033d9967ffbda.jpg",
+        "sourceUrl": "https://www.inaturalist.org/observations/206159353"
+      }
     },
     {
       "id": "plant-072e4298ab774c",
