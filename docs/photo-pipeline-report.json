@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1035,
+  "requests": 1017,
   "workers": 8,
   "events": [],
   "sourceHealth": {
@@ -57,11 +57,19 @@
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 25,
-      "succeeded": 25,
+      "requests": 7,
+      "succeeded": 6,
       "retries": 0,
-      "httpErrors": {},
-      "stopped": false
+      "httpErrors": {
+        "503": 1
+      },
+      "stopped": true,
+      "lastFailure": {
+        "source": "https://webshop.vannuccipiante.it/product/euonymus-fortunei-green-spire-e-japonicus-green-spire/",
+        "reason": "http_error",
+        "detail": "Source returned HTTP 503.",
+        "httpStatus": 503
+      }
     },
     "www.lorberg.com": {
       "requests": 33,
@@ -101,7 +109,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2027-01-01T01:36:38Z",
+    "checkedAt": "2027-01-01T13:07:33Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
