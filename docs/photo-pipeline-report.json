@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1017,
+  "requests": 1012,
   "workers": 8,
   "events": [],
   "sourceHealth": {
@@ -57,30 +57,27 @@
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 7,
-      "succeeded": 6,
-      "retries": 0,
-      "httpErrors": {
-        "503": 1
-      },
-      "stopped": true,
-      "lastFailure": {
-        "source": "https://webshop.vannuccipiante.it/product/euonymus-fortunei-green-spire-e-japonicus-green-spire/",
-        "reason": "http_error",
-        "detail": "Source returned HTTP 503.",
-        "httpStatus": 503
-      }
-    },
-    "www.lorberg.com": {
-      "requests": 33,
-      "succeeded": 33,
+      "requests": 2,
+      "succeeded": 0,
       "retries": 0,
       "httpErrors": {},
-      "stopped": false
+      "stopped": true,
+      "lastFailure": {
+        "source": "https://webshop.vannuccipiante.it/product/callistemon-captain-cook-c-viminalis-captain-cook/",
+        "reason": "download_failed",
+        "detail": "The read operation timed out"
+      }
     },
     "smitsbv.nl": {
       "requests": 6,
       "succeeded": 6,
+      "retries": 0,
+      "httpErrors": {},
+      "stopped": false
+    },
+    "www.lorberg.com": {
+      "requests": 33,
+      "succeeded": 33,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
@@ -109,7 +106,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2027-01-01T13:07:33Z",
+    "checkedAt": "2027-01-01T22:29:26Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
