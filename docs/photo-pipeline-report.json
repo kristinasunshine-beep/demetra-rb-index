@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "status": "partial",
-  "requests": 1012,
+  "requests": 1035,
   "workers": 8,
   "events": [],
   "sourceHealth": {
@@ -57,16 +57,11 @@
       "stopped": false
     },
     "webshop.vannuccipiante.it": {
-      "requests": 2,
-      "succeeded": 0,
+      "requests": 25,
+      "succeeded": 25,
       "retries": 0,
       "httpErrors": {},
-      "stopped": true,
-      "lastFailure": {
-        "source": "https://webshop.vannuccipiante.it/product/callistemon-captain-cook-c-viminalis-captain-cook/",
-        "reason": "download_failed",
-        "detail": "The read operation timed out"
-      }
+      "stopped": false
     },
     "smitsbv.nl": {
       "requests": 6,
@@ -89,14 +84,14 @@
       "httpErrors": {},
       "stopped": false
     },
-    "biojela.rs": {
+    "www.lve-baumschule.de": {
       "requests": 2,
       "succeeded": 2,
       "retries": 0,
       "httpErrors": {},
       "stopped": false
     },
-    "www.lve-baumschule.de": {
+    "biojela.rs": {
       "requests": 2,
       "succeeded": 2,
       "retries": 0,
@@ -106,7 +101,7 @@
   },
   "coverage": {
     "schemaVersion": 2,
-    "checkedAt": "2027-01-01T22:29:26Z",
+    "checkedAt": "2027-01-02T06:57:32Z",
     "status": "partial",
     "plants": 1080,
     "plantsInventoried": 1080,
